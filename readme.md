@@ -16,8 +16,8 @@ and microprocessor devices.  Refer to the following links for more information:
 This repository contains MPLAB® Harmony 3 Vision package. The package supports a free fast to market,
 camera software development environment for Microchip MPLAB® 32-bit SAM microprocessor devices. Refer 
 following links for release notes, License and vision application. The vision applications are in apps folder of this repository
- - [Release Notes](https://microchip-mplab-harmony.github.io/vision/release_notes.html)
- - [MPLAB® Harmony License](https://microchip-mplab-harmony.github.io/vision/mplab_harmony_license.html)
+ - [Release Notes](./release_notes.md)
+ - [MPLAB® Harmony License](./mplab_harmony_license.md)
  
 ***
 ## Vision application examples (libcamera)
