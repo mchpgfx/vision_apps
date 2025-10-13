@@ -1,0 +1,71 @@
+configVersion: 1.0.0
+componentName: vision_driver_csi
+coreVersion: 5.8.2
+device: SAM9X75D2G
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: vision_driver_csi
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: vision
+  type: package
+  version: v3.2.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: vision_driver_csi
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: vision_driver_isc
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: vision_driver_csi
+            type: String
+          type: Attributes
+        type: DirectCapability
+      - attributes:
+          id: vision_image_sensor_data_bus
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: vision_image_sensors
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: vision_image_sensor_data_bus
+            type: String
+          type: Attributes
+        type: DirectDependency
+      type: Attachments
+    type: vision_driver_csi
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: vision_driver_csi
+          x: '445'
+          y: '351'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols: {}
+  userData: {}
