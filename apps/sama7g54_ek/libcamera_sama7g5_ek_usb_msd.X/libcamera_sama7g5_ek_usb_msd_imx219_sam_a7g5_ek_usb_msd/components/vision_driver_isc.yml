@@ -1,0 +1,127 @@
+configVersion: 1.0.0
+componentName: vision_driver_isc
+coreVersion: 5.8.2
+device: SAMA7G54
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: vision_driver_isc
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: CMSIS_5
+  type: package
+  version: 5.9.0
+- dependencyPackage: ''
+  name: bsp
+  type: package
+  version: v3.21.1
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.14.0
+- dependencyPackage: ''
+  name: csp
+  type: package
+  version: v3.20.0
+- dependencyPackage: ''
+  name: usb
+  type: package
+  version: v3.16.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: vision_driver_csi
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: vision_driver_csi
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: vision_driver_csi
+            type: String
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: vision_driver_isc
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: vision_camera
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: vision_driver_isc
+            type: String
+          type: Attributes
+        type: DirectCapability
+      type: Attachments
+    type: vision_driver_isc
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: vision_driver_isc
+          x: '871'
+          y: '158'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    ISCEnableScaling:
+      attributes:
+        id: ISCEnableScaling
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableVideoMode:
+      attributes:
+        id: ISCEnableVideoMode
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ISCOutputFormatType:
+      attributes:
+        id: ISCOutputFormatType
+      children:
+      - children:
+        - attributes:
+            value: '10'
+          type: User
+        type: Values
+      type: KeyValueSet
+    ISCOutputLayoutType:
+      attributes:
+        id: ISCOutputLayoutType
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+  userData: {}

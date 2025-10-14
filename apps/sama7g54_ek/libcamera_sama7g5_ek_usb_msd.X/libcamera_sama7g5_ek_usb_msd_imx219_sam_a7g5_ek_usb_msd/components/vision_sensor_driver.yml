@@ -1,0 +1,124 @@
+configVersion: 1.0.0
+componentName: vision_sensor_driver
+coreVersion: 5.8.2
+device: SAMA7G54
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: vision_sensor_driver
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: CMSIS_5
+  type: package
+  version: 5.9.0
+- dependencyPackage: ''
+  name: bsp
+  type: package
+  version: v3.21.1
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.14.0
+- dependencyPackage: ''
+  name: csp
+  type: package
+  version: v3.20.0
+- dependencyPackage: ''
+  name: usb
+  type: package
+  version: v3.16.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: i2c
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: drv_i2c_0
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: drv_i2c
+            type: String
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: vision_image_sensor_control_bus
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: vision_image_sensors
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: vision_image_sensor_control_bus
+            type: String
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: vision_image_sensor_driver
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: vision_camera
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: vision_image_sensor_driver
+            type: String
+          type: Attributes
+        type: DirectCapability
+      type: Attachments
+    type: vision_sensor_driver
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: vision_sensor_driver
+          x: '792'
+          y: '292'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    IMAGE_SENSOR_I2C_INDEX:
+      attributes:
+        id: IMAGE_SENSOR_I2C_INDEX
+      children:
+      - children:
+        - attributes:
+            id: readOnly
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: vision_sensor_driver
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+  userData: {}
