@@ -1,6 +1,6 @@
 configVersion: 1.0.0
 componentName: flexcom6
-coreVersion: 5.8.2
+coreVersion: 5.8.4
 device: SAM9X75D2G
 library: []
 dependency:
@@ -68,8 +68,8 @@ data:
     - children:
       - attributes:
           id: flexcom6
-          x: '15'
-          y: '236'
+          x: '18'
+          y: '250'
         type: ElementPosition
       type: ElementPositions
     type: ComponentGraph

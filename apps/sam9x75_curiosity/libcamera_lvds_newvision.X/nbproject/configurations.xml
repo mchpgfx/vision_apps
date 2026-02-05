@@ -286,10 +286,12 @@
           <logicalFolder name="vision" displayName="vision" projectFiles="true">
             <logicalFolder name="drivers" displayName="drivers" projectFiles="true">
               <logicalFolder name="csi" displayName="csi" projectFiles="true">
-                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/drv_csi2dc.h</itemPath>
-                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/plib_csi.h</itemPath>
-                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/plib_csi2dc.h</itemPath>
                 <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/drv_csi.h</itemPath>
+                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/plib_csi.h</itemPath>
+              </logicalFolder>
+              <logicalFolder name="csi2dc" displayName="csi2dc" projectFiles="true">
+                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi2dc/drv_csi2dc.h</itemPath>
+                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi2dc/plib_csi2dc.h</itemPath>
               </logicalFolder>
               <logicalFolder name="image_sensor"
                              displayName="image_sensor"
@@ -462,20 +464,21 @@
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/gfx_display_comp_nvdi_10_1in.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/HarmonyCore.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/sys_time.yml</itemPath>
-          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_driver_csi.yml</itemPath>
+          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_csi.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/drv_i2c_0.yml</itemPath>
-          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_sensor_driver.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/tc0.yml</itemPath>
-          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_camera.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/le_gfx_driver_xlcdc.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/drv_i2c.yml</itemPath>
+          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_Camera.yml</itemPath>
+          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_csi2dc.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/flexcom6.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/dbgu.yml</itemPath>
+          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_isc.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/gfx_bridge_lvdsc_plib.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/gfx_canvas.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/stdio.yml</itemPath>
-          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_driver_isc.yml</itemPath>
-          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_image_sensors.yml</itemPath>
+          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision.yml</itemPath>
+          <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/vision_ImageSensor.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/core.yml</itemPath>
           <itemPath>libcamera_lvds_newvision_imx219_csi_isc_lvds_nvdi/components/gfx_legato.yml</itemPath>
         </logicalFolder>
@@ -839,10 +842,12 @@
           <logicalFolder name="vision" displayName="vision" projectFiles="true">
             <logicalFolder name="drivers" displayName="drivers" projectFiles="true">
               <logicalFolder name="csi" displayName="csi" projectFiles="true">
-                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/drv_csi2dc.c</itemPath>
-                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/plib_csi.c</itemPath>
-                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/plib_csi2dc.c</itemPath>
                 <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/drv_csi.c</itemPath>
+                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi/plib_csi.c</itemPath>
+              </logicalFolder>
+              <logicalFolder name="csi2dc" displayName="csi2dc" projectFiles="true">
+                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi2dc/drv_csi2dc.c</itemPath>
+                <itemPath>../src/config/imx219_csi_isc_lvds_nvdi/vision/drivers/csi2dc/plib_csi2dc.c</itemPath>
               </logicalFolder>
               <logicalFolder name="image_sensor"
                              displayName="image_sensor"
@@ -897,7 +902,7 @@
         <targetDevice>SAM9X75D2G</targetDevice>
         <targetHeader></targetHeader>
         <targetPluginBoard></targetPluginBoard>
-        <platformTool>PK5Tool</platformTool>
+        <platformTool>samice</platformTool>
         <languageToolchain>XC32</languageToolchain>
         <languageToolchainVersion>4.60</languageToolchainVersion>
         <platform>3</platform>

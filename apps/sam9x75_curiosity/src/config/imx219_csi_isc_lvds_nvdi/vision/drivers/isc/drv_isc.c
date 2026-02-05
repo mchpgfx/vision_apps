@@ -435,21 +435,21 @@ static void DRV_ISC_AWB_Update(void) {
         if (DrvISCObj.awb.hist_max[b] > a_max)
             a_max = DrvISCObj.awb.hist_max[b];
     }
-        hist_avg = (uint64_t) DrvISCObj.awb.count[ISC_HISTOGRAM_GR] + (uint64_t) DrvISCObj.awb.count[ISC_HISTOGRAM_GB];
-        hist_avg >>= 1;
+    hist_avg = (uint64_t) DrvISCObj.awb.count[ISC_HISTOGRAM_GR] + (uint64_t) DrvISCObj.awb.count[ISC_HISTOGRAM_GB];
+    hist_avg >>= 1;
     for (uint8_t b = 0; b < ISC_BAYER_COUNT; b++) {
-            if (DrvISCObj.awb.hist_min[b] != 0) {
-                /* Convert 12 bits pipline to 9 bits. */
-                wb_offset[b] = -((DrvISCObj.awb.hist_min[b] - 1) << 3);
-            }
-            k[b] = (hist_avg << 9) / DrvISCObj.awb.count[b];
-
-            /* the a_max is the maximum value of Rhigh,Ghigh,Bhigh. We set the maximum values of the original image to be the thresholds, avoiding the over stretching. */
-            x[b] = (a_max << 9) / (DrvISCObj.awb.hist_max[b] - DrvISCObj.awb.hist_min[b] + 1);
-            x[b] = (x[b] > (3 << 9)) ? (3 << 9) : x[b];
-            gain[b] = x[b] * k[b];
-            gain[b] >>= 9;
+        if (DrvISCObj.awb.hist_min[b] != 0) {
+            /* Convert 12 bits pipline to 9 bits. */
+            wb_offset[b] = -((DrvISCObj.awb.hist_min[b] - 1) << 3);
         }
+        k[b] = (hist_avg << 9) / DrvISCObj.awb.count[b];
+
+        /* the a_max is the maximum value of Rhigh,Ghigh,Bhigh. We set the maximum values of the original image to be the thresholds, avoiding the over stretching. */
+        x[b] = (a_max << 9) / (DrvISCObj.awb.hist_max[b] - DrvISCObj.awb.hist_min[b] + 1);
+        x[b] = (x[b] > (3 << 9)) ? (3 << 9) : x[b];
+        gain[b] = x[b] * k[b];
+        gain[b] >>= 9;
+    }
 
     ISC_WB_Set_Bayer_Color(wb_offset[ISC_HISTOGRAM_R],
             wb_offset[ISC_HISTOGRAM_GR],
@@ -459,7 +459,7 @@ static void DRV_ISC_AWB_Update(void) {
             gain[ISC_HISTOGRAM_GR],
             gain[ISC_HISTOGRAM_B],
             gain[ISC_HISTOGRAM_GB]);
-    
+
     ISC_Update_Profile();
 }
 
@@ -495,13 +495,13 @@ void DRV_ISC_AWB_Algo(void) {
             if (!DrvISCObj.awb.hist_dma.dma_histo_done)
                 break;
             DrvISCObj.awb.hist_dma.dma_histo_done = false;
-                DRV_ISC_AWB_CountUp();
-                DrvISCObj.awb.op_mode++;
+            DRV_ISC_AWB_CountUp();
+            DrvISCObj.awb.op_mode++;
             if (DrvISCObj.awb.op_mode < ISC_BAYER_COUNT) {
-                        DrvISCObj.awb.state = AWB_INIT;
-                    } else {
-                    DrvISCObj.awb.state = AWB_WAIT_ISC_PERFORMED;
-                }
+                DrvISCObj.awb.state = AWB_INIT;
+            } else {
+                DrvISCObj.awb.state = AWB_WAIT_ISC_PERFORMED;
+            }
             break;
         case AWB_WAIT_ISC_PERFORMED:
             DRV_ISC_AWB_Update();
