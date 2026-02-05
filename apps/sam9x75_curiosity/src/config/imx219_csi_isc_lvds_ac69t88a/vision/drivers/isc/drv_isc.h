@@ -124,7 +124,7 @@ typedef enum {
     AWB_INIT = 0,
     AWB_WAIT_HIS_READY,
     AWB_WAIT_DMA_READY,
-    AWB_WAIT_ISC_PERFORMED,         
+    AWB_WAIT_ISC_PERFORMED,
 } DRV_ISC_AWB_STATE;
 
 typedef struct {

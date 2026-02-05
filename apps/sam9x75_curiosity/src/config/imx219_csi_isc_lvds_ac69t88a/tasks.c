@@ -76,11 +76,11 @@ void SYS_Tasks ( void )
     
 
     /* Maintain Device Drivers */
-        GFX_CANVAS_Task();
-
-
+    
     CAMERA_Task(sysObj.devCamera);
 
+
+    GFX_CANVAS_Task();
 
 
     DRV_XLCDC_Update();

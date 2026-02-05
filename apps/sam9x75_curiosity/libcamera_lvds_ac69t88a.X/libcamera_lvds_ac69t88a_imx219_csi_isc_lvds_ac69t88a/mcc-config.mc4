@@ -1,6 +1,6 @@
 configVersion: 1.0.0
-coreVersion: 5.8.2
-spaHostVersion: 1.0.0
+coreVersion: 5.8.4
+spaHostVersion: 1.2.1
 device: SAM9X75D2G
 deviceLibrary:
   className: com.microchip.mcc.harmony.Harmony3Library
@@ -21,24 +21,23 @@ modules:
 - stdio
 - sys_time
 - tc0
-- vision_camera
-- vision_driver_csi
-- vision_driver_isc
-- vision_image_sensors
-- vision_sensor_driver
+- vision
+- vision_Camera
+- vision_ImageSensor
+- vision_csi
+- vision_csi2dc
+- vision_isc
 generatedFileHashHistoryMap:
 - file: ..\src\app.c
-  hash: null
 - file: ..\src\app.h
-  hash: null
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\configuration.h
-  hash: d28f8c686a812229d04abb2c66f091638dbe39ea63f43465b216cb45ff9274ce
+  hash: 23ba287362aedb48258ef1238605cd211c319875abe77b13fd4467bf57abf2ba
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\cstartup.S
   hash: bab52b245ee3ee78ff26156c06ac67761ea78039030859fa772ece111fd5dab3
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\ddram.ld
   hash: 6726b057f4693885faf7e71c8cfe44e210a9ae72e9af402661357fdf82e47276
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\definitions.h
-  hash: 24bb34825a6ead0f83d3471d80ab3913053b3df619a99c9b9f4e40968deec41c
+  hash: 8157119f6ea429a0e0170fbab558052f9a5b378b53201ec6738a2ed8c9ccab9c
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\device.h
   hash: a6942ec56b364ca7ce59259450eb2b74fca133605592dabe382afeb005ef56b8
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\device_cache.h
@@ -582,7 +581,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\gfx\legato\widget\window\legato_widget_window_skin_classic.c
   hash: dd6b3e7c710431206685fc51459a31358dae4e99be8dd14849be4fe858ba4cc8
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\initialization.c
-  hash: e1b9b39ea680d79be982ed133724329fca3949b0862ab3d5480776bc3ffa1c5b
+  hash: 0326bdae89746288a5b3008c6853b379fcd233935cce0460047b409fc8fe4882
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\interrupts.c
   hash: 3f257c1c617c901d65c7a959e95e16fa3baaacb7c3667d18059a321a4dbab6bf
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\interrupts.h
@@ -668,27 +667,27 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\system\time\sys_time_definitions.h
   hash: 46537746b1d12ece6b682c9be1c8f3f219663c638c21a51a973762b7b393afe6
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\tasks.c
-  hash: 01e837c5df32acb825733189e74c0d1f2af4a5bd9a4b45d5bd21a2a280c7df58
+  hash: 8616aa04eaa16424af4679610f763700c90277e496fe071af12d39b5d5b4a107
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\toolchain_specifics.h
   hash: d93ab2a56ea91cac163fc49b5e3f3491fe3c8ada3bd2f72c752b286f280b40ef
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\user.h
   hash: 451e0878e9fcf6cf9fab046c1452ea662757988346c7f39e6bc98478ca25f995
+- file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi2dc\drv_csi2dc.c
+  hash: 7a0d4b7a5f629b62c977f707c7d8df79eeedf058ac16d90d1596a03f852f3caa
+- file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi2dc\drv_csi2dc.h
+  hash: b8241a4bb7b3db0fedca5332a79d4d42a2fa53ee2329b8bf0195b23cdb360b2c
+- file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi2dc\plib_csi2dc.c
+  hash: 8ad7423d096740f7c0e1aa429967be60ffa1982f59aae5dd28d481e7732961b6
+- file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi2dc\plib_csi2dc.h
+  hash: b11582ba6cef1af3581af516564b9d7ce92cef9ed048d11a1d76845418de43c5
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi\drv_csi.c
   hash: b72340379e9158bda5ae3d3b367ed6158c1111b4f5f53a0080a88124fa796dd6
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi\drv_csi.h
   hash: 6aa601edf23aab62ff7495a49300a50856443b1760b3d973c5e6fed872ab9c54
-- file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi\drv_csi2dc.c
-  hash: 6008a73b8d6f78a62ef2810a753b38e44ee2ff1f96371538ae81bfacf01d76bf
-- file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi\drv_csi2dc.h
-  hash: b8241a4bb7b3db0fedca5332a79d4d42a2fa53ee2329b8bf0195b23cdb360b2c
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi\plib_csi.c
   hash: 219caa2a0ad3facbef037c82bbd2bdd16ee6f794fa8acb294c1f840aa1c1bf46
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi\plib_csi.h
   hash: e6065c210597e7fe51c0ae25ba4f11352975c90f6a7d41e07302101c0d9e91dc
-- file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi\plib_csi2dc.c
-  hash: 8ad7423d096740f7c0e1aa429967be60ffa1982f59aae5dd28d481e7732961b6
-- file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\csi\plib_csi2dc.h
-  hash: 79ed0ed91cdbfd66676f45ec527f720dc6e472cb2466bd4f222b0f087d1710cd
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\image_sensor\drv_image_sensor.c
   hash: 578935e1a56af0b947491c39d16cbfae86fe6229c8dc5c2512441dbdd1d9680e
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\image_sensor\drv_image_sensor.h
@@ -698,7 +697,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\isc\drv_isc.h
   hash: 768cb2e849b626005f5fc956cbd4cfc56003bc7f4c800c7bf94e0c711ebe0a60
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\isc\plib_isc.c
-  hash: 62f015dc5a3415ab3b2d360f5ebf9e0489e76805adbe58148275824c51c61700
+  hash: eb97d27e050f0df6f75ec01da52ff940153182096d64137c43844fa088ca08bb
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\drivers\isc\plib_isc.h
   hash: abba60a67aee7dc78ba6a89a01d6c76a3639e45e23e4668424cc225e34b53d8a
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\image_sensors\imx219\imx219.c
@@ -710,11 +709,10 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\image_sensors\ov5647\ov5647.c
   hash: 875292f8d76072262e0954021b7f4382f220a1a436ea83099a73dafcc02a8c79
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\libcamera\camera.c
-  hash: dee03fca0f0a3ab58d1995668dcf48ff5dff036225e105f7b7fceb2bd77c6fad
+  hash: 64b3560814b033ac09c1061fa7e4b81612103214425071d23158ba014b22c285
 - file: ..\src\config\imx219_csi_isc_lvds_ac69t88a\vision\libcamera\camera.h
-  hash: 7c812e40dfcfea68fbc135c61331988fd7bd06a9237ce54d77ef15dab4648653
+  hash: 4817d9a62a7be25a25ca29a0cfbddd54f1cbbf1c1858e972e787249dca2e0b6a
 - file: ..\src\main.c
-  hash: null
 - file: ..\src\packs\SAM9X75D2G_DFP\component\adc.h
   hash: b5418ec6d5d22ea46e311c23a79fd35f81d009457643c61d7981c599c0702d9c
 - file: ..\src\packs\SAM9X75D2G_DFP\component\aes.h

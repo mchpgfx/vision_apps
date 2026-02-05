@@ -55,12 +55,12 @@
 #include "peripheral/pio/plib_pio.h"
 #include "peripheral/aic/plib_aic.h"
 #include "peripheral/xdmac/plib_xdmac.h"
-#include "peripheral/tc/plib_tc0.h"
+#include "vision/libcamera/camera.h"
 #include "peripheral/flexcom/twi/master/plib_flexcom6_twi_master.h"
-#include "gfx/canvas/gfx_canvas_api.h"
+#include "peripheral/tc/plib_tc0.h"
 #include "driver/i2c/drv_i2c.h"
 #include "system/time/sys_time.h"
-#include "vision/libcamera/camera.h"
+#include "gfx/canvas/gfx_canvas_api.h"
 #include "gfx/driver/controller/xlcdc/plib/plib_xlcdc.h"
 #include "gfx/driver/controller/xlcdc/drv_gfx_xlcdc.h"
 #include "peripheral/dbgu/plib_dbgu.h"
@@ -203,9 +203,9 @@ typedef struct
     /* I2C0 Driver Object */
     SYS_MODULE_OBJ drvI2C0;
 
-    SYS_MODULE_OBJ  sysTime;
 	SYS_MODULE_OBJ devCamera;
 
+    SYS_MODULE_OBJ  sysTime;
 
 } SYSTEM_OBJECTS;
 

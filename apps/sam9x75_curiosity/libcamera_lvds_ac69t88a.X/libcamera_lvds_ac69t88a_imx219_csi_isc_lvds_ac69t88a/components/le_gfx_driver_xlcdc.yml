@@ -1,6 +1,6 @@
 configVersion: 1.0.0
 componentName: le_gfx_driver_xlcdc
-coreVersion: 5.8.2
+coreVersion: 5.8.4
 device: SAM9X75D2G
 library: []
 dependency:
@@ -324,6 +324,16 @@ data:
             value: 'true'
           type: Boolean
         type: Attributes
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    XPWMEnable:
+      attributes:
+        id: XPWMEnable
+      children:
       - children:
         - attributes:
             value: 'true'

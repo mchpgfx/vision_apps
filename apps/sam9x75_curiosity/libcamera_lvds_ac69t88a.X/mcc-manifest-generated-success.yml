@@ -2,15 +2,15 @@
 
 manifest_file_version: 1.0.0
 project: libcamera_lvds_ac69t88a
-creation_date: 2025-10-14T10:59:55.904-07:00[America/Phoenix]
+creation_date: 2026-02-05T15:01:04.430-07:00[America/Phoenix]
 operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.25
 device_name: SAM9X75D2G
 compiler: XC32 4.60
-mcc_version: 5.6.2
-mcc_core_version: 5.8.2
-content_manager_version: 6.0.2
+mcc_version: 5.6.4
+mcc_core_version: 5.8.4
+content_manager_version: 6.0.4
 is_mcc_offline: false
 is_using_prerelease_versions: false
 mcc_content_registries: https://registry.npmjs.org/
@@ -20,5 +20,5 @@ packs: {name: SAM9X7_DFP, version: 1.9.170}
 modules:
 - {name: core, type: HARMONY, version: v3.15.1}
 - {name: csp, type: HARMONY, version: v3.22.2}
-- {name: vision, type: HARMONY, version: v3.2.0}
+- {name: vision, type: HARMONY, version: v3.2.1}
 - {name: gfx, type: HARMONY, version: v3.16.1}

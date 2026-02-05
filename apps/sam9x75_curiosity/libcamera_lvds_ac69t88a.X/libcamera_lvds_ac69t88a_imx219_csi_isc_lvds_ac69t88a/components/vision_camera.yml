@@ -1,81 +1,81 @@
 configVersion: 1.0.0
-componentName: vision_camera
-coreVersion: 5.8.2
+componentName: vision_Camera
+coreVersion: 5.8.4
 device: SAM9X75D2G
 library: []
 dependency:
 - dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
-  name: vision_camera
+  name: vision_Camera
   type: module
   version: ''
 - dependencyPackage: ''
   name: vision
   type: package
-  version: v3.2.0
+  version: v3.2.1
 customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
 data:
   attachments:
     children:
     - children:
       - attributes:
-          id: vision_driver_isc
+          id: Data_Interface
         children:
         - children:
           - attributes:
               id: targetComponentID
             children:
             - type: Value
-              value: vision_driver_isc
+              value: vision_csi
             type: String
           - attributes:
               id: targetAttachmentID
             children:
             - type: Value
-              value: vision_driver_isc
+              value: Data_Interface
             type: String
           type: Attributes
-        type: DirectDependency
+        type: DirectCapability
       - attributes:
-          id: vision_image_sensor_driver
+          id: I2c_Interface
         children:
         - children:
           - attributes:
               id: targetComponentID
             children:
             - type: Value
-              value: vision_sensor_driver
+              value: vision_ImageSensor
             type: String
           - attributes:
               id: targetAttachmentID
             children:
             - type: Value
-              value: vision_image_sensor_driver
+              value: I2c_Interface
             type: String
           type: Attributes
-        type: DirectDependency
+        type: DirectCapability
       type: Attachments
-    type: vision_camera
+    type: vision_Camera
   elementPosition:
     attributes:
       id: __ROOTVIEW
     children:
     - children:
       - attributes:
-          id: vision_camera
-          x: '1137'
-          y: '178'
+          id: vision_Camera
+          x: '730'
+          y: '182'
         type: ElementPosition
       type: ElementPositions
     type: ComponentGraph
   symbols:
-    LibcameraEnableDebug:
+    ImageSensorResolution:
       attributes:
-        id: LibcameraEnableDebug
+        id: ImageSensorResolution
       children:
       - children:
         - attributes:
-            value: 'true'
+            value: '2'
           type: User
         type: Values
-      type: Boolean
+      type: KeyValueSet
   userData: {}

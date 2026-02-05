@@ -1,17 +1,17 @@
 configVersion: 1.0.0
-componentName: vision_driver_isc
-coreVersion: 5.8.2
+componentName: vision_csi2dc
+coreVersion: 5.8.4
 device: SAM9X75D2G
 library: []
 dependency:
 - dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
-  name: vision_driver_isc
+  name: vision_csi2dc
   type: module
   version: ''
 - dependencyPackage: ''
   name: vision
   type: package
-  version: v3.2.0
+  version: v3.2.1
 customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
 data:
   attachments:
@@ -25,7 +25,7 @@ data:
               id: targetComponentID
             children:
             - type: Value
-              value: vision_driver_csi
+              value: vision_csi
             type: String
           - attributes:
               id: targetAttachmentID
@@ -36,96 +36,46 @@ data:
           type: Attributes
         type: DirectDependency
       - attributes:
-          id: vision_driver_isc
+          id: vision_driver_csi2dc
         children:
         - children:
           - attributes:
               id: targetComponentID
             children:
             - type: Value
-              value: vision_camera
+              value: vision_isc
             type: String
           - attributes:
               id: targetAttachmentID
             children:
             - type: Value
-              value: vision_driver_isc
+              value: vision_driver_csi2dc
             type: String
           type: Attributes
         type: DirectCapability
       type: Attachments
-    type: vision_driver_isc
+    type: vision_csi2dc
   elementPosition:
     attributes:
       id: __ROOTVIEW
     children:
     - children:
       - attributes:
-          id: vision_driver_isc
-          x: '927'
-          y: '170'
+          id: vision_csi2dc
+          x: '955'
+          y: '306'
         type: ElementPosition
       type: ElementPositions
     type: ComponentGraph
   symbols:
-    ISCEnableHistogram:
+    CSI2DCMIPIClock:
       attributes:
-        id: ISCEnableHistogram
+        id: CSI2DCMIPIClock
       children:
       - children:
         - attributes:
-            value: 'true'
+            value: 'false'
           type: User
         type: Values
       type: Boolean
-    ISCEnableScaling:
-      attributes:
-        id: ISCEnableScaling
-      children:
-      - children:
-        - attributes:
-            value: 'true'
-          type: User
-        type: Values
-      type: Boolean
-    ISCOutputFormatType:
-      attributes:
-        id: ISCOutputFormatType
-      children:
-      - children:
-        - attributes:
-            value: '10'
-          type: User
-        type: Values
-      type: KeyValueSet
-    ISCOutputLayoutType:
-      attributes:
-        id: ISCOutputLayoutType
-      children:
-      - children:
-        - attributes:
-            value: '2'
-          type: User
-        type: Values
-      type: KeyValueSet
-    ISCScaleOutputHeight:
-      attributes:
-        id: ISCScaleOutputHeight
-      children:
-      - children:
-        - attributes:
-            value: '480'
-          type: User
-        type: Values
-      type: Integer
-    ISCScaleOutputWidth:
-      attributes:
-        id: ISCScaleOutputWidth
-      children:
-      - children:
-        - attributes:
-            value: '800'
-          type: User
-        type: Values
-      type: Integer
   userData: {}

@@ -495,13 +495,13 @@ void DRV_ISC_AWB_Algo(void) {
             if (!DrvISCObj.awb.hist_dma.dma_histo_done)
                 break;
             DrvISCObj.awb.hist_dma.dma_histo_done = false;
-                DRV_ISC_AWB_CountUp();
-                DrvISCObj.awb.op_mode++;
+            DRV_ISC_AWB_CountUp();
+            DrvISCObj.awb.op_mode++;
             if (DrvISCObj.awb.op_mode < ISC_BAYER_COUNT) {
-                        DrvISCObj.awb.state = AWB_INIT;
-                    } else {
-                    DrvISCObj.awb.state = AWB_WAIT_ISC_PERFORMED;
-                }
+                DrvISCObj.awb.state = AWB_INIT;
+            } else {
+                DrvISCObj.awb.state = AWB_WAIT_ISC_PERFORMED;
+            }
             break;
         case AWB_WAIT_ISC_PERFORMED:
             DRV_ISC_AWB_Update();
