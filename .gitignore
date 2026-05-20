@@ -3,6 +3,8 @@
 *.map
 *.d
 *.DS_Store
+**/_build
+**/out
 **/nbproject/private
 **/nbproject/Makefile-*
 **/nbproject/Package-*
