@@ -1,19 +1,19 @@
-![](../../../images/mh.png)
+![](../../../../images/mh.png)
 
 libcamera_sama7g5_ek_usb_msd.X
 
 Defining the Architecture
 -------------------------
 
-![](../../../images/achitecture_diagrams_vision_sama7G5_ek_imx219_usb.jpg)
+![](../../../../images/achitecture_diagrams_vision_sama7G5_ek_imx219_usb.jpg)
 
 This application demonstrates the use of  MIPI CSI DPHY, CSI2DC, ISC and USB peripherals. The camera module used in this application is Sony IMX219 image sensor and this application capture raw video frames of VGA resolution from Sony IMX219 camera module using MIPI CSI2 
 interface and captured frame is saved to a bmp file and copied it USB drive using SAMA7G54-EK target board.
 
 |Hardware components|Images|Details|
 |:-------------------|:------------------|:------------------|
-| Development Board | ![](../../../images/sama7g54-ev21h18a.jpg) | [SAMA7G54-EK](https://www.microchip.com/en-us/development-tool/ev21h18a)|
-| Camera Module | ![](../../../images/imx219_and_15pin_camera_cable.jpg) | [imx219 image sensor](https://www.raspberrypi.com/products/camera-module-v2/) |
+| Development Board | ![](../../../../images/sama7g54-ev21h18a.jpg) | [SAMA7G54-EK](https://www.microchip.com/en-us/development-tool/ev21h18a)|
+| Camera Module | ![](../../../../images/imx219_and_15pin_camera_cable.jpg) | [imx219 image sensor](https://www.raspberrypi.com/products/camera-module-v2/) |
 
 The camera module can be purchased from [this](https://www.raspberrypi.com/products/camera-module-v2/) link.
 
@@ -31,7 +31,7 @@ The camera module can be purchased from [this](https://www.raspberrypi.com/produ
 Creating the Project Graph
 --------------------------
 
-![](../../../images/imx219_mipi_csi_isc_usb_sysfs_project_graph.png)
+![](../../../../images/imx219_mipi_csi_isc_usb_sysfs_project_graph.png)
 
 The Project Graph diagram shows the Harmony components that are included in this application. Lines between components are drawn to satisfy components that depend on a capability that another component provides.
 
@@ -123,7 +123,7 @@ Configure the hardware as follows:
 
 -	Power On the board by Connecting mirco USB Cable to J7 or connecting 5V power supply to J1. 
 
-![](../../../images/sama7g54_ek_setup1.png)
+![](../../../../images/sama7g54_ek_setup1.png)
 
 
 Running the Demonstration
@@ -133,6 +133,6 @@ Press the SW3 nSTART button to power-on the board. The green LED will turn On an
  
 <b>Note:  It will take around 5seconds for the image to be written to the USB stick. </b>
 
-![](../../../images/sama7g54_ek_imx219.jpg)
+![](../../../../images/sama7g54_ek_imx219.jpg)
 
 * * * * *
