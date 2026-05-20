@@ -1,5 +1,5 @@
 
-![](../../../images/mh.png)
+![](../../../../images/mh.png)
 
 libcamera\_sama5d27\_som1\_ek1.X
 
@@ -7,15 +7,15 @@ libcamera\_sama5d27\_som1\_ek1.X
 Defining the Architecture
 -------------------------
 
-![](../../../images/achitecture_diagrams_vision_sama5d2.jpg)
+![](../../../../images/achitecture_diagrams_vision_sama5d2.jpg)
 
 This application demonstrates the use of ISC and LCDC peripherals. The camera module used in this application is ov5640 or ov2640 and PDA TM5000 LCD display. This application capture raw video frames from ov5640 or ov2640 camera module using parallel interface and display the captured frames on the TM5000 display using SAMA5D27-SOM1-EK1 target board.
 
 |Hardware components|Images|Details|
 |:-------------------|:------------------|:------------------|
-| Development Board | ![](../../../images/sama5d27_som1_ek1.jpg) |[SAMA5D27-SOM1-EK1](https://www.microchip.com/en-us/development-tool/ATSAMA5D27-SOM1-EK1)|
-| Camera Module | ![](../../../images/ov2640.jpg) ![](../../../images/ov5640.jpg)| [ov2640 image sensor](https://www.waveshare.com/ov2640-camera-board.htm) [ or  Ov5640 image sensor](https://www.waveshare.com/ov5640-camera-board-a.htm)|
-| PDA TM500 Display | ![](../../../images/pda_tm5000_display.jpg) | [PDA TM500 Display](https://www.microchip.com/en-us/development-tool/AC320005-5)|
+| Development Board | ![](../../../../images/sama5d27_som1_ek1.jpg) |[SAMA5D27-SOM1-EK1](https://www.microchip.com/en-us/development-tool/ATSAMA5D27-SOM1-EK1)|
+| Camera Module | ![](../../../../images/ov2640.jpg) ![](../../../../images/ov5640.jpg)| [ov2640 image sensor](https://www.waveshare.com/ov2640-camera-board.htm) [ or  Ov5640 image sensor](https://www.waveshare.com/ov5640-camera-board-a.htm)|
+| PDA TM500 Display | ![](../../../../images/pda_tm5000_display.jpg) | [PDA TM500 Display](https://www.microchip.com/en-us/development-tool/AC320005-5)|
 
 ### Demonstration Features
 
@@ -28,7 +28,7 @@ This application demonstrates the use of ISC and LCDC peripherals. The camera mo
 Creating the Project Graph
 --------------------------
 
-![](../../../images/isc_sama5d27_som1_ek1_tm5000.jpg)
+![](../../../../images/isc_sama5d27_som1_ek1_tm5000.jpg)
 
 The Project Graph diagram shows the Harmony components that are included in this application. Lines between components are drawn to satisfy components that depend on a capability that another component provides.
 
@@ -202,6 +202,6 @@ Running the Demonstration
 -------------------------
 The LCD should display a Live camera feed on successful power-on. See reference image.
 
-![](../../../images/sama5d27_som1_ek1_tm5000.jpg)
+![](../../../../images/sama5d27_som1_ek1_tm5000.jpg)
 
 * * * * *
