@@ -1,0 +1,11 @@
+{
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}\\_build\\livecam_lvds_ac69t88a\\default",
+    "mplab.clangd.path": "c:\\Program Files\\Microchip\\xc32\\v4.60\\bin\\xc32-clangd.exe",
+    "cmake.sourceDirectory": "C:/Users/c17018/Documents/harmony/vision_apps/apps/vscode/sam9x75_curiosity/livecam_lvds_ac69t88a/cmake/livecam_lvds_ac69t88a/default",
+    "memory-inspector.debugTypes": [
+        "arm-debugger",
+        "embedded-debug",
+        "gdb",
+        "mplab-core-da"
+    ]
+}

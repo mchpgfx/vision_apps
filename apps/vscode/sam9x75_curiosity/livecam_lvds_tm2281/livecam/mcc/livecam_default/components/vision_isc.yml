@@ -1,0 +1,241 @@
+configVersion: 1.0.0
+componentName: vision_isc
+coreVersion: 5.8.4
+device: SAM9X75D2G
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: vision_isc
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: vision
+  type: package
+  version: v3.2.2
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: vision_driver_csi2dc
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: vision_csi2dc
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: vision_driver_csi2dc
+            type: String
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: vision_driver_isc
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: vision
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: vision_driver_isc
+            type: String
+          type: Attributes
+        type: DirectCapability
+      type: Attachments
+    type: vision_isc
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: vision_isc
+          x: '908'
+          y: '207'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    ISCEnableBLC:
+      attributes:
+        id: ISCEnableBLC
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableDPC:
+      attributes:
+        id: ISCEnableDPC
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableEITPOL:
+      attributes:
+        id: ISCEnableEITPOL
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableGDC:
+      attributes:
+        id: ISCEnableGDC
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableNDMode:
+      attributes:
+        id: ISCEnableNDMode
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableScaling:
+      attributes:
+        id: ISCEnableScaling
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableTA:
+      attributes:
+        id: ISCEnableTA
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableTC:
+      attributes:
+        id: ISCEnableTC
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCEnableTM:
+      attributes:
+        id: ISCEnableTM
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ISCScaleOutputHeight:
+      attributes:
+        id: ISCScaleOutputHeight
+      children:
+      - children:
+        - attributes:
+            value: '800'
+          type: User
+        type: Values
+      type: Integer
+    ISCScaleOutputWidth:
+      attributes:
+        id: ISCScaleOutputWidth
+      children:
+      - children:
+        - attributes:
+            value: '1280'
+          type: User
+        type: Values
+      type: Integer
+    ISC_DCP_BLOFST_VAL:
+      attributes:
+        id: ISC_DCP_BLOFST_VAL
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Integer
+    ISC_DCP_THRESHA_Val:
+      attributes:
+        id: ISC_DCP_THRESHA_Val
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Integer
+    ISC_DCP_THRESHC_Val:
+      attributes:
+        id: ISC_DCP_THRESHC_Val
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Integer
+    ISC_DCP_THRESHM_Val:
+      attributes:
+        id: ISC_DCP_THRESHM_Val
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Integer
+    ISC_DPC_GDCCLP_VAL:
+      attributes:
+        id: ISC_DPC_GDCCLP_VAL
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Integer
+    ISC_DPC_RE_Mode_VAL:
+      attributes:
+        id: ISC_DPC_RE_Mode_VAL
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+  userData: {}
