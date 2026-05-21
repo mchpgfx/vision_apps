@@ -1,0 +1,991 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="2" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="27" column="1" str="#"/>
+    <tok fileIndex="0" linenr="27" column="2" str="include"/>
+    <tok fileIndex="0" linenr="27" column="10" str="&quot;gfx/legato/image/raw/legato_imagedecoder_raw.h&quot;"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="if"/>
+    <tok fileIndex="0" linenr="29" column="5" str="LE_ENABLE_RAW_DECODER"/>
+    <tok fileIndex="0" linenr="29" column="27" str="=="/>
+    <tok fileIndex="0" linenr="29" column="30" str="1"/>
+    <tok fileIndex="0" linenr="31" column="1" str="#"/>
+    <tok fileIndex="0" linenr="31" column="2" str="include"/>
+    <tok fileIndex="0" linenr="31" column="10" str="&quot;gfx/legato/renderer/legato_renderer.h&quot;"/>
+    <tok fileIndex="0" linenr="33" column="1" str="void"/>
+    <tok fileIndex="0" linenr="33" column="6" str="_leRawImageDecoder_InjectStage"/>
+    <tok fileIndex="0" linenr="33" column="36" str="("/>
+    <tok fileIndex="0" linenr="33" column="37" str="leRawDecodeState"/>
+    <tok fileIndex="0" linenr="33" column="53" str="*"/>
+    <tok fileIndex="0" linenr="33" column="55" str="state"/>
+    <tok fileIndex="0" linenr="33" column="60" str=","/>
+    <tok fileIndex="0" linenr="34" column="37" str="leRawDecodeStage"/>
+    <tok fileIndex="0" linenr="34" column="53" str="*"/>
+    <tok fileIndex="0" linenr="34" column="55" str="stage"/>
+    <tok fileIndex="0" linenr="34" column="60" str=")"/>
+    <tok fileIndex="0" linenr="34" column="61" str=";"/>
+    <tok fileIndex="0" linenr="36" column="1" str="static"/>
+    <tok fileIndex="0" linenr="36" column="8" str="struct"/>
+    <tok fileIndex="0" linenr="36" column="15" str="FrameBufferWriteStage"/>
+    <tok fileIndex="0" linenr="37" column="1" str="{"/>
+    <tok fileIndex="0" linenr="38" column="5" str="leRawDecodeStage"/>
+    <tok fileIndex="0" linenr="38" column="22" str="base"/>
+    <tok fileIndex="0" linenr="38" column="26" str=";"/>
+    <tok fileIndex="0" linenr="39" column="1" str="}"/>
+    <tok fileIndex="0" linenr="39" column="3" str="frameBufferWriteStage"/>
+    <tok fileIndex="0" linenr="39" column="24" str=";"/>
+    <tok fileIndex="0" linenr="41" column="1" str="//#include &lt;stdio.h&gt;"/>
+    <tok fileIndex="0" linenr="43" column="1" str="#"/>
+    <tok fileIndex="0" linenr="43" column="2" str="if"/>
+    <tok fileIndex="0" linenr="43" column="5" str="LE_ALPHA_BLENDING_ENABLED"/>
+    <tok fileIndex="0" linenr="43" column="31" str="=="/>
+    <tok fileIndex="0" linenr="43" column="34" str="1"/>
+    <tok fileIndex="0" linenr="44" column="1" str="static"/>
+    <tok fileIndex="0" linenr="44" column="8" str="leResult"/>
+    <tok fileIndex="0" linenr="44" column="17" str="stage_FrameBufferWrite"/>
+    <tok fileIndex="0" linenr="44" column="39" str="("/>
+    <tok fileIndex="0" linenr="44" column="40" str="leRawDecodeStage"/>
+    <tok fileIndex="0" linenr="44" column="56" str="*"/>
+    <tok fileIndex="0" linenr="44" column="58" str="stage"/>
+    <tok fileIndex="0" linenr="44" column="63" str=")"/>
+    <tok fileIndex="0" linenr="45" column="1" str="{"/>
+    <tok fileIndex="0" linenr="46" column="5" str="// write color"/>
+    <tok fileIndex="0" linenr="47" column="5" str="leRenderer_BlendPixel"/>
+    <tok fileIndex="0" linenr="47" column="26" str="("/>
+    <tok fileIndex="0" linenr="47" column="27" str="stage"/>
+    <tok fileIndex="0" linenr="47" column="32" str="-&gt;"/>
+    <tok fileIndex="0" linenr="47" column="34" str="state"/>
+    <tok fileIndex="0" linenr="47" column="39" str="-&gt;"/>
+    <tok fileIndex="0" linenr="47" column="41" str="targetX"/>
+    <tok fileIndex="0" linenr="47" column="48" str=","/>
+    <tok fileIndex="0" linenr="48" column="27" str="stage"/>
+    <tok fileIndex="0" linenr="48" column="32" str="-&gt;"/>
+    <tok fileIndex="0" linenr="48" column="34" str="state"/>
+    <tok fileIndex="0" linenr="48" column="39" str="-&gt;"/>
+    <tok fileIndex="0" linenr="48" column="41" str="targetY"/>
+    <tok fileIndex="0" linenr="48" column="48" str=","/>
+    <tok fileIndex="0" linenr="49" column="27" str="stage"/>
+    <tok fileIndex="0" linenr="49" column="32" str="-&gt;"/>
+    <tok fileIndex="0" linenr="49" column="34" str="state"/>
+    <tok fileIndex="0" linenr="49" column="39" str="-&gt;"/>
+    <tok fileIndex="0" linenr="49" column="41" str="writeColor"/>
+    <tok fileIndex="0" linenr="49" column="51" str=","/>
+    <tok fileIndex="0" linenr="50" column="27" str="stage"/>
+    <tok fileIndex="0" linenr="50" column="32" str="-&gt;"/>
+    <tok fileIndex="0" linenr="50" column="34" str="state"/>
+    <tok fileIndex="0" linenr="50" column="39" str="-&gt;"/>
+    <tok fileIndex="0" linenr="50" column="41" str="globalAlpha"/>
+    <tok fileIndex="0" linenr="50" column="52" str=")"/>
+    <tok fileIndex="0" linenr="50" column="53" str=";"/>
+    <tok fileIndex="0" linenr="52" column="5" str="/*printf(&quot;%i, %i, %u\n&quot;, stage-&gt;state-&gt;targetX,x                           stage-&gt;state-&gt;targetY,x                           stage-&gt;state-&gt;writeColor);*/"/>
+    <tok fileIndex="0" linenr="56" column="5" str="return"/>
+    <tok fileIndex="0" linenr="56" column="12" str="LE_SUCCESS"/>
+    <tok fileIndex="0" linenr="56" column="22" str=";"/>
+    <tok fileIndex="0" linenr="57" column="1" str="}"/>
+    <tok fileIndex="0" linenr="58" column="1" str="#"/>
+    <tok fileIndex="0" linenr="58" column="2" str="else"/>
+    <tok fileIndex="0" linenr="59" column="1" str="static"/>
+    <tok fileIndex="0" linenr="59" column="8" str="leResult"/>
+    <tok fileIndex="0" linenr="59" column="17" str="stage_FrameBufferWrite"/>
+    <tok fileIndex="0" linenr="59" column="39" str="("/>
+    <tok fileIndex="0" linenr="59" column="40" str="leRawDecodeStage"/>
+    <tok fileIndex="0" linenr="59" column="56" str="*"/>
+    <tok fileIndex="0" linenr="59" column="58" str="stage"/>
+    <tok fileIndex="0" linenr="59" column="63" str=")"/>
+    <tok fileIndex="0" linenr="60" column="1" str="{"/>
+    <tok fileIndex="0" linenr="61" column="5" str="// write color"/>
+    <tok fileIndex="0" linenr="62" column="5" str="leRenderer_PutPixel"/>
+    <tok fileIndex="0" linenr="62" column="24" str="("/>
+    <tok fileIndex="0" linenr="62" column="25" str="stage"/>
+    <tok fileIndex="0" linenr="62" column="30" str="-&gt;"/>
+    <tok fileIndex="0" linenr="62" column="32" str="state"/>
+    <tok fileIndex="0" linenr="62" column="37" str="-&gt;"/>
+    <tok fileIndex="0" linenr="62" column="39" str="targetX"/>
+    <tok fileIndex="0" linenr="62" column="46" str=","/>
+    <tok fileIndex="0" linenr="63" column="25" str="stage"/>
+    <tok fileIndex="0" linenr="63" column="30" str="-&gt;"/>
+    <tok fileIndex="0" linenr="63" column="32" str="state"/>
+    <tok fileIndex="0" linenr="63" column="37" str="-&gt;"/>
+    <tok fileIndex="0" linenr="63" column="39" str="targetY"/>
+    <tok fileIndex="0" linenr="63" column="46" str=","/>
+    <tok fileIndex="0" linenr="64" column="25" str="stage"/>
+    <tok fileIndex="0" linenr="64" column="30" str="-&gt;"/>
+    <tok fileIndex="0" linenr="64" column="32" str="state"/>
+    <tok fileIndex="0" linenr="64" column="37" str="-&gt;"/>
+    <tok fileIndex="0" linenr="64" column="39" str="writeColor"/>
+    <tok fileIndex="0" linenr="64" column="49" str=")"/>
+    <tok fileIndex="0" linenr="64" column="50" str=";"/>
+    <tok fileIndex="0" linenr="66" column="5" str="return"/>
+    <tok fileIndex="0" linenr="66" column="12" str="LE_SUCCESS"/>
+    <tok fileIndex="0" linenr="66" column="22" str=";"/>
+    <tok fileIndex="0" linenr="67" column="1" str="}"/>
+    <tok fileIndex="0" linenr="68" column="1" str="#"/>
+    <tok fileIndex="0" linenr="68" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="70" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="70" column="10" str="_leRawImageDecoder_FrameBufferWriteStage"/>
+    <tok fileIndex="0" linenr="70" column="50" str="("/>
+    <tok fileIndex="0" linenr="70" column="51" str="leRawDecodeState"/>
+    <tok fileIndex="0" linenr="70" column="67" str="*"/>
+    <tok fileIndex="0" linenr="70" column="69" str="state"/>
+    <tok fileIndex="0" linenr="70" column="74" str=")"/>
+    <tok fileIndex="0" linenr="71" column="1" str="{"/>
+    <tok fileIndex="0" linenr="72" column="5" str="memset"/>
+    <tok fileIndex="0" linenr="72" column="11" str="("/>
+    <tok fileIndex="0" linenr="72" column="12" str="&amp;"/>
+    <tok fileIndex="0" linenr="72" column="13" str="frameBufferWriteStage"/>
+    <tok fileIndex="0" linenr="72" column="34" str=","/>
+    <tok fileIndex="0" linenr="72" column="36" str="0"/>
+    <tok fileIndex="0" linenr="72" column="37" str=","/>
+    <tok fileIndex="0" linenr="72" column="39" str="sizeof"/>
+    <tok fileIndex="0" linenr="72" column="45" str="("/>
+    <tok fileIndex="0" linenr="72" column="46" str="frameBufferWriteStage"/>
+    <tok fileIndex="0" linenr="72" column="67" str=")"/>
+    <tok fileIndex="0" linenr="72" column="68" str=")"/>
+    <tok fileIndex="0" linenr="72" column="69" str=";"/>
+    <tok fileIndex="0" linenr="74" column="5" str="frameBufferWriteStage"/>
+    <tok fileIndex="0" linenr="74" column="26" str="."/>
+    <tok fileIndex="0" linenr="74" column="27" str="base"/>
+    <tok fileIndex="0" linenr="74" column="31" str="."/>
+    <tok fileIndex="0" linenr="74" column="32" str="state"/>
+    <tok fileIndex="0" linenr="74" column="38" str="="/>
+    <tok fileIndex="0" linenr="74" column="40" str="state"/>
+    <tok fileIndex="0" linenr="74" column="45" str=";"/>
+    <tok fileIndex="0" linenr="75" column="5" str="frameBufferWriteStage"/>
+    <tok fileIndex="0" linenr="75" column="26" str="."/>
+    <tok fileIndex="0" linenr="75" column="27" str="base"/>
+    <tok fileIndex="0" linenr="75" column="31" str="."/>
+    <tok fileIndex="0" linenr="75" column="32" str="exec"/>
+    <tok fileIndex="0" linenr="75" column="37" str="="/>
+    <tok fileIndex="0" linenr="75" column="39" str="stage_FrameBufferWrite"/>
+    <tok fileIndex="0" linenr="75" column="61" str=";"/>
+    <tok fileIndex="0" linenr="77" column="5" str="_leRawImageDecoder_InjectStage"/>
+    <tok fileIndex="0" linenr="77" column="35" str="("/>
+    <tok fileIndex="0" linenr="77" column="36" str="state"/>
+    <tok fileIndex="0" linenr="77" column="41" str=","/>
+    <tok fileIndex="0" linenr="77" column="43" str="("/>
+    <tok fileIndex="0" linenr="77" column="44" str="void"/>
+    <tok fileIndex="0" linenr="77" column="48" str="*"/>
+    <tok fileIndex="0" linenr="77" column="49" str=")"/>
+    <tok fileIndex="0" linenr="77" column="51" str="&amp;"/>
+    <tok fileIndex="0" linenr="77" column="52" str="frameBufferWriteStage"/>
+    <tok fileIndex="0" linenr="77" column="73" str=")"/>
+    <tok fileIndex="0" linenr="77" column="74" str=";"/>
+    <tok fileIndex="0" linenr="79" column="5" str="return"/>
+    <tok fileIndex="0" linenr="79" column="12" str="LE_SUCCESS"/>
+    <tok fileIndex="0" linenr="79" column="22" str=";"/>
+    <tok fileIndex="0" linenr="80" column="1" str="}"/>
+    <tok fileIndex="0" linenr="82" column="1" str="static"/>
+    <tok fileIndex="0" linenr="82" column="8" str="struct"/>
+    <tok fileIndex="0" linenr="82" column="15" str="ImageWriteStage"/>
+    <tok fileIndex="0" linenr="83" column="1" str="{"/>
+    <tok fileIndex="0" linenr="84" column="5" str="leRawDecodeStage"/>
+    <tok fileIndex="0" linenr="84" column="22" str="base"/>
+    <tok fileIndex="0" linenr="84" column="26" str=";"/>
+    <tok fileIndex="0" linenr="85" column="1" str="}"/>
+    <tok fileIndex="0" linenr="85" column="3" str="imageWriteStage"/>
+    <tok fileIndex="0" linenr="85" column="18" str=";"/>
+    <tok fileIndex="0" linenr="87" column="1" str="static"/>
+    <tok fileIndex="0" linenr="87" column="8" str="leResult"/>
+    <tok fileIndex="0" linenr="87" column="17" str="stage_ImageWrite"/>
+    <tok fileIndex="0" linenr="87" column="33" str="("/>
+    <tok fileIndex="0" linenr="87" column="34" str="leRawDecodeStage"/>
+    <tok fileIndex="0" linenr="87" column="50" str="*"/>
+    <tok fileIndex="0" linenr="87" column="52" str="stage"/>
+    <tok fileIndex="0" linenr="87" column="57" str=")"/>
+    <tok fileIndex="0" linenr="88" column="1" str="{"/>
+    <tok fileIndex="0" linenr="89" column="5" str="// write color"/>
+    <tok fileIndex="0" linenr="90" column="5" str="lePixelBufferSet_Unsafe"/>
+    <tok fileIndex="0" linenr="90" column="28" str="("/>
+    <tok fileIndex="0" linenr="90" column="29" str="&amp;"/>
+    <tok fileIndex="0" linenr="90" column="30" str="stage"/>
+    <tok fileIndex="0" linenr="90" column="35" str="-&gt;"/>
+    <tok fileIndex="0" linenr="90" column="37" str="state"/>
+    <tok fileIndex="0" linenr="90" column="42" str="-&gt;"/>
+    <tok fileIndex="0" linenr="90" column="44" str="target"/>
+    <tok fileIndex="0" linenr="90" column="50" str="-&gt;"/>
+    <tok fileIndex="0" linenr="90" column="52" str="buffer"/>
+    <tok fileIndex="0" linenr="90" column="58" str=","/>
+    <tok fileIndex="0" linenr="91" column="29" str="stage"/>
+    <tok fileIndex="0" linenr="91" column="34" str="-&gt;"/>
+    <tok fileIndex="0" linenr="91" column="36" str="state"/>
+    <tok fileIndex="0" linenr="91" column="41" str="-&gt;"/>
+    <tok fileIndex="0" linenr="91" column="43" str="targetX"/>
+    <tok fileIndex="0" linenr="91" column="50" str=","/>
+    <tok fileIndex="0" linenr="92" column="29" str="stage"/>
+    <tok fileIndex="0" linenr="92" column="34" str="-&gt;"/>
+    <tok fileIndex="0" linenr="92" column="36" str="state"/>
+    <tok fileIndex="0" linenr="92" column="41" str="-&gt;"/>
+    <tok fileIndex="0" linenr="92" column="43" str="targetY"/>
+    <tok fileIndex="0" linenr="92" column="50" str=","/>
+    <tok fileIndex="0" linenr="93" column="29" str="stage"/>
+    <tok fileIndex="0" linenr="93" column="34" str="-&gt;"/>
+    <tok fileIndex="0" linenr="93" column="36" str="state"/>
+    <tok fileIndex="0" linenr="93" column="41" str="-&gt;"/>
+    <tok fileIndex="0" linenr="93" column="43" str="writeColor"/>
+    <tok fileIndex="0" linenr="93" column="53" str=")"/>
+    <tok fileIndex="0" linenr="93" column="54" str=";"/>
+    <tok fileIndex="0" linenr="95" column="5" str="return"/>
+    <tok fileIndex="0" linenr="95" column="12" str="LE_SUCCESS"/>
+    <tok fileIndex="0" linenr="95" column="22" str=";"/>
+    <tok fileIndex="0" linenr="96" column="1" str="}"/>
+    <tok fileIndex="0" linenr="98" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="98" column="10" str="_leRawImageDecoder_ImageWriteStage"/>
+    <tok fileIndex="0" linenr="98" column="44" str="("/>
+    <tok fileIndex="0" linenr="98" column="45" str="leRawDecodeState"/>
+    <tok fileIndex="0" linenr="98" column="61" str="*"/>
+    <tok fileIndex="0" linenr="98" column="63" str="state"/>
+    <tok fileIndex="0" linenr="98" column="68" str=")"/>
+    <tok fileIndex="0" linenr="99" column="1" str="{"/>
+    <tok fileIndex="0" linenr="100" column="5" str="memset"/>
+    <tok fileIndex="0" linenr="100" column="11" str="("/>
+    <tok fileIndex="0" linenr="100" column="12" str="&amp;"/>
+    <tok fileIndex="0" linenr="100" column="13" str="imageWriteStage"/>
+    <tok fileIndex="0" linenr="100" column="28" str=","/>
+    <tok fileIndex="0" linenr="100" column="30" str="0"/>
+    <tok fileIndex="0" linenr="100" column="31" str=","/>
+    <tok fileIndex="0" linenr="100" column="33" str="sizeof"/>
+    <tok fileIndex="0" linenr="100" column="39" str="("/>
+    <tok fileIndex="0" linenr="100" column="40" str="imageWriteStage"/>
+    <tok fileIndex="0" linenr="100" column="55" str=")"/>
+    <tok fileIndex="0" linenr="100" column="56" str=")"/>
+    <tok fileIndex="0" linenr="100" column="57" str=";"/>
+    <tok fileIndex="0" linenr="102" column="5" str="imageWriteStage"/>
+    <tok fileIndex="0" linenr="102" column="20" str="."/>
+    <tok fileIndex="0" linenr="102" column="21" str="base"/>
+    <tok fileIndex="0" linenr="102" column="25" str="."/>
+    <tok fileIndex="0" linenr="102" column="26" str="state"/>
+    <tok fileIndex="0" linenr="102" column="32" str="="/>
+    <tok fileIndex="0" linenr="102" column="34" str="state"/>
+    <tok fileIndex="0" linenr="102" column="39" str=";"/>
+    <tok fileIndex="0" linenr="103" column="5" str="imageWriteStage"/>
+    <tok fileIndex="0" linenr="103" column="20" str="."/>
+    <tok fileIndex="0" linenr="103" column="21" str="base"/>
+    <tok fileIndex="0" linenr="103" column="25" str="."/>
+    <tok fileIndex="0" linenr="103" column="26" str="exec"/>
+    <tok fileIndex="0" linenr="103" column="31" str="="/>
+    <tok fileIndex="0" linenr="103" column="33" str="stage_ImageWrite"/>
+    <tok fileIndex="0" linenr="103" column="49" str=";"/>
+    <tok fileIndex="0" linenr="105" column="5" str="_leRawImageDecoder_InjectStage"/>
+    <tok fileIndex="0" linenr="105" column="35" str="("/>
+    <tok fileIndex="0" linenr="105" column="36" str="state"/>
+    <tok fileIndex="0" linenr="105" column="41" str=","/>
+    <tok fileIndex="0" linenr="105" column="43" str="("/>
+    <tok fileIndex="0" linenr="105" column="44" str="void"/>
+    <tok fileIndex="0" linenr="105" column="48" str="*"/>
+    <tok fileIndex="0" linenr="105" column="49" str=")"/>
+    <tok fileIndex="0" linenr="105" column="50" str="&amp;"/>
+    <tok fileIndex="0" linenr="105" column="51" str="imageWriteStage"/>
+    <tok fileIndex="0" linenr="105" column="66" str=")"/>
+    <tok fileIndex="0" linenr="105" column="67" str=";"/>
+    <tok fileIndex="0" linenr="107" column="5" str="return"/>
+    <tok fileIndex="0" linenr="107" column="12" str="LE_SUCCESS"/>
+    <tok fileIndex="0" linenr="107" column="22" str=";"/>
+    <tok fileIndex="0" linenr="108" column="1" str="}"/>
+    <tok fileIndex="0" linenr="110" column="1" str="#"/>
+    <tok fileIndex="0" linenr="110" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="110" column="8" str="/* LE_ENABLE_RAW_DECODER */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="LE_ALPHA_BLENDING_ENABLED=1;LE_ENABLE_RAW_DECODER=1">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="27" str="#include &quot;gfx/legato/image/raw/legato_imagedecoder_raw.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="29" str="#if LE_ENABLE_RAW_DECODER == 1"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="31" str="#include &quot;gfx/legato/renderer/legato_renderer.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="43" str="#if LE_ALPHA_BLENDING_ENABLED == 1"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="58" str="#else"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="68" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="110" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_ALPHA_BLENDING_ENABLED" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" useline="43" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_ALPHA_BLENDING_ENABLED" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" useline="43" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_ENABLE_RAW_DECODER" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" useline="29" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_ENABLE_RAW_DECODER" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" useline="29" usecolumn="5" is-known-value="false"/>
+  </macro-usage>
+  <simplecpp-if-cond>
+    <if-cond file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" line="29" column="2" E="1 == 1" result="1"/>
+    <if-cond file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" line="43" column="2" E="1 == 1" result="1"/>
+  </simplecpp-if-cond>
+  <tokenlist>
+    <token id="000001EE536E8F00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="1" str="void" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536E8FC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="6" str="_leRawImageDecoder_InjectStage" scope="000001EE527C2FB0" type="name" function="000001EE5439A0A0"/>
+    <token id="000001EE536E89C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="36" str="(" scope="000001EE527C2FB0" link="000001EE536E9320" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE536E9080" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="37" str="leRawDecodeState" scope="000001EE527C2FB0" type="name" astParent="000001EE536E8C00"/>
+    <token id="000001EE536E8C00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="53" str="*" scope="000001EE527C2FB0" type="op" isArithmeticalOp="true" astParent="000001EE536E8A20" astOperand1="000001EE536E9080" astOperand2="000001EE536E9140"/>
+    <token id="000001EE536E9140" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="55" str="state" scope="000001EE527C2FB0" type="name" varId="1" exprId="1" variable="000001EE554D7DD0" astParent="000001EE536E8C00"/>
+    <token id="000001EE536E8A20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="60" str="," scope="000001EE527C2FB0" astOperand1="000001EE536E8C00" astOperand2="000001EE536E8CC0"/>
+    <token id="000001EE536E9200" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="37" str="leRawDecodeStage" scope="000001EE527C2FB0" type="name" astParent="000001EE536E8CC0"/>
+    <token id="000001EE536E8CC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="53" str="*" scope="000001EE527C2FB0" type="op" isArithmeticalOp="true" astParent="000001EE536E8A20" astOperand1="000001EE536E9200" astOperand2="000001EE536E8D20"/>
+    <token id="000001EE536E8D20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="55" str="stage" scope="000001EE527C2FB0" type="name" varId="2" exprId="2" variable="000001EE554D7E28" astParent="000001EE536E8CC0"/>
+    <token id="000001EE536E9320" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="60" str=")" scope="000001EE527C2FB0" link="000001EE536E89C0"/>
+    <token id="000001EE536E9260" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="61" str=";" scope="000001EE527C2FB0"/>
+    <token id="000001EE536E9380" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="36" column="8" str="struct" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536E9740" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="36" column="15" str="FrameBufferWriteStage" scope="000001EE527C2FB0" type="name" type-scope="000001EE527C35F0"/>
+    <token id="000001EE536E93E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="37" column="1" str="{" scope="000001EE527C35F0" link="000001EE536EA820" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536E97A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="38" column="5" str="leRawDecodeStage" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE536E8240" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="38" column="22" str="base" scope="000001EE527C35F0" type="name" varId="3" exprId="3" variable="000001EE52D3B090"/>
+    <token id="000001EE536EAC40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="38" column="26" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE536EA820" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="1" str="}" scope="000001EE527C35F0" link="000001EE536E93E0"/>
+    <token id="000001EE536EF6E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="0" str=";" scope="000001EE527C2FB0"/>
+    <token id="000001EE536EE4E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="0" str="static" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EE780" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="0" str="struct" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536E9680" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="0" str="FrameBufferWriteStage" scope="000001EE527C2FB0" type="name" type-scope="000001EE527C35F0"/>
+    <token id="000001EE536EB060" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="3" str="frameBufferWriteStage" scope="000001EE527C2FB0" type="name" varId="4" exprId="4" variable="000001EE52D3BBF0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EAA00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="24" str=";" scope="000001EE527C2FB0"/>
+    <token id="000001EE536EA400" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="44" column="1" str="static" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EB0C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="44" column="8" str="leResult" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EAA60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="44" column="17" str="stage_FrameBufferWrite" scope="000001EE527C2FB0" type="name" function="000001EE54399240"/>
+    <token id="000001EE536EA3A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="44" column="39" str="(" scope="000001EE527C2FB0" link="000001EE536E9E00"/>
+    <token id="000001EE536E9B00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="44" column="40" str="leRawDecodeStage" scope="000001EE527C2FB0" type="name" astParent="000001EE536EA460"/>
+    <token id="000001EE536EA460" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="44" column="56" str="*" scope="000001EE527C2FB0" type="op" isArithmeticalOp="true" astOperand1="000001EE536E9B00" astOperand2="000001EE536EA8E0"/>
+    <token id="000001EE536EA8E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="44" column="58" str="stage" scope="000001EE527C2FB0" type="name" varId="5" exprId="5" variable="000001EE536EED20" astParent="000001EE536EA460"/>
+    <token id="000001EE536E9E00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="44" column="63" str=")" scope="000001EE527C2FB0" link="000001EE536EA3A0"/>
+    <token id="000001EE536EA640" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="45" column="1" str="{" scope="000001EE527C3C30" link="000001EE536E9E60"/>
+    <token id="000001EE536EA520" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="47" column="5" str="leRenderer_BlendPixel" scope="000001EE527C3C30" type="name" astParent="000001EE536EAB80"/>
+    <token id="000001EE536EAB80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="47" column="26" str="(" scope="000001EE527C3C30" link="000001EE536EA760" exprId="1073741849" astOperand1="000001EE536EA520" astOperand2="000001EE536EA880"/>
+    <token id="000001EE536EAE80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="47" column="27" str="stage" scope="000001EE527C3C30" type="name" varId="5" exprId="5" variable="000001EE536EED20" astParent="000001EE536E9A40"/>
+    <token id="000001EE536E9A40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="47" column="32" str="." scope="000001EE527C3C30" exprId="26" astParent="000001EE536E9920" astOperand1="000001EE536EAE80" astOperand2="000001EE536EA940" originalName="->"/>
+    <token id="000001EE536EA940" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="47" column="34" str="state" scope="000001EE527C3C30" type="name" varId="6" exprId="6" astParent="000001EE536E9A40"/>
+    <token id="000001EE536E9920" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="47" column="39" str="." scope="000001EE527C3C30" exprId="1073741851" astParent="000001EE536EA100" astOperand1="000001EE536E9A40" astOperand2="000001EE536EA9A0" originalName="->"/>
+    <token id="000001EE536EA9A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="47" column="41" str="targetX" scope="000001EE527C3C30" type="name" varId="7" exprId="1073741831" astParent="000001EE536E9920"/>
+    <token id="000001EE536EA100" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="47" column="48" str="," scope="000001EE527C3C30" astParent="000001EE536E9D40" astOperand1="000001EE536E9920" astOperand2="000001EE536EAAC0"/>
+    <token id="000001EE536E9B60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="48" column="27" str="stage" scope="000001EE527C3C30" type="name" varId="5" exprId="5" variable="000001EE536EED20" astParent="000001EE536E9BC0"/>
+    <token id="000001EE536E9BC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="48" column="32" str="." scope="000001EE527C3C30" exprId="26" astParent="000001EE536EAAC0" astOperand1="000001EE536E9B60" astOperand2="000001EE536EA340" originalName="->"/>
+    <token id="000001EE536EA340" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="48" column="34" str="state" scope="000001EE527C3C30" type="name" varId="6" exprId="6" astParent="000001EE536E9BC0"/>
+    <token id="000001EE536EAAC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="48" column="39" str="." scope="000001EE527C3C30" exprId="1073741853" astParent="000001EE536EA100" astOperand1="000001EE536E9BC0" astOperand2="000001EE536EA4C0" originalName="->"/>
+    <token id="000001EE536EA4C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="48" column="41" str="targetY" scope="000001EE527C3C30" type="name" varId="8" exprId="1073741832" astParent="000001EE536EAAC0"/>
+    <token id="000001EE536E9D40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="48" column="48" str="," scope="000001EE527C3C30" astParent="000001EE536EA880" astOperand1="000001EE536EA100" astOperand2="000001EE536EA580"/>
+    <token id="000001EE536EA160" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="49" column="27" str="stage" scope="000001EE527C3C30" type="name" varId="5" exprId="5" variable="000001EE536EED20" astParent="000001EE536E9CE0"/>
+    <token id="000001EE536E9CE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="49" column="32" str="." scope="000001EE527C3C30" exprId="26" astParent="000001EE536EA580" astOperand1="000001EE536EA160" astOperand2="000001EE536EAF40" originalName="->"/>
+    <token id="000001EE536EAF40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="49" column="34" str="state" scope="000001EE527C3C30" type="name" varId="6" exprId="6" astParent="000001EE536E9CE0"/>
+    <token id="000001EE536EA580" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="49" column="39" str="." scope="000001EE527C3C30" exprId="1073741855" astParent="000001EE536E9D40" astOperand1="000001EE536E9CE0" astOperand2="000001EE536E9C20" originalName="->"/>
+    <token id="000001EE536E9C20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="49" column="41" str="writeColor" scope="000001EE527C3C30" type="name" varId="9" exprId="1073741833" astParent="000001EE536EA580"/>
+    <token id="000001EE536EA880" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="49" column="51" str="," scope="000001EE527C3C30" astParent="000001EE536EAB80" astOperand1="000001EE536E9D40" astOperand2="000001EE536EA5E0"/>
+    <token id="000001EE536EAE20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="50" column="27" str="stage" scope="000001EE527C3C30" type="name" varId="5" exprId="5" variable="000001EE536EED20" astParent="000001EE536EABE0"/>
+    <token id="000001EE536EABE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="50" column="32" str="." scope="000001EE527C3C30" exprId="26" astParent="000001EE536EA5E0" astOperand1="000001EE536EAE20" astOperand2="000001EE536E9C80" originalName="->"/>
+    <token id="000001EE536E9C80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="50" column="34" str="state" scope="000001EE527C3C30" type="name" varId="6" exprId="6" astParent="000001EE536EABE0"/>
+    <token id="000001EE536EA5E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="50" column="39" str="." scope="000001EE527C3C30" exprId="1073741857" astParent="000001EE536EA880" astOperand1="000001EE536EABE0" astOperand2="000001EE536EAEE0" originalName="->"/>
+    <token id="000001EE536EAEE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="50" column="41" str="globalAlpha" scope="000001EE527C3C30" type="name" varId="10" exprId="1073741834" astParent="000001EE536EA5E0"/>
+    <token id="000001EE536EA760" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="50" column="52" str=")" scope="000001EE527C3C30" link="000001EE536EAB80"/>
+    <token id="000001EE536E9DA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="50" column="53" str=";" scope="000001EE527C3C30"/>
+    <token id="000001EE536EAB20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="56" column="5" str="return" scope="000001EE527C3C30" type="name" astOperand1="000001EE536E9980"/>
+    <token id="000001EE536E9980" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="56" column="12" str="LE_SUCCESS" scope="000001EE527C3C30" type="name" astParent="000001EE536EAB20"/>
+    <token id="000001EE536E99E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="56" column="22" str=";" scope="000001EE527C3C30"/>
+    <token id="000001EE536E9E60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="57" column="1" str="}" scope="000001EE527C3C30" link="000001EE536EA640"/>
+    <token id="000001EE536E9EC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="1" str="leResult" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EA6A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="10" str="_leRawImageDecoder_FrameBufferWriteStage" scope="000001EE527C2FB0" type="name" function="000001EE543991A0"/>
+    <token id="000001EE536E9F20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="50" str="(" scope="000001EE527C2FB0" link="000001EE536EACA0"/>
+    <token id="000001EE536EA700" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="51" str="leRawDecodeState" scope="000001EE527C2FB0" type="name" astParent="000001EE536E9F80"/>
+    <token id="000001EE536E9F80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="67" str="*" scope="000001EE527C2FB0" type="op" isArithmeticalOp="true" astOperand1="000001EE536EA700" astOperand2="000001EE536EA7C0"/>
+    <token id="000001EE536EA7C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="69" str="state" scope="000001EE527C2FB0" type="name" varId="11" exprId="11" variable="000001EE536EF020" astParent="000001EE536E9F80"/>
+    <token id="000001EE536EACA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="74" str=")" scope="000001EE527C2FB0" link="000001EE536E9F20"/>
+    <token id="000001EE536EAD00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="71" column="1" str="{" scope="000001EE527C3230" link="000001EE536EC8C0"/>
+    <token id="000001EE536EAD60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="5" str="memset" scope="000001EE527C3230" type="name" astParent="000001EE536EADC0"/>
+    <token id="000001EE536EADC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="11" str="(" scope="000001EE527C3230" link="000001EE536EBEA0" exprId="1073741858" astOperand1="000001EE536EAD60" astOperand2="000001EE536EA0A0" valueType-type="void" valueType-pointer="1" valueType-reference="None" valueType-originalTypeName="void *"/>
+    <token id="000001EE536EAFA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="12" str="&amp;" scope="000001EE527C3230" type="op" exprId="35" values="000001EE55502510" astParent="000001EE536E9FE0" astOperand1="000001EE536EB000" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EB000" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="13" str="frameBufferWriteStage" scope="000001EE527C3230" type="name" varId="4" exprId="4" variable="000001EE52D3BBF0" astParent="000001EE536EAFA0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536E9FE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="34" str="," scope="000001EE527C3230" astParent="000001EE536EA0A0" astOperand1="000001EE536EAFA0" astOperand2="000001EE536EA040"/>
+    <token id="000001EE536EA040" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="36" str="0" scope="000001EE527C3230" type="number" isInt="true" values="000001EE55502870" astParent="000001EE536E9FE0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE536EA0A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="37" str="," scope="000001EE527C3230" astParent="000001EE536EADC0" astOperand1="000001EE536E9FE0" astOperand2="000001EE536EC7A0"/>
+    <token id="000001EE536EA1C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="39" str="sizeof" scope="000001EE527C3230" type="name" astParent="000001EE536EC7A0"/>
+    <token id="000001EE536EC7A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="45" str="(" scope="000001EE527C3230" link="000001EE536EBA80" exprId="1073741860" values="000001EE55503070" astParent="000001EE536EA0A0" astOperand1="000001EE536EA1C0" astOperand2="000001EE536EC260" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE536EC260" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="46" str="frameBufferWriteStage" scope="000001EE527C3230" type="name" varId="4" exprId="4" variable="000001EE52D3BBF0" astParent="000001EE536EC7A0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EBA80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="67" str=")" scope="000001EE527C3230" link="000001EE536EC7A0"/>
+    <token id="000001EE536EBEA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="68" str=")" scope="000001EE527C3230" link="000001EE536EADC0"/>
+    <token id="000001EE536EB540" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="69" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536EC740" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="5" str="frameBufferWriteStage" scope="000001EE527C3230" type="name" varId="4" exprId="4" variable="000001EE52D3BBF0" astParent="000001EE536EB7E0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EB7E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="26" str="." scope="000001EE527C3230" exprId="37" astParent="000001EE536EB660" astOperand1="000001EE536EC740" astOperand2="000001EE536EBAE0"/>
+    <token id="000001EE536EBAE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="27" str="base" scope="000001EE527C3230" type="name" varId="12" exprId="12" variable="000001EE52D3B090" astParent="000001EE536EB7E0"/>
+    <token id="000001EE536EB660" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="31" str="." scope="000001EE527C3230" exprId="1073741862" astParent="000001EE536EC4A0" astOperand1="000001EE536EB7E0" astOperand2="000001EE536EB900"/>
+    <token id="000001EE536EB900" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="32" str="state" scope="000001EE527C3230" type="name" varId="13" exprId="1073741837" astParent="000001EE536EB660"/>
+    <token id="000001EE536EC4A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="38" str="=" scope="000001EE527C3230" type="op" isAssignmentOp="true" exprId="1073741863" astOperand1="000001EE536EB660" astOperand2="000001EE536EB180"/>
+    <token id="000001EE536EB180" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="40" str="state" scope="000001EE527C3230" type="name" varId="11" exprId="11" variable="000001EE536EF020" astParent="000001EE536EC4A0"/>
+    <token id="000001EE536EB840" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="45" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536EBF60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="5" str="frameBufferWriteStage" scope="000001EE527C3230" type="name" varId="4" exprId="4" variable="000001EE52D3BBF0" astParent="000001EE536EC5C0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EC5C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="26" str="." scope="000001EE527C3230" exprId="37" astParent="000001EE536EC440" astOperand1="000001EE536EBF60" astOperand2="000001EE536EB4E0"/>
+    <token id="000001EE536EB4E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="27" str="base" scope="000001EE527C3230" type="name" varId="12" exprId="12" variable="000001EE52D3B090" astParent="000001EE536EC5C0"/>
+    <token id="000001EE536EC440" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="31" str="." scope="000001EE527C3230" exprId="1073741865" astParent="000001EE536EB2A0" astOperand1="000001EE536EC5C0" astOperand2="000001EE536EB360"/>
+    <token id="000001EE536EB360" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="32" str="exec" scope="000001EE527C3230" type="name" varId="14" exprId="1073741838" astParent="000001EE536EC440"/>
+    <token id="000001EE536EB2A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="37" str="=" scope="000001EE527C3230" type="op" isAssignmentOp="true" exprId="1073741866" astOperand1="000001EE536EC440" astOperand2="000001EE536EC6E0"/>
+    <token id="000001EE536EC6E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="39" str="stage_FrameBufferWrite" scope="000001EE527C3230" type="name" function="000001EE54399240" astParent="000001EE536EB2A0"/>
+    <token id="000001EE536EBF00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="61" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536EC3E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="5" str="_leRawImageDecoder_InjectStage" scope="000001EE527C3230" type="name" function="000001EE5439A0A0" astParent="000001EE536EC800"/>
+    <token id="000001EE536EC800" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="35" str="(" scope="000001EE527C3230" link="000001EE536EBFC0" exprId="1073741867" astOperand1="000001EE536EC3E0" astOperand2="000001EE536EB5A0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE536EBE40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="36" str="state" scope="000001EE527C3230" type="name" varId="11" exprId="11" variable="000001EE536EF020" astParent="000001EE536EB5A0"/>
+    <token id="000001EE536EB5A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="41" str="," scope="000001EE527C3230" astParent="000001EE536EC800" astOperand1="000001EE536EBE40" astOperand2="000001EE536EBC00"/>
+    <token id="000001EE536EBC00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="43" str="(" scope="000001EE527C3230" isCast="true" link="000001EE536EC500" exprId="1073741868" values="000001EE55502550" astParent="000001EE536EB5A0" astOperand1="000001EE536EC0E0" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE536EC020" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="44" str="void" scope="000001EE527C3230" type="name"/>
+    <token id="000001EE536EB600" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="48" str="*" scope="000001EE527C3230" type="op" isArithmeticalOp="true" exprId="1073741869"/>
+    <token id="000001EE536EC500" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="49" str=")" scope="000001EE527C3230" link="000001EE536EBC00"/>
+    <token id="000001EE536EC0E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="51" str="&amp;" scope="000001EE527C3230" type="op" exprId="35" values="000001EE55502530" astParent="000001EE536EBC00" astOperand1="000001EE536EB8A0" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EB8A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="52" str="frameBufferWriteStage" scope="000001EE527C3230" type="name" varId="4" exprId="4" variable="000001EE52D3BBF0" astParent="000001EE536EC0E0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EBFC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="73" str=")" scope="000001EE527C3230" link="000001EE536EC800"/>
+    <token id="000001EE536EC080" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="74" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536EB1E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="79" column="5" str="return" scope="000001EE527C3230" type="name" astOperand1="000001EE536EB6C0"/>
+    <token id="000001EE536EB6C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="79" column="12" str="LE_SUCCESS" scope="000001EE527C3230" type="name" astParent="000001EE536EB1E0"/>
+    <token id="000001EE536EC860" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="79" column="22" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536EC8C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="80" column="1" str="}" scope="000001EE527C3230" link="000001EE536EAD00"/>
+    <token id="000001EE536EB720" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="82" column="8" str="struct" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EB780" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="82" column="15" str="ImageWriteStage" scope="000001EE527C2FB0" type="name" type-scope="000001EE527C3370"/>
+    <token id="000001EE536EC140" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="83" column="1" str="{" scope="000001EE527C3370" link="000001EE536EC380" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536EBC60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="84" column="5" str="leRawDecodeStage" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE536EB960" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="84" column="22" str="base" scope="000001EE527C3370" type="name" varId="15" exprId="15" variable="000001EE52D3B800"/>
+    <token id="000001EE536EC320" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="84" column="26" str=";" scope="000001EE527C3370"/>
+    <token id="000001EE536EC380" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="1" str="}" scope="000001EE527C3370" link="000001EE536EC140"/>
+    <token id="000001EE536EECC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="0" str=";" scope="000001EE527C2FB0"/>
+    <token id="000001EE536EED80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="0" str="static" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EF5C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="0" str="struct" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EBBA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="0" str="ImageWriteStage" scope="000001EE527C2FB0" type="name" type-scope="000001EE527C3370"/>
+    <token id="000001EE536EC1A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="3" str="imageWriteStage" scope="000001EE527C2FB0" type="name" varId="16" exprId="16" variable="000001EE52D3ACA0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536EC200" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="18" str=";" scope="000001EE527C2FB0"/>
+    <token id="000001EE536EB9C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="1" str="static" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EBCC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="8" str="leResult" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EB120" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="17" str="stage_ImageWrite" scope="000001EE527C2FB0" type="name" function="000001EE54399060"/>
+    <token id="000001EE536EC2C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="33" str="(" scope="000001EE527C2FB0" link="000001EE536EBD20"/>
+    <token id="000001EE536EBB40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="34" str="leRawDecodeStage" scope="000001EE527C2FB0" type="name" astParent="000001EE536EBA20"/>
+    <token id="000001EE536EBA20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="50" str="*" scope="000001EE527C2FB0" type="op" isArithmeticalOp="true" astOperand1="000001EE536EBB40" astOperand2="000001EE536EC620"/>
+    <token id="000001EE536EC620" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="52" str="stage" scope="000001EE527C2FB0" type="name" varId="17" exprId="17" variable="000001EE536EE180" astParent="000001EE536EBA20"/>
+    <token id="000001EE536EBD20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="57" str=")" scope="000001EE527C2FB0" link="000001EE536EC2C0"/>
+    <token id="000001EE536EBD80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="88" column="1" str="{" scope="000001EE527C39B0" link="000001EE536EE060"/>
+    <token id="000001EE536EBDE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="5" str="lePixelBufferSet_Unsafe" scope="000001EE527C39B0" type="name" astParent="000001EE536EC560"/>
+    <token id="000001EE536EC560" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="28" str="(" scope="000001EE527C39B0" link="000001EE536ED4C0" exprId="1073741871" astOperand1="000001EE536EBDE0" astOperand2="000001EE536ED9A0"/>
+    <token id="000001EE536EC680" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="29" str="&amp;" scope="000001EE527C39B0" type="op" exprId="1073741872" values="000001EE55502290" astParent="000001EE536ED820" astOperand1="000001EE536ECBC0"/>
+    <token id="000001EE536EB240" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="30" str="stage" scope="000001EE527C39B0" type="name" varId="17" exprId="17" variable="000001EE536EE180" astParent="000001EE536EB300"/>
+    <token id="000001EE536EB300" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="35" str="." scope="000001EE527C39B0" exprId="49" astParent="000001EE536EB420" astOperand1="000001EE536EB240" astOperand2="000001EE536EB3C0" originalName="->"/>
+    <token id="000001EE536EB3C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="37" str="state" scope="000001EE527C39B0" type="name" varId="18" exprId="18" astParent="000001EE536EB300"/>
+    <token id="000001EE536EB420" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="42" str="." scope="000001EE527C39B0" exprId="1073741874" astParent="000001EE536ECBC0" astOperand1="000001EE536EB300" astOperand2="000001EE536EB480" originalName="->"/>
+    <token id="000001EE536EB480" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="44" str="target" scope="000001EE527C39B0" type="name" varId="19" exprId="1073741843" astParent="000001EE536EB420"/>
+    <token id="000001EE536ECBC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="50" str="." scope="000001EE527C39B0" exprId="1073741875" astParent="000001EE536EC680" astOperand1="000001EE536EB420" astOperand2="000001EE536ED160" originalName="->"/>
+    <token id="000001EE536ED160" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="52" str="buffer" scope="000001EE527C39B0" type="name" varId="20" exprId="1073741844" astParent="000001EE536ECBC0"/>
+    <token id="000001EE536ED820" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="58" str="," scope="000001EE527C39B0" astParent="000001EE536ECB60" astOperand1="000001EE536EC680" astOperand2="000001EE536ED760"/>
+    <token id="000001EE536EDC40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="29" str="stage" scope="000001EE527C39B0" type="name" varId="17" exprId="17" variable="000001EE536EE180" astParent="000001EE536ED580"/>
+    <token id="000001EE536ED580" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="34" str="." scope="000001EE527C39B0" exprId="49" astParent="000001EE536ED760" astOperand1="000001EE536EDC40" astOperand2="000001EE536ED700" originalName="->"/>
+    <token id="000001EE536ED700" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="36" str="state" scope="000001EE527C39B0" type="name" varId="18" exprId="18" astParent="000001EE536ED580"/>
+    <token id="000001EE536ED760" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="41" str="." scope="000001EE527C39B0" exprId="1073741877" astParent="000001EE536ED820" astOperand1="000001EE536ED580" astOperand2="000001EE536ECEC0" originalName="->"/>
+    <token id="000001EE536ECEC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="43" str="targetX" scope="000001EE527C39B0" type="name" varId="21" exprId="1073741845" astParent="000001EE536ED760"/>
+    <token id="000001EE536ECB60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="50" str="," scope="000001EE527C39B0" astParent="000001EE536ED9A0" astOperand1="000001EE536ED820" astOperand2="000001EE536EC980"/>
+    <token id="000001EE536ED880" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="29" str="stage" scope="000001EE527C39B0" type="name" varId="17" exprId="17" variable="000001EE536EE180" astParent="000001EE536ED5E0"/>
+    <token id="000001EE536ED5E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="34" str="." scope="000001EE527C39B0" exprId="49" astParent="000001EE536EC980" astOperand1="000001EE536ED880" astOperand2="000001EE536EDD60" originalName="->"/>
+    <token id="000001EE536EDD60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="36" str="state" scope="000001EE527C39B0" type="name" varId="18" exprId="18" astParent="000001EE536ED5E0"/>
+    <token id="000001EE536EC980" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="41" str="." scope="000001EE527C39B0" exprId="1073741879" astParent="000001EE536ECB60" astOperand1="000001EE536ED5E0" astOperand2="000001EE536ECFE0" originalName="->"/>
+    <token id="000001EE536ECFE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="43" str="targetY" scope="000001EE527C39B0" type="name" varId="22" exprId="1073741846" astParent="000001EE536EC980"/>
+    <token id="000001EE536ED9A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="50" str="," scope="000001EE527C39B0" astParent="000001EE536EC560" astOperand1="000001EE536ECB60" astOperand2="000001EE536EDBE0"/>
+    <token id="000001EE536ECD40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="29" str="stage" scope="000001EE527C39B0" type="name" varId="17" exprId="17" variable="000001EE536EE180" astParent="000001EE536ECF20"/>
+    <token id="000001EE536ECF20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="34" str="." scope="000001EE527C39B0" exprId="49" astParent="000001EE536EDBE0" astOperand1="000001EE536ECD40" astOperand2="000001EE536EDEE0" originalName="->"/>
+    <token id="000001EE536EDEE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="36" str="state" scope="000001EE527C39B0" type="name" varId="18" exprId="18" astParent="000001EE536ECF20"/>
+    <token id="000001EE536EDBE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="41" str="." scope="000001EE527C39B0" exprId="1073741881" astParent="000001EE536ED9A0" astOperand1="000001EE536ECF20" astOperand2="000001EE536ED3A0" originalName="->"/>
+    <token id="000001EE536ED3A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="43" str="writeColor" scope="000001EE527C39B0" type="name" varId="23" exprId="1073741847" astParent="000001EE536EDBE0"/>
+    <token id="000001EE536ED4C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="53" str=")" scope="000001EE527C39B0" link="000001EE536EC560"/>
+    <token id="000001EE536EDD00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="54" str=";" scope="000001EE527C39B0"/>
+    <token id="000001EE536EDDC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="95" column="5" str="return" scope="000001EE527C39B0" type="name" astOperand1="000001EE536EDFA0"/>
+    <token id="000001EE536EDFA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="95" column="12" str="LE_SUCCESS" scope="000001EE527C39B0" type="name" astParent="000001EE536EDDC0"/>
+    <token id="000001EE536EE000" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="95" column="22" str=";" scope="000001EE527C39B0"/>
+    <token id="000001EE536EE060" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="96" column="1" str="}" scope="000001EE527C39B0" link="000001EE536EBD80"/>
+    <token id="000001EE536ECAA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="1" str="leResult" scope="000001EE527C2FB0" type="name"/>
+    <token id="000001EE536EDCA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="10" str="_leRawImageDecoder_ImageWriteStage" scope="000001EE527C2FB0" type="name" function="000001EE54399420"/>
+    <token id="000001EE536EDE20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="44" str="(" scope="000001EE527C2FB0" link="000001EE536EE0C0"/>
+    <token id="000001EE536EDE80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="45" str="leRawDecodeState" scope="000001EE527C2FB0" type="name" astParent="000001EE536ED520"/>
+    <token id="000001EE536ED520" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="61" str="*" scope="000001EE527C2FB0" type="op" isArithmeticalOp="true" astOperand1="000001EE536EDE80" astOperand2="000001EE536EDA00"/>
+    <token id="000001EE536EDA00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="63" str="state" scope="000001EE527C2FB0" type="name" varId="24" exprId="24" variable="000001EE536EE5A0" astParent="000001EE536ED520"/>
+    <token id="000001EE536EE0C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="68" str=")" scope="000001EE527C2FB0" link="000001EE536EDE20"/>
+    <token id="000001EE536EDA60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="99" column="1" str="{" scope="000001EE527C34B0" link="000001EE536EE120"/>
+    <token id="000001EE536ED640" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="5" str="memset" scope="000001EE527C34B0" type="name" astParent="000001EE536ED6A0"/>
+    <token id="000001EE536ED6A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="11" str="(" scope="000001EE527C34B0" link="000001EE536ECC20" exprId="1073741882" astOperand1="000001EE536ED640" astOperand2="000001EE536EC9E0" valueType-type="void" valueType-pointer="1" valueType-reference="None" valueType-originalTypeName="void *"/>
+    <token id="000001EE536EC920" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="12" str="&amp;" scope="000001EE527C34B0" type="op" exprId="59" values="000001EE555022F0" astParent="000001EE536ECDA0" astOperand1="000001EE536ED400" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536ED400" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="13" str="imageWriteStage" scope="000001EE527C34B0" type="name" varId="16" exprId="16" variable="000001EE52D3ACA0" astParent="000001EE536EC920" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536ECDA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="28" str="," scope="000001EE527C34B0" astParent="000001EE536EC9E0" astOperand1="000001EE536EC920" astOperand2="000001EE536ED460"/>
+    <token id="000001EE536ED460" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="30" str="0" scope="000001EE527C34B0" type="number" isInt="true" values="000001EE555025D0" astParent="000001EE536ECDA0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE536EC9E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="31" str="," scope="000001EE527C34B0" astParent="000001EE536ED6A0" astOperand1="000001EE536ECDA0" astOperand2="000001EE536ED7C0"/>
+    <token id="000001EE536ED280" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="33" str="sizeof" scope="000001EE527C34B0" type="name" astParent="000001EE536ED7C0"/>
+    <token id="000001EE536ED7C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="39" str="(" scope="000001EE527C34B0" link="000001EE536ED8E0" exprId="1073741884" values="000001EE55502C50" astParent="000001EE536EC9E0" astOperand1="000001EE536ED280" astOperand2="000001EE536ECB00" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE536ECB00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="40" str="imageWriteStage" scope="000001EE527C34B0" type="name" varId="16" exprId="16" variable="000001EE52D3ACA0" astParent="000001EE536ED7C0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536ED8E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="55" str=")" scope="000001EE527C34B0" link="000001EE536ED7C0"/>
+    <token id="000001EE536ECC20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="56" str=")" scope="000001EE527C34B0" link="000001EE536ED6A0"/>
+    <token id="000001EE536ECF80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="57" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536ED940" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="5" str="imageWriteStage" scope="000001EE527C34B0" type="name" varId="16" exprId="16" variable="000001EE52D3ACA0" astParent="000001EE536EDB20" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536EDB20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="20" str="." scope="000001EE527C34B0" exprId="61" astParent="000001EE536ECC80" astOperand1="000001EE536ED940" astOperand2="000001EE536ED340"/>
+    <token id="000001EE536ED340" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="21" str="base" scope="000001EE527C34B0" type="name" varId="25" exprId="25" variable="000001EE52D3B800" astParent="000001EE536EDB20"/>
+    <token id="000001EE536ECC80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="25" str="." scope="000001EE527C34B0" exprId="1073741886" astParent="000001EE536EDAC0" astOperand1="000001EE536EDB20" astOperand2="000001EE536EDF40"/>
+    <token id="000001EE536EDF40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="26" str="state" scope="000001EE527C34B0" type="name" varId="26" exprId="1073741850" astParent="000001EE536ECC80"/>
+    <token id="000001EE536EDAC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="32" str="=" scope="000001EE527C34B0" type="op" isAssignmentOp="true" exprId="1073741887" astOperand1="000001EE536ECC80" astOperand2="000001EE536ED040"/>
+    <token id="000001EE536ED040" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="34" str="state" scope="000001EE527C34B0" type="name" varId="24" exprId="24" variable="000001EE536EE5A0" astParent="000001EE536EDAC0"/>
+    <token id="000001EE536EDB80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="39" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536ECA40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="5" str="imageWriteStage" scope="000001EE527C34B0" type="name" varId="16" exprId="16" variable="000001EE52D3ACA0" astParent="000001EE536ECCE0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536ECCE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="20" str="." scope="000001EE527C34B0" exprId="61" astParent="000001EE536ECE00" astOperand1="000001EE536ECA40" astOperand2="000001EE536ED0A0"/>
+    <token id="000001EE536ED0A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="21" str="base" scope="000001EE527C34B0" type="name" varId="25" exprId="25" variable="000001EE52D3B800" astParent="000001EE536ECCE0"/>
+    <token id="000001EE536ECE00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="25" str="." scope="000001EE527C34B0" exprId="1073741889" astParent="000001EE536ED100" astOperand1="000001EE536ECCE0" astOperand2="000001EE536ECE60"/>
+    <token id="000001EE536ECE60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="26" str="exec" scope="000001EE527C34B0" type="name" varId="27" exprId="1073741851" astParent="000001EE536ECE00"/>
+    <token id="000001EE536ED100" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="31" str="=" scope="000001EE527C34B0" type="op" isAssignmentOp="true" exprId="1073741890" astOperand1="000001EE536ECE00" astOperand2="000001EE536ED1C0"/>
+    <token id="000001EE536ED1C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="33" str="stage_ImageWrite" scope="000001EE527C34B0" type="name" function="000001EE54399060" astParent="000001EE536ED100"/>
+    <token id="000001EE536ED220" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="49" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536ED2E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="5" str="_leRawImageDecoder_InjectStage" scope="000001EE527C34B0" type="name" function="000001EE5439A0A0" astParent="000001EE536EF260"/>
+    <token id="000001EE536EF260" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="35" str="(" scope="000001EE527C34B0" link="000001EE536EEC60" exprId="1073741891" astOperand1="000001EE536ED2E0" astOperand2="000001EE536EE540" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE536EEBA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="36" str="state" scope="000001EE527C34B0" type="name" varId="24" exprId="24" variable="000001EE536EE5A0" astParent="000001EE536EE540"/>
+    <token id="000001EE536EE540" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="41" str="," scope="000001EE527C34B0" astParent="000001EE536EF260" astOperand1="000001EE536EEBA0" astOperand2="000001EE536EF1A0"/>
+    <token id="000001EE536EF1A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="43" str="(" scope="000001EE527C34B0" isCast="true" link="000001EE536EE600" exprId="1073741892" values="000001EE55502790" astParent="000001EE536EE540" astOperand1="000001EE536EEE40" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE536EEC00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="44" str="void" scope="000001EE527C34B0" type="name"/>
+    <token id="000001EE536EF0E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="48" str="*" scope="000001EE527C34B0" type="op" isArithmeticalOp="true" exprId="1073741893"/>
+    <token id="000001EE536EE600" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="49" str=")" scope="000001EE527C34B0" link="000001EE536EF1A0"/>
+    <token id="000001EE536EEE40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="50" str="&amp;" scope="000001EE527C34B0" type="op" exprId="59" values="000001EE555027D0" astParent="000001EE536EF1A0" astOperand1="000001EE536EE720" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536EE720" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="51" str="imageWriteStage" scope="000001EE527C34B0" type="name" varId="16" exprId="16" variable="000001EE52D3ACA0" astParent="000001EE536EEE40" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3370"/>
+    <token id="000001EE536EEC60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="66" str=")" scope="000001EE527C34B0" link="000001EE536EF260"/>
+    <token id="000001EE536EF380" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="67" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536EF680" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="107" column="5" str="return" scope="000001EE527C34B0" type="name" astOperand1="000001EE536EE240"/>
+    <token id="000001EE536EE240" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="107" column="12" str="LE_SUCCESS" scope="000001EE527C34B0" type="name" astParent="000001EE536EF680"/>
+    <token id="000001EE536EF140" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="107" column="22" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536EE120" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="108" column="1" str="}" scope="000001EE527C34B0" link="000001EE536EDA60"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C2FB0" type="Global">
+      <functionList>
+        <function id="000001EE5439A0A0" token="0000000000000000" tokenDef="000001EE536E8FC0" name="_leRawImageDecoder_InjectStage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE554D7DD0"/>
+          <arg nr="2" variable="000001EE554D7E28"/>
+        </function>
+        <function id="000001EE54399240" token="000001EE536EAA60" tokenDef="000001EE536EAA60" name="stage_FrameBufferWrite" type="Function" access="Public" isStatic="true">
+          <arg nr="1" variable="000001EE536EED20"/>
+        </function>
+        <function id="000001EE543991A0" token="000001EE536EA6A0" tokenDef="000001EE536EA6A0" name="_leRawImageDecoder_FrameBufferWriteStage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE536EF020"/>
+        </function>
+        <function id="000001EE54399060" token="000001EE536EB120" tokenDef="000001EE536EB120" name="stage_ImageWrite" type="Function" access="Public" isStatic="true">
+          <arg nr="1" variable="000001EE536EE180"/>
+        </function>
+        <function id="000001EE54399420" token="000001EE536EDCA0" tokenDef="000001EE536EDCA0" name="_leRawImageDecoder_ImageWriteStage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE536EE5A0"/>
+        </function>
+      </functionList>
+      <varlist>
+        <var id="000001EE52D3BBF0"/>
+        <var id="000001EE52D3ACA0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C35F0" type="Struct" className="FrameBufferWriteStage" bodyStart="000001EE536E93E0" bodyEnd="000001EE536EA820" nestedIn="000001EE527C2FB0" definedType="000001EE53AA5970">
+      <varlist>
+        <var id="000001EE52D3B090"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C3C30" type="Function" className="stage_FrameBufferWrite" bodyStart="000001EE536EA640" bodyEnd="000001EE536E9E60" nestedIn="000001EE527C2FB0" function="000001EE54399240"/>
+    <scope id="000001EE527C3230" type="Function" className="_leRawImageDecoder_FrameBufferWriteStage" bodyStart="000001EE536EAD00" bodyEnd="000001EE536EC8C0" nestedIn="000001EE527C2FB0" function="000001EE543991A0"/>
+    <scope id="000001EE527C3370" type="Struct" className="ImageWriteStage" bodyStart="000001EE536EC140" bodyEnd="000001EE536EC380" nestedIn="000001EE527C2FB0" definedType="000001EE53AA70F0">
+      <varlist>
+        <var id="000001EE52D3B800"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C39B0" type="Function" className="stage_ImageWrite" bodyStart="000001EE536EBD80" bodyEnd="000001EE536EE060" nestedIn="000001EE527C2FB0" function="000001EE54399060"/>
+    <scope id="000001EE527C34B0" type="Function" className="_leRawImageDecoder_ImageWriteStage" bodyStart="000001EE536EDA60" bodyEnd="000001EE536EE120" nestedIn="000001EE527C2FB0" function="000001EE54399420"/>
+  </scopes>
+  <types>
+    <type id="000001EE53AA5970" classScope="000001EE527C35F0"/>
+    <type id="000001EE53AA70F0" classScope="000001EE527C3370"/>
+  </types>
+  <variables>
+    <var id="000001EE52D3ACA0" nameToken="000001EE536EC1A0" typeStartToken="000001EE536EBBA0" typeEndToken="000001EE536EBBA0" access="Global" scope="000001EE527C2FB0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="true" isVolatile="false"/>
+    <var id="000001EE52D3B090" nameToken="000001EE536E8240" typeStartToken="000001EE536E97A0" typeEndToken="000001EE536E97A0" access="Public" scope="000001EE527C35F0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D3B800" nameToken="000001EE536EB960" typeStartToken="000001EE536EBC60" typeEndToken="000001EE536EBC60" access="Public" scope="000001EE527C3370" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D3BBF0" nameToken="000001EE536EB060" typeStartToken="000001EE536E9680" typeEndToken="000001EE536E9680" access="Global" scope="000001EE527C2FB0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="true" isVolatile="false"/>
+    <var id="000001EE536EE180" nameToken="000001EE536EC620" typeStartToken="000001EE536EBB40" typeEndToken="000001EE536EBA20" access="Argument" scope="000001EE527C39B0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE536EE5A0" nameToken="000001EE536EDA00" typeStartToken="000001EE536EDE80" typeEndToken="000001EE536ED520" access="Argument" scope="000001EE527C34B0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE536EED20" nameToken="000001EE536EA8E0" typeStartToken="000001EE536E9B00" typeEndToken="000001EE536EA460" access="Argument" scope="000001EE527C3C30" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE536EF020" nameToken="000001EE536EA7C0" typeStartToken="000001EE536EA700" typeEndToken="000001EE536E9F80" access="Argument" scope="000001EE527C3230" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE554D7DD0" nameToken="000001EE536E9140" typeStartToken="000001EE536E9080" typeEndToken="000001EE536E8C00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE554D7E28" nameToken="000001EE536E8D20" typeStartToken="000001EE536E9200" typeEndToken="000001EE536E8CC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE55502510">
+      <value lifetime="000001EE536EB000" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502870">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503070">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502550">
+      <value lifetime="000001EE536EB8A0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502530">
+      <value lifetime="000001EE536EB8A0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502290">
+      <value lifetime="000001EE536ECBC0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE555022F0">
+      <value lifetime="000001EE536ED400" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE555025D0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55502C50">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502790">
+      <value lifetime="000001EE536EE720" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE555027D0">
+      <value lifetime="000001EE536EE720" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+<dump cfg="LE_ENABLE_RAW_DECODER=1">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="27" str="#include &quot;gfx/legato/image/raw/legato_imagedecoder_raw.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="29" str="#if LE_ENABLE_RAW_DECODER == 1"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="31" str="#include &quot;gfx/legato/renderer/legato_renderer.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="43" str="#if LE_ALPHA_BLENDING_ENABLED == 1"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="58" str="#else"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="68" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="110" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_ENABLE_RAW_DECODER" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" useline="29" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_ENABLE_RAW_DECODER" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" useline="29" usecolumn="5" is-known-value="false"/>
+  </macro-usage>
+  <simplecpp-if-cond>
+    <if-cond file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" line="29" column="2" E="1 == 1" result="1"/>
+    <if-cond file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" line="43" column="2" E="LE_ALPHA_BLENDING_ENABLED == 1" result="0"/>
+  </simplecpp-if-cond>
+  <tokenlist>
+    <token id="000001EE536E8240" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="1" str="void" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536E8EA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="6" str="_leRawImageDecoder_InjectStage" scope="000001EE527C30F0" type="name" function="000001EE5439A960"/>
+    <token id="000001EE536E9080" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="36" str="(" scope="000001EE527C30F0" link="000001EE536E8D20" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE536E8CC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="37" str="leRawDecodeState" scope="000001EE527C30F0" type="name" astParent="000001EE536E8F00"/>
+    <token id="000001EE536E8F00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="53" str="*" scope="000001EE527C30F0" type="op" isArithmeticalOp="true" astParent="000001EE536E8A20" astOperand1="000001EE536E8CC0" astOperand2="000001EE536E8FC0"/>
+    <token id="000001EE536E8FC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="55" str="state" scope="000001EE527C30F0" type="name" varId="1" exprId="1" variable="000001EE554D95D0" astParent="000001EE536E8F00"/>
+    <token id="000001EE536E8A20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="33" column="60" str="," scope="000001EE527C30F0" astOperand1="000001EE536E8F00" astOperand2="000001EE536E9140"/>
+    <token id="000001EE536E8C00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="37" str="leRawDecodeStage" scope="000001EE527C30F0" type="name" astParent="000001EE536E9140"/>
+    <token id="000001EE536E9140" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="53" str="*" scope="000001EE527C30F0" type="op" isArithmeticalOp="true" astParent="000001EE536E8A20" astOperand1="000001EE536E8C00" astOperand2="000001EE536E9680"/>
+    <token id="000001EE536E9680" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="55" str="stage" scope="000001EE527C30F0" type="name" varId="2" exprId="2" variable="000001EE554D9628" astParent="000001EE536E9140"/>
+    <token id="000001EE536E8D20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="60" str=")" scope="000001EE527C30F0" link="000001EE536E9080"/>
+    <token id="000001EE536E9200" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="34" column="61" str=";" scope="000001EE527C30F0"/>
+    <token id="000001EE536E9260" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="36" column="8" str="struct" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536E93E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="36" column="15" str="FrameBufferWriteStage" scope="000001EE527C30F0" type="name" type-scope="000001EE527C35F0"/>
+    <token id="000001EE536E94A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="37" column="1" str="{" scope="000001EE527C35F0" link="000001EE536EAFA0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536E9740" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="38" column="5" str="leRawDecodeStage" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE536E97A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="38" column="22" str="base" scope="000001EE527C35F0" type="name" varId="3" exprId="3" variable="000001EE52D3B5D0"/>
+    <token id="000001EE536EAD00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="38" column="26" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE536EAFA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="1" str="}" scope="000001EE527C35F0" link="000001EE536E94A0"/>
+    <token id="000001EE536EF8C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="0" str=";" scope="000001EE527C30F0"/>
+    <token id="000001EE536EEC00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="0" str="static" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536EF080" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="0" str="struct" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536E9380" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="0" str="FrameBufferWriteStage" scope="000001EE527C30F0" type="name" type-scope="000001EE527C35F0"/>
+    <token id="000001EE536EB000" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="3" str="frameBufferWriteStage" scope="000001EE527C30F0" type="name" varId="4" exprId="4" variable="000001EE52D3B800" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536E9B00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="39" column="24" str=";" scope="000001EE527C30F0"/>
+    <token id="000001EE536E9D40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="59" column="1" str="static" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536E9EC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="59" column="8" str="leResult" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536EA340" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="59" column="17" str="stage_FrameBufferWrite" scope="000001EE527C30F0" type="name" function="000001EE543988E0"/>
+    <token id="000001EE536EB0C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="59" column="39" str="(" scope="000001EE527C30F0" link="000001EE536EA9A0"/>
+    <token id="000001EE536EA400" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="59" column="40" str="leRawDecodeStage" scope="000001EE527C30F0" type="name" astParent="000001EE536EB060"/>
+    <token id="000001EE536EB060" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="59" column="56" str="*" scope="000001EE527C30F0" type="op" isArithmeticalOp="true" astOperand1="000001EE536EA400" astOperand2="000001EE536EAA60"/>
+    <token id="000001EE536EAA60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="59" column="58" str="stage" scope="000001EE527C30F0" type="name" varId="5" exprId="5" variable="000001EE536EE480" astParent="000001EE536EB060"/>
+    <token id="000001EE536EA9A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="59" column="63" str=")" scope="000001EE527C30F0" link="000001EE536EB0C0"/>
+    <token id="000001EE536E9B60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="60" column="1" str="{" scope="000001EE527C2FB0" link="000001EE536EA8E0"/>
+    <token id="000001EE536EAA00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="62" column="5" str="leRenderer_PutPixel" scope="000001EE527C2FB0" type="name" astParent="000001EE536E9F80"/>
+    <token id="000001EE536E9F80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="62" column="24" str="(" scope="000001EE527C2FB0" link="000001EE536EA880" exprId="1073741848" astOperand1="000001EE536EAA00" astOperand2="000001EE536EA640"/>
+    <token id="000001EE536E9F20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="62" column="25" str="stage" scope="000001EE527C2FB0" type="name" varId="5" exprId="5" variable="000001EE536EE480" astParent="000001EE536EA580"/>
+    <token id="000001EE536EA580" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="62" column="30" str="." scope="000001EE527C2FB0" exprId="25" astParent="000001EE536EA520" astOperand1="000001EE536E9F20" astOperand2="000001EE536EA460" originalName="->"/>
+    <token id="000001EE536EA460" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="62" column="32" str="state" scope="000001EE527C2FB0" type="name" varId="6" exprId="6" astParent="000001EE536EA580"/>
+    <token id="000001EE536EA520" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="62" column="37" str="." scope="000001EE527C2FB0" exprId="1073741850" astParent="000001EE536EA3A0" astOperand1="000001EE536EA580" astOperand2="000001EE536EA6A0" originalName="->"/>
+    <token id="000001EE536EA6A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="62" column="39" str="targetX" scope="000001EE527C2FB0" type="name" varId="7" exprId="1073741831" astParent="000001EE536EA520"/>
+    <token id="000001EE536EA3A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="62" column="46" str="," scope="000001EE527C2FB0" astParent="000001EE536EA640" astOperand1="000001EE536EA520" astOperand2="000001EE536EAAC0"/>
+    <token id="000001EE536EA4C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="63" column="25" str="stage" scope="000001EE527C2FB0" type="name" varId="5" exprId="5" variable="000001EE536EE480" astParent="000001EE536EACA0"/>
+    <token id="000001EE536EACA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="63" column="30" str="." scope="000001EE527C2FB0" exprId="25" astParent="000001EE536EAAC0" astOperand1="000001EE536EA4C0" astOperand2="000001EE536EAC40" originalName="->"/>
+    <token id="000001EE536EAC40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="63" column="32" str="state" scope="000001EE527C2FB0" type="name" varId="6" exprId="6" astParent="000001EE536EACA0"/>
+    <token id="000001EE536EAAC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="63" column="37" str="." scope="000001EE527C2FB0" exprId="1073741852" astParent="000001EE536EA3A0" astOperand1="000001EE536EACA0" astOperand2="000001EE536EA5E0" originalName="->"/>
+    <token id="000001EE536EA5E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="63" column="39" str="targetY" scope="000001EE527C2FB0" type="name" varId="8" exprId="1073741832" astParent="000001EE536EAAC0"/>
+    <token id="000001EE536EA640" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="63" column="46" str="," scope="000001EE527C2FB0" astParent="000001EE536E9F80" astOperand1="000001EE536EA3A0" astOperand2="000001EE536EA7C0"/>
+    <token id="000001EE536EA700" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="64" column="25" str="stage" scope="000001EE527C2FB0" type="name" varId="5" exprId="5" variable="000001EE536EE480" astParent="000001EE536E9920"/>
+    <token id="000001EE536E9920" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="64" column="30" str="." scope="000001EE527C2FB0" exprId="25" astParent="000001EE536EA7C0" astOperand1="000001EE536EA700" astOperand2="000001EE536EA760" originalName="->"/>
+    <token id="000001EE536EA760" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="64" column="32" str="state" scope="000001EE527C2FB0" type="name" varId="6" exprId="6" astParent="000001EE536E9920"/>
+    <token id="000001EE536EA7C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="64" column="37" str="." scope="000001EE527C2FB0" exprId="1073741854" astParent="000001EE536EA640" astOperand1="000001EE536E9920" astOperand2="000001EE536EA820" originalName="->"/>
+    <token id="000001EE536EA820" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="64" column="39" str="writeColor" scope="000001EE527C2FB0" type="name" varId="9" exprId="1073741833" astParent="000001EE536EA7C0"/>
+    <token id="000001EE536EA880" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="64" column="49" str=")" scope="000001EE527C2FB0" link="000001EE536E9F80"/>
+    <token id="000001EE536E9DA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="64" column="50" str=";" scope="000001EE527C2FB0"/>
+    <token id="000001EE536EAD60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="66" column="5" str="return" scope="000001EE527C2FB0" type="name" astOperand1="000001EE536EAB20"/>
+    <token id="000001EE536EAB20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="66" column="12" str="LE_SUCCESS" scope="000001EE527C2FB0" type="name" astParent="000001EE536EAD60"/>
+    <token id="000001EE536E9FE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="66" column="22" str=";" scope="000001EE527C2FB0"/>
+    <token id="000001EE536EA8E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="67" column="1" str="}" scope="000001EE527C2FB0" link="000001EE536E9B60"/>
+    <token id="000001EE536E9E60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="1" str="leResult" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536EABE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="10" str="_leRawImageDecoder_FrameBufferWriteStage" scope="000001EE527C30F0" type="name" function="000001EE54398980"/>
+    <token id="000001EE536E9980" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="50" str="(" scope="000001EE527C30F0" link="000001EE536E9CE0"/>
+    <token id="000001EE536EAE20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="51" str="leRawDecodeState" scope="000001EE527C30F0" type="name" astParent="000001EE536E9A40"/>
+    <token id="000001EE536E9A40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="67" str="*" scope="000001EE527C30F0" type="op" isArithmeticalOp="true" astOperand1="000001EE536EAE20" astOperand2="000001EE536EADC0"/>
+    <token id="000001EE536EADC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="69" str="state" scope="000001EE527C30F0" type="name" varId="10" exprId="10" variable="000001EE536EF020" astParent="000001EE536E9A40"/>
+    <token id="000001EE536E9CE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="70" column="74" str=")" scope="000001EE527C30F0" link="000001EE536E9980"/>
+    <token id="000001EE536EAE80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="71" column="1" str="{" scope="000001EE527C34B0" link="000001EE536EC7A0"/>
+    <token id="000001EE536E9BC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="5" str="memset" scope="000001EE527C34B0" type="name" astParent="000001EE536E9C20"/>
+    <token id="000001EE536E9C20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="11" str="(" scope="000001EE527C34B0" link="000001EE536EA100" exprId="1073741855" astOperand1="000001EE536E9BC0" astOperand2="000001EE536E9E00" valueType-type="void" valueType-pointer="1" valueType-reference="None" valueType-originalTypeName="void *"/>
+    <token id="000001EE536EAB80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="12" str="&amp;" scope="000001EE527C34B0" type="op" exprId="32" values="000001EE55502610" astParent="000001EE536E99E0" astOperand1="000001EE536EA940" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EA940" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="13" str="frameBufferWriteStage" scope="000001EE527C34B0" type="name" varId="4" exprId="4" variable="000001EE52D3B800" astParent="000001EE536EAB80" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536E99E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="34" str="," scope="000001EE527C34B0" astParent="000001EE536E9E00" astOperand1="000001EE536EAB80" astOperand2="000001EE536E9C80"/>
+    <token id="000001EE536E9C80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="36" str="0" scope="000001EE527C34B0" type="number" isInt="true" values="000001EE55502750" astParent="000001EE536E99E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE536E9E00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="37" str="," scope="000001EE527C34B0" astParent="000001EE536E9C20" astOperand1="000001EE536E99E0" astOperand2="000001EE536EA040"/>
+    <token id="000001EE536EAEE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="39" str="sizeof" scope="000001EE527C34B0" type="name" astParent="000001EE536EA040"/>
+    <token id="000001EE536EA040" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="45" str="(" scope="000001EE527C34B0" link="000001EE536EA0A0" exprId="1073741857" values="000001EE55502AF0" astParent="000001EE536E9E00" astOperand1="000001EE536EAEE0" astOperand2="000001EE536EAF40" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE536EAF40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="46" str="frameBufferWriteStage" scope="000001EE527C34B0" type="name" varId="4" exprId="4" variable="000001EE52D3B800" astParent="000001EE536EA040" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EA0A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="67" str=")" scope="000001EE527C34B0" link="000001EE536EA040"/>
+    <token id="000001EE536EA100" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="68" str=")" scope="000001EE527C34B0" link="000001EE536E9C20"/>
+    <token id="000001EE536EA160" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="72" column="69" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536EA1C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="5" str="frameBufferWriteStage" scope="000001EE527C34B0" type="name" varId="4" exprId="4" variable="000001EE52D3B800" astParent="000001EE536EBFC0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EBFC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="26" str="." scope="000001EE527C34B0" exprId="34" astParent="000001EE536EB180" astOperand1="000001EE536EA1C0" astOperand2="000001EE536EC080"/>
+    <token id="000001EE536EC080" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="27" str="base" scope="000001EE527C34B0" type="name" varId="11" exprId="11" variable="000001EE52D3B5D0" astParent="000001EE536EBFC0"/>
+    <token id="000001EE536EB180" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="31" str="." scope="000001EE527C34B0" exprId="1073741859" astParent="000001EE536EC800" astOperand1="000001EE536EBFC0" astOperand2="000001EE536EB600"/>
+    <token id="000001EE536EB600" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="32" str="state" scope="000001EE527C34B0" type="name" varId="12" exprId="1073741836" astParent="000001EE536EB180"/>
+    <token id="000001EE536EC800" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="38" str="=" scope="000001EE527C34B0" type="op" isAssignmentOp="true" exprId="1073741860" astOperand1="000001EE536EB180" astOperand2="000001EE536EC6E0"/>
+    <token id="000001EE536EC6E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="40" str="state" scope="000001EE527C34B0" type="name" varId="10" exprId="10" variable="000001EE536EF020" astParent="000001EE536EC800"/>
+    <token id="000001EE536EB4E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="74" column="45" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536EC500" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="5" str="frameBufferWriteStage" scope="000001EE527C34B0" type="name" varId="4" exprId="4" variable="000001EE52D3B800" astParent="000001EE536EC0E0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EC0E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="26" str="." scope="000001EE527C34B0" exprId="34" astParent="000001EE536EBD80" astOperand1="000001EE536EC500" astOperand2="000001EE536EBAE0"/>
+    <token id="000001EE536EBAE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="27" str="base" scope="000001EE527C34B0" type="name" varId="11" exprId="11" variable="000001EE52D3B5D0" astParent="000001EE536EC0E0"/>
+    <token id="000001EE536EBD80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="31" str="." scope="000001EE527C34B0" exprId="1073741862" astParent="000001EE536EC320" astOperand1="000001EE536EC0E0" astOperand2="000001EE536EB6C0"/>
+    <token id="000001EE536EB6C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="32" str="exec" scope="000001EE527C34B0" type="name" varId="13" exprId="1073741837" astParent="000001EE536EBD80"/>
+    <token id="000001EE536EC320" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="37" str="=" scope="000001EE527C34B0" type="op" isAssignmentOp="true" exprId="1073741863" astOperand1="000001EE536EBD80" astOperand2="000001EE536EC560"/>
+    <token id="000001EE536EC560" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="39" str="stage_FrameBufferWrite" scope="000001EE527C34B0" type="name" function="000001EE543988E0" astParent="000001EE536EC320"/>
+    <token id="000001EE536EBF00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="75" column="61" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536EB1E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="5" str="_leRawImageDecoder_InjectStage" scope="000001EE527C34B0" type="name" function="000001EE5439A960" astParent="000001EE536EBEA0"/>
+    <token id="000001EE536EBEA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="35" str="(" scope="000001EE527C34B0" link="000001EE536EC440" exprId="1073741864" astOperand1="000001EE536EB1E0" astOperand2="000001EE536EB720" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE536EB780" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="36" str="state" scope="000001EE527C34B0" type="name" varId="10" exprId="10" variable="000001EE536EF020" astParent="000001EE536EB720"/>
+    <token id="000001EE536EB720" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="41" str="," scope="000001EE527C34B0" astParent="000001EE536EBEA0" astOperand1="000001EE536EB780" astOperand2="000001EE536EBDE0"/>
+    <token id="000001EE536EBDE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="43" str="(" scope="000001EE527C34B0" isCast="true" link="000001EE536EBF60" exprId="1073741865" values="000001EE55502650" astParent="000001EE536EB720" astOperand1="000001EE536EBB40" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE536EBC60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="44" str="void" scope="000001EE527C34B0" type="name"/>
+    <token id="000001EE536EBD20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="48" str="*" scope="000001EE527C34B0" type="op" isArithmeticalOp="true" exprId="1073741866"/>
+    <token id="000001EE536EBF60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="49" str=")" scope="000001EE527C34B0" link="000001EE536EBDE0"/>
+    <token id="000001EE536EBB40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="51" str="&amp;" scope="000001EE527C34B0" type="op" exprId="32" values="000001EE55502530" astParent="000001EE536EBDE0" astOperand1="000001EE536EB240" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EB240" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="52" str="frameBufferWriteStage" scope="000001EE527C34B0" type="name" varId="4" exprId="4" variable="000001EE52D3B800" astParent="000001EE536EBB40" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C35F0"/>
+    <token id="000001EE536EC440" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="73" str=")" scope="000001EE527C34B0" link="000001EE536EBEA0"/>
+    <token id="000001EE536EC2C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="77" column="74" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536EBBA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="79" column="5" str="return" scope="000001EE527C34B0" type="name" astOperand1="000001EE536EBC00"/>
+    <token id="000001EE536EBC00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="79" column="12" str="LE_SUCCESS" scope="000001EE527C34B0" type="name" astParent="000001EE536EBBA0"/>
+    <token id="000001EE536EBCC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="79" column="22" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE536EC7A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="80" column="1" str="}" scope="000001EE527C34B0" link="000001EE536EAE80"/>
+    <token id="000001EE536EBE40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="82" column="8" str="struct" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536EBA80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="82" column="15" str="ImageWriteStage" scope="000001EE527C30F0" type="name" type-scope="000001EE527C3AF0"/>
+    <token id="000001EE536EC140" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="83" column="1" str="{" scope="000001EE527C3AF0" link="000001EE536EC1A0" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536EB540" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="84" column="5" str="leRawDecodeStage" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE536EC200" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="84" column="22" str="base" scope="000001EE527C3AF0" type="name" varId="14" exprId="14" variable="000001EE52D3AD10"/>
+    <token id="000001EE536EB7E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="84" column="26" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE536EC1A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="1" str="}" scope="000001EE527C3AF0" link="000001EE536EC140"/>
+    <token id="000001EE536EF560" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="0" str=";" scope="000001EE527C30F0"/>
+    <token id="000001EE536EE180" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="0" str="static" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536EF2C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="0" str="struct" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536EC020" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="0" str="ImageWriteStage" scope="000001EE527C30F0" type="name" type-scope="000001EE527C3AF0"/>
+    <token id="000001EE536EB660" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="3" str="imageWriteStage" scope="000001EE527C30F0" type="name" varId="15" exprId="15" variable="000001EE52D3B640" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536EB900" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="85" column="18" str=";" scope="000001EE527C30F0"/>
+    <token id="000001EE536EC4A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="1" str="static" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536EB2A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="8" str="leResult" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536EC620" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="17" str="stage_ImageWrite" scope="000001EE527C30F0" type="name" function="000001EE54399560"/>
+    <token id="000001EE536EB300" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="33" str="(" scope="000001EE527C30F0" link="000001EE536EB3C0"/>
+    <token id="000001EE536EC380" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="34" str="leRawDecodeStage" scope="000001EE527C30F0" type="name" astParent="000001EE536EC5C0"/>
+    <token id="000001EE536EC5C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="50" str="*" scope="000001EE527C30F0" type="op" isArithmeticalOp="true" astOperand1="000001EE536EC380" astOperand2="000001EE536EB360"/>
+    <token id="000001EE536EB360" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="52" str="stage" scope="000001EE527C30F0" type="name" varId="16" exprId="16" variable="000001EE536EE120" astParent="000001EE536EC5C0"/>
+    <token id="000001EE536EB3C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="87" column="57" str=")" scope="000001EE527C30F0" link="000001EE536EB300"/>
+    <token id="000001EE536EC260" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="88" column="1" str="{" scope="000001EE527C3C30" link="000001EE536ED5E0"/>
+    <token id="000001EE536EC3E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="5" str="lePixelBufferSet_Unsafe" scope="000001EE527C3C30" type="name" astParent="000001EE536EB420"/>
+    <token id="000001EE536EB420" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="28" str="(" scope="000001EE527C3C30" link="000001EE536ED760" exprId="1073741868" astOperand1="000001EE536EC3E0" astOperand2="000001EE536ED8E0"/>
+    <token id="000001EE536EB480" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="29" str="&amp;" scope="000001EE527C3C30" type="op" exprId="1073741869" values="000001EE55502630" astParent="000001EE536EB8A0" astOperand1="000001EE536EB840"/>
+    <token id="000001EE536EC860" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="30" str="stage" scope="000001EE527C3C30" type="name" varId="16" exprId="16" variable="000001EE536EE120" astParent="000001EE536EC680"/>
+    <token id="000001EE536EC680" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="35" str="." scope="000001EE527C3C30" exprId="46" astParent="000001EE536EC740" astOperand1="000001EE536EC860" astOperand2="000001EE536EB5A0" originalName="->"/>
+    <token id="000001EE536EB5A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="37" str="state" scope="000001EE527C3C30" type="name" varId="17" exprId="17" astParent="000001EE536EC680"/>
+    <token id="000001EE536EC740" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="42" str="." scope="000001EE527C3C30" exprId="1073741871" astParent="000001EE536EB840" astOperand1="000001EE536EC680" astOperand2="000001EE536EC8C0" originalName="->"/>
+    <token id="000001EE536EC8C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="44" str="target" scope="000001EE527C3C30" type="name" varId="18" exprId="1073741842" astParent="000001EE536EC740"/>
+    <token id="000001EE536EB840" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="50" str="." scope="000001EE527C3C30" exprId="1073741872" astParent="000001EE536EB480" astOperand1="000001EE536EC740" astOperand2="000001EE536EB120" originalName="->"/>
+    <token id="000001EE536EB120" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="52" str="buffer" scope="000001EE527C3C30" type="name" varId="19" exprId="1073741843" astParent="000001EE536EB840"/>
+    <token id="000001EE536EB8A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="90" column="58" str="," scope="000001EE527C3C30" astParent="000001EE536ECE00" astOperand1="000001EE536EB480" astOperand2="000001EE536ED880"/>
+    <token id="000001EE536EB960" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="29" str="stage" scope="000001EE527C3C30" type="name" varId="16" exprId="16" variable="000001EE536EE120" astParent="000001EE536EBA20"/>
+    <token id="000001EE536EBA20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="34" str="." scope="000001EE527C3C30" exprId="46" astParent="000001EE536ED880" astOperand1="000001EE536EB960" astOperand2="000001EE536EB9C0" originalName="->"/>
+    <token id="000001EE536EB9C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="36" str="state" scope="000001EE527C3C30" type="name" varId="17" exprId="17" astParent="000001EE536EBA20"/>
+    <token id="000001EE536ED880" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="41" str="." scope="000001EE527C3C30" exprId="1073741874" astParent="000001EE536EB8A0" astOperand1="000001EE536EBA20" astOperand2="000001EE536EC980" originalName="->"/>
+    <token id="000001EE536EC980" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="43" str="targetX" scope="000001EE527C3C30" type="name" varId="20" exprId="1073741844" astParent="000001EE536ED880"/>
+    <token id="000001EE536ECE00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="91" column="50" str="," scope="000001EE527C3C30" astParent="000001EE536ED8E0" astOperand1="000001EE536EB8A0" astOperand2="000001EE536ED3A0"/>
+    <token id="000001EE536EE000" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="29" str="stage" scope="000001EE527C3C30" type="name" varId="16" exprId="16" variable="000001EE536EE120" astParent="000001EE536EDEE0"/>
+    <token id="000001EE536EDEE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="34" str="." scope="000001EE527C3C30" exprId="46" astParent="000001EE536ED3A0" astOperand1="000001EE536EE000" astOperand2="000001EE536ECCE0" originalName="->"/>
+    <token id="000001EE536ECCE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="36" str="state" scope="000001EE527C3C30" type="name" varId="17" exprId="17" astParent="000001EE536EDEE0"/>
+    <token id="000001EE536ED3A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="41" str="." scope="000001EE527C3C30" exprId="1073741876" astParent="000001EE536ECE00" astOperand1="000001EE536EDEE0" astOperand2="000001EE536ECE60" originalName="->"/>
+    <token id="000001EE536ECE60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="43" str="targetY" scope="000001EE527C3C30" type="name" varId="21" exprId="1073741845" astParent="000001EE536ED3A0"/>
+    <token id="000001EE536ED8E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="92" column="50" str="," scope="000001EE527C3C30" astParent="000001EE536EB420" astOperand1="000001EE536ECE00" astOperand2="000001EE536EDB20"/>
+    <token id="000001EE536ED2E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="29" str="stage" scope="000001EE527C3C30" type="name" varId="16" exprId="16" variable="000001EE536EE120" astParent="000001EE536ED580"/>
+    <token id="000001EE536ED580" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="34" str="." scope="000001EE527C3C30" exprId="46" astParent="000001EE536EDB20" astOperand1="000001EE536ED2E0" astOperand2="000001EE536ECEC0" originalName="->"/>
+    <token id="000001EE536ECEC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="36" str="state" scope="000001EE527C3C30" type="name" varId="17" exprId="17" astParent="000001EE536ED580"/>
+    <token id="000001EE536EDB20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="41" str="." scope="000001EE527C3C30" exprId="1073741878" astParent="000001EE536ED8E0" astOperand1="000001EE536ED580" astOperand2="000001EE536EDB80" originalName="->"/>
+    <token id="000001EE536EDB80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="43" str="writeColor" scope="000001EE527C3C30" type="name" varId="22" exprId="1073741846" astParent="000001EE536EDB20"/>
+    <token id="000001EE536ED760" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="53" str=")" scope="000001EE527C3C30" link="000001EE536EB420"/>
+    <token id="000001EE536ED700" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="93" column="54" str=";" scope="000001EE527C3C30"/>
+    <token id="000001EE536ECF20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="95" column="5" str="return" scope="000001EE527C3C30" type="name" astOperand1="000001EE536ED460"/>
+    <token id="000001EE536ED460" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="95" column="12" str="LE_SUCCESS" scope="000001EE527C3C30" type="name" astParent="000001EE536ECF20"/>
+    <token id="000001EE536ECDA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="95" column="22" str=";" scope="000001EE527C3C30"/>
+    <token id="000001EE536ED5E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="96" column="1" str="}" scope="000001EE527C3C30" link="000001EE536EC260"/>
+    <token id="000001EE536ED7C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="1" str="leResult" scope="000001EE527C30F0" type="name"/>
+    <token id="000001EE536ED340" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="10" str="_leRawImageDecoder_ImageWriteStage" scope="000001EE527C30F0" type="name" function="000001EE5439AF00"/>
+    <token id="000001EE536ED0A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="44" str="(" scope="000001EE527C30F0" link="000001EE536ED220"/>
+    <token id="000001EE536ED940" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="45" str="leRawDecodeState" scope="000001EE527C30F0" type="name" astParent="000001EE536ED640"/>
+    <token id="000001EE536ED640" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="61" str="*" scope="000001EE527C30F0" type="op" isArithmeticalOp="true" astOperand1="000001EE536ED940" astOperand2="000001EE536EDD00"/>
+    <token id="000001EE536EDD00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="63" str="state" scope="000001EE527C30F0" type="name" varId="23" exprId="23" variable="000001EE536EF140" astParent="000001EE536ED640"/>
+    <token id="000001EE536ED220" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="98" column="68" str=")" scope="000001EE527C30F0" link="000001EE536ED0A0"/>
+    <token id="000001EE536EDBE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="99" column="1" str="{" scope="000001EE527C3230" link="000001EE536EF0E0"/>
+    <token id="000001EE536EDC40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="5" str="memset" scope="000001EE527C3230" type="name" astParent="000001EE536EC9E0"/>
+    <token id="000001EE536EC9E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="11" str="(" scope="000001EE527C3230" link="000001EE536ED9A0" exprId="1073741879" astOperand1="000001EE536EDC40" astOperand2="000001EE536ECBC0" valueType-type="void" valueType-pointer="1" valueType-reference="None" valueType-originalTypeName="void *"/>
+    <token id="000001EE536ED160" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="12" str="&amp;" scope="000001EE527C3230" type="op" exprId="56" values="000001EE55502330" astParent="000001EE536ECFE0" astOperand1="000001EE536ECF80" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536ECF80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="13" str="imageWriteStage" scope="000001EE527C3230" type="name" varId="15" exprId="15" variable="000001EE52D3B640" astParent="000001EE536ED160" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536ECFE0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="28" str="," scope="000001EE527C3230" astParent="000001EE536ECBC0" astOperand1="000001EE536ED160" astOperand2="000001EE536EE0C0"/>
+    <token id="000001EE536EE0C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="30" str="0" scope="000001EE527C3230" type="number" isInt="true" values="000001EE55502430" astParent="000001EE536ECFE0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE536ECBC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="31" str="," scope="000001EE527C3230" astParent="000001EE536EC9E0" astOperand1="000001EE536ECFE0" astOperand2="000001EE536ED820"/>
+    <token id="000001EE536ED1C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="33" str="sizeof" scope="000001EE527C3230" type="name" astParent="000001EE536ED820"/>
+    <token id="000001EE536ED820" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="39" str="(" scope="000001EE527C3230" link="000001EE536ED6A0" exprId="1073741881" values="000001EE55502E90" astParent="000001EE536ECBC0" astOperand1="000001EE536ED1C0" astOperand2="000001EE536EDCA0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE536EDCA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="40" str="imageWriteStage" scope="000001EE527C3230" type="name" varId="15" exprId="15" variable="000001EE52D3B640" astParent="000001EE536ED820" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536ED6A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="55" str=")" scope="000001EE527C3230" link="000001EE536ED820"/>
+    <token id="000001EE536ED9A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="56" str=")" scope="000001EE527C3230" link="000001EE536EC9E0"/>
+    <token id="000001EE536EDA00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="100" column="57" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536ED040" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="5" str="imageWriteStage" scope="000001EE527C3230" type="name" varId="15" exprId="15" variable="000001EE52D3B640" astParent="000001EE536ECB60" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536ECB60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="20" str="." scope="000001EE527C3230" exprId="58" astParent="000001EE536EDAC0" astOperand1="000001EE536ED040" astOperand2="000001EE536EDA60"/>
+    <token id="000001EE536EDA60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="21" str="base" scope="000001EE527C3230" type="name" varId="24" exprId="24" variable="000001EE52D3AD10" astParent="000001EE536ECB60"/>
+    <token id="000001EE536EDAC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="25" str="." scope="000001EE527C3230" exprId="1073741883" astParent="000001EE536ECA40" astOperand1="000001EE536ECB60" astOperand2="000001EE536EDD60"/>
+    <token id="000001EE536EDD60" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="26" str="state" scope="000001EE527C3230" type="name" varId="25" exprId="1073741849" astParent="000001EE536EDAC0"/>
+    <token id="000001EE536ECA40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="32" str="=" scope="000001EE527C3230" type="op" isAssignmentOp="true" exprId="1073741884" astOperand1="000001EE536EDAC0" astOperand2="000001EE536ED100"/>
+    <token id="000001EE536ED100" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="34" str="state" scope="000001EE527C3230" type="name" varId="23" exprId="23" variable="000001EE536EF140" astParent="000001EE536ECA40"/>
+    <token id="000001EE536EDDC0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="102" column="39" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536ECD40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="5" str="imageWriteStage" scope="000001EE527C3230" type="name" varId="15" exprId="15" variable="000001EE52D3B640" astParent="000001EE536ED280" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536ED280" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="20" str="." scope="000001EE527C3230" exprId="58" astParent="000001EE536EDE20" astOperand1="000001EE536ECD40" astOperand2="000001EE536EDF40"/>
+    <token id="000001EE536EDF40" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="21" str="base" scope="000001EE527C3230" type="name" varId="24" exprId="24" variable="000001EE52D3AD10" astParent="000001EE536ED280"/>
+    <token id="000001EE536EDE20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="25" str="." scope="000001EE527C3230" exprId="1073741886" astParent="000001EE536ED4C0" astOperand1="000001EE536ED280" astOperand2="000001EE536ED400"/>
+    <token id="000001EE536ED400" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="26" str="exec" scope="000001EE527C3230" type="name" varId="26" exprId="1073741850" astParent="000001EE536EDE20"/>
+    <token id="000001EE536ED4C0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="31" str="=" scope="000001EE527C3230" type="op" isAssignmentOp="true" exprId="1073741887" astOperand1="000001EE536EDE20" astOperand2="000001EE536EDE80"/>
+    <token id="000001EE536EDE80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="33" str="stage_ImageWrite" scope="000001EE527C3230" type="name" function="000001EE54399560" astParent="000001EE536ED4C0"/>
+    <token id="000001EE536EDFA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="103" column="49" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536EE060" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="5" str="_leRawImageDecoder_InjectStage" scope="000001EE527C3230" type="name" function="000001EE5439A960" astParent="000001EE536ECAA0"/>
+    <token id="000001EE536ECAA0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="35" str="(" scope="000001EE527C3230" link="000001EE536EF260" exprId="1073741888" astOperand1="000001EE536EE060" astOperand2="000001EE536EC920" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE536ED520" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="36" str="state" scope="000001EE527C3230" type="name" varId="23" exprId="23" variable="000001EE536EF140" astParent="000001EE536EC920"/>
+    <token id="000001EE536EC920" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="41" str="," scope="000001EE527C3230" astParent="000001EE536ECAA0" astOperand1="000001EE536ED520" astOperand2="000001EE536ECB00"/>
+    <token id="000001EE536ECB00" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="43" str="(" scope="000001EE527C3230" isCast="true" link="000001EE536EED20" exprId="1073741889" values="000001EE555027D0" astParent="000001EE536EC920" astOperand1="000001EE536EF200" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE536ECC20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="44" str="void" scope="000001EE527C3230" type="name"/>
+    <token id="000001EE536ECC80" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="48" str="*" scope="000001EE527C3230" type="op" isArithmeticalOp="true" exprId="1073741890"/>
+    <token id="000001EE536EED20" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="49" str=")" scope="000001EE527C3230" link="000001EE536ECB00"/>
+    <token id="000001EE536EF200" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="50" str="&amp;" scope="000001EE527C3230" type="op" exprId="56" values="000001EE555028F0" astParent="000001EE536ECB00" astOperand1="000001EE536EF7A0" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536EF7A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="51" str="imageWriteStage" scope="000001EE527C3230" type="name" varId="15" exprId="15" variable="000001EE52D3B640" astParent="000001EE536EF200" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE527C3AF0"/>
+    <token id="000001EE536EF260" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="66" str=")" scope="000001EE527C3230" link="000001EE536ECAA0"/>
+    <token id="000001EE536EF1A0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="105" column="67" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536EE360" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="107" column="5" str="return" scope="000001EE527C3230" type="name" astOperand1="000001EE536EE300"/>
+    <token id="000001EE536EE300" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="107" column="12" str="LE_SUCCESS" scope="000001EE527C3230" type="name" astParent="000001EE536EE360"/>
+    <token id="000001EE536EF500" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="107" column="22" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE536EF0E0" file="../src/config/default/gfx/legato/image/raw/legato_imagedecoder_raw_write.c" linenr="108" column="1" str="}" scope="000001EE527C3230" link="000001EE536EDBE0"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C30F0" type="Global">
+      <functionList>
+        <function id="000001EE5439A960" token="0000000000000000" tokenDef="000001EE536E8EA0" name="_leRawImageDecoder_InjectStage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE554D95D0"/>
+          <arg nr="2" variable="000001EE554D9628"/>
+        </function>
+        <function id="000001EE543988E0" token="000001EE536EA340" tokenDef="000001EE536EA340" name="stage_FrameBufferWrite" type="Function" access="Public" isStatic="true">
+          <arg nr="1" variable="000001EE536EE480"/>
+        </function>
+        <function id="000001EE54398980" token="000001EE536EABE0" tokenDef="000001EE536EABE0" name="_leRawImageDecoder_FrameBufferWriteStage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE536EF020"/>
+        </function>
+        <function id="000001EE54399560" token="000001EE536EC620" tokenDef="000001EE536EC620" name="stage_ImageWrite" type="Function" access="Public" isStatic="true">
+          <arg nr="1" variable="000001EE536EE120"/>
+        </function>
+        <function id="000001EE5439AF00" token="000001EE536ED340" tokenDef="000001EE536ED340" name="_leRawImageDecoder_ImageWriteStage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE536EF140"/>
+        </function>
+      </functionList>
+      <varlist>
+        <var id="000001EE52D3B800"/>
+        <var id="000001EE52D3B640"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C35F0" type="Struct" className="FrameBufferWriteStage" bodyStart="000001EE536E94A0" bodyEnd="000001EE536EAFA0" nestedIn="000001EE527C30F0" definedType="000001EE53AA6CF0">
+      <varlist>
+        <var id="000001EE52D3B5D0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C2FB0" type="Function" className="stage_FrameBufferWrite" bodyStart="000001EE536E9B60" bodyEnd="000001EE536EA8E0" nestedIn="000001EE527C30F0" function="000001EE543988E0"/>
+    <scope id="000001EE527C34B0" type="Function" className="_leRawImageDecoder_FrameBufferWriteStage" bodyStart="000001EE536EAE80" bodyEnd="000001EE536EC7A0" nestedIn="000001EE527C30F0" function="000001EE54398980"/>
+    <scope id="000001EE527C3AF0" type="Struct" className="ImageWriteStage" bodyStart="000001EE536EC140" bodyEnd="000001EE536EC1A0" nestedIn="000001EE527C30F0" definedType="000001EE53AA5EF0">
+      <varlist>
+        <var id="000001EE52D3AD10"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C3C30" type="Function" className="stage_ImageWrite" bodyStart="000001EE536EC260" bodyEnd="000001EE536ED5E0" nestedIn="000001EE527C30F0" function="000001EE54399560"/>
+    <scope id="000001EE527C3230" type="Function" className="_leRawImageDecoder_ImageWriteStage" bodyStart="000001EE536EDBE0" bodyEnd="000001EE536EF0E0" nestedIn="000001EE527C30F0" function="000001EE5439AF00"/>
+  </scopes>
+  <types>
+    <type id="000001EE53AA6CF0" classScope="000001EE527C35F0"/>
+    <type id="000001EE53AA5EF0" classScope="000001EE527C3AF0"/>
+  </types>
+  <variables>
+    <var id="000001EE52D3AD10" nameToken="000001EE536EC200" typeStartToken="000001EE536EB540" typeEndToken="000001EE536EB540" access="Public" scope="000001EE527C3AF0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D3B5D0" nameToken="000001EE536E97A0" typeStartToken="000001EE536E9740" typeEndToken="000001EE536E9740" access="Public" scope="000001EE527C35F0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D3B640" nameToken="000001EE536EB660" typeStartToken="000001EE536EC020" typeEndToken="000001EE536EC020" access="Global" scope="000001EE527C30F0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="true" isVolatile="false"/>
+    <var id="000001EE52D3B800" nameToken="000001EE536EB000" typeStartToken="000001EE536E9380" typeEndToken="000001EE536E9380" access="Global" scope="000001EE527C30F0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="true" isVolatile="false"/>
+    <var id="000001EE536EE120" nameToken="000001EE536EB360" typeStartToken="000001EE536EC380" typeEndToken="000001EE536EC5C0" access="Argument" scope="000001EE527C3C30" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE536EE480" nameToken="000001EE536EAA60" typeStartToken="000001EE536EA400" typeEndToken="000001EE536EB060" access="Argument" scope="000001EE527C2FB0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE536EF020" nameToken="000001EE536EADC0" typeStartToken="000001EE536EAE20" typeEndToken="000001EE536E9A40" access="Argument" scope="000001EE527C34B0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE536EF140" nameToken="000001EE536EDD00" typeStartToken="000001EE536ED940" typeEndToken="000001EE536ED640" access="Argument" scope="000001EE527C3230" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE554D95D0" nameToken="000001EE536E8FC0" typeStartToken="000001EE536E8CC0" typeEndToken="000001EE536E8F00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE554D9628" nameToken="000001EE536E9680" typeStartToken="000001EE536E8C00" typeEndToken="000001EE536E9140" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE55502610">
+      <value lifetime="000001EE536EA940" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502750">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55502AF0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502650">
+      <value lifetime="000001EE536EB240" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502530">
+      <value lifetime="000001EE536EB240" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502630">
+      <value lifetime="000001EE536EB840" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502330">
+      <value lifetime="000001EE536ECF80" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502430">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55502E90">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE555027D0">
+      <value lifetime="000001EE536EF7A0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE555028F0">
+      <value lifetime="000001EE536EF7A0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

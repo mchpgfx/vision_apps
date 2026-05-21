@@ -1,0 +1,4 @@
+{"summary": "MisraMacro", "data": [{"name": "_PLIB_LVDSC_H", "used": true, "file": "../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.h", "line": 46, "column": 0}]}
+{"summary": "MisraExternalIdentifiers", "data": [{"name": "LVDSC_Initialize", "file": "../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.h", "line": 66, "column": 6, "decl": true}]}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": []}

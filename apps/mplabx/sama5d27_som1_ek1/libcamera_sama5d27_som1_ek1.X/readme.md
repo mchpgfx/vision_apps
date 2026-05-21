@@ -150,7 +150,7 @@ The following table lists configuration properties:
 
 Prebuilt binaries 
 -------------------------
-Latest release prebuilt binaries are available for a [SAMA5D27-SOM1-EK1](https://www.microchip.com/en-us/development-tool/ATSAMA5D27-SOM1-EK1) board is [here](https://microchiptechnology-my.sharepoint.com/:u:/g/personal/sandeepsheriker_mallikarjun_microchip_com/EXGpLB1AGPBBtLHtx596_qIBSOdQauVF5_F_tD9Ei32UqQ?e=1kqVRi)
+Latest release prebuilt binaries are available for a [SAMA5D27-SOM1-EK1](https://www.microchip.com/en-us/development-tool/ATSAMA5D27-SOM1-EK1) board is [here](https://github.com/mchpgfx/Vision-binaries/blob/main/Vision_Release_v3.2.1/libcamera_ov2640_or_ov5640_sama5d27_som1_ek1_tm5000.zip)
 
 Configuring the Hardware
 ------------------------

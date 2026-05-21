@@ -1,0 +1,5 @@
+{"summary": "MisraTypedefInfo", "data": [{"name": "lePalette", "file": "../src/config/default/gfx/legato/image/legato_palette.h", "line": 69, "column": 1, "used": true}]}
+{"summary": "MisraMacro", "data": [{"name": "LE_PALETTE_H", "used": true, "file": "../src/config/default/gfx/legato/image/legato_palette.h", "line": 47, "column": 0}]}
+{"summary": "MisraExternalIdentifiers", "data": [{"name": "lePalette_GetColor", "file": "../src/config/default/gfx/legato/image/legato_palette.h", "line": 104, "column": 9, "decl": true}]}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": [{"name": "pal", "file": "../src/config/default/gfx/legato/image/legato_palette.h", "line": 104, "column": 39}, {"name": "idx", "file": "../src/config/default/gfx/legato/image/legato_palette.h", "line": 104, "column": 53}]}

@@ -1,0 +1,598 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/driver/i2c/src/drv_i2c_local.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x  I2C Driver Local Data Structuresxx  Company:x    Microchip Technology Inc.xx  File Name:x    drv_i2c_local.hxx  Summary:x    I2C Driver Local Data Structuresxx  Description:x    Driver Local Data Structuresx*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="17" column="1" str="//DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="18" column="1" str="/*******************************************************************************x* Copyright (C) 2018 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="40" column="1" str="//DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="42" column="1" str="#"/>
+    <tok fileIndex="0" linenr="42" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="42" column="9" str="DRV_I2C_LOCAL_H"/>
+    <tok fileIndex="0" linenr="43" column="1" str="#"/>
+    <tok fileIndex="0" linenr="43" column="2" str="define"/>
+    <tok fileIndex="0" linenr="43" column="9" str="DRV_I2C_LOCAL_H"/>
+    <tok fileIndex="0" linenr="46" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="47" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="48" column="1" str="// Section: Included Files"/>
+    <tok fileIndex="0" linenr="49" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="50" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="51" column="1" str="#"/>
+    <tok fileIndex="0" linenr="51" column="2" str="include"/>
+    <tok fileIndex="0" linenr="51" column="10" str="&quot;driver/i2c/drv_i2c_definitions.h&quot;"/>
+    <tok fileIndex="0" linenr="52" column="1" str="#"/>
+    <tok fileIndex="0" linenr="52" column="2" str="include"/>
+    <tok fileIndex="0" linenr="52" column="10" str="&quot;osal/osal.h&quot;"/>
+    <tok fileIndex="0" linenr="54" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="55" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="56" column="1" str="// Section: Data Type Definitions"/>
+    <tok fileIndex="0" linenr="57" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="58" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="60" column="1" str="/* I2C Driver Handle Macros*/"/>
+    <tok fileIndex="0" linenr="61" column="1" str="#"/>
+    <tok fileIndex="0" linenr="61" column="2" str="define"/>
+    <tok fileIndex="0" linenr="61" column="9" str="DRV_I2C_INDEX_MASK"/>
+    <tok fileIndex="0" linenr="61" column="49" str="("/>
+    <tok fileIndex="0" linenr="61" column="50" str="0x000000FFU"/>
+    <tok fileIndex="0" linenr="61" column="61" str=")"/>
+    <tok fileIndex="0" linenr="63" column="1" str="#"/>
+    <tok fileIndex="0" linenr="63" column="2" str="define"/>
+    <tok fileIndex="0" linenr="63" column="9" str="DRV_I2C_INSTANCE_MASK"/>
+    <tok fileIndex="0" linenr="63" column="49" str="("/>
+    <tok fileIndex="0" linenr="63" column="50" str="0x0000FF00U"/>
+    <tok fileIndex="0" linenr="63" column="61" str=")"/>
+    <tok fileIndex="0" linenr="65" column="1" str="#"/>
+    <tok fileIndex="0" linenr="65" column="2" str="define"/>
+    <tok fileIndex="0" linenr="65" column="9" str="DRV_I2C_TOKEN_MAX"/>
+    <tok fileIndex="0" linenr="65" column="49" str="("/>
+    <tok fileIndex="0" linenr="65" column="50" str="0xFFFFU"/>
+    <tok fileIndex="0" linenr="65" column="57" str=")"/>
+    <tok fileIndex="0" linenr="67" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="68" column="1" str="/* I2C Transfer Object Flagsxx  Summary:x    Defines the I2C Transfer Object Flags.xx  Description:x    This enumeration defines transfer type (read/write) of the I2C Buffer Object.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="80" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="80" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="81" column="1" str="{"/>
+    <tok fileIndex="0" linenr="82" column="5" str="/* Indicates this buffer was submitted by a read function */"/>
+    <tok fileIndex="0" linenr="83" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAG_RD"/>
+    <tok fileIndex="0" linenr="83" column="34" str="="/>
+    <tok fileIndex="0" linenr="83" column="36" str="1"/>
+    <tok fileIndex="0" linenr="83" column="38" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="83" column="41" str="0"/>
+    <tok fileIndex="0" linenr="83" column="42" str=","/>
+    <tok fileIndex="0" linenr="85" column="5" str="/* Indicates this buffer was submitted by a write function */"/>
+    <tok fileIndex="0" linenr="86" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAG_WR"/>
+    <tok fileIndex="0" linenr="86" column="34" str="="/>
+    <tok fileIndex="0" linenr="86" column="36" str="1"/>
+    <tok fileIndex="0" linenr="86" column="38" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="86" column="41" str="1"/>
+    <tok fileIndex="0" linenr="86" column="42" str=","/>
+    <tok fileIndex="0" linenr="88" column="5" str="/* Indicates this buffer was submitted by a write followed by read function */"/>
+    <tok fileIndex="0" linenr="89" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAG_WR_RD"/>
+    <tok fileIndex="0" linenr="89" column="37" str="="/>
+    <tok fileIndex="0" linenr="89" column="39" str="1"/>
+    <tok fileIndex="0" linenr="89" column="41" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="89" column="44" str="2"/>
+    <tok fileIndex="0" linenr="89" column="45" str=","/>
+    <tok fileIndex="0" linenr="91" column="5" str="/* Indicates this buffer was submitted by a force write function */"/>
+    <tok fileIndex="0" linenr="92" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAG_WR_FRCD"/>
+    <tok fileIndex="0" linenr="92" column="39" str="="/>
+    <tok fileIndex="0" linenr="92" column="41" str="1"/>
+    <tok fileIndex="0" linenr="92" column="43" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="92" column="46" str="3"/>
+    <tok fileIndex="0" linenr="92" column="47" str=","/>
+    <tok fileIndex="0" linenr="94" column="1" str="}"/>
+    <tok fileIndex="0" linenr="94" column="3" str="DRV_I2C_TRANSFER_OBJ_FLAGS"/>
+    <tok fileIndex="0" linenr="94" column="29" str=";"/>
+    <tok fileIndex="0" linenr="96" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="97" column="1" str="/* I2C Transfer Object Statexx  Summary:x    Defines the status of the I2C Transfer Object.xx  Description:x    This enumeration defines the status of the I2C Transfer Object.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="109" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="109" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="110" column="1" str="{"/>
+    <tok fileIndex="0" linenr="111" column="5" str="DRV_I2C_TRANSFER_OBJ_IS_FREE"/>
+    <tok fileIndex="0" linenr="111" column="33" str=","/>
+    <tok fileIndex="0" linenr="113" column="5" str="DRV_I2C_TRANSFER_OBJ_IS_IN_QUEUE"/>
+    <tok fileIndex="0" linenr="113" column="37" str=","/>
+    <tok fileIndex="0" linenr="115" column="5" str="DRV_I2C_TRANSFER_OBJ_IS_PROCESSING"/>
+    <tok fileIndex="0" linenr="115" column="39" str=","/>
+    <tok fileIndex="0" linenr="117" column="1" str="}"/>
+    <tok fileIndex="0" linenr="117" column="2" str="DRV_I2C_TRANSFER_OBJ_STATE"/>
+    <tok fileIndex="0" linenr="117" column="28" str=";"/>
+    <tok fileIndex="0" linenr="119" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="120" column="1" str="/* I2C Driver Transfer Objectxx  Summary:x    Object used to keep track of a client&apos;s buffer.xx  Description:x    None.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="132" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="132" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="132" column="16" str="DRV_I2C_TRANSFER_OBJ_T"/>
+    <tok fileIndex="0" linenr="133" column="1" str="{"/>
+    <tok fileIndex="0" linenr="134" column="5" str="/* True if object is allocated */"/>
+    <tok fileIndex="0" linenr="135" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="135" column="37" str="inUse"/>
+    <tok fileIndex="0" linenr="135" column="42" str=";"/>
+    <tok fileIndex="0" linenr="137" column="5" str="/* Slave address */"/>
+    <tok fileIndex="0" linenr="138" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="138" column="37" str="slaveAddress"/>
+    <tok fileIndex="0" linenr="138" column="49" str=";"/>
+    <tok fileIndex="0" linenr="140" column="5" str="/* Pointer to the application read buffer */"/>
+    <tok fileIndex="0" linenr="141" column="5" str="void"/>
+    <tok fileIndex="0" linenr="141" column="9" str="*"/>
+    <tok fileIndex="0" linenr="141" column="37" str="readBuffer"/>
+    <tok fileIndex="0" linenr="141" column="47" str=";"/>
+    <tok fileIndex="0" linenr="143" column="5" str="/* Number of bytes to be read */"/>
+    <tok fileIndex="0" linenr="144" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="144" column="37" str="readSize"/>
+    <tok fileIndex="0" linenr="144" column="45" str=";"/>
+    <tok fileIndex="0" linenr="146" column="5" str="/* Pointer to the application write buffer */"/>
+    <tok fileIndex="0" linenr="147" column="5" str="void"/>
+    <tok fileIndex="0" linenr="147" column="9" str="*"/>
+    <tok fileIndex="0" linenr="147" column="37" str="writeBuffer"/>
+    <tok fileIndex="0" linenr="147" column="48" str=";"/>
+    <tok fileIndex="0" linenr="149" column="5" str="/* Number of bytes to be written */"/>
+    <tok fileIndex="0" linenr="150" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="150" column="37" str="writeSize"/>
+    <tok fileIndex="0" linenr="150" column="46" str=";"/>
+    <tok fileIndex="0" linenr="152" column="5" str="/* Transfer Object Flag */"/>
+    <tok fileIndex="0" linenr="153" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAGS"/>
+    <tok fileIndex="0" linenr="153" column="37" str="flag"/>
+    <tok fileIndex="0" linenr="153" column="41" str=";"/>
+    <tok fileIndex="0" linenr="155" column="5" str="/* Current status of the buffer */"/>
+    <tok fileIndex="0" linenr="156" column="5" str="DRV_I2C_TRANSFER_EVENT"/>
+    <tok fileIndex="0" linenr="156" column="37" str="event"/>
+    <tok fileIndex="0" linenr="156" column="42" str=";"/>
+    <tok fileIndex="0" linenr="158" column="5" str="/* Handle to the client that owns this buffer object */"/>
+    <tok fileIndex="0" linenr="159" column="5" str="DRV_HANDLE"/>
+    <tok fileIndex="0" linenr="159" column="37" str="clientHandle"/>
+    <tok fileIndex="0" linenr="159" column="49" str=";"/>
+    <tok fileIndex="0" linenr="161" column="5" str="/* Current state of the buffer */"/>
+    <tok fileIndex="0" linenr="162" column="5" str="DRV_I2C_TRANSFER_OBJ_STATE"/>
+    <tok fileIndex="0" linenr="162" column="37" str="currentState"/>
+    <tok fileIndex="0" linenr="162" column="49" str=";"/>
+    <tok fileIndex="0" linenr="164" column="5" str="/* Buffer Handle object that was assigned to this buffer when it was added to thex     * queue. */"/>
+    <tok fileIndex="0" linenr="166" column="5" str="DRV_I2C_TRANSFER_HANDLE"/>
+    <tok fileIndex="0" linenr="166" column="37" str="transferHandle"/>
+    <tok fileIndex="0" linenr="166" column="51" str=";"/>
+    <tok fileIndex="0" linenr="168" column="5" str="/* Errors associated with the I2C transfer */"/>
+    <tok fileIndex="0" linenr="169" column="5" str="volatile"/>
+    <tok fileIndex="0" linenr="169" column="14" str="DRV_I2C_ERROR"/>
+    <tok fileIndex="0" linenr="169" column="37" str="errors"/>
+    <tok fileIndex="0" linenr="169" column="43" str=";"/>
+    <tok fileIndex="0" linenr="171" column="5" str="/* Next buffer pointer */"/>
+    <tok fileIndex="0" linenr="172" column="5" str="struct"/>
+    <tok fileIndex="0" linenr="172" column="12" str="DRV_I2C_TRANSFER_OBJ_T"/>
+    <tok fileIndex="0" linenr="172" column="34" str="*"/>
+    <tok fileIndex="0" linenr="172" column="38" str="next"/>
+    <tok fileIndex="0" linenr="172" column="42" str=";"/>
+    <tok fileIndex="0" linenr="174" column="1" str="}"/>
+    <tok fileIndex="0" linenr="174" column="3" str="DRV_I2C_TRANSFER_OBJ"/>
+    <tok fileIndex="0" linenr="174" column="23" str=";"/>
+    <tok fileIndex="0" linenr="176" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="177" column="1" str="/* I2C Driver Instance Objectxx  Summary:x    Object used to keep any data required for an instance of the I2C driver.xx  Description:x    None.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="189" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="189" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="190" column="1" str="{"/>
+    <tok fileIndex="0" linenr="191" column="5" str="/* Flag to indicate this object is in use  */"/>
+    <tok fileIndex="0" linenr="192" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="192" column="33" str="inUse"/>
+    <tok fileIndex="0" linenr="192" column="38" str=";"/>
+    <tok fileIndex="0" linenr="194" column="5" str="/* The status of the driver */"/>
+    <tok fileIndex="0" linenr="195" column="5" str="SYS_STATUS"/>
+    <tok fileIndex="0" linenr="195" column="33" str="status"/>
+    <tok fileIndex="0" linenr="195" column="39" str=";"/>
+    <tok fileIndex="0" linenr="197" column="5" str="/* Flag to indicate that driver has been opened Exclusively*/"/>
+    <tok fileIndex="0" linenr="198" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="198" column="33" str="isExclusive"/>
+    <tok fileIndex="0" linenr="198" column="44" str=";"/>
+    <tok fileIndex="0" linenr="200" column="5" str="/* Keep track of the number of clients that have opened this driver */"/>
+    <tok fileIndex="0" linenr="201" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="201" column="33" str="nClients"/>
+    <tok fileIndex="0" linenr="201" column="41" str=";"/>
+    <tok fileIndex="0" linenr="203" column="5" str="/* Maximum number of clients */"/>
+    <tok fileIndex="0" linenr="204" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="204" column="33" str="nClientsMax"/>
+    <tok fileIndex="0" linenr="204" column="44" str=";"/>
+    <tok fileIndex="0" linenr="206" column="5" str="/* PLIB API list that will be used by the driver to access the hardware */"/>
+    <tok fileIndex="0" linenr="207" column="5" str="const"/>
+    <tok fileIndex="0" linenr="207" column="11" str="DRV_I2C_PLIB_INTERFACE"/>
+    <tok fileIndex="0" linenr="207" column="33" str="*"/>
+    <tok fileIndex="0" linenr="207" column="35" str="i2cPlib"/>
+    <tok fileIndex="0" linenr="207" column="42" str=";"/>
+    <tok fileIndex="0" linenr="209" column="5" str="/* Saves the initial value of the I2C clock speed which is assigned to a client when it opens the I2C driver */"/>
+    <tok fileIndex="0" linenr="210" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="210" column="33" str="initI2CClockSpeed"/>
+    <tok fileIndex="0" linenr="210" column="50" str=";"/>
+    <tok fileIndex="0" linenr="212" column="5" str="/* Current transfer setup will be used to verify change in the transfer setup by client */"/>
+    <tok fileIndex="0" linenr="213" column="5" str="DRV_I2C_TRANSFER_SETUP"/>
+    <tok fileIndex="0" linenr="213" column="33" str="currentTransferSetup"/>
+    <tok fileIndex="0" linenr="213" column="53" str=";"/>
+    <tok fileIndex="0" linenr="215" column="5" str="/* Interrupt Sources of I2C */"/>
+    <tok fileIndex="0" linenr="216" column="5" str="const"/>
+    <tok fileIndex="0" linenr="216" column="11" str="DRV_I2C_INTERRUPT_SOURCES"/>
+    <tok fileIndex="0" linenr="216" column="36" str="*"/>
+    <tok fileIndex="0" linenr="216" column="38" str="interruptSources"/>
+    <tok fileIndex="0" linenr="216" column="54" str=";"/>
+    <tok fileIndex="0" linenr="218" column="5" str="/* Memory pool for Client Objects */"/>
+    <tok fileIndex="0" linenr="219" column="5" str="uintptr_t"/>
+    <tok fileIndex="0" linenr="219" column="33" str="clientObjPool"/>
+    <tok fileIndex="0" linenr="219" column="46" str=";"/>
+    <tok fileIndex="0" linenr="221" column="5" str="/* Size of transfer objects queue */"/>
+    <tok fileIndex="0" linenr="222" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="222" column="33" str="transferObjPoolSize"/>
+    <tok fileIndex="0" linenr="222" column="52" str=";"/>
+    <tok fileIndex="0" linenr="224" column="5" str="/* Pointer to the transfer pool */"/>
+    <tok fileIndex="0" linenr="225" column="5" str="DRV_I2C_TRANSFER_OBJ"/>
+    <tok fileIndex="0" linenr="225" column="25" str="*"/>
+    <tok fileIndex="0" linenr="225" column="33" str="transferObjPool"/>
+    <tok fileIndex="0" linenr="225" column="48" str=";"/>
+    <tok fileIndex="0" linenr="227" column="5" str="/* Linked list of transfer objects */"/>
+    <tok fileIndex="0" linenr="228" column="5" str="DRV_I2C_TRANSFER_OBJ"/>
+    <tok fileIndex="0" linenr="228" column="25" str="*"/>
+    <tok fileIndex="0" linenr="228" column="33" str="transferObjList"/>
+    <tok fileIndex="0" linenr="228" column="48" str=";"/>
+    <tok fileIndex="0" linenr="230" column="5" str="/* Instance specific token counter used to generate unique client/transfer handles */"/>
+    <tok fileIndex="0" linenr="231" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="231" column="33" str="i2cTokenCount"/>
+    <tok fileIndex="0" linenr="231" column="46" str=";"/>
+    <tok fileIndex="0" linenr="233" column="5" str="/* Count to keep track of interrupt nesting */"/>
+    <tok fileIndex="0" linenr="234" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="234" column="33" str="interruptNestingCount"/>
+    <tok fileIndex="0" linenr="234" column="54" str=";"/>
+    <tok fileIndex="0" linenr="236" column="5" str="/* client array protection mutex */"/>
+    <tok fileIndex="0" linenr="237" column="5" str="OSAL_MUTEX_DECLARE"/>
+    <tok fileIndex="0" linenr="237" column="24" str="("/>
+    <tok fileIndex="0" linenr="237" column="25" str="mutexClientObjects"/>
+    <tok fileIndex="0" linenr="237" column="43" str=")"/>
+    <tok fileIndex="0" linenr="237" column="44" str=";"/>
+    <tok fileIndex="0" linenr="239" column="5" str="/* transfer onject projection mutex */"/>
+    <tok fileIndex="0" linenr="240" column="5" str="OSAL_MUTEX_DECLARE"/>
+    <tok fileIndex="0" linenr="240" column="24" str="("/>
+    <tok fileIndex="0" linenr="240" column="25" str="mutexTransferObjects"/>
+    <tok fileIndex="0" linenr="240" column="45" str=")"/>
+    <tok fileIndex="0" linenr="240" column="46" str=";"/>
+    <tok fileIndex="0" linenr="242" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="242" column="45" str="i2cInt0Status"/>
+    <tok fileIndex="0" linenr="242" column="58" str=";"/>
+    <tok fileIndex="0" linenr="244" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="244" column="45" str="i2cInt1Status"/>
+    <tok fileIndex="0" linenr="244" column="58" str=";"/>
+    <tok fileIndex="0" linenr="246" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="246" column="45" str="i2cInt2Status"/>
+    <tok fileIndex="0" linenr="246" column="58" str=";"/>
+    <tok fileIndex="0" linenr="248" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="248" column="45" str="i2cInt3Status"/>
+    <tok fileIndex="0" linenr="248" column="58" str=";"/>
+    <tok fileIndex="0" linenr="250" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="250" column="45" str="i2cInterruptStatus"/>
+    <tok fileIndex="0" linenr="250" column="63" str=";"/>
+    <tok fileIndex="0" linenr="252" column="1" str="}"/>
+    <tok fileIndex="0" linenr="252" column="3" str="DRV_I2C_OBJ"/>
+    <tok fileIndex="0" linenr="252" column="14" str=";"/>
+    <tok fileIndex="0" linenr="254" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="255" column="1" str="/* I2C Driver Client Objectxx  Summary:x    Object used to track a single client.xx  Description:x    This object is used to keep the data necesssary to keep track of a singlex    client.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="268" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="268" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="269" column="1" str="{"/>
+    <tok fileIndex="0" linenr="270" column="5" str="/* The hardware instance object associated with the client */"/>
+    <tok fileIndex="0" linenr="271" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="271" column="37" str="drvIndex"/>
+    <tok fileIndex="0" linenr="271" column="45" str=";"/>
+    <tok fileIndex="0" linenr="273" column="5" str="/* The IO intent with which the client was opened */"/>
+    <tok fileIndex="0" linenr="274" column="5" str="DRV_IO_INTENT"/>
+    <tok fileIndex="0" linenr="274" column="37" str="ioIntent"/>
+    <tok fileIndex="0" linenr="274" column="45" str=";"/>
+    <tok fileIndex="0" linenr="276" column="5" str="/* This flags indicates if the object is in use or is available */"/>
+    <tok fileIndex="0" linenr="277" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="277" column="37" str="inUse"/>
+    <tok fileIndex="0" linenr="277" column="42" str=";"/>
+    <tok fileIndex="0" linenr="279" column="5" str="/* Event handler for this function */"/>
+    <tok fileIndex="0" linenr="280" column="5" str="DRV_I2C_TRANSFER_EVENT_HANDLER"/>
+    <tok fileIndex="0" linenr="280" column="37" str="eventHandler"/>
+    <tok fileIndex="0" linenr="280" column="49" str=";"/>
+    <tok fileIndex="0" linenr="282" column="5" str="/* Application Context associated with this client */"/>
+    <tok fileIndex="0" linenr="283" column="5" str="uintptr_t"/>
+    <tok fileIndex="0" linenr="283" column="37" str="context"/>
+    <tok fileIndex="0" linenr="283" column="44" str=";"/>
+    <tok fileIndex="0" linenr="285" column="5" str="/* Client handle assigned to this client object when it was opened */"/>
+    <tok fileIndex="0" linenr="286" column="5" str="DRV_HANDLE"/>
+    <tok fileIndex="0" linenr="286" column="37" str="clientHandle"/>
+    <tok fileIndex="0" linenr="286" column="49" str=";"/>
+    <tok fileIndex="0" linenr="288" column="5" str="/* Client specific transfer setup */"/>
+    <tok fileIndex="0" linenr="289" column="5" str="DRV_I2C_TRANSFER_SETUP"/>
+    <tok fileIndex="0" linenr="289" column="37" str="transferSetup"/>
+    <tok fileIndex="0" linenr="289" column="50" str=";"/>
+    <tok fileIndex="0" linenr="291" column="1" str="}"/>
+    <tok fileIndex="0" linenr="291" column="3" str="DRV_I2C_CLIENT_OBJ"/>
+    <tok fileIndex="0" linenr="291" column="21" str=";"/>
+    <tok fileIndex="0" linenr="293" column="1" str="#"/>
+    <tok fileIndex="0" linenr="293" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="293" column="8" str="//#ifndef DRV_I2C_LOCAL_H"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="42" str="#ifndef DRV_I2C_LOCAL_H"/>
+    <directive file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="43" str="#define DRV_I2C_LOCAL_H"/>
+    <directive file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="51" str="#include &quot;driver/i2c/drv_i2c_definitions.h&quot;"/>
+    <directive file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="52" str="#include &quot;osal/osal.h&quot;"/>
+    <directive file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="61" str="#define DRV_I2C_INDEX_MASK (0x000000FFU)"/>
+    <directive file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="63" str="#define DRV_I2C_INSTANCE_MASK (0x0000FF00U)"/>
+    <directive file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="65" str="#define DRV_I2C_TOKEN_MAX (0xFFFFU)"/>
+    <directive file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="293" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="DRV_I2C_LOCAL_H" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" line="43" column="9" usefile="../src/config/default/driver/i2c/src/drv_i2c_local.h" useline="42" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE52FCFDE0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="80" column="9" str="enum" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0F80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="80" column="0" str="DRV_I2C_TRANSFER_OBJ_FLAGS" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FCFEA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="81" column="1" str="{" scope="000001EE52A9E290" link="000001EE52FD0320"/>
+    <token id="000001EE52FCF8A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="83" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAG_RD" scope="000001EE52A9E290" type="name" astParent="000001EE52FCF900"/>
+    <token id="000001EE52FCF900" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="83" column="34" str="=" scope="000001EE52A9E290" type="op" isAssignmentOp="true" values="000001EE530009E0" astParent="000001EE52FCF720" astOperand1="000001EE52FCF8A0" astOperand2="000001EE52FCF960"/>
+    <token id="000001EE52FCFB40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="83" column="36" str="1" scope="000001EE52A9E290" type="number" isInt="true" values="000001EE53000C60" astParent="000001EE52FCF960" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCF960" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="83" column="38" str="&lt;&lt;" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" values="000001EE53000A60" astParent="000001EE52FCF900" astOperand1="000001EE52FCFB40" astOperand2="000001EE52FCFCC0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCFCC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="83" column="41" str="0" scope="000001EE52A9E290" type="number" isInt="true" values="000001EE53000F60" astParent="000001EE52FCF960" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCF720" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="83" column="42" str="," scope="000001EE52A9E290" values="000001EE53000B40" astParent="000001EE52FCFC00" astOperand1="000001EE52FCF900" astOperand2="000001EE52FCF5A0"/>
+    <token id="000001EE52FCF120" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="86" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAG_WR" scope="000001EE52A9E290" type="name" astParent="000001EE52FCF5A0"/>
+    <token id="000001EE52FCF5A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="86" column="34" str="=" scope="000001EE52A9E290" type="op" isAssignmentOp="true" values="000001EE53000D40" astParent="000001EE52FCF720" astOperand1="000001EE52FCF120" astOperand2="000001EE52FCF180"/>
+    <token id="000001EE52FCF9C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="86" column="36" str="1" scope="000001EE52A9E290" type="number" isInt="true" values="000001EE53000DC0" astParent="000001EE52FCF180" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCF180" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="86" column="38" str="&lt;&lt;" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" values="000001EE53000C80" astParent="000001EE52FCF5A0" astOperand1="000001EE52FCF9C0" astOperand2="000001EE52FD0560" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FD0560" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="86" column="41" str="1" scope="000001EE52A9E290" type="number" isInt="true" values="000001EE53000E20" astParent="000001EE52FCF180" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCFC00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="86" column="42" str="," scope="000001EE52A9E290" values="000001EE53000D60" astParent="000001EE52FCFA80" astOperand1="000001EE52FCF720" astOperand2="000001EE52FCFAE0"/>
+    <token id="000001EE52FCFE40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="89" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAG_WR_RD" scope="000001EE52A9E290" type="name" astParent="000001EE52FCFAE0"/>
+    <token id="000001EE52FCFAE0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="89" column="37" str="=" scope="000001EE52A9E290" type="op" isAssignmentOp="true" values="000001EE53000FA0" astParent="000001EE52FCFC00" astOperand1="000001EE52FCFE40" astOperand2="000001EE52FCF600"/>
+    <token id="000001EE52FD06E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="89" column="39" str="1" scope="000001EE52A9E290" type="number" isInt="true" values="000001EE53000F80" astParent="000001EE52FCF600" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCF600" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="89" column="41" str="&lt;&lt;" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" values="000001EE53000B20" astParent="000001EE52FCFAE0" astOperand1="000001EE52FD06E0" astOperand2="000001EE52FD05C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FD05C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="89" column="44" str="2" scope="000001EE52A9E290" type="number" isInt="true" values="000001EE53000940" astParent="000001EE52FCF600" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCFA80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="89" column="45" str="," scope="000001EE52A9E290" values="000001EE53000A40" astOperand1="000001EE52FCFC00" astOperand2="000001EE52FCF6C0"/>
+    <token id="000001EE52FD0200" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="92" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAG_WR_FRCD" scope="000001EE52A9E290" type="name" astParent="000001EE52FCF6C0"/>
+    <token id="000001EE52FCF6C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="92" column="39" str="=" scope="000001EE52A9E290" type="op" isAssignmentOp="true" values="000001EE53000980" astParent="000001EE52FCFA80" astOperand1="000001EE52FD0200" astOperand2="000001EE52FCFC60"/>
+    <token id="000001EE52FD07A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="92" column="41" str="1" scope="000001EE52A9E290" type="number" isInt="true" values="000001EE53000A00" astParent="000001EE52FCFC60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCFC60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="92" column="43" str="&lt;&lt;" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" values="000001EE53000AE0" astParent="000001EE52FCF6C0" astOperand1="000001EE52FD07A0" astOperand2="000001EE52FCF240" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FCF240" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="92" column="46" str="3" scope="000001EE52A9E290" type="number" isInt="true" values="000001EE53000960" astParent="000001EE52FCFC60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52FD01A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="92" column="47" str="," scope="000001EE52A9E290"/>
+    <token id="000001EE52FD0320" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="94" column="1" str="}" scope="000001EE52A9E290" link="000001EE52FCFEA0"/>
+    <token id="000001EE52FD45E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="94" column="0" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD6740" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="109" column="9" str="enum" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FCFF60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="109" column="0" str="DRV_I2C_TRANSFER_OBJ_STATE" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0800" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="110" column="1" str="{" scope="000001EE52A9E290" link="000001EE52FCF7E0"/>
+    <token id="000001EE52FD03E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="111" column="5" str="DRV_I2C_TRANSFER_OBJ_IS_FREE" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FCF3C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="111" column="33" str="," scope="000001EE52A9E290"/>
+    <token id="000001EE52FCFD20" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="113" column="5" str="DRV_I2C_TRANSFER_OBJ_IS_IN_QUEUE" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0020" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="113" column="37" str="," scope="000001EE52A9E290"/>
+    <token id="000001EE52FCF2A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="115" column="5" str="DRV_I2C_TRANSFER_OBJ_IS_PROCESSING" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FCF300" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="115" column="39" str="," scope="000001EE52A9E290"/>
+    <token id="000001EE52FCF7E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="117" column="1" str="}" scope="000001EE52A9E290" link="000001EE52FD0800"/>
+    <token id="000001EE52FCF4E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="117" column="0" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FCF780" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="132" column="9" str="struct" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD00E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="132" column="16" str="DRV_I2C_TRANSFER_OBJ_T" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0500" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="133" column="1" str="{" scope="000001EE52A9E290" link="000001EE52FD0F20"/>
+    <token id="000001EE52FD0620" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="135" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0680" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="135" column="37" str="inUse" scope="000001EE52A9E290" type="name" varId="1" exprId="1"/>
+    <token id="000001EE52FCF0C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="135" column="42" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD0D40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="138" column="5" str="uint16_t" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD1D00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="138" column="37" str="slaveAddress" scope="000001EE52A9E290" type="name" varId="2" exprId="2"/>
+    <token id="000001EE52FD19A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="138" column="49" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1760" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="141" column="5" str="void" scope="000001EE52A9E290" type="name" astParent="000001EE52FD09E0"/>
+    <token id="000001EE52FD09E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="141" column="9" str="*" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" astOperand1="000001EE52FD1760" astOperand2="000001EE52FD13A0"/>
+    <token id="000001EE52FD13A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="141" column="37" str="readBuffer" scope="000001EE52A9E290" type="name" varId="3" exprId="3" astParent="000001EE52FD09E0"/>
+    <token id="000001EE52FD1640" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="141" column="47" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD0920" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="144" column="5" str="long" scope="000001EE52A9E290" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE52FD0C20" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="144" column="37" str="readSize" scope="000001EE52A9E290" type="name" varId="4" exprId="4"/>
+    <token id="000001EE52FD1DC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="144" column="45" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1520" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="147" column="5" str="void" scope="000001EE52A9E290" type="name" astParent="000001EE52FD1CA0"/>
+    <token id="000001EE52FD1CA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="147" column="9" str="*" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" astOperand1="000001EE52FD1520" astOperand2="000001EE52FD14C0"/>
+    <token id="000001EE52FD14C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="147" column="37" str="writeBuffer" scope="000001EE52A9E290" type="name" varId="5" exprId="5" astParent="000001EE52FD1CA0"/>
+    <token id="000001EE52FD1F40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="147" column="48" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1580" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="150" column="5" str="long" scope="000001EE52A9E290" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE52FD10A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="150" column="37" str="writeSize" scope="000001EE52A9E290" type="name" varId="6" exprId="6"/>
+    <token id="000001EE52FD12E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="150" column="46" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1340" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="153" column="5" str="DRV_I2C_TRANSFER_OBJ_FLAGS" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD16A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="153" column="37" str="flag" scope="000001EE52A9E290" type="name" varId="7" exprId="7"/>
+    <token id="000001EE52FD0A40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="153" column="41" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1A60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="156" column="5" str="DRV_I2C_TRANSFER_EVENT" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0B00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="156" column="37" str="event" scope="000001EE52A9E290" type="name" varId="8" exprId="8"/>
+    <token id="000001EE52FD1940" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="156" column="42" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD0AA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="159" column="5" str="DRV_HANDLE" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0CE0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="159" column="37" str="clientHandle" scope="000001EE52A9E290" type="name" varId="9" exprId="9"/>
+    <token id="000001EE52FD0E00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="159" column="49" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1D60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="162" column="5" str="DRV_I2C_TRANSFER_OBJ_STATE" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0DA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="162" column="37" str="currentState" scope="000001EE52A9E290" type="name" varId="10" exprId="10"/>
+    <token id="000001EE52FD1E20" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="162" column="49" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD0C80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="166" column="5" str="DRV_I2C_TRANSFER_HANDLE" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD1400" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="166" column="37" str="transferHandle" scope="000001EE52A9E290" type="name" varId="11" exprId="11"/>
+    <token id="000001EE52FD0B60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="166" column="51" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1100" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="169" column="5" str="volatile" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD1700" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="169" column="14" str="DRV_I2C_ERROR" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0980" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="169" column="37" str="errors" scope="000001EE52A9E290" type="name" varId="12" exprId="12"/>
+    <token id="000001EE52FD1460" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="169" column="43" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD0BC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="172" column="5" str="struct" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD0E60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="172" column="12" str="DRV_I2C_TRANSFER_OBJ_T" scope="000001EE52A9E290" type="name" astParent="000001EE52FD0EC0"/>
+    <token id="000001EE52FD0EC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="172" column="34" str="*" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" astOperand1="000001EE52FD0E60" astOperand2="000001EE52FD1220"/>
+    <token id="000001EE52FD1220" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="172" column="38" str="next" scope="000001EE52A9E290" type="name" varId="13" exprId="13" astParent="000001EE52FD0EC0"/>
+    <token id="000001EE52FD1BE0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="172" column="42" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD0F20" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="174" column="1" str="}" scope="000001EE52A9E290" link="000001EE52FD0500"/>
+    <token id="000001EE52FD0FE0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="174" column="23" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1040" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="189" column="9" str="struct" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FCFD80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="189" column="0" str="DRV_I2C_OBJ" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD15E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="190" column="1" str="{" scope="000001EE52A9E290" link="000001EE52FD3560"/>
+    <token id="000001EE52FD1160" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="192" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD17C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="192" column="33" str="inUse" scope="000001EE52A9E290" type="name" varId="14" exprId="14"/>
+    <token id="000001EE52FD11C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="192" column="38" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1EE0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="195" column="5" str="SYS_STATUS" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD2060" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="195" column="33" str="status" scope="000001EE52A9E290" type="name" varId="15" exprId="15"/>
+    <token id="000001EE52FD1280" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="195" column="39" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1FA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="198" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD1820" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="198" column="33" str="isExclusive" scope="000001EE52A9E290" type="name" varId="16" exprId="16"/>
+    <token id="000001EE52FD1880" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="198" column="44" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1AC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="201" column="5" str="long" scope="000001EE52A9E290" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE52FD18E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="201" column="33" str="nClients" scope="000001EE52A9E290" type="name" varId="17" exprId="17"/>
+    <token id="000001EE52FD1A00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="201" column="41" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD1B20" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="204" column="5" str="long" scope="000001EE52A9E290" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE52FD1B80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="204" column="33" str="nClientsMax" scope="000001EE52A9E290" type="name" varId="18" exprId="18"/>
+    <token id="000001EE52FD1C40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="204" column="44" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2000" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="207" column="5" str="const" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD08C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="207" column="11" str="DRV_I2C_PLIB_INTERFACE" scope="000001EE52A9E290" type="name" astParent="000001EE52FD2720"/>
+    <token id="000001EE52FD2720" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="207" column="33" str="*" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" astOperand1="000001EE52FD08C0" astOperand2="000001EE52FD3260"/>
+    <token id="000001EE52FD3260" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="207" column="35" str="i2cPlib" scope="000001EE52A9E290" type="name" varId="19" exprId="19" astParent="000001EE52FD2720"/>
+    <token id="000001EE52FD2BA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="207" column="42" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2EA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="210" column="5" str="uint32_t" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD2AE0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="210" column="33" str="initI2CClockSpeed" scope="000001EE52A9E290" type="name" varId="20" exprId="20"/>
+    <token id="000001EE52FD2B40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="210" column="50" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2E40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="213" column="5" str="DRV_I2C_TRANSFER_SETUP" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD2540" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="213" column="33" str="currentTransferSetup" scope="000001EE52A9E290" type="name" varId="21" exprId="21"/>
+    <token id="000001EE52FD23C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="213" column="53" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2FC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="216" column="5" str="const" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD22A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="216" column="11" str="DRV_I2C_INTERRUPT_SOURCES" scope="000001EE52A9E290" type="name" astParent="000001EE52FD2900"/>
+    <token id="000001EE52FD2900" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="216" column="36" str="*" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" astOperand1="000001EE52FD22A0" astOperand2="000001EE52FD3320"/>
+    <token id="000001EE52FD3320" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="216" column="38" str="interruptSources" scope="000001EE52A9E290" type="name" varId="22" exprId="22" astParent="000001EE52FD2900"/>
+    <token id="000001EE52FD2A80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="216" column="54" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD21E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="219" column="5" str="long" scope="000001EE52A9E290" type="name" isUnsigned="true" originalName="uintptr_t"/>
+    <token id="000001EE52FD30E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="219" column="33" str="clientObjPool" scope="000001EE52A9E290" type="name" varId="23" exprId="23"/>
+    <token id="000001EE52FD2480" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="219" column="46" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2780" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="222" column="5" str="uint32_t" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD2360" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="222" column="33" str="transferObjPoolSize" scope="000001EE52A9E290" type="name" varId="24" exprId="24"/>
+    <token id="000001EE52FD2C00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="222" column="52" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2120" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="225" column="5" str="struct" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD44C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="225" column="5" str="DRV_I2C_TRANSFER_OBJ_T" scope="000001EE52A9E290" type="name" astParent="000001EE52FD2CC0"/>
+    <token id="000001EE52FD2CC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="225" column="25" str="*" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" astOperand1="000001EE52FD44C0" astOperand2="000001EE52FD32C0"/>
+    <token id="000001EE52FD32C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="225" column="33" str="transferObjPool" scope="000001EE52A9E290" type="name" varId="25" exprId="25" astParent="000001EE52FD2CC0"/>
+    <token id="000001EE52FD25A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="225" column="48" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2420" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="228" column="5" str="struct" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD4520" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="228" column="5" str="DRV_I2C_TRANSFER_OBJ_T" scope="000001EE52A9E290" type="name" astParent="000001EE52FD20C0"/>
+    <token id="000001EE52FD20C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="228" column="25" str="*" scope="000001EE52A9E290" type="op" isArithmeticalOp="true" astOperand1="000001EE52FD4520" astOperand2="000001EE52FD2180"/>
+    <token id="000001EE52FD2180" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="228" column="33" str="transferObjList" scope="000001EE52A9E290" type="name" varId="26" exprId="26" astParent="000001EE52FD20C0"/>
+    <token id="000001EE52FD24E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="228" column="48" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2240" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="231" column="5" str="uint16_t" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD2DE0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="231" column="33" str="i2cTokenCount" scope="000001EE52A9E290" type="name" varId="27" exprId="27"/>
+    <token id="000001EE52FD26C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="231" column="46" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD35C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="234" column="5" str="uint32_t" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD2F00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="234" column="33" str="interruptNestingCount" scope="000001EE52A9E290" type="name" varId="28" exprId="28"/>
+    <token id="000001EE52FD29C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="234" column="54" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2600" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="237" column="5" str="OSAL_MUTEX_DECLARE" scope="000001EE52A9E290" type="name" astParent="000001EE52FD3620"/>
+    <token id="000001EE52FD3620" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="237" column="24" str="(" scope="000001EE52A9E290" link="000001EE52FD2660" astOperand1="000001EE52FD2600" astOperand2="000001EE52FD2300"/>
+    <token id="000001EE52FD2300" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="237" column="25" str="mutexClientObjects" scope="000001EE52A9E290" type="name" astParent="000001EE52FD3620"/>
+    <token id="000001EE52FD2660" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="237" column="43" str=")" scope="000001EE52A9E290" link="000001EE52FD3620"/>
+    <token id="000001EE52FD3020" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="237" column="44" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD3380" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="240" column="5" str="OSAL_MUTEX_DECLARE" scope="000001EE52A9E290" type="name" astParent="000001EE52FD27E0"/>
+    <token id="000001EE52FD27E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="240" column="24" str="(" scope="000001EE52A9E290" link="000001EE52FD3140" astOperand1="000001EE52FD3380" astOperand2="000001EE52FD2840"/>
+    <token id="000001EE52FD2840" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="240" column="25" str="mutexTransferObjects" scope="000001EE52A9E290" type="name" astParent="000001EE52FD27E0"/>
+    <token id="000001EE52FD3140" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="240" column="45" str=")" scope="000001EE52A9E290" link="000001EE52FD27E0"/>
+    <token id="000001EE52FD3680" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="240" column="46" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD33E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="242" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD31A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="242" column="45" str="i2cInt0Status" scope="000001EE52A9E290" type="name" varId="29" exprId="29"/>
+    <token id="000001EE52FD28A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="242" column="58" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2C60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="244" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD2960" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="244" column="45" str="i2cInt1Status" scope="000001EE52A9E290" type="name" varId="30" exprId="30"/>
+    <token id="000001EE52FD2A20" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="244" column="58" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2D20" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="246" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD3440" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="246" column="45" str="i2cInt2Status" scope="000001EE52A9E290" type="name" varId="31" exprId="31"/>
+    <token id="000001EE52FD36E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="246" column="58" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD2F60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="248" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD2D80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="248" column="45" str="i2cInt3Status" scope="000001EE52A9E290" type="name" varId="32" exprId="32"/>
+    <token id="000001EE52FD3080" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="248" column="58" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD34A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="250" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD3200" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="250" column="45" str="i2cInterruptStatus" scope="000001EE52A9E290" type="name" varId="33" exprId="33"/>
+    <token id="000001EE52FD3500" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="250" column="63" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD3560" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="252" column="1" str="}" scope="000001EE52A9E290" link="000001EE52FD15E0"/>
+    <token id="000001EE52FCFFC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="252" column="0" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD3800" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="268" column="9" str="struct" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD3740" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="268" column="0" str="DRV_I2C_CLIENT_OBJ" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD4C40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="269" column="1" str="{" scope="000001EE52A9E290" link="000001EE52FD3E60"/>
+    <token id="000001EE52FD4CA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="271" column="5" str="uint32_t" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD40A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="271" column="37" str="drvIndex" scope="000001EE52A9E290" type="name" varId="34" exprId="34"/>
+    <token id="000001EE52FD5000" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="271" column="45" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD4D00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="274" column="5" str="DRV_IO_INTENT" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD3F20" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="274" column="37" str="ioIntent" scope="000001EE52A9E290" type="name" varId="35" exprId="35"/>
+    <token id="000001EE52FD4FA0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="274" column="45" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD4DC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="277" column="5" str="bool" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD3E00" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="277" column="37" str="inUse" scope="000001EE52A9E290" type="name" varId="36" exprId="36"/>
+    <token id="000001EE52FD4160" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="277" column="42" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD4E80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="280" column="5" str="DRV_I2C_TRANSFER_EVENT_HANDLER" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD4700" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="280" column="37" str="eventHandler" scope="000001EE52A9E290" type="name" varId="37" exprId="37"/>
+    <token id="000001EE52FD3BC0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="280" column="49" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD4280" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="283" column="5" str="long" scope="000001EE52A9E290" type="name" isUnsigned="true" originalName="uintptr_t"/>
+    <token id="000001EE52FD5060" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="283" column="37" str="context" scope="000001EE52A9E290" type="name" varId="38" exprId="38"/>
+    <token id="000001EE52FD38C0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="283" column="44" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD48E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="286" column="5" str="DRV_HANDLE" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD3920" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="286" column="37" str="clientHandle" scope="000001EE52A9E290" type="name" varId="39" exprId="39"/>
+    <token id="000001EE52FD4340" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="286" column="49" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD39E0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="289" column="5" str="DRV_I2C_TRANSFER_SETUP" scope="000001EE52A9E290" type="name"/>
+    <token id="000001EE52FD3C80" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="289" column="37" str="transferSetup" scope="000001EE52A9E290" type="name" varId="40" exprId="40"/>
+    <token id="000001EE52FD3D40" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="289" column="50" str=";" scope="000001EE52A9E290"/>
+    <token id="000001EE52FD3E60" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="291" column="1" str="}" scope="000001EE52A9E290" link="000001EE52FD4C40"/>
+    <token id="000001EE52FD37A0" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" linenr="291" column="0" str=";" scope="000001EE52A9E290"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52A9E290" type="Global"/>
+  </scopes>
+  <variables>
+  </variables>
+  <valueflow>
+    <values id="000001EE530009E0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000C60">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000A60">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000F60">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000B40">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000D40">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000DC0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000C80">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000E20">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000D60">
+      <value intvalue="4" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000FA0">
+      <value intvalue="4" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000F80">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000B20">
+      <value intvalue="4" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000940">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000A40">
+      <value intvalue="8" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000980">
+      <value intvalue="8" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000A00">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000AE0">
+      <value intvalue="8" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53000960">
+      <value intvalue="3" bound="Point" known="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="DRV_I2C_TRANSFER_OBJ" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" line="132" column="1" used="1"/>
+    <info name="DRV_I2C_OBJ" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" line="252" column="3" used="0"/>
+    <info name="DRV_I2C_CLIENT_OBJ" file="../src/config/default/driver/i2c/src/drv_i2c_local.h" line="291" column="3" used="0"/>
+  </typedef-info>
+</dump>
+</dumps>

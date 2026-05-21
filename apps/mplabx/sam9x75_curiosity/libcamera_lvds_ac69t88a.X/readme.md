@@ -1,20 +1,20 @@
 
-![](../../../images/mh.png)
+![](../../../../images/mh.png)
 
 libcamera_lvds_ac69t88a.X
 
 Defining the Architecture
 -------------------------
-![](../../../images/achitecture_diagrams_vision_sam9x75_curiosity.jpg)
+![](../../../../images/achitecture_diagrams_vision_sam9x75_curiosity.jpg)
 
 This application showcases the integration and functionality of MIPI CSI DPHY, CSI2DC, ISC, and LVDS peripherals. It utilizes the Sony IMX219 image sensor as the camera module and the AC69T88A model for the LVDS display.The core functionality of this application lies in its ability to capture raw video frames at VGA resolution directly from the Sony IMX219 camera module through the MIPI CSI2 interface. Following the capture, the video frames undergo a post-processing sequence via the ISC before being rendered on the AC69T88A LVDS display. This entire process is adeptly managed by the SAM9x75-Curiosity board, ensuring a smooth and efficient operation.
 
 |Hardware components|Images|Details|
 |:-------------------|:------------------|:------------------|
-| Development Board | ![](../../../images/sam9x75-Curiosity_EV31H43A.jpg) | [SAM9x75-Curiosity](https://www.microchip.com/en-us/development-tool/EV31H43A)|
-| Camera Module | ![](../../../images/imx219.png) | [imx219 image sensor](https://www.raspberrypi.com/products/camera-module-v2/) |
-| Camera  Cable | ![](../../../images/ribbon_cable_uc_376.jpg) | [Camera  Cable](https://a.co/d/do5Gegh) is specifically designed for MIPI camera module with one end is 15 Pin 1.0mm Pitch interface and the other end is 22 Pin 0.5mm interface|
-| AC69T88A LVDS display | ![](../../../images/ac69t88a_lvds_display.jpg) | [AC69T88A - MPU32-LVDS-DISPLAY-WVGA](https://www.microchipdirect.com/dev-tools/AC69T88A?allDevTools=true)|
+| Development Board | ![](../../../../images/sam9x75-Curiosity_EV31H43A.jpg) | [SAM9x75-Curiosity](https://www.microchip.com/en-us/development-tool/EV31H43A)|
+| Camera Module | ![](../../../../images/imx219.png) | [imx219 image sensor](https://www.raspberrypi.com/products/camera-module-v2/) |
+| Camera  Cable | ![](../../../../images/ribbon_cable_uc_376.jpg) | [Camera  Cable](https://a.co/d/do5Gegh) is specifically designed for MIPI camera module with one end is 15 Pin 1.0mm Pitch interface and the other end is 22 Pin 0.5mm interface|
+| AC69T88A LVDS display | ![](../../../../images/ac69t88a_lvds_display.jpg) | [AC69T88A - MPU32-LVDS-DISPLAY-WVGA](https://www.microchipdirect.com/dev-tools/AC69T88A?allDevTools=true)|
 
 
 ### Demonstration Features
@@ -31,7 +31,7 @@ Creating the Project Graph
 --------------------------
 The Project Graph illustrate the various Harmony components incorporated within this application. Interconnecting lines represent dependencies, where one component requires a functionality provided by another.
 
-![](../../../images/project_graph_sam9x75_curiosity_imx219_lvds.jpg)
+![](../../../../images/project_graph_sam9x75_curiosity_imx219_lvds.jpg)
 
 The pin configuration has been established using the MCC Pin Configuration tool as follows:
 
@@ -99,7 +99,7 @@ The following table lists configuration properties:
 
 Prebuilt binaries 
 -------------------------
-Latest release prebuilt binaries are available for a [SAM9X75-Curiosity](https://www.microchip.com/en-us/development-tool/EV31H43A) board is [here](https://microchiptechnology-my.sharepoint.com/:u:/g/personal/sandeepsheriker_mallikarjun_microchip_com/Ea5PJCWkOixBggEgKKYaTCoBdMlPnEted7Xd18cdJCaBZQ?e=XRoIrE)
+Latest release prebuilt binaries are available for a [SAM9X75-Curiosity](https://www.microchip.com/en-us/development-tool/EV31H43A) board is [here](https://github.com/mchpgfx/Vision-binaries/blob/main/Vision_Release_v3.2.2/sam9x75_curiosity/livecam_imx219_lvds_ac69t88a.zip)
 
 
 Configuring the Hardware
@@ -122,6 +122,6 @@ Running the Demonstration
 -------------------------
 Upon successful power-on, the LCD is expected to exhibit a live feed from the camera. Please refer to the provided reference image.
 
-![](../../../images/sam9x75-Curiosity_imx219_lvds.jpg)
+![](../../../../images/sam9x75-Curiosity_imx219_lvds.jpg)
 
 * * * * *

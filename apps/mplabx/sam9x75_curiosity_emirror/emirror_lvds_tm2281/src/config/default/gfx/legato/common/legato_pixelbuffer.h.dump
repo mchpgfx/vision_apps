@@ -1,0 +1,1040 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/common/legato_pixelbuffer.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/*******************************************************************************x Module for Microchip Graphics Library - Legato User Interface Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    legato_pixelbuffer.hxx  Summary:x    Defines a general purpose pixel buffer construct.xx  Description:x    Pixel buffer generation and management functions.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="40" column="1" str="/** \file legato_pixelbuffer.hx * @brief Pixel Buffer functions and definitions.x *x * @details Pixel buffer generation and management functions.x */"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="46" column="9" str="LE_PIXELBUFFER_H"/>
+    <tok fileIndex="0" linenr="47" column="1" str="#"/>
+    <tok fileIndex="0" linenr="47" column="2" str="define"/>
+    <tok fileIndex="0" linenr="47" column="9" str="LE_PIXELBUFFER_H"/>
+    <tok fileIndex="0" linenr="49" column="1" str="#"/>
+    <tok fileIndex="0" linenr="49" column="2" str="include"/>
+    <tok fileIndex="0" linenr="49" column="10" str="&quot;gfx/legato/common/legato_color.h&quot;"/>
+    <tok fileIndex="0" linenr="51" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="52" column="1" str="#"/>
+    <tok fileIndex="0" linenr="52" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="52" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="53" column="5" str="extern"/>
+    <tok fileIndex="0" linenr="53" column="12" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="53" column="16" str="{"/>
+    <tok fileIndex="0" linenr="54" column="1" str="#"/>
+    <tok fileIndex="0" linenr="54" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="55" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="57" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="58" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="59" column="1" str="// Section: Data Types and Constants"/>
+    <tok fileIndex="0" linenr="60" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="61" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="62" column="1" str="/**x * @brief leArray data structure definition.x */"/>
+    <tok fileIndex="0" linenr="65" column="1" str="enum"/>
+    <tok fileIndex="0" linenr="65" column="6" str="BufferFlags"/>
+    <tok fileIndex="0" linenr="66" column="1" str="{"/>
+    <tok fileIndex="0" linenr="67" column="5" str="BF_NONE"/>
+    <tok fileIndex="0" linenr="67" column="13" str="="/>
+    <tok fileIndex="0" linenr="67" column="15" str="0"/>
+    <tok fileIndex="0" linenr="67" column="16" str=","/>
+    <tok fileIndex="0" linenr="68" column="5" str="//BF_LOCKED = 1 &lt;&lt; 0,"/>
+    <tok fileIndex="0" linenr="69" column="1" str="}"/>
+    <tok fileIndex="0" linenr="69" column="2" str=";"/>
+    <tok fileIndex="0" linenr="71" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="72" column="1" str="/* Structure:x    lePixelBufferxx  Summary:x    A pixel buffer is a wrapper around a basic data pointer.  A pixel bufferx    has a color mode, a pixel count, a rectangular dimension, a pixel count,x    and a lenght in bytes.xx  Description:x    mode - the color mode of the pixel bufferx    size - the width and height dimension of the pixel bufferx    pixel_count - the total number of pixels in the bufferx    buffer_length - the total size of the buffer in bytesx    pixels - the pointer to the pixel data for the bufferxx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="90" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="90" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="90" column="16" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="91" column="1" str="{"/>
+    <tok fileIndex="0" linenr="92" column="5" str="leColorMode"/>
+    <tok fileIndex="0" linenr="92" column="17" str="mode"/>
+    <tok fileIndex="0" linenr="92" column="21" str=";"/>
+    <tok fileIndex="0" linenr="94" column="5" str="leSize"/>
+    <tok fileIndex="0" linenr="94" column="12" str="size"/>
+    <tok fileIndex="0" linenr="94" column="16" str=";"/>
+    <tok fileIndex="0" linenr="95" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="95" column="14" str="pixel_count"/>
+    <tok fileIndex="0" linenr="95" column="25" str=";"/>
+    <tok fileIndex="0" linenr="97" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="97" column="14" str="buffer_length"/>
+    <tok fileIndex="0" linenr="97" column="27" str=";"/>
+    <tok fileIndex="0" linenr="98" column="5" str="leBuffer"/>
+    <tok fileIndex="0" linenr="98" column="14" str="pixels"/>
+    <tok fileIndex="0" linenr="98" column="20" str=";"/>
+    <tok fileIndex="0" linenr="100" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="100" column="14" str="reserved"/>
+    <tok fileIndex="0" linenr="100" column="22" str=";"/>
+    <tok fileIndex="0" linenr="101" column="1" str="}"/>
+    <tok fileIndex="0" linenr="101" column="3" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="101" column="16" str=";"/>
+    <tok fileIndex="0" linenr="103" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="104" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="105" column="1" str="// Section: Routines"/>
+    <tok fileIndex="0" linenr="106" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="107" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="109" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="110" column="1" str="/* Function:x    leResult lePixelBufferCreate(const int32_t width,x                                 const int32_t height,x                                 const leColorMode mode,x                                 const void* const address,x                                 lePixelBuffer* buffer)xx  Summary:x    Initializes a pixel buffer struct.  Does not actually allocate any memory.xx  Parameters:x    const int32_t - the width of the bufferx    const int32_t - the height of the bufferx    const leColorMode - the color mode of the bufferx    const void* - the data addres of the buffer (may be NULL)x    lePixelBuffer* - pointer of the pixel buffer buffer to initializex    x  Returns:x    leResultx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="133" column="1" str="/**x * @brief Create a pixelbufferx * @details .x * @codex * lePixelBuffer* buffer;x * leResult res = lePixelBufferCreate(buffer, x, y);x * @endcodex * @param param1 buffer is the source color value.x * @return leResult.x */"/>
+    <tok fileIndex="0" linenr="143" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="143" column="10" str="lePixelBufferCreate"/>
+    <tok fileIndex="0" linenr="143" column="29" str="("/>
+    <tok fileIndex="0" linenr="143" column="30" str="const"/>
+    <tok fileIndex="0" linenr="143" column="36" str="int32_t"/>
+    <tok fileIndex="0" linenr="143" column="44" str="width"/>
+    <tok fileIndex="0" linenr="143" column="49" str=","/>
+    <tok fileIndex="0" linenr="144" column="30" str="const"/>
+    <tok fileIndex="0" linenr="144" column="36" str="int32_t"/>
+    <tok fileIndex="0" linenr="144" column="44" str="height"/>
+    <tok fileIndex="0" linenr="144" column="50" str=","/>
+    <tok fileIndex="0" linenr="145" column="30" str="const"/>
+    <tok fileIndex="0" linenr="145" column="36" str="leColorMode"/>
+    <tok fileIndex="0" linenr="145" column="48" str="mode"/>
+    <tok fileIndex="0" linenr="145" column="52" str=","/>
+    <tok fileIndex="0" linenr="146" column="30" str="const"/>
+    <tok fileIndex="0" linenr="146" column="36" str="void"/>
+    <tok fileIndex="0" linenr="146" column="40" str="*"/>
+    <tok fileIndex="0" linenr="146" column="42" str="const"/>
+    <tok fileIndex="0" linenr="146" column="48" str="address"/>
+    <tok fileIndex="0" linenr="146" column="55" str=","/>
+    <tok fileIndex="0" linenr="147" column="30" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="147" column="43" str="*"/>
+    <tok fileIndex="0" linenr="147" column="45" str="buffer"/>
+    <tok fileIndex="0" linenr="147" column="51" str=")"/>
+    <tok fileIndex="0" linenr="147" column="52" str=";"/>
+    <tok fileIndex="0" linenr="149" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="150" column="1" str="/* Function:x    leBuffer lePixelBufferOffsetGet(const lePixelBuffer* const buffer,x                                    const lePoint* const pnt)xx  Summary:x    Gets the offset address of the pixel that resides at the providedx    point in the given buffer.xx  Parameters:x    const lePixelBuffer* - the source bufferx    const lePoint* - the point for which the offset should be calculatedx    x  Returns:x    leBuffer - the pointer to the offset point in the source bufferx*/"/>
+    <tok fileIndex="0" linenr="165" column="1" str="/**x * @brief Get buffer at pointx * @details Gets the offset address of the pixel that resides at thex * provided point in the given buffer.x * @codex * lePixelBuffer* buffer;x * leColor color = lePixelBufferOffsetGet(buffer, x, y);x * @endcodex * @param param1 buffer is the source color value.x * @return leBuffer.x */"/>
+    <tok fileIndex="0" linenr="176" column="1" str="leBuffer"/>
+    <tok fileIndex="0" linenr="176" column="10" str="lePixelBufferOffsetGet"/>
+    <tok fileIndex="0" linenr="176" column="32" str="("/>
+    <tok fileIndex="0" linenr="176" column="33" str="const"/>
+    <tok fileIndex="0" linenr="176" column="39" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="176" column="52" str="*"/>
+    <tok fileIndex="0" linenr="176" column="54" str="const"/>
+    <tok fileIndex="0" linenr="176" column="60" str="buffer"/>
+    <tok fileIndex="0" linenr="176" column="66" str=","/>
+    <tok fileIndex="0" linenr="177" column="33" str="uint32_t"/>
+    <tok fileIndex="0" linenr="177" column="42" str="x"/>
+    <tok fileIndex="0" linenr="177" column="43" str=","/>
+    <tok fileIndex="0" linenr="178" column="33" str="uint32_t"/>
+    <tok fileIndex="0" linenr="178" column="42" str="y"/>
+    <tok fileIndex="0" linenr="178" column="43" str=")"/>
+    <tok fileIndex="0" linenr="178" column="44" str=";"/>
+    <tok fileIndex="0" linenr="180" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="181" column="1" str="/* Function:x    leBuffer lePixelBufferOffsetGet_Unsafe(const lePixelBuffer* const buffer,x                                               const lePoint* const pnt)xx  Summary:x    Gets the offset address of the pixel that resides at the providedx    point in the given buffer.  Similar to lePixelBufferOffsetGet but performsx    no bounds checking.xx  Parameters:x    const lePixelBuffer* - the source bufferx    const lePoint* - the point for which the offset should be calculatedx    x  Returns:x    leBuffer - the pointer to the offset point in the source bufferx*/"/>
+    <tok fileIndex="0" linenr="197" column="1" str="/**x * @brief Get buffer at pointx * @details Gets the offset address of the pixel that resides at the providedx * point in the given buffer.  Similar to lePixelBufferOffsetGet but performsx * no bounds checking.x * @codex * lePixelBuffer* buffer;x * leColor color = lePixelBufferOffsetGet_Unsafe(buffer, x, y);x * @endcodex * @param param1 buffer is the source color value.x * @return leBuffer.x */"/>
+    <tok fileIndex="0" linenr="209" column="1" str="leBuffer"/>
+    <tok fileIndex="0" linenr="209" column="10" str="lePixelBufferOffsetGet_Unsafe"/>
+    <tok fileIndex="0" linenr="209" column="39" str="("/>
+    <tok fileIndex="0" linenr="209" column="40" str="const"/>
+    <tok fileIndex="0" linenr="209" column="46" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="209" column="59" str="*"/>
+    <tok fileIndex="0" linenr="209" column="61" str="const"/>
+    <tok fileIndex="0" linenr="209" column="67" str="buffer"/>
+    <tok fileIndex="0" linenr="209" column="73" str=","/>
+    <tok fileIndex="0" linenr="210" column="40" str="uint32_t"/>
+    <tok fileIndex="0" linenr="210" column="49" str="x"/>
+    <tok fileIndex="0" linenr="210" column="50" str=","/>
+    <tok fileIndex="0" linenr="211" column="40" str="uint32_t"/>
+    <tok fileIndex="0" linenr="211" column="49" str="y"/>
+    <tok fileIndex="0" linenr="211" column="50" str=")"/>
+    <tok fileIndex="0" linenr="211" column="51" str=";"/>
+    <tok fileIndex="0" linenr="213" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="214" column="1" str="/* Function:x    leColor lePixelBufferGet(const lePixelBuffer* const buffer,x                                 const lePoint* const pnt)xx  Summary:x    Gets the value of the pixel that resides at the provided point inx    the given buffer.xx  Parameters:x    const lePixelBuffer* - the source bufferx    const lePoint* - the point for which the offset should be calculatedx    x  Returns:x    leColor - the value of the pixel at the point in the source bufferx*/"/>
+    <tok fileIndex="0" linenr="229" column="1" str="/**x * @brief Get pixel at pointx * @details Gets the value of the pixel that resides at the provided pointx * in the given bufferx * @codex * lePixelBuffer* buffer;x * leColor color = lePixelBufferGet(buffer, x, y);x * @endcodex * @param param1 buffer is the source color value.x * @return leColor.x */"/>
+    <tok fileIndex="0" linenr="240" column="1" str="leColor"/>
+    <tok fileIndex="0" linenr="240" column="9" str="lePixelBufferGet"/>
+    <tok fileIndex="0" linenr="240" column="25" str="("/>
+    <tok fileIndex="0" linenr="240" column="26" str="const"/>
+    <tok fileIndex="0" linenr="240" column="32" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="240" column="45" str="*"/>
+    <tok fileIndex="0" linenr="240" column="47" str="const"/>
+    <tok fileIndex="0" linenr="240" column="53" str="buffer"/>
+    <tok fileIndex="0" linenr="240" column="59" str=","/>
+    <tok fileIndex="0" linenr="241" column="26" str="uint32_t"/>
+    <tok fileIndex="0" linenr="241" column="35" str="x"/>
+    <tok fileIndex="0" linenr="241" column="36" str=","/>
+    <tok fileIndex="0" linenr="242" column="26" str="uint32_t"/>
+    <tok fileIndex="0" linenr="242" column="35" str="y"/>
+    <tok fileIndex="0" linenr="242" column="36" str=")"/>
+    <tok fileIndex="0" linenr="242" column="37" str=";"/>
+    <tok fileIndex="0" linenr="244" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="245" column="1" str="/* Function:x    leColor lePixelBufferGet_Unsafe(const lePixelBuffer* const buffer,x                                    const lePoint* const pnt)xx  Summary:x    Gets the value of the pixel that resides at the provided point inx    the given buffer.  Like lePixelBufferGet but performs no bounds checking.xx  Parameters:x    const lePixelBuffer* - the source bufferx    const lePoint* - the point for which the offset should be calculatedx    x  Returns:x    leColor - the value of the pixel at the point in the source bufferx*/"/>
+    <tok fileIndex="0" linenr="260" column="1" str="/**x * @brief Get pixel at pointx * @details Gets the value of the pixel that resides at the provided point inx * the given buffer.  Like lePixelBufferGet but performs no bounds checking.x * @codex * lePixelBuffer* buffer;x * leColor color = lePixelBufferGetIndex_Unsafe(buffer, idx);x * @endcodex * @param param1 buffer is the source color value.x * @return leResult.x */"/>
+    <tok fileIndex="0" linenr="271" column="1" str="leColor"/>
+    <tok fileIndex="0" linenr="271" column="9" str="lePixelBufferGet_Unsafe"/>
+    <tok fileIndex="0" linenr="271" column="32" str="("/>
+    <tok fileIndex="0" linenr="271" column="33" str="const"/>
+    <tok fileIndex="0" linenr="271" column="39" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="271" column="52" str="*"/>
+    <tok fileIndex="0" linenr="271" column="54" str="const"/>
+    <tok fileIndex="0" linenr="271" column="60" str="buffer"/>
+    <tok fileIndex="0" linenr="271" column="66" str=","/>
+    <tok fileIndex="0" linenr="272" column="33" str="uint32_t"/>
+    <tok fileIndex="0" linenr="272" column="42" str="x"/>
+    <tok fileIndex="0" linenr="272" column="43" str=","/>
+    <tok fileIndex="0" linenr="273" column="33" str="uint32_t"/>
+    <tok fileIndex="0" linenr="273" column="42" str="y"/>
+    <tok fileIndex="0" linenr="273" column="43" str=")"/>
+    <tok fileIndex="0" linenr="273" column="44" str=";"/>
+    <tok fileIndex="0" linenr="275" column="1" str="/**x * @brief Get color at indexx * @details Interprets the pixel buffer as a table of indices and looks upx * a specific index at position &apos;idx&apos;.  Indices may be 1bpp, 4bpp, or 8bppx * in size and are indicated by the color mode of the pixel buffer.x * @codex * lePixelBuffer* buffer;x * leColor color = lePixelBufferGetIndex_Unsafe(buffer, idx);x * @endcodex * @param param1 buffer is the source color value.x * @return leResult.x */"/>
+    <tok fileIndex="0" linenr="287" column="1" str="leColor"/>
+    <tok fileIndex="0" linenr="287" column="9" str="lePixelBufferGetIndex"/>
+    <tok fileIndex="0" linenr="287" column="30" str="("/>
+    <tok fileIndex="0" linenr="287" column="31" str="const"/>
+    <tok fileIndex="0" linenr="287" column="37" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="287" column="50" str="*"/>
+    <tok fileIndex="0" linenr="287" column="52" str="const"/>
+    <tok fileIndex="0" linenr="287" column="58" str="buffer"/>
+    <tok fileIndex="0" linenr="287" column="64" str=","/>
+    <tok fileIndex="0" linenr="288" column="31" str="const"/>
+    <tok fileIndex="0" linenr="288" column="37" str="uint32_t"/>
+    <tok fileIndex="0" linenr="288" column="46" str="idx"/>
+    <tok fileIndex="0" linenr="288" column="49" str=")"/>
+    <tok fileIndex="0" linenr="288" column="50" str=";"/>
+    <tok fileIndex="0" linenr="291" column="1" str="/**x * @brief Pixel getx * @details A faster less-safe version of lePixelBufferGetIndex.x * @codex * lePixelBuffer* buffer;x * leColor color = lePixelBufferGetIndex_Unsafe(buffer, idx);x * @endcodex * @param param1 buffer is the source color value.x * @return leResult.x */"/>
+    <tok fileIndex="0" linenr="301" column="1" str="leColor"/>
+    <tok fileIndex="0" linenr="301" column="9" str="lePixelBufferGetIndex_Unsafe"/>
+    <tok fileIndex="0" linenr="301" column="37" str="("/>
+    <tok fileIndex="0" linenr="301" column="38" str="const"/>
+    <tok fileIndex="0" linenr="301" column="44" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="301" column="57" str="*"/>
+    <tok fileIndex="0" linenr="301" column="59" str="const"/>
+    <tok fileIndex="0" linenr="301" column="65" str="buffer"/>
+    <tok fileIndex="0" linenr="301" column="71" str=","/>
+    <tok fileIndex="0" linenr="302" column="38" str="const"/>
+    <tok fileIndex="0" linenr="302" column="44" str="uint32_t"/>
+    <tok fileIndex="0" linenr="302" column="53" str="idx"/>
+    <tok fileIndex="0" linenr="302" column="56" str=")"/>
+    <tok fileIndex="0" linenr="302" column="57" str=";"/>
+    <tok fileIndex="0" linenr="304" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="305" column="1" str="/* Function:x    leResult lePixelBufferClipRect(const lePixelBuffer* const buffer,x                                   const leRect* const rect,x                                   leRect* result)xx  Summary:x    Clips a rectangle against a pixel buffer.  The result is guaranteed to fitx    inside the buffer&apos;s area.xx  Parameters:x    const lePixelBuffer* const buffer - the source bufferx    const leRect* const - the rectangle to analyzex    leRect* result - the clipped rectanglex    x  Returns:x    leResultx*/"/>
+    <tok fileIndex="0" linenr="322" column="1" str="/**x * @brief Clip rectanglex * @details Clips a rectangle against a pixel buffer.  The result is guaranteed tox * fit inside the buffer&apos;s area.x * @codex * lePixelBuffer* buffer;x * leResult res = lePixelBufferClipRect(buffer, x, y, color);x * @endcodex * @param param1 buffer is the source color value.x * @return leResult.x */"/>
+    <tok fileIndex="0" linenr="333" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="333" column="10" str="lePixelBufferClipRect"/>
+    <tok fileIndex="0" linenr="333" column="31" str="("/>
+    <tok fileIndex="0" linenr="333" column="32" str="const"/>
+    <tok fileIndex="0" linenr="333" column="38" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="333" column="51" str="*"/>
+    <tok fileIndex="0" linenr="333" column="53" str="const"/>
+    <tok fileIndex="0" linenr="333" column="59" str="buffer"/>
+    <tok fileIndex="0" linenr="333" column="65" str=","/>
+    <tok fileIndex="0" linenr="334" column="32" str="const"/>
+    <tok fileIndex="0" linenr="334" column="38" str="leRect"/>
+    <tok fileIndex="0" linenr="334" column="44" str="*"/>
+    <tok fileIndex="0" linenr="334" column="46" str="const"/>
+    <tok fileIndex="0" linenr="334" column="52" str="rect"/>
+    <tok fileIndex="0" linenr="334" column="56" str=","/>
+    <tok fileIndex="0" linenr="335" column="32" str="leRect"/>
+    <tok fileIndex="0" linenr="335" column="38" str="*"/>
+    <tok fileIndex="0" linenr="335" column="40" str="result"/>
+    <tok fileIndex="0" linenr="335" column="46" str=")"/>
+    <tok fileIndex="0" linenr="335" column="47" str=";"/>
+    <tok fileIndex="0" linenr="337" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="338" column="1" str="/* Function:x    leResult lePixelBufferSet(const lePixelBuffer* const buffer,x                              const lePoint* const pnt,x                              leColor color)xx  Summary:x    Sets a pixel in a pixel buffer at a point to a specified color.  Caller isx    responsible for ensuring that the input color is in the same color formatx    as the pixel buffer.xx  Parameters:x    const lePixelBuffer* const buffer - the buffer to operate onx    const lePoint* const - the location of the pixel to setx    leColor - the color to set the pixel to.  must be the same format as thex              bufferx    x  Returns:x    leResultx*/"/>
+    <tok fileIndex="0" linenr="357" column="1" str="/**x * @brief Pixel setx * @details Sets a pixel in a pixel buffer at a point to a specified color.  Callerx * is responsible for ensuring that the input color is in the same colorx * format as the pixel bufferx * @codex * lePixelBuffer* buffer;x * leResult res = lePixelBufferSet(buffer, x, y, color);x * @endcodex * @param param1 buffer is the source color value.x * @return leResult.x */"/>
+    <tok fileIndex="0" linenr="369" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="369" column="10" str="lePixelBufferSet"/>
+    <tok fileIndex="0" linenr="369" column="26" str="("/>
+    <tok fileIndex="0" linenr="369" column="27" str="const"/>
+    <tok fileIndex="0" linenr="369" column="33" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="369" column="46" str="*"/>
+    <tok fileIndex="0" linenr="369" column="48" str="const"/>
+    <tok fileIndex="0" linenr="369" column="54" str="buffer"/>
+    <tok fileIndex="0" linenr="369" column="60" str=","/>
+    <tok fileIndex="0" linenr="370" column="27" str="uint32_t"/>
+    <tok fileIndex="0" linenr="370" column="36" str="x"/>
+    <tok fileIndex="0" linenr="370" column="37" str=","/>
+    <tok fileIndex="0" linenr="371" column="27" str="uint32_t"/>
+    <tok fileIndex="0" linenr="371" column="36" str="y"/>
+    <tok fileIndex="0" linenr="371" column="37" str=","/>
+    <tok fileIndex="0" linenr="372" column="27" str="leColor"/>
+    <tok fileIndex="0" linenr="372" column="35" str="color"/>
+    <tok fileIndex="0" linenr="372" column="40" str=")"/>
+    <tok fileIndex="0" linenr="372" column="41" str=";"/>
+    <tok fileIndex="0" linenr="374" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="375" column="1" str="/* Function:x    leResult lePixelBufferSet_Unsafe(const lePixelBuffer* const buffer,x                                     const lePoint* const pnt,x                                     leColor color)xx  Summary:x    Sets a pixel in a pixel buffer at a point to a specified color.  Caller isx    responsible for ensuring that the input color is in the same color formatx    as the pixel buffer.  Like lePixelBufferSet but performs no boundsx    checking.xx  Parameters:x    const lePixelBuffer* const buffer - the buffer to operate onx    const lePoint* const - the location of the pixel to setx    leColor - the color to set the pixel to.  must be the same format as thex              bufferx    x  Returns:x    leResultx*/"/>
+    <tok fileIndex="0" linenr="395" column="1" str="/**x * @brief Pixel setx * @details Sets a pixel in a pixel buffer at a point to a specified color.x * Caller is responsible for ensuring that the input color is in the same colorx * format as the pixel buffer.  Like lePixelBufferSet but performs nox * bounds checking.x * @codex * lePixelBuffer* buffer;x * leResult res = lePixelBufferSet_Unsafe(buffer, x, y, color);x * @endcodex * @param param1 buffer is the source color value.x * @return leResult.x */"/>
+    <tok fileIndex="0" linenr="408" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="408" column="10" str="lePixelBufferSet_Unsafe"/>
+    <tok fileIndex="0" linenr="408" column="33" str="("/>
+    <tok fileIndex="0" linenr="408" column="34" str="const"/>
+    <tok fileIndex="0" linenr="408" column="40" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="408" column="53" str="*"/>
+    <tok fileIndex="0" linenr="408" column="55" str="const"/>
+    <tok fileIndex="0" linenr="408" column="61" str="buffer"/>
+    <tok fileIndex="0" linenr="408" column="67" str=","/>
+    <tok fileIndex="0" linenr="409" column="34" str="uint32_t"/>
+    <tok fileIndex="0" linenr="409" column="43" str="x"/>
+    <tok fileIndex="0" linenr="409" column="44" str=","/>
+    <tok fileIndex="0" linenr="410" column="34" str="uint32_t"/>
+    <tok fileIndex="0" linenr="410" column="43" str="y"/>
+    <tok fileIndex="0" linenr="410" column="44" str=","/>
+    <tok fileIndex="0" linenr="411" column="34" str="leColor"/>
+    <tok fileIndex="0" linenr="411" column="42" str="color"/>
+    <tok fileIndex="0" linenr="411" column="47" str=")"/>
+    <tok fileIndex="0" linenr="411" column="48" str=";"/>
+    <tok fileIndex="0" linenr="413" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="414" column="1" str="/* Function:x    leResult lePixelBufferAreaFill(const lePixelBuffer* const buffer,x                                   uint32_t x,x                                   uint32_t y,x                                   uint32_t w,x                                   uint32_t h,x                                   const leColor color)xx  Summary:x    Fills a rectangular area of a pixel buffer with a solid color.xx  Parameters:x    const lePixelBuffer* const buffer - the buffer to operate onx    uint32_t x - the x coordinate of the rectangle to fillx    uint32_t y - the y coordinate of the rectangle to fillx    uint32_t w - the width of the rectangle areax    uint32_t h - the height of the rectangle areax    const leColor colorxx  Returns:x    leResult - the result of the operationx*/"/>
+    <tok fileIndex="0" linenr="436" column="1" str="/**x * @brief Area fill with checkingx * @details Fill &lt;span style=&quot;color: #820a32&quot;&gt;&lt;em&gt;buffer&lt;/em&gt;&lt;/span&gt; withx * &lt;span style=&quot;color: #820a32&quot;&gt;&lt;em&gt;color&lt;/em&gt;&lt;/span&gt; defined by the x, y w, h.x * @codex * lePixelBuffer* buffer;x * leResult res = lePixelBufferAreaFill_Unsafe(buffer, locked);x * @endcodex * @param param1 buffer is the source color value.x * @return true if the buffer locked, otherwse false.x */"/>
+    <tok fileIndex="0" linenr="447" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="447" column="10" str="lePixelBufferAreaFill"/>
+    <tok fileIndex="0" linenr="447" column="31" str="("/>
+    <tok fileIndex="0" linenr="447" column="32" str="const"/>
+    <tok fileIndex="0" linenr="447" column="38" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="447" column="51" str="*"/>
+    <tok fileIndex="0" linenr="447" column="53" str="const"/>
+    <tok fileIndex="0" linenr="447" column="59" str="buffer"/>
+    <tok fileIndex="0" linenr="447" column="65" str=","/>
+    <tok fileIndex="0" linenr="448" column="32" str="uint32_t"/>
+    <tok fileIndex="0" linenr="448" column="41" str="x"/>
+    <tok fileIndex="0" linenr="448" column="42" str=","/>
+    <tok fileIndex="0" linenr="449" column="32" str="uint32_t"/>
+    <tok fileIndex="0" linenr="449" column="41" str="y"/>
+    <tok fileIndex="0" linenr="449" column="42" str=","/>
+    <tok fileIndex="0" linenr="450" column="32" str="uint32_t"/>
+    <tok fileIndex="0" linenr="450" column="41" str="w"/>
+    <tok fileIndex="0" linenr="450" column="42" str=","/>
+    <tok fileIndex="0" linenr="451" column="32" str="uint32_t"/>
+    <tok fileIndex="0" linenr="451" column="41" str="h"/>
+    <tok fileIndex="0" linenr="451" column="42" str=","/>
+    <tok fileIndex="0" linenr="452" column="32" str="const"/>
+    <tok fileIndex="0" linenr="452" column="38" str="leColor"/>
+    <tok fileIndex="0" linenr="452" column="46" str="color"/>
+    <tok fileIndex="0" linenr="452" column="51" str=")"/>
+    <tok fileIndex="0" linenr="452" column="52" str=";"/>
+    <tok fileIndex="0" linenr="454" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="455" column="1" str="/* Function:x    leResult lePixelBufferAreaFill_Unsafe(const lePixelBuffer* const buffer,x                                          const leRect* const rect,x                                          const leColor color)xx  Summary:x    Fills an area of a pixel buffer with a solid color.  Caller is responsiblex    for ensuring that the color is the same color format as the destinationx    buffer.  Like lePixelBufferAreaFill but performs no bounds checking.xx  Parameters:x    const lePixelBuffer* const buffer - the buffer to manipulatex    const leRect* const rect - the rectangle of the buffer to fillx    const leColor color - the color to use for the fill operationx    x  Returns:x    leResultx*/"/>
+    <tok fileIndex="0" linenr="473" column="1" str="/**x * @brief Area fill no checkingx * @details Fill &lt;span style=&quot;color: #820a32&quot;&gt;&lt;em&gt;buffer&lt;/em&gt;&lt;/span&gt; withx * &lt;span style=&quot;color: #820a32&quot;&gt;&lt;em&gt;color&lt;/em&gt;&lt;/span&gt; defined by the x, y w, h.x * @codex * lePixelBuffer* buffer;x * leResult res = lePixelBufferAreaFill_Unsafe(buffer, locked);x * @endcodex * @param param1 buffer is the source color value.x * @return true if the buffer locked, otherwse false.x */"/>
+    <tok fileIndex="0" linenr="484" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="484" column="10" str="lePixelBufferAreaFill_Unsafe"/>
+    <tok fileIndex="0" linenr="484" column="38" str="("/>
+    <tok fileIndex="0" linenr="484" column="39" str="const"/>
+    <tok fileIndex="0" linenr="484" column="45" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="484" column="58" str="*"/>
+    <tok fileIndex="0" linenr="484" column="60" str="const"/>
+    <tok fileIndex="0" linenr="484" column="66" str="buffer"/>
+    <tok fileIndex="0" linenr="484" column="72" str=","/>
+    <tok fileIndex="0" linenr="485" column="39" str="uint32_t"/>
+    <tok fileIndex="0" linenr="485" column="48" str="x"/>
+    <tok fileIndex="0" linenr="485" column="49" str=","/>
+    <tok fileIndex="0" linenr="486" column="39" str="uint32_t"/>
+    <tok fileIndex="0" linenr="486" column="48" str="y"/>
+    <tok fileIndex="0" linenr="486" column="49" str=","/>
+    <tok fileIndex="0" linenr="487" column="39" str="uint32_t"/>
+    <tok fileIndex="0" linenr="487" column="48" str="w"/>
+    <tok fileIndex="0" linenr="487" column="49" str=","/>
+    <tok fileIndex="0" linenr="488" column="39" str="uint32_t"/>
+    <tok fileIndex="0" linenr="488" column="48" str="h"/>
+    <tok fileIndex="0" linenr="488" column="49" str=","/>
+    <tok fileIndex="0" linenr="489" column="39" str="leColor"/>
+    <tok fileIndex="0" linenr="489" column="47" str="color"/>
+    <tok fileIndex="0" linenr="489" column="52" str=")"/>
+    <tok fileIndex="0" linenr="489" column="53" str=";"/>
+    <tok fileIndex="0" linenr="491" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="492" column="1" str="/* Function:x    leResult lePixelBufferCopy(lePixelBuffer* dest,x                               int16_t x,x                               int16_t y,x                               const lePixelBuffer* src,x                               leRect* srcRect)xx  Summary:x    Copies a rectangle of data from one buffer into another buffer.  This isx    a safe copy in that any reads or writes outside of the buffers are detectedx    and discarded.  The color data is automatically converted from the sourcex    mode to the destination mode.xx  Parameters:x    lePixelBuffer* dest - the buffer to write tox    int16_t - the x coordinate to write tox    int16_t - the y cooridnate to write tox    const lePixelBuffer* src - the pixel buffer to read fromx    leRect* srcRect - the rectangle of the source dataxx  Returns:x    leResultx*/"/>
+    <tok fileIndex="0" linenr="515" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="515" column="10" str="lePixelBufferCopy"/>
+    <tok fileIndex="0" linenr="515" column="27" str="("/>
+    <tok fileIndex="0" linenr="515" column="28" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="515" column="41" str="*"/>
+    <tok fileIndex="0" linenr="515" column="43" str="dest"/>
+    <tok fileIndex="0" linenr="515" column="47" str=","/>
+    <tok fileIndex="0" linenr="516" column="28" str="uint32_t"/>
+    <tok fileIndex="0" linenr="516" column="37" str="x"/>
+    <tok fileIndex="0" linenr="516" column="38" str=","/>
+    <tok fileIndex="0" linenr="517" column="28" str="uint32_t"/>
+    <tok fileIndex="0" linenr="517" column="37" str="y"/>
+    <tok fileIndex="0" linenr="517" column="38" str=","/>
+    <tok fileIndex="0" linenr="518" column="28" str="const"/>
+    <tok fileIndex="0" linenr="518" column="34" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="518" column="47" str="*"/>
+    <tok fileIndex="0" linenr="518" column="49" str="src"/>
+    <tok fileIndex="0" linenr="518" column="52" str=","/>
+    <tok fileIndex="0" linenr="519" column="28" str="const"/>
+    <tok fileIndex="0" linenr="519" column="34" str="leRect"/>
+    <tok fileIndex="0" linenr="519" column="40" str="*"/>
+    <tok fileIndex="0" linenr="519" column="42" str="srcRect"/>
+    <tok fileIndex="0" linenr="519" column="49" str=")"/>
+    <tok fileIndex="0" linenr="519" column="50" str=";"/>
+    <tok fileIndex="0" linenr="521" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="522" column="1" str="/* Function:x    leResult lePixelBuffer_IsLocked(const lePixelBuffer* const buffer)xx  Summary:x    Returns true if the buffer&apos;s lock flag is on.xx  Parameters:x    const lePixelBuffer* const buffer - the buffer to queryxx  Returns:x    leBool - true if the buffer is lockedx*/"/>
+    <tok fileIndex="0" linenr="534" column="1" str="/**x * @brief Determines the lock state.x * @details Returns the lock state of &lt;span style=&quot;color: #820a32&quot;&gt;&lt;em&gt;buffer&lt;/em&gt;&lt;/span&gt;.x * @codex * lePixelBuffer* buffer;x * leResult res = lePixelBuffer_SetLocked(buffer, locked);x * @endcodex * @param param1 buffer is the source color value.x * @return true if the buffer locked, otherwse false.x */"/>
+    <tok fileIndex="0" linenr="544" column="1" str="leBool"/>
+    <tok fileIndex="0" linenr="544" column="8" str="lePixelBuffer_IsLocked"/>
+    <tok fileIndex="0" linenr="544" column="30" str="("/>
+    <tok fileIndex="0" linenr="544" column="31" str="const"/>
+    <tok fileIndex="0" linenr="544" column="37" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="544" column="50" str="*"/>
+    <tok fileIndex="0" linenr="544" column="52" str="const"/>
+    <tok fileIndex="0" linenr="544" column="58" str="buffer"/>
+    <tok fileIndex="0" linenr="544" column="64" str=")"/>
+    <tok fileIndex="0" linenr="544" column="65" str=";"/>
+    <tok fileIndex="0" linenr="546" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="547" column="1" str="/* Function:x    leResult lePixelBuffer_SetLocked(lePixelBuffer* buffer,x                                     leBool locked)xx  Summary:x    Manipulates a buffer lock flagxx  Parameters:x    const lePixelBuffer* const buffer - the buffer to queryx    leBool locked - the desired lock statexx  Returns:x    leResultx*/"/>
+    <tok fileIndex="0" linenr="561" column="1" str="/**x * @brief Sets the lock.x * @details Set the lock flag on &lt;span style=&quot;color: #820a32&quot;&gt;&lt;em&gt;buffer&lt;/em&gt;&lt;/span&gt;x * to the desired lock state specified by &lt;span style=&quot;color: #820a32&quot;&gt;&lt;em&gt;locked&lt;/em&gt;&lt;/span&gt;.x * @codex * lePixelBuffer* buffer;x * leBool locked;x * leResult res = lePixelBuffer_SetLocked(buffer, locked);x * @endcodex * @param param1 buffer is the source color value.x * @param param2 locked is the source color modex * @return leResult.x */"/>
+    <tok fileIndex="0" linenr="574" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="574" column="10" str="lePixelBuffer_SetLocked"/>
+    <tok fileIndex="0" linenr="574" column="33" str="("/>
+    <tok fileIndex="0" linenr="574" column="34" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="574" column="47" str="*"/>
+    <tok fileIndex="0" linenr="574" column="49" str="buffer"/>
+    <tok fileIndex="0" linenr="574" column="55" str=","/>
+    <tok fileIndex="0" linenr="575" column="34" str="leBool"/>
+    <tok fileIndex="0" linenr="575" column="41" str="locked"/>
+    <tok fileIndex="0" linenr="575" column="47" str=")"/>
+    <tok fileIndex="0" linenr="575" column="48" str=";"/>
+    <tok fileIndex="0" linenr="577" column="1" str="//DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="578" column="1" str="#"/>
+    <tok fileIndex="0" linenr="578" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="578" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="579" column="5" str="}"/>
+    <tok fileIndex="0" linenr="580" column="1" str="#"/>
+    <tok fileIndex="0" linenr="580" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="581" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="583" column="1" str="#"/>
+    <tok fileIndex="0" linenr="583" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="583" column="8" str="/* LE_PIXELBUFFER_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="46" str="#ifndef LE_PIXELBUFFER_H"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="47" str="#define LE_PIXELBUFFER_H"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="49" str="#include &quot;gfx/legato/common/legato_color.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="52" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="54" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="578" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="580" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="583" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_PIXELBUFFER_H" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" line="47" column="9" usefile="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" useline="46" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531B5A00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="65" column="1" str="enum" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B68A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="65" column="6" str="BufferFlags" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B66C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="66" column="1" str="{" scope="000001EE52FFF590" link="000001EE531B5D00"/>
+    <token id="000001EE531B5160" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="67" column="5" str="BF_NONE" scope="000001EE52FFF590" type="name" astParent="000001EE531B5B20"/>
+    <token id="000001EE531B5B20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="67" column="13" str="=" scope="000001EE52FFF590" type="op" isAssignmentOp="true" values="000001EE52E16130" astOperand1="000001EE531B5160" astOperand2="000001EE531B5FA0"/>
+    <token id="000001EE531B5FA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="67" column="15" str="0" scope="000001EE52FFF590" type="number" isInt="true" values="000001EE52E163F0" astParent="000001EE531B5B20" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531B5940" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="67" column="16" str="," scope="000001EE52FFF590"/>
+    <token id="000001EE531B5D00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="69" column="1" str="}" scope="000001EE52FFF590" link="000001EE531B66C0"/>
+    <token id="000001EE531B5CA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="69" column="2" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B6600" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="90" column="9" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B6000" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="90" column="16" str="lePixelBuffer" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B5220" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="91" column="1" str="{" scope="000001EE52FFF590" link="000001EE531B60C0"/>
+    <token id="000001EE531B6300" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="92" column="5" str="leColorMode" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B51C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="92" column="17" str="mode" scope="000001EE52FFF590" type="name" varId="1" exprId="1"/>
+    <token id="000001EE531B6720" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="92" column="21" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B56A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="94" column="5" str="leSize" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B5E20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="94" column="12" str="size" scope="000001EE52FFF590" type="name" varId="2" exprId="2"/>
+    <token id="000001EE531B63C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="94" column="16" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B5700" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="95" column="5" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B5E80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="95" column="14" str="pixel_count" scope="000001EE52FFF590" type="name" varId="3" exprId="3"/>
+    <token id="000001EE531B5B80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="95" column="25" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B6060" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="97" column="5" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B5D60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="97" column="14" str="buffer_length" scope="000001EE52FFF590" type="name" varId="4" exprId="4"/>
+    <token id="000001EE531B5A60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="97" column="27" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B6780" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="98" column="5" str="leBuffer" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B5EE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="98" column="14" str="pixels" scope="000001EE52FFF590" type="name" varId="5" exprId="5"/>
+    <token id="000001EE531B52E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="98" column="20" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B6840" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="100" column="5" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B5880" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="100" column="14" str="reserved" scope="000001EE52FFF590" type="name" varId="6" exprId="6"/>
+    <token id="000001EE531B61E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="100" column="22" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B60C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="101" column="1" str="}" scope="000001EE52FFF590" link="000001EE531B5220"/>
+    <token id="000001EE531B5400" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="101" column="16" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B64E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="143" column="1" str="leResult" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B55E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="143" column="10" str="lePixelBufferCreate" scope="000001EE52FFF590" type="name" function="000001EE53483740"/>
+    <token id="000001EE531B6420" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="143" column="29" str="(" scope="000001EE52FFF590" link="000001EE531B7860"/>
+    <token id="000001EE531B5760" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="143" column="30" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B6240" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="143" column="36" str="int32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B58E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="143" column="44" str="width" scope="000001EE52FFF590" type="name" varId="7" exprId="7" variable="000001EE52CA8560" valueType-type="int" valueType-sign="signed" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531B5100" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="143" column="49" str="," scope="000001EE52FFF590"/>
+    <token id="000001EE531B6480" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="144" column="30" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B6360" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="144" column="36" str="int32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B54C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="144" column="44" str="height" scope="000001EE52FFF590" type="name" varId="8" exprId="8" variable="000001EE52CA85B8" valueType-type="int" valueType-sign="signed" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531B5340" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="144" column="50" str="," scope="000001EE52FFF590"/>
+    <token id="000001EE531B62A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="145" column="30" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B53A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="145" column="36" str="leColorMode" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B5520" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="145" column="48" str="mode" scope="000001EE52FFF590" type="name" varId="9" exprId="9" variable="000001EE52CA8610"/>
+    <token id="000001EE531B5580" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="145" column="52" str="," scope="000001EE52FFF590"/>
+    <token id="000001EE531B59A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="146" column="30" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B5AC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="146" column="36" str="void" scope="000001EE52FFF590" type="name" astParent="000001EE531B79E0"/>
+    <token id="000001EE531B79E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="146" column="40" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531B7E00" astOperand1="000001EE531B5AC0" astOperand2="000001EE531B7DA0"/>
+    <token id="000001EE531B7560" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="146" column="42" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B7DA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="146" column="48" str="address" scope="000001EE52FFF590" type="name" varId="10" exprId="10" variable="000001EE52CA8668" astParent="000001EE531B79E0" valueType-type="void" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531B7E00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="146" column="55" str="," scope="000001EE52FFF590" astOperand1="000001EE531B79E0" astOperand2="000001EE531B7CE0"/>
+    <token id="000001EE531B6C60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="147" column="30" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF0C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="147" column="30" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531B7CE0"/>
+    <token id="000001EE531B7CE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="147" column="43" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531B7E00" astOperand1="000001EE531BF0C0" astOperand2="000001EE531B7380"/>
+    <token id="000001EE531B7380" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="147" column="45" str="buffer" scope="000001EE52FFF590" type="name" varId="11" exprId="11" variable="000001EE52CA86C0" astParent="000001EE531B7CE0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531B7860" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="147" column="51" str=")" scope="000001EE52FFF590" link="000001EE531B6420"/>
+    <token id="000001EE531B7A40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="147" column="52" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B7740" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="1" str="leBuffer" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B7BC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="10" str="lePixelBufferOffsetGet" scope="000001EE52FFF590" type="name" function="000001EE53482E80"/>
+    <token id="000001EE531B8040" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="32" str="(" scope="000001EE52FFF590" link="000001EE531B73E0"/>
+    <token id="000001EE531B7E60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="33" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B7F80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="39" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BEE80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="39" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531B7800"/>
+    <token id="000001EE531B7800" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="52" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531B6DE0" astOperand1="000001EE531BEE80" astOperand2="000001EE531B75C0"/>
+    <token id="000001EE531B7140" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="54" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B75C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="60" str="buffer" scope="000001EE52FFF590" type="name" varId="12" exprId="12" variable="000001EE5273BA30" astParent="000001EE531B7800" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531B6DE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="176" column="66" str="," scope="000001EE52FFF590" values="000001EE52E16E30" astParent="000001EE531B7080" astOperand1="000001EE531B7800" astOperand2="000001EE531B80A0"/>
+    <token id="000001EE531B7260" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="177" column="33" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B80A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="177" column="42" str="x" scope="000001EE52FFF590" type="name" varId="13" exprId="13" variable="000001EE5273BA88" values="000001EE52E16750" astParent="000001EE531B6DE0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B7080" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="177" column="43" str="," scope="000001EE52FFF590" values="000001EE52E16D50" astOperand1="000001EE531B6DE0" astOperand2="000001EE531B74A0"/>
+    <token id="000001EE531B6CC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="178" column="33" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B74A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="178" column="42" str="y" scope="000001EE52FFF590" type="name" varId="14" exprId="14" variable="000001EE5273BAE0" values="000001EE52E16D30" astParent="000001EE531B7080" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B73E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="178" column="43" str=")" scope="000001EE52FFF590" link="000001EE531B8040"/>
+    <token id="000001EE531B6C00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="178" column="44" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B6EA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="1" str="leBuffer" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B6D20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="10" str="lePixelBufferOffsetGet_Unsafe" scope="000001EE52FFF590" type="name" function="000001EE53481760"/>
+    <token id="000001EE531B6D80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="39" str="(" scope="000001EE52FFF590" link="000001EE531B6A20"/>
+    <token id="000001EE531B6900" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="40" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B7500" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="46" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF360" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="46" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531B6960"/>
+    <token id="000001EE531B6960" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="59" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531B6F60" astOperand1="000001EE531BF360" astOperand2="000001EE531B78C0"/>
+    <token id="000001EE531B6F00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="61" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B78C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="67" str="buffer" scope="000001EE52FFF590" type="name" varId="15" exprId="15" variable="000001EE5273B0A0" astParent="000001EE531B6960" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531B6F60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="209" column="73" str="," scope="000001EE52FFF590" values="000001EE52E16710" astParent="000001EE531B72C0" astOperand1="000001EE531B6960" astOperand2="000001EE531B69C0"/>
+    <token id="000001EE531B70E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="210" column="40" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B69C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="210" column="49" str="x" scope="000001EE52FFF590" type="name" varId="16" exprId="16" variable="000001EE5273B0F8" values="000001EE52E16AB0" astParent="000001EE531B6F60" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B72C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="210" column="50" str="," scope="000001EE52FFF590" values="000001EE52E16DF0" astOperand1="000001EE531B6F60" astOperand2="000001EE531B7320"/>
+    <token id="000001EE531B7680" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="211" column="40" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B7320" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="211" column="49" str="y" scope="000001EE52FFF590" type="name" varId="17" exprId="17" variable="000001EE5273B150" values="000001EE52E16D70" astParent="000001EE531B72C0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B6A20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="211" column="50" str=")" scope="000001EE52FFF590" link="000001EE531B6D80"/>
+    <token id="000001EE531B6E40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="211" column="51" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B7620" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="1" str="leColor" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B76E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="9" str="lePixelBufferGet" scope="000001EE52FFF590" type="name" function="000001EE53481940"/>
+    <token id="000001EE531B7C20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="25" str="(" scope="000001EE52FFF590" link="000001EE531B6AE0"/>
+    <token id="000001EE531B7920" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="26" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B71A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="32" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF540" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="32" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531B7EC0"/>
+    <token id="000001EE531B7EC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="45" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531B7C80" astOperand1="000001EE531BF540" astOperand2="000001EE531B6FC0"/>
+    <token id="000001EE531B7980" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="47" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B6FC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="53" str="buffer" scope="000001EE52FFF590" type="name" varId="18" exprId="18" variable="000001EE5273BB40" astParent="000001EE531B7EC0" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531B7C80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="240" column="59" str="," scope="000001EE52FFF590" values="000001EE52E169B0" astParent="000001EE531B6A80" astOperand1="000001EE531B7EC0" astOperand2="000001EE531B7AA0"/>
+    <token id="000001EE531B7020" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="241" column="26" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B7AA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="241" column="35" str="x" scope="000001EE52FFF590" type="name" varId="19" exprId="19" variable="000001EE5273BB98" values="000001EE52E16A30" astParent="000001EE531B7C80" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B6A80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="241" column="36" str="," scope="000001EE52FFF590" values="000001EE52E16A70" astOperand1="000001EE531B7C80" astOperand2="000001EE531B7B60"/>
+    <token id="000001EE531B7B00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="242" column="26" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B7B60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="242" column="35" str="y" scope="000001EE52FFF590" type="name" varId="20" exprId="20" variable="000001EE5273BBF0" values="000001EE52E16C10" astParent="000001EE531B6A80" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B6AE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="242" column="36" str=")" scope="000001EE52FFF590" link="000001EE531B7C20"/>
+    <token id="000001EE531B6B40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="242" column="37" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B6BA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="1" str="leColor" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B8B80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="9" str="lePixelBufferGet_Unsafe" scope="000001EE52FFF590" type="name" function="000001EE53481260"/>
+    <token id="000001EE531B8FA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="32" str="(" scope="000001EE52FFF590" link="000001EE531BADA0"/>
+    <token id="000001EE531B82E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="33" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B8580" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="39" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF480" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="39" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531B8640"/>
+    <token id="000001EE531B8640" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="52" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BA5C0" astOperand1="000001EE531BF480" astOperand2="000001EE531B9E40"/>
+    <token id="000001EE531BA440" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="54" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B9E40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="60" str="buffer" scope="000001EE52FFF590" type="name" varId="21" exprId="21" variable="000001EE5273AD70" astParent="000001EE531B8640" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531BA5C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="271" column="66" str="," scope="000001EE52FFF590" values="000001EE52E16D90" astParent="000001EE531B9C00" astOperand1="000001EE531B8640" astOperand2="000001EE531BAF80"/>
+    <token id="000001EE531BA3E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="272" column="33" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BAF80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="272" column="42" str="x" scope="000001EE52FFF590" type="name" varId="22" exprId="22" variable="000001EE5273ADC8" values="000001EE52E16770" astParent="000001EE531BA5C0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B9C00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="272" column="43" str="," scope="000001EE52FFF590" values="000001EE52E16C50" astOperand1="000001EE531BA5C0" astOperand2="000001EE531B9CC0"/>
+    <token id="000001EE531BA980" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="273" column="33" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B9CC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="273" column="42" str="y" scope="000001EE52FFF590" type="name" varId="23" exprId="23" variable="000001EE5273AE20" values="000001EE52E16790" astParent="000001EE531B9C00" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BADA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="273" column="43" str=")" scope="000001EE52FFF590" link="000001EE531B8FA0"/>
+    <token id="000001EE531BA2C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="273" column="44" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B9900" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="1" str="leColor" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA8C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="9" str="lePixelBufferGetIndex" scope="000001EE52FFF590" type="name" function="000001EE534819E0"/>
+    <token id="000001EE531B9C60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="30" str="(" scope="000001EE52FFF590" link="000001EE531BAC80"/>
+    <token id="000001EE531BA500" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="31" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B9FC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="37" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF780" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="37" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531B9A20"/>
+    <token id="000001EE531B9A20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="50" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BA1A0" astOperand1="000001EE531BF780" astOperand2="000001EE531BA320"/>
+    <token id="000001EE531BAC20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="52" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA320" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="58" str="buffer" scope="000001EE52FFF590" type="name" varId="24" exprId="24" variable="000001EE53460500" astParent="000001EE531B9A20" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531BA1A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="287" column="64" str="," scope="000001EE52FFF590" values="000001EE52E16DD0" astOperand1="000001EE531B9A20" astOperand2="000001EE531B9D20"/>
+    <token id="000001EE531BAD40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="288" column="31" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA4A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="288" column="37" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B9D20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="288" column="46" str="idx" scope="000001EE52FFF590" type="name" varId="25" exprId="25" variable="000001EE53460558" values="000001EE52E169D0" astParent="000001EE531BA1A0" valueType-type="int" valueType-sign="unsigned" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531BAC80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="288" column="49" str=")" scope="000001EE52FFF590" link="000001EE531B9C60"/>
+    <token id="000001EE531B9D80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="288" column="50" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531BA260" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="1" str="leColor" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA080" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="9" str="lePixelBufferGetIndex_Unsafe" scope="000001EE52FFF590" type="name" function="000001EE534825C0"/>
+    <token id="000001EE531BA680" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="37" str="(" scope="000001EE52FFF590" link="000001EE531BA6E0"/>
+    <token id="000001EE531BB0A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="38" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA0E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="44" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BED60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="44" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531B9AE0"/>
+    <token id="000001EE531B9AE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="57" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531B9F00" astOperand1="000001EE531BED60" astOperand2="000001EE531BA560"/>
+    <token id="000001EE531B9A80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="59" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA560" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="65" str="buffer" scope="000001EE52FFF590" type="name" varId="26" exprId="26" variable="000001EE53460E00" astParent="000001EE531B9AE0" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531B9F00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="301" column="71" str="," scope="000001EE52FFF590" values="000001EE52E16AF0" astOperand1="000001EE531B9AE0" astOperand2="000001EE531BA620"/>
+    <token id="000001EE531BAE00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="302" column="38" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B9DE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="302" column="44" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA620" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="302" column="53" str="idx" scope="000001EE52FFF590" type="name" varId="27" exprId="27" variable="000001EE53460E58" values="000001EE52E166F0" astParent="000001EE531B9F00" valueType-type="int" valueType-sign="unsigned" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531BA6E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="302" column="56" str=")" scope="000001EE52FFF590" link="000001EE531BA680"/>
+    <token id="000001EE531B9EA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="302" column="57" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531BA740" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="1" str="leResult" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BAF20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="10" str="lePixelBufferClipRect" scope="000001EE52FFF590" type="name" function="000001EE53482980"/>
+    <token id="000001EE531B9F60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="31" str="(" scope="000001EE52FFF590" link="000001EE531B9B40"/>
+    <token id="000001EE531BA9E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="32" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA020" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="38" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF6C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="38" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BAE60"/>
+    <token id="000001EE531BAE60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="51" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BAEC0" astOperand1="000001EE531BF6C0" astOperand2="000001EE531B9960"/>
+    <token id="000001EE531BA380" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="53" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531B9960" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="59" str="buffer" scope="000001EE52FFF590" type="name" varId="28" exprId="28" variable="000001EE5273B3D0" astParent="000001EE531BAE60" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531BAEC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="333" column="65" str="," scope="000001EE52FFF590" astParent="000001EE531BA920" astOperand1="000001EE531BAE60" astOperand2="000001EE531BA800"/>
+    <token id="000001EE531B99C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="334" column="32" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA7A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="334" column="38" str="leRect" scope="000001EE52FFF590" type="name" astParent="000001EE531BA800"/>
+    <token id="000001EE531BA800" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="334" column="44" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BAEC0" astOperand1="000001EE531BA7A0" astOperand2="000001EE531BA860"/>
+    <token id="000001EE531BA140" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="334" column="46" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA860" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="334" column="52" str="rect" scope="000001EE52FFF590" type="name" varId="29" exprId="29" variable="000001EE5273B428" astParent="000001EE531BA800"/>
+    <token id="000001EE531BA920" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="334" column="56" str="," scope="000001EE52FFF590" astOperand1="000001EE531BAEC0" astOperand2="000001EE531BB040"/>
+    <token id="000001EE531BAFE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="335" column="32" str="leRect" scope="000001EE52FFF590" type="name" astParent="000001EE531BB040"/>
+    <token id="000001EE531BB040" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="335" column="38" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BA920" astOperand1="000001EE531BAFE0" astOperand2="000001EE531BAA40"/>
+    <token id="000001EE531BAA40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="335" column="40" str="result" scope="000001EE52FFF590" type="name" varId="30" exprId="30" variable="000001EE5273B480" astParent="000001EE531BB040"/>
+    <token id="000001EE531B9B40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="335" column="46" str=")" scope="000001EE52FFF590" link="000001EE531B9F60"/>
+    <token id="000001EE531BAB00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="335" column="47" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531B9BA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="1" str="leResult" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BA200" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="10" str="lePixelBufferSet" scope="000001EE52FFF590" type="name" function="000001EE53482AC0"/>
+    <token id="000001EE531BAAA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="26" str="(" scope="000001EE52FFF590" link="000001EE531BBC40"/>
+    <token id="000001EE531BABC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="27" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BAB60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="33" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BE340" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="33" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BACE0"/>
+    <token id="000001EE531BACE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="46" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BBB80" astOperand1="000001EE531BE340" astOperand2="000001EE531BC000"/>
+    <token id="000001EE531BBB20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="48" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC000" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="54" str="buffer" scope="000001EE52FFF590" type="name" varId="31" exprId="31" variable="000001EE52E0E4C0" astParent="000001EE531BACE0" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531BBB80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="369" column="60" str="," scope="000001EE52FFF590" values="000001EE52E16970" astParent="000001EE531BBBE0" astOperand1="000001EE531BACE0" astOperand2="000001EE531BC540"/>
+    <token id="000001EE531BBA00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="370" column="27" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC540" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="370" column="36" str="x" scope="000001EE52FFF590" type="name" varId="32" exprId="32" variable="000001EE52E0E518" values="000001EE52E16730" astParent="000001EE531BBB80" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BBBE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="370" column="37" str="," scope="000001EE52FFF590" values="000001EE52E16DB0" astParent="000001EE531BB820" astOperand1="000001EE531BBB80" astOperand2="000001EE531BC840"/>
+    <token id="000001EE531BB160" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="371" column="27" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC840" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="371" column="36" str="y" scope="000001EE52FFF590" type="name" varId="33" exprId="33" variable="000001EE52E0E570" values="000001EE52E167B0" astParent="000001EE531BBBE0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BB820" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="371" column="37" str="," scope="000001EE52FFF590" astOperand1="000001EE531BBBE0" astOperand2="000001EE531BBEE0"/>
+    <token id="000001EE531BC180" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="372" column="27" str="leColor" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BBEE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="372" column="35" str="color" scope="000001EE52FFF590" type="name" varId="34" exprId="34" variable="000001EE52E0E5C8" astParent="000001EE531BB820"/>
+    <token id="000001EE531BBC40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="372" column="40" str=")" scope="000001EE52FFF590" link="000001EE531BAAA0"/>
+    <token id="000001EE531BB400" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="372" column="41" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531BC4E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="1" str="leResult" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BB5E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="10" str="lePixelBufferSet_Unsafe" scope="000001EE52FFF590" type="name" function="000001EE53483380"/>
+    <token id="000001EE531BC3C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="33" str="(" scope="000001EE52FFF590" link="000001EE531BC1E0"/>
+    <token id="000001EE531BB760" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="34" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BBE20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="40" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF5A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="40" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BB7C0"/>
+    <token id="000001EE531BB7C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="53" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BC300" astOperand1="000001EE531BF5A0" astOperand2="000001EE531BC420"/>
+    <token id="000001EE531BC660" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="55" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC420" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="61" str="buffer" scope="000001EE52FFF590" type="name" varId="35" exprId="35" variable="000001EE52E0E350" astParent="000001EE531BB7C0" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531BC300" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="408" column="67" str="," scope="000001EE52FFF590" values="000001EE52E16E10" astParent="000001EE531BBDC0" astOperand1="000001EE531BB7C0" astOperand2="000001EE531BC5A0"/>
+    <token id="000001EE531BB460" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="409" column="34" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC5A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="409" column="43" str="x" scope="000001EE52FFF590" type="name" varId="36" exprId="36" variable="000001EE52E0E3A8" values="000001EE52E167D0" astParent="000001EE531BC300" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BBDC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="409" column="44" str="," scope="000001EE52FFF590" values="000001EE52E16810" astParent="000001EE531BC060" astOperand1="000001EE531BC300" astOperand2="000001EE531BBCA0"/>
+    <token id="000001EE531BB3A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="410" column="34" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BBCA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="410" column="43" str="y" scope="000001EE52FFF590" type="name" varId="37" exprId="37" variable="000001EE52E0E400" values="000001EE52E167F0" astParent="000001EE531BBDC0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BC060" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="410" column="44" str="," scope="000001EE52FFF590" astOperand1="000001EE531BBDC0" astOperand2="000001EE531BB2E0"/>
+    <token id="000001EE531BC0C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="411" column="34" str="leColor" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BB2E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="411" column="42" str="color" scope="000001EE52FFF590" type="name" varId="38" exprId="38" variable="000001EE52E0E458" astParent="000001EE531BC060"/>
+    <token id="000001EE531BC1E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="411" column="47" str=")" scope="000001EE52FFF590" link="000001EE531BC3C0"/>
+    <token id="000001EE531BBD60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="411" column="48" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531BC600" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="1" str="leResult" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC240" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="10" str="lePixelBufferAreaFill" scope="000001EE52FFF590" type="name" function="000001EE53483560"/>
+    <token id="000001EE531BC6C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="31" str="(" scope="000001EE52FFF590" link="000001EE531BB580"/>
+    <token id="000001EE531BBD00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="32" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC120" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="38" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF1E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="38" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BC2A0"/>
+    <token id="000001EE531BC2A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="51" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BB880" astOperand1="000001EE531BF1E0" astOperand2="000001EE531BB280"/>
+    <token id="000001EE531BBF40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="53" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BB280" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="59" str="buffer" scope="000001EE52FFF590" type="name" varId="39" exprId="39" variable="000001EE52CA8780" astParent="000001EE531BC2A0" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531BB880" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="447" column="65" str="," scope="000001EE52FFF590" values="000001EE52E16830" astParent="000001EE531BC780" astOperand1="000001EE531BC2A0" astOperand2="000001EE531BC720"/>
+    <token id="000001EE531BC8A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="448" column="32" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC720" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="448" column="41" str="x" scope="000001EE52FFF590" type="name" varId="40" exprId="40" variable="000001EE52CA87D8" values="000001EE52E16850" astParent="000001EE531BB880" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BC780" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="448" column="42" str="," scope="000001EE52FFF590" values="000001EE52E16890" astParent="000001EE531BBE80" astOperand1="000001EE531BB880" astOperand2="000001EE531BB940"/>
+    <token id="000001EE531BC360" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="449" column="32" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BB940" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="449" column="41" str="y" scope="000001EE52FFF590" type="name" varId="41" exprId="41" variable="000001EE52CA8830" values="000001EE52E16870" astParent="000001EE531BC780" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BBE80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="449" column="42" str="," scope="000001EE52FFF590" values="000001EE52E16B30" astParent="000001EE531BB100" astOperand1="000001EE531BC780" astOperand2="000001EE531BBA60"/>
+    <token id="000001EE531BB640" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="450" column="32" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BBA60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="450" column="41" str="w" scope="000001EE52FFF590" type="name" varId="42" exprId="42" variable="000001EE52CA8888" values="000001EE52E16B70" astParent="000001EE531BBE80" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BB100" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="450" column="42" str="," scope="000001EE52FFF590" values="000001EE52E16CB0" astParent="000001EE531BBFA0" astOperand1="000001EE531BBE80" astOperand2="000001EE531BB4C0"/>
+    <token id="000001EE531BB8E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="451" column="32" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BB4C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="451" column="41" str="h" scope="000001EE52FFF590" type="name" varId="43" exprId="43" variable="000001EE52CA88E0" values="000001EE52E16C70" astParent="000001EE531BB100" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BBFA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="451" column="42" str="," scope="000001EE52FFF590" astOperand1="000001EE531BB100" astOperand2="000001EE531BB6A0"/>
+    <token id="000001EE531BC480" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="452" column="32" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BB520" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="452" column="38" str="leColor" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BB6A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="452" column="46" str="color" scope="000001EE52FFF590" type="name" varId="44" exprId="44" variable="000001EE52CA8938" astParent="000001EE531BBFA0"/>
+    <token id="000001EE531BB580" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="452" column="51" str=")" scope="000001EE52FFF590" link="000001EE531BC6C0"/>
+    <token id="000001EE531BB9A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="452" column="52" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531BB700" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="1" str="leResult" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BC7E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="10" str="lePixelBufferAreaFill_Unsafe" scope="000001EE52FFF590" type="name" function="000001EE534837E0"/>
+    <token id="000001EE531BB1C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="38" str="(" scope="000001EE52FFF590" link="000001EE531BD3E0"/>
+    <token id="000001EE531BBAC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="39" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BB220" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="45" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF600" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="45" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BB340"/>
+    <token id="000001EE531BB340" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="58" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BD200" astOperand1="000001EE531BF600" astOperand2="000001EE531BDF80"/>
+    <token id="000001EE531BD080" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="60" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BDF80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="66" str="buffer" scope="000001EE52FFF590" type="name" varId="45" exprId="45" variable="000001EE52CA89A0" astParent="000001EE531BB340" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531BD200" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="484" column="72" str="," scope="000001EE52FFF590" values="000001EE52E16BF0" astParent="000001EE531BC960" astOperand1="000001EE531BB340" astOperand2="000001EE531BDB00"/>
+    <token id="000001EE531BD680" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="485" column="39" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BDB00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="485" column="48" str="x" scope="000001EE52FFF590" type="name" varId="46" exprId="46" variable="000001EE52CA89F8" values="000001EE52E168B0" astParent="000001EE531BD200" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BC960" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="485" column="49" str="," scope="000001EE52FFF590" values="000001EE52E168F0" astParent="000001EE531BD620" astOperand1="000001EE531BD200" astOperand2="000001EE531BCE40"/>
+    <token id="000001EE531BDE60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="486" column="39" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BCE40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="486" column="48" str="y" scope="000001EE52FFF590" type="name" varId="47" exprId="47" variable="000001EE52CA8A50" values="000001EE52E168D0" astParent="000001EE531BC960" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BD620" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="486" column="49" str="," scope="000001EE52FFF590" values="000001EE52E16950" astParent="000001EE531BD6E0" astOperand1="000001EE531BC960" astOperand2="000001EE531BCEA0"/>
+    <token id="000001EE531BDBC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="487" column="39" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BCEA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="487" column="48" str="w" scope="000001EE52FFF590" type="name" varId="48" exprId="48" variable="000001EE52CA8AA8" values="000001EE52E16910" astParent="000001EE531BD620" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BD6E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="487" column="49" str="," scope="000001EE52FFF590" values="000001EE52E16A90" astParent="000001EE531BD380" astOperand1="000001EE531BD620" astOperand2="000001EE531BD800"/>
+    <token id="000001EE531BD320" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="488" column="39" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BD800" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="488" column="48" str="h" scope="000001EE52FFF590" type="name" varId="49" exprId="49" variable="000001EE52CA8B00" values="000001EE52E16CF0" astParent="000001EE531BD6E0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BD380" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="488" column="49" str="," scope="000001EE52FFF590" astOperand1="000001EE531BD6E0" astOperand2="000001EE531BDD40"/>
+    <token id="000001EE531BD260" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="489" column="39" str="leColor" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BDD40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="489" column="47" str="color" scope="000001EE52FFF590" type="name" varId="50" exprId="50" variable="000001EE52CA8B58" astParent="000001EE531BD380"/>
+    <token id="000001EE531BD3E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="489" column="52" str=")" scope="000001EE52FFF590" link="000001EE531BB1C0"/>
+    <token id="000001EE531BC9C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="489" column="53" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531BE040" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="515" column="1" str="leResult" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BD440" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="515" column="10" str="lePixelBufferCopy" scope="000001EE52FFF590" type="name" function="000001EE534827A0"/>
+    <token id="000001EE531BD740" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="515" column="27" str="(" scope="000001EE52FFF590" link="000001EE531BCAE0"/>
+    <token id="000001EE531BD4A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="515" column="28" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BE8E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="515" column="28" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BCC00"/>
+    <token id="000001EE531BCC00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="515" column="41" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BCF00" astOperand1="000001EE531BE8E0" astOperand2="000001EE531BDCE0"/>
+    <token id="000001EE531BDCE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="515" column="43" str="dest" scope="000001EE52FFF590" type="name" varId="51" exprId="51" variable="000001EE52CA8BC0" astParent="000001EE531BCC00" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531BCF00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="515" column="47" str="," scope="000001EE52FFF590" values="000001EE52E16C90" astParent="000001EE531BCF60" astOperand1="000001EE531BCC00" astOperand2="000001EE531BDC20"/>
+    <token id="000001EE531BD9E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="516" column="28" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BDC20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="516" column="37" str="x" scope="000001EE52FFF590" type="name" varId="52" exprId="52" variable="000001EE52CA8C18" values="000001EE52E16B10" astParent="000001EE531BCF00" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BCF60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="516" column="38" str="," scope="000001EE52FFF590" values="000001EE52E16990" astParent="000001EE531BDEC0" astOperand1="000001EE531BCF00" astOperand2="000001EE531BCFC0"/>
+    <token id="000001EE531BD7A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="517" column="28" str="uint32_t" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BCFC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="517" column="37" str="y" scope="000001EE52FFF590" type="name" varId="53" exprId="53" variable="000001EE52CA8C70" values="000001EE52E16930" astParent="000001EE531BCF60" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531BDEC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="517" column="38" str="," scope="000001EE52FFF590" astParent="000001EE531BD5C0" astOperand1="000001EE531BCF60" astOperand2="000001EE531BCC60"/>
+    <token id="000001EE531BDC80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="518" column="28" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BDB60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="518" column="34" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BF2A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="518" column="34" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BCC60"/>
+    <token id="000001EE531BCC60" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="518" column="47" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BDEC0" astOperand1="000001EE531BF2A0" astOperand2="000001EE531BDDA0"/>
+    <token id="000001EE531BDDA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="518" column="49" str="src" scope="000001EE52FFF590" type="name" varId="54" exprId="54" variable="000001EE52CA8CC8" astParent="000001EE531BCC60" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531BD5C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="518" column="52" str="," scope="000001EE52FFF590" astOperand1="000001EE531BDEC0" astOperand2="000001EE531BD860"/>
+    <token id="000001EE531BCBA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="519" column="28" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BD500" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="519" column="34" str="leRect" scope="000001EE52FFF590" type="name" astParent="000001EE531BD860"/>
+    <token id="000001EE531BD860" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="519" column="40" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BD5C0" astOperand1="000001EE531BD500" astOperand2="000001EE531BD8C0"/>
+    <token id="000001EE531BD8C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="519" column="42" str="srcRect" scope="000001EE52FFF590" type="name" varId="55" exprId="55" variable="000001EE52CA8D20" astParent="000001EE531BD860"/>
+    <token id="000001EE531BCAE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="519" column="49" str=")" scope="000001EE52FFF590" link="000001EE531BD740"/>
+    <token id="000001EE531BDA40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="519" column="50" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531BD560" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="1" str="leBool" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BDE00" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="8" str="lePixelBuffer_IsLocked" scope="000001EE52FFF590" type="name" function="000001EE53482840"/>
+    <token id="000001EE531BCCC0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="30" str="(" scope="000001EE52FFF590" link="000001EE531BCA80"/>
+    <token id="000001EE531BDF20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="31" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BD920" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="37" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BE1C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="37" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BD980"/>
+    <token id="000001EE531BD980" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="50" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astOperand1="000001EE531BE1C0" astOperand2="000001EE531BDFE0"/>
+    <token id="000001EE531BDAA0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="52" str="const" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BDFE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="58" str="buffer" scope="000001EE52FFF590" type="name" varId="56" exprId="56" variable="000001EE531B6120" astParent="000001EE531BD980" valueType-type="record" valueType-pointer="1" valueType-constness="3" valueType-reference="None"/>
+    <token id="000001EE531BCA80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="64" str=")" scope="000001EE52FFF590" link="000001EE531BCCC0"/>
+    <token id="000001EE531BD020" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="544" column="65" str=";" scope="000001EE52FFF590"/>
+    <token id="000001EE531BE0A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="574" column="1" str="leResult" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BD1A0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="574" column="10" str="lePixelBuffer_SetLocked" scope="000001EE52FFF590" type="name" function="000001EE53482C00"/>
+    <token id="000001EE531BC900" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="574" column="33" str="(" scope="000001EE52FFF590" link="000001EE531BCD20"/>
+    <token id="000001EE531BD140" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="574" column="34" str="struct" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BE700" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="574" column="34" str="lePixelBuffer" scope="000001EE52FFF590" type="name" astParent="000001EE531BCA20"/>
+    <token id="000001EE531BCA20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="574" column="47" str="*" scope="000001EE52FFF590" type="op" isArithmeticalOp="true" astParent="000001EE531BD2C0" astOperand1="000001EE531BE700" astOperand2="000001EE531BCDE0"/>
+    <token id="000001EE531BCDE0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="574" column="49" str="buffer" scope="000001EE52FFF590" type="name" varId="57" exprId="57" variable="000001EE534626C0" astParent="000001EE531BCA20" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531BD2C0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="574" column="55" str="," scope="000001EE52FFF590" astOperand1="000001EE531BCA20" astOperand2="000001EE531BD0E0"/>
+    <token id="000001EE531BCB40" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="575" column="34" str="leBool" scope="000001EE52FFF590" type="name"/>
+    <token id="000001EE531BD0E0" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="575" column="41" str="locked" scope="000001EE52FFF590" type="name" varId="58" exprId="58" variable="000001EE53462718" astParent="000001EE531BD2C0"/>
+    <token id="000001EE531BCD20" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="575" column="47" str=")" scope="000001EE52FFF590" link="000001EE531BC900"/>
+    <token id="000001EE531BCD80" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" linenr="575" column="48" str=";" scope="000001EE52FFF590"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52FFF590" type="Global">
+      <functionList>
+        <function id="000001EE53483740" token="0000000000000000" tokenDef="000001EE531B55E0" name="lePixelBufferCreate" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52CA8560"/>
+          <arg nr="2" variable="000001EE52CA85B8"/>
+          <arg nr="3" variable="000001EE52CA8610"/>
+          <arg nr="4" variable="000001EE52CA8668"/>
+          <arg nr="5" variable="000001EE52CA86C0"/>
+        </function>
+        <function id="000001EE53482E80" token="0000000000000000" tokenDef="000001EE531B7BC0" name="lePixelBufferOffsetGet" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BA30"/>
+          <arg nr="2" variable="000001EE5273BA88"/>
+          <arg nr="3" variable="000001EE5273BAE0"/>
+        </function>
+        <function id="000001EE53481760" token="0000000000000000" tokenDef="000001EE531B6D20" name="lePixelBufferOffsetGet_Unsafe" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273B0A0"/>
+          <arg nr="2" variable="000001EE5273B0F8"/>
+          <arg nr="3" variable="000001EE5273B150"/>
+        </function>
+        <function id="000001EE53481940" token="0000000000000000" tokenDef="000001EE531B76E0" name="lePixelBufferGet" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BB40"/>
+          <arg nr="2" variable="000001EE5273BB98"/>
+          <arg nr="3" variable="000001EE5273BBF0"/>
+        </function>
+        <function id="000001EE53481260" token="0000000000000000" tokenDef="000001EE531B8B80" name="lePixelBufferGet_Unsafe" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273AD70"/>
+          <arg nr="2" variable="000001EE5273ADC8"/>
+          <arg nr="3" variable="000001EE5273AE20"/>
+        </function>
+        <function id="000001EE534819E0" token="0000000000000000" tokenDef="000001EE531BA8C0" name="lePixelBufferGetIndex" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53460500"/>
+          <arg nr="2" variable="000001EE53460558"/>
+        </function>
+        <function id="000001EE534825C0" token="0000000000000000" tokenDef="000001EE531BA080" name="lePixelBufferGetIndex_Unsafe" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53460E00"/>
+          <arg nr="2" variable="000001EE53460E58"/>
+        </function>
+        <function id="000001EE53482980" token="0000000000000000" tokenDef="000001EE531BAF20" name="lePixelBufferClipRect" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273B3D0"/>
+          <arg nr="2" variable="000001EE5273B428"/>
+          <arg nr="3" variable="000001EE5273B480"/>
+        </function>
+        <function id="000001EE53482AC0" token="0000000000000000" tokenDef="000001EE531BA200" name="lePixelBufferSet" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52E0E4C0"/>
+          <arg nr="2" variable="000001EE52E0E518"/>
+          <arg nr="3" variable="000001EE52E0E570"/>
+          <arg nr="4" variable="000001EE52E0E5C8"/>
+        </function>
+        <function id="000001EE53483380" token="0000000000000000" tokenDef="000001EE531BB5E0" name="lePixelBufferSet_Unsafe" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52E0E350"/>
+          <arg nr="2" variable="000001EE52E0E3A8"/>
+          <arg nr="3" variable="000001EE52E0E400"/>
+          <arg nr="4" variable="000001EE52E0E458"/>
+        </function>
+        <function id="000001EE53483560" token="0000000000000000" tokenDef="000001EE531BC240" name="lePixelBufferAreaFill" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52CA8780"/>
+          <arg nr="2" variable="000001EE52CA87D8"/>
+          <arg nr="3" variable="000001EE52CA8830"/>
+          <arg nr="4" variable="000001EE52CA8888"/>
+          <arg nr="5" variable="000001EE52CA88E0"/>
+          <arg nr="6" variable="000001EE52CA8938"/>
+        </function>
+        <function id="000001EE534837E0" token="0000000000000000" tokenDef="000001EE531BC7E0" name="lePixelBufferAreaFill_Unsafe" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52CA89A0"/>
+          <arg nr="2" variable="000001EE52CA89F8"/>
+          <arg nr="3" variable="000001EE52CA8A50"/>
+          <arg nr="4" variable="000001EE52CA8AA8"/>
+          <arg nr="5" variable="000001EE52CA8B00"/>
+          <arg nr="6" variable="000001EE52CA8B58"/>
+        </function>
+        <function id="000001EE534827A0" token="0000000000000000" tokenDef="000001EE531BD440" name="lePixelBufferCopy" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52CA8BC0"/>
+          <arg nr="2" variable="000001EE52CA8C18"/>
+          <arg nr="3" variable="000001EE52CA8C70"/>
+          <arg nr="4" variable="000001EE52CA8CC8"/>
+          <arg nr="5" variable="000001EE52CA8D20"/>
+        </function>
+        <function id="000001EE53482840" token="0000000000000000" tokenDef="000001EE531BDE00" name="lePixelBuffer_IsLocked" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531B6120"/>
+        </function>
+        <function id="000001EE53482C00" token="0000000000000000" tokenDef="000001EE531BD1A0" name="lePixelBuffer_SetLocked" type="Function" access="Public">
+          <arg nr="1" variable="000001EE534626C0"/>
+          <arg nr="2" variable="000001EE53462718"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273AD70" nameToken="000001EE531B9E40" typeStartToken="000001EE531BF480" typeEndToken="000001EE531B8640" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273ADC8" nameToken="000001EE531BAF80" typeStartToken="000001EE531BA3E0" typeEndToken="000001EE531BA3E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AE20" nameToken="000001EE531B9CC0" typeStartToken="000001EE531BA980" typeEndToken="000001EE531BA980" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B0A0" nameToken="000001EE531B78C0" typeStartToken="000001EE531BF360" typeEndToken="000001EE531B6960" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B0F8" nameToken="000001EE531B69C0" typeStartToken="000001EE531B70E0" typeEndToken="000001EE531B70E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B150" nameToken="000001EE531B7320" typeStartToken="000001EE531B7680" typeEndToken="000001EE531B7680" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B3D0" nameToken="000001EE531B9960" typeStartToken="000001EE531BF6C0" typeEndToken="000001EE531BAE60" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B428" nameToken="000001EE531BA860" typeStartToken="000001EE531BA7A0" typeEndToken="000001EE531BA800" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B480" nameToken="000001EE531BAA40" typeStartToken="000001EE531BAFE0" typeEndToken="000001EE531BB040" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BA30" nameToken="000001EE531B75C0" typeStartToken="000001EE531BEE80" typeEndToken="000001EE531B7800" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BA88" nameToken="000001EE531B80A0" typeStartToken="000001EE531B7260" typeEndToken="000001EE531B7260" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BAE0" nameToken="000001EE531B74A0" typeStartToken="000001EE531B6CC0" typeEndToken="000001EE531B6CC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BB40" nameToken="000001EE531B6FC0" typeStartToken="000001EE531BF540" typeEndToken="000001EE531B7EC0" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BB98" nameToken="000001EE531B7AA0" typeStartToken="000001EE531B7020" typeEndToken="000001EE531B7020" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BBF0" nameToken="000001EE531B7B60" typeStartToken="000001EE531B7B00" typeEndToken="000001EE531B7B00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8560" nameToken="000001EE531B58E0" typeStartToken="000001EE531B6240" typeEndToken="000001EE531B6240" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA85B8" nameToken="000001EE531B54C0" typeStartToken="000001EE531B6360" typeEndToken="000001EE531B6360" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8610" nameToken="000001EE531B5520" typeStartToken="000001EE531B53A0" typeEndToken="000001EE531B53A0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="true" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8668" nameToken="000001EE531B7DA0" typeStartToken="000001EE531B5AC0" typeEndToken="000001EE531B79E0" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA86C0" nameToken="000001EE531B7380" typeStartToken="000001EE531BF0C0" typeEndToken="000001EE531B7CE0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8780" nameToken="000001EE531BB280" typeStartToken="000001EE531BF1E0" typeEndToken="000001EE531BC2A0" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA87D8" nameToken="000001EE531BC720" typeStartToken="000001EE531BC8A0" typeEndToken="000001EE531BC8A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8830" nameToken="000001EE531BB940" typeStartToken="000001EE531BC360" typeEndToken="000001EE531BC360" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8888" nameToken="000001EE531BBA60" typeStartToken="000001EE531BB640" typeEndToken="000001EE531BB640" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA88E0" nameToken="000001EE531BB4C0" typeStartToken="000001EE531BB8E0" typeEndToken="000001EE531BB8E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8938" nameToken="000001EE531BB6A0" typeStartToken="000001EE531BB520" typeEndToken="000001EE531BB520" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="true" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA89A0" nameToken="000001EE531BDF80" typeStartToken="000001EE531BF600" typeEndToken="000001EE531BB340" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA89F8" nameToken="000001EE531BDB00" typeStartToken="000001EE531BD680" typeEndToken="000001EE531BD680" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8A50" nameToken="000001EE531BCE40" typeStartToken="000001EE531BDE60" typeEndToken="000001EE531BDE60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8AA8" nameToken="000001EE531BCEA0" typeStartToken="000001EE531BDBC0" typeEndToken="000001EE531BDBC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8B00" nameToken="000001EE531BD800" typeStartToken="000001EE531BD320" typeEndToken="000001EE531BD320" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8B58" nameToken="000001EE531BDD40" typeStartToken="000001EE531BD260" typeEndToken="000001EE531BD260" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8BC0" nameToken="000001EE531BDCE0" typeStartToken="000001EE531BE8E0" typeEndToken="000001EE531BCC00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8C18" nameToken="000001EE531BDC20" typeStartToken="000001EE531BD9E0" typeEndToken="000001EE531BD9E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8C70" nameToken="000001EE531BCFC0" typeStartToken="000001EE531BD7A0" typeEndToken="000001EE531BD7A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8CC8" nameToken="000001EE531BDDA0" typeStartToken="000001EE531BF2A0" typeEndToken="000001EE531BCC60" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8D20" nameToken="000001EE531BD8C0" typeStartToken="000001EE531BD500" typeEndToken="000001EE531BD860" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E350" nameToken="000001EE531BC420" typeStartToken="000001EE531BF5A0" typeEndToken="000001EE531BB7C0" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E3A8" nameToken="000001EE531BC5A0" typeStartToken="000001EE531BB460" typeEndToken="000001EE531BB460" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E400" nameToken="000001EE531BBCA0" typeStartToken="000001EE531BB3A0" typeEndToken="000001EE531BB3A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E458" nameToken="000001EE531BB2E0" typeStartToken="000001EE531BC0C0" typeEndToken="000001EE531BC0C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E4C0" nameToken="000001EE531BC000" typeStartToken="000001EE531BE340" typeEndToken="000001EE531BACE0" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E518" nameToken="000001EE531BC540" typeStartToken="000001EE531BBA00" typeEndToken="000001EE531BBA00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E570" nameToken="000001EE531BC840" typeStartToken="000001EE531BB160" typeEndToken="000001EE531BB160" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E5C8" nameToken="000001EE531BBEE0" typeStartToken="000001EE531BC180" typeEndToken="000001EE531BC180" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531B6120" nameToken="000001EE531BDFE0" typeStartToken="000001EE531BE1C0" typeEndToken="000001EE531BD980" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53460500" nameToken="000001EE531BA320" typeStartToken="000001EE531BF780" typeEndToken="000001EE531B9A20" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53460558" nameToken="000001EE531B9D20" typeStartToken="000001EE531BA4A0" typeEndToken="000001EE531BA4A0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53460E00" nameToken="000001EE531BA560" typeStartToken="000001EE531BED60" typeEndToken="000001EE531B9AE0" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53460E58" nameToken="000001EE531BA620" typeStartToken="000001EE531B9DE0" typeEndToken="000001EE531B9DE0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE534626C0" nameToken="000001EE531BCDE0" typeStartToken="000001EE531BE700" typeEndToken="000001EE531BCA20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53462718" nameToken="000001EE531BD0E0" typeStartToken="000001EE531BCB40" typeEndToken="000001EE531BCB40" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE52E16130">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E163F0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16E30">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16750">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16D50">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16D30">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16710">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16AB0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16DF0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16D70">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E169B0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16A30">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16A70">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16C10">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16D90">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16770">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16C50">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16790">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16DD0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E169D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16AF0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E166F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16970">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16730">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16DB0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E167B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16E10">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E167D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16810">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E167F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16830">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16850">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16890">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16870">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16B30">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16B70">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16CB0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16C70">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16BF0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E168B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E168F0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E168D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16950">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16910">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16A90">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16CF0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16C90">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16B10">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16990">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16930">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="lePixelBuffer" file="../src/config/default/gfx/legato/common/legato_pixelbuffer.h" line="90" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

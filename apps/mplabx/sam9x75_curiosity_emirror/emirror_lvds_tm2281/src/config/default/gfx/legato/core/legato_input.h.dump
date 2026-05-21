@@ -1,0 +1,955 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/core/legato_input.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/*******************************************************************************x Module for Microchip Graphics Library - Legato User Interface Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    legato_input.hxx  Summary:x    xx*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="38" column="1" str="/** \file legato_input.hx * @brief Legato input definitions.x *x * @details Defines events that are used in the UI library.  Eventsx * are created and stored for later processing during a library context&apos;s update loop.x */"/>
+    <tok fileIndex="0" linenr="44" column="1" str="#"/>
+    <tok fileIndex="0" linenr="44" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="44" column="9" str="LEGATO_INPUT_H"/>
+    <tok fileIndex="0" linenr="45" column="1" str="#"/>
+    <tok fileIndex="0" linenr="45" column="2" str="define"/>
+    <tok fileIndex="0" linenr="45" column="9" str="LEGATO_INPUT_H"/>
+    <tok fileIndex="0" linenr="47" column="1" str="#"/>
+    <tok fileIndex="0" linenr="47" column="2" str="include"/>
+    <tok fileIndex="0" linenr="47" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="48" column="1" str="#"/>
+    <tok fileIndex="0" linenr="48" column="2" str="include"/>
+    <tok fileIndex="0" linenr="48" column="10" str="&quot;gfx/legato/core/legato_event.h&quot;"/>
+    <tok fileIndex="0" linenr="50" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="51" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="52" column="1" str="// Section: Data Types and Constants"/>
+    <tok fileIndex="0" linenr="53" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="54" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="56" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="58" column="1" str="#"/>
+    <tok fileIndex="0" linenr="58" column="2" str="include"/>
+    <tok fileIndex="0" linenr="58" column="10" str="&quot;gfx/legato/widget/legato_widget.h&quot;"/>
+    <tok fileIndex="0" linenr="60" column="1" str="#"/>
+    <tok fileIndex="0" linenr="60" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="60" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="61" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="61" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="61" column="12" str="{"/>
+    <tok fileIndex="0" linenr="62" column="1" str="#"/>
+    <tok fileIndex="0" linenr="62" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="64" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="65" column="1" str="/**x  * @cond INTERNALx  */"/>
+    <tok fileIndex="0" linenr="68" column="1" str="#"/>
+    <tok fileIndex="0" linenr="68" column="2" str="define"/>
+    <tok fileIndex="0" linenr="68" column="9" str="LE_INPUT_PRIMARY_ID"/>
+    <tok fileIndex="0" linenr="68" column="32" str="0"/>
+    <tok fileIndex="0" linenr="69" column="1" str="#"/>
+    <tok fileIndex="0" linenr="69" column="2" str="define"/>
+    <tok fileIndex="0" linenr="69" column="9" str="LE_MAX_TOUCH_STATES"/>
+    <tok fileIndex="0" linenr="69" column="32" str="2"/>
+    <tok fileIndex="0" linenr="70" column="1" str="/**  * @endcond  *  */"/>
+    <tok fileIndex="0" linenr="75" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="77" column="1" str="/**x * @brief This enum represents gesture type IDs.x * @details This enum type defines the valid gesture types.x */"/>
+    <tok fileIndex="0" linenr="81" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="81" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="81" column="14" str="leGestureID"/>
+    <tok fileIndex="0" linenr="82" column="1" str="{"/>
+    <tok fileIndex="0" linenr="83" column="5" str="LE_GESTURE_NONE"/>
+    <tok fileIndex="0" linenr="83" column="21" str="="/>
+    <tok fileIndex="0" linenr="83" column="23" str="0"/>
+    <tok fileIndex="0" linenr="83" column="26" str="/**&lt; No event found. */"/>
+    <tok fileIndex="0" linenr="84" column="1" str="}"/>
+    <tok fileIndex="0" linenr="84" column="3" str="leGestureID"/>
+    <tok fileIndex="0" linenr="84" column="14" str=";"/>
+    <tok fileIndex="0" linenr="86" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="87" column="1" str="/* Enumeration:x    leKeyxx  Summary:x    All values possible for key entry from the legato keyboard widgetxx  Description:x    All values possible for key entry from the legato keyboard widgetxx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="99" column="1" str="/**x * @brief This enum represents legato keyboard entry.x * @details All values possible for key entry fromx * the legato keyboard widgetx */"/>
+    <tok fileIndex="0" linenr="104" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="104" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="104" column="14" str="leKey"/>
+    <tok fileIndex="0" linenr="105" column="1" str="{"/>
+    <tok fileIndex="0" linenr="106" column="5" str="KEY_NULL"/>
+    <tok fileIndex="0" linenr="106" column="14" str="="/>
+    <tok fileIndex="0" linenr="106" column="16" str="0"/>
+    <tok fileIndex="0" linenr="106" column="17" str=","/>
+    <tok fileIndex="0" linenr="107" column="5" str="KEY_ESCAPE"/>
+    <tok fileIndex="0" linenr="107" column="15" str=","/>
+    <tok fileIndex="0" linenr="108" column="5" str="KEY_F1"/>
+    <tok fileIndex="0" linenr="108" column="11" str=","/>
+    <tok fileIndex="0" linenr="109" column="5" str="KEY_F2"/>
+    <tok fileIndex="0" linenr="109" column="11" str=","/>
+    <tok fileIndex="0" linenr="110" column="5" str="KEY_F3"/>
+    <tok fileIndex="0" linenr="110" column="11" str=","/>
+    <tok fileIndex="0" linenr="111" column="5" str="KEY_F4"/>
+    <tok fileIndex="0" linenr="111" column="11" str=","/>
+    <tok fileIndex="0" linenr="112" column="5" str="KEY_F5"/>
+    <tok fileIndex="0" linenr="112" column="11" str=","/>
+    <tok fileIndex="0" linenr="113" column="5" str="KEY_F6"/>
+    <tok fileIndex="0" linenr="113" column="11" str=","/>
+    <tok fileIndex="0" linenr="114" column="5" str="KEY_F7"/>
+    <tok fileIndex="0" linenr="114" column="11" str=","/>
+    <tok fileIndex="0" linenr="115" column="5" str="KEY_F8"/>
+    <tok fileIndex="0" linenr="115" column="11" str=","/>
+    <tok fileIndex="0" linenr="116" column="5" str="KEY_F9"/>
+    <tok fileIndex="0" linenr="116" column="11" str=","/>
+    <tok fileIndex="0" linenr="117" column="5" str="KEY_F10"/>
+    <tok fileIndex="0" linenr="117" column="12" str=","/>
+    <tok fileIndex="0" linenr="118" column="5" str="KEY_F11"/>
+    <tok fileIndex="0" linenr="118" column="12" str=","/>
+    <tok fileIndex="0" linenr="119" column="5" str="KEY_F12"/>
+    <tok fileIndex="0" linenr="119" column="12" str=","/>
+    <tok fileIndex="0" linenr="120" column="5" str="KEY_PRINTSCREEN"/>
+    <tok fileIndex="0" linenr="120" column="20" str=","/>
+    <tok fileIndex="0" linenr="121" column="5" str="KEY_SCROLLLOCK"/>
+    <tok fileIndex="0" linenr="121" column="19" str=","/>
+    <tok fileIndex="0" linenr="122" column="5" str="KEY_PAUSE"/>
+    <tok fileIndex="0" linenr="122" column="14" str=","/>
+    <tok fileIndex="0" linenr="123" column="5" str="KEY_1"/>
+    <tok fileIndex="0" linenr="123" column="10" str=","/>
+    <tok fileIndex="0" linenr="124" column="5" str="KEY_2"/>
+    <tok fileIndex="0" linenr="124" column="10" str=","/>
+    <tok fileIndex="0" linenr="125" column="5" str="KEY_3"/>
+    <tok fileIndex="0" linenr="125" column="10" str=","/>
+    <tok fileIndex="0" linenr="126" column="5" str="KEY_4"/>
+    <tok fileIndex="0" linenr="126" column="10" str=","/>
+    <tok fileIndex="0" linenr="127" column="5" str="KEY_5"/>
+    <tok fileIndex="0" linenr="127" column="10" str=","/>
+    <tok fileIndex="0" linenr="128" column="5" str="KEY_6"/>
+    <tok fileIndex="0" linenr="128" column="10" str=","/>
+    <tok fileIndex="0" linenr="129" column="5" str="KEY_7"/>
+    <tok fileIndex="0" linenr="129" column="10" str=","/>
+    <tok fileIndex="0" linenr="130" column="5" str="KEY_8"/>
+    <tok fileIndex="0" linenr="130" column="10" str=","/>
+    <tok fileIndex="0" linenr="131" column="5" str="KEY_9"/>
+    <tok fileIndex="0" linenr="131" column="10" str=","/>
+    <tok fileIndex="0" linenr="132" column="5" str="KEY_0"/>
+    <tok fileIndex="0" linenr="132" column="10" str=","/>
+    <tok fileIndex="0" linenr="133" column="5" str="KEY_BACKQUOTE"/>
+    <tok fileIndex="0" linenr="133" column="18" str=","/>
+    <tok fileIndex="0" linenr="134" column="5" str="KEY_TAB"/>
+    <tok fileIndex="0" linenr="134" column="12" str=","/>
+    <tok fileIndex="0" linenr="135" column="5" str="KEY_CAPSLOCK"/>
+    <tok fileIndex="0" linenr="135" column="17" str=","/>
+    <tok fileIndex="0" linenr="136" column="5" str="KEY_BRACKET_LEFT"/>
+    <tok fileIndex="0" linenr="136" column="21" str=","/>
+    <tok fileIndex="0" linenr="137" column="5" str="KEY_BRACKET_RIGHT"/>
+    <tok fileIndex="0" linenr="137" column="22" str=","/>
+    <tok fileIndex="0" linenr="138" column="5" str="KEY_SLASH"/>
+    <tok fileIndex="0" linenr="138" column="14" str=","/>
+    <tok fileIndex="0" linenr="139" column="5" str="KEY_SEMICOLON"/>
+    <tok fileIndex="0" linenr="139" column="18" str=","/>
+    <tok fileIndex="0" linenr="140" column="5" str="KEY_QUOTE"/>
+    <tok fileIndex="0" linenr="140" column="14" str=","/>
+    <tok fileIndex="0" linenr="141" column="5" str="KEY_BACKSLASH"/>
+    <tok fileIndex="0" linenr="141" column="18" str=","/>
+    <tok fileIndex="0" linenr="142" column="5" str="KEY_EQUALS"/>
+    <tok fileIndex="0" linenr="142" column="15" str=","/>
+    <tok fileIndex="0" linenr="143" column="5" str="KEY_BACKSPACE"/>
+    <tok fileIndex="0" linenr="143" column="18" str=","/>
+    <tok fileIndex="0" linenr="144" column="5" str="KEY_MINUS"/>
+    <tok fileIndex="0" linenr="144" column="14" str=","/>
+    <tok fileIndex="0" linenr="145" column="5" str="KEY_COMMA"/>
+    <tok fileIndex="0" linenr="145" column="14" str=","/>
+    <tok fileIndex="0" linenr="146" column="5" str="KEY_ENTER"/>
+    <tok fileIndex="0" linenr="146" column="14" str=","/>
+    <tok fileIndex="0" linenr="147" column="5" str="KEY_PERIOD"/>
+    <tok fileIndex="0" linenr="147" column="15" str=","/>
+    <tok fileIndex="0" linenr="148" column="5" str="KEY_A"/>
+    <tok fileIndex="0" linenr="148" column="10" str=","/>
+    <tok fileIndex="0" linenr="149" column="5" str="KEY_B"/>
+    <tok fileIndex="0" linenr="149" column="10" str=","/>
+    <tok fileIndex="0" linenr="150" column="5" str="KEY_C"/>
+    <tok fileIndex="0" linenr="150" column="10" str=","/>
+    <tok fileIndex="0" linenr="151" column="5" str="KEY_D"/>
+    <tok fileIndex="0" linenr="151" column="10" str=","/>
+    <tok fileIndex="0" linenr="152" column="5" str="KEY_E"/>
+    <tok fileIndex="0" linenr="152" column="10" str=","/>
+    <tok fileIndex="0" linenr="153" column="5" str="KEY_F"/>
+    <tok fileIndex="0" linenr="153" column="10" str=","/>
+    <tok fileIndex="0" linenr="154" column="5" str="KEY_G"/>
+    <tok fileIndex="0" linenr="154" column="10" str=","/>
+    <tok fileIndex="0" linenr="155" column="5" str="KEY_H"/>
+    <tok fileIndex="0" linenr="155" column="10" str=","/>
+    <tok fileIndex="0" linenr="156" column="5" str="KEY_I"/>
+    <tok fileIndex="0" linenr="156" column="10" str=","/>
+    <tok fileIndex="0" linenr="157" column="5" str="KEY_J"/>
+    <tok fileIndex="0" linenr="157" column="10" str=","/>
+    <tok fileIndex="0" linenr="158" column="5" str="KEY_K"/>
+    <tok fileIndex="0" linenr="158" column="10" str=","/>
+    <tok fileIndex="0" linenr="159" column="5" str="KEY_L"/>
+    <tok fileIndex="0" linenr="159" column="10" str=","/>
+    <tok fileIndex="0" linenr="160" column="5" str="KEY_M"/>
+    <tok fileIndex="0" linenr="160" column="10" str=","/>
+    <tok fileIndex="0" linenr="161" column="5" str="KEY_N"/>
+    <tok fileIndex="0" linenr="161" column="10" str=","/>
+    <tok fileIndex="0" linenr="162" column="5" str="KEY_O"/>
+    <tok fileIndex="0" linenr="162" column="10" str=","/>
+    <tok fileIndex="0" linenr="163" column="5" str="KEY_P"/>
+    <tok fileIndex="0" linenr="163" column="10" str=","/>
+    <tok fileIndex="0" linenr="164" column="5" str="KEY_Q"/>
+    <tok fileIndex="0" linenr="164" column="10" str=","/>
+    <tok fileIndex="0" linenr="165" column="5" str="KEY_R"/>
+    <tok fileIndex="0" linenr="165" column="10" str=","/>
+    <tok fileIndex="0" linenr="166" column="5" str="KEY_S"/>
+    <tok fileIndex="0" linenr="166" column="10" str=","/>
+    <tok fileIndex="0" linenr="167" column="5" str="KEY_T"/>
+    <tok fileIndex="0" linenr="167" column="10" str=","/>
+    <tok fileIndex="0" linenr="168" column="5" str="KEY_U"/>
+    <tok fileIndex="0" linenr="168" column="10" str=","/>
+    <tok fileIndex="0" linenr="169" column="5" str="KEY_V"/>
+    <tok fileIndex="0" linenr="169" column="10" str=","/>
+    <tok fileIndex="0" linenr="170" column="5" str="KEY_W"/>
+    <tok fileIndex="0" linenr="170" column="10" str=","/>
+    <tok fileIndex="0" linenr="171" column="5" str="KEY_X"/>
+    <tok fileIndex="0" linenr="171" column="10" str=","/>
+    <tok fileIndex="0" linenr="172" column="5" str="KEY_Y"/>
+    <tok fileIndex="0" linenr="172" column="10" str=","/>
+    <tok fileIndex="0" linenr="173" column="5" str="KEY_Z"/>
+    <tok fileIndex="0" linenr="173" column="10" str=","/>
+    <tok fileIndex="0" linenr="174" column="5" str="KEY_SPACE"/>
+    <tok fileIndex="0" linenr="174" column="14" str=","/>
+    <tok fileIndex="0" linenr="175" column="5" str="KEY_LCTRL"/>
+    <tok fileIndex="0" linenr="175" column="14" str=","/>
+    <tok fileIndex="0" linenr="176" column="5" str="KEY_RCTRL"/>
+    <tok fileIndex="0" linenr="176" column="14" str=","/>
+    <tok fileIndex="0" linenr="177" column="5" str="KEY_LSHIFT"/>
+    <tok fileIndex="0" linenr="177" column="15" str=","/>
+    <tok fileIndex="0" linenr="178" column="5" str="KEY_RSHIFT"/>
+    <tok fileIndex="0" linenr="178" column="15" str=","/>
+    <tok fileIndex="0" linenr="179" column="5" str="KEY_LALT"/>
+    <tok fileIndex="0" linenr="179" column="13" str=","/>
+    <tok fileIndex="0" linenr="180" column="5" str="KEY_RALT"/>
+    <tok fileIndex="0" linenr="180" column="13" str=","/>
+    <tok fileIndex="0" linenr="181" column="5" str="KEY_LMETA"/>
+    <tok fileIndex="0" linenr="181" column="14" str=","/>
+    <tok fileIndex="0" linenr="182" column="5" str="KEY_RMETA"/>
+    <tok fileIndex="0" linenr="182" column="14" str=","/>
+    <tok fileIndex="0" linenr="183" column="5" str="KEY_INSERT"/>
+    <tok fileIndex="0" linenr="183" column="15" str=","/>
+    <tok fileIndex="0" linenr="184" column="5" str="KEY_HOME"/>
+    <tok fileIndex="0" linenr="184" column="13" str=","/>
+    <tok fileIndex="0" linenr="185" column="5" str="KEY_PAGEUP"/>
+    <tok fileIndex="0" linenr="185" column="15" str=","/>
+    <tok fileIndex="0" linenr="186" column="5" str="KEY_END"/>
+    <tok fileIndex="0" linenr="186" column="12" str=","/>
+    <tok fileIndex="0" linenr="187" column="5" str="KEY_PAGEDOWN"/>
+    <tok fileIndex="0" linenr="187" column="17" str=","/>
+    <tok fileIndex="0" linenr="188" column="5" str="KEY_RIGHT"/>
+    <tok fileIndex="0" linenr="188" column="14" str=","/>
+    <tok fileIndex="0" linenr="189" column="5" str="KEY_LEFT"/>
+    <tok fileIndex="0" linenr="189" column="13" str=","/>
+    <tok fileIndex="0" linenr="190" column="5" str="KEY_DOWN"/>
+    <tok fileIndex="0" linenr="190" column="13" str=","/>
+    <tok fileIndex="0" linenr="191" column="5" str="KEY_UP"/>
+    <tok fileIndex="0" linenr="191" column="11" str=","/>
+    <tok fileIndex="0" linenr="192" column="5" str="KEY_NUMLOCK"/>
+    <tok fileIndex="0" linenr="192" column="16" str=","/>
+    <tok fileIndex="0" linenr="193" column="5" str="KEY_KP_DIVIDE"/>
+    <tok fileIndex="0" linenr="193" column="18" str=","/>
+    <tok fileIndex="0" linenr="194" column="5" str="KEY_KP_MULTIPLY"/>
+    <tok fileIndex="0" linenr="194" column="20" str=","/>
+    <tok fileIndex="0" linenr="195" column="5" str="KEY_KP_MINUS"/>
+    <tok fileIndex="0" linenr="195" column="17" str=","/>
+    <tok fileIndex="0" linenr="196" column="5" str="KEY_KP_PLUS"/>
+    <tok fileIndex="0" linenr="196" column="16" str=","/>
+    <tok fileIndex="0" linenr="197" column="5" str="KEY_KP_ENTER"/>
+    <tok fileIndex="0" linenr="197" column="17" str=","/>
+    <tok fileIndex="0" linenr="198" column="5" str="KEY_KP_1"/>
+    <tok fileIndex="0" linenr="198" column="13" str=","/>
+    <tok fileIndex="0" linenr="199" column="5" str="KEY_KP_2"/>
+    <tok fileIndex="0" linenr="199" column="13" str=","/>
+    <tok fileIndex="0" linenr="200" column="5" str="KEY_KP_3"/>
+    <tok fileIndex="0" linenr="200" column="13" str=","/>
+    <tok fileIndex="0" linenr="201" column="5" str="KEY_KP_4"/>
+    <tok fileIndex="0" linenr="201" column="13" str=","/>
+    <tok fileIndex="0" linenr="202" column="5" str="KEY_KP_5"/>
+    <tok fileIndex="0" linenr="202" column="13" str=","/>
+    <tok fileIndex="0" linenr="203" column="5" str="KEY_KP_6"/>
+    <tok fileIndex="0" linenr="203" column="13" str=","/>
+    <tok fileIndex="0" linenr="204" column="5" str="KEY_KP_7"/>
+    <tok fileIndex="0" linenr="204" column="13" str=","/>
+    <tok fileIndex="0" linenr="205" column="5" str="KEY_KP_8"/>
+    <tok fileIndex="0" linenr="205" column="13" str=","/>
+    <tok fileIndex="0" linenr="206" column="5" str="KEY_KP_9"/>
+    <tok fileIndex="0" linenr="206" column="13" str=","/>
+    <tok fileIndex="0" linenr="207" column="5" str="KEY_KP_0"/>
+    <tok fileIndex="0" linenr="207" column="13" str=","/>
+    <tok fileIndex="0" linenr="208" column="5" str="KEY_KP_PERIOD"/>
+    <tok fileIndex="0" linenr="208" column="18" str=","/>
+    <tok fileIndex="0" linenr="209" column="5" str="KEY_LAST"/>
+    <tok fileIndex="0" linenr="209" column="14" str="="/>
+    <tok fileIndex="0" linenr="209" column="16" str="KEY_KP_PERIOD"/>
+    <tok fileIndex="0" linenr="210" column="1" str="}"/>
+    <tok fileIndex="0" linenr="210" column="3" str="leKey"/>
+    <tok fileIndex="0" linenr="210" column="8" str=";"/>
+    <tok fileIndex="0" linenr="212" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="213" column="1" str="/**x * @brief This enum represents key entry for legato mouse input.x * @details All values possible for mouse key entry from the legatox * mouse input.x */"/>
+    <tok fileIndex="0" linenr="218" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="218" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="218" column="14" str="leMouseButton"/>
+    <tok fileIndex="0" linenr="219" column="1" str="{"/>
+    <tok fileIndex="0" linenr="220" column="5" str="BUTTON_NONE"/>
+    <tok fileIndex="0" linenr="220" column="17" str="="/>
+    <tok fileIndex="0" linenr="220" column="19" str="0"/>
+    <tok fileIndex="0" linenr="220" column="20" str=","/>
+    <tok fileIndex="0" linenr="221" column="5" str="BUTTON_LEFT"/>
+    <tok fileIndex="0" linenr="221" column="16" str=","/>
+    <tok fileIndex="0" linenr="222" column="5" str="BUTTON_MIDDLE"/>
+    <tok fileIndex="0" linenr="222" column="18" str=","/>
+    <tok fileIndex="0" linenr="223" column="5" str="BUTTON_RIGHT"/>
+    <tok fileIndex="0" linenr="223" column="17" str=","/>
+    <tok fileIndex="0" linenr="224" column="5" str="BUTTON_WHEEL_UP"/>
+    <tok fileIndex="0" linenr="224" column="20" str=","/>
+    <tok fileIndex="0" linenr="225" column="5" str="BUTTON_WHEEL_DOWN"/>
+    <tok fileIndex="0" linenr="225" column="22" str=","/>
+    <tok fileIndex="0" linenr="226" column="5" str="BUTTON_LAST"/>
+    <tok fileIndex="0" linenr="226" column="17" str="="/>
+    <tok fileIndex="0" linenr="226" column="19" str="BUTTON_WHEEL_DOWN"/>
+    <tok fileIndex="0" linenr="227" column="1" str="}"/>
+    <tok fileIndex="0" linenr="227" column="3" str="leMouseButton"/>
+    <tok fileIndex="0" linenr="227" column="16" str=";"/>
+    <tok fileIndex="0" linenr="229" column="1" str="#"/>
+    <tok fileIndex="0" linenr="229" column="2" str="define"/>
+    <tok fileIndex="0" linenr="229" column="9" str="NUM_KEYS"/>
+    <tok fileIndex="0" linenr="229" column="21" str="KEY_LAST"/>
+    <tok fileIndex="0" linenr="229" column="30" str="+"/>
+    <tok fileIndex="0" linenr="229" column="32" str="1"/>
+    <tok fileIndex="0" linenr="230" column="1" str="#"/>
+    <tok fileIndex="0" linenr="230" column="2" str="define"/>
+    <tok fileIndex="0" linenr="230" column="9" str="NUM_BUTTONS"/>
+    <tok fileIndex="0" linenr="230" column="21" str="BUTTON_LAST"/>
+    <tok fileIndex="0" linenr="230" column="33" str="+"/>
+    <tok fileIndex="0" linenr="230" column="35" str="1"/>
+    <tok fileIndex="0" linenr="232" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="233" column="1" str="/**x * @brief This struct represents a touch state.x * @details A touch state has valid touch indicator and touch coordinate location.x * mouse input.x */"/>
+    <tok fileIndex="0" linenr="238" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="238" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="238" column="16" str="leTouchState"/>
+    <tok fileIndex="0" linenr="239" column="1" str="{"/>
+    <tok fileIndex="0" linenr="240" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="240" column="14" str="valid"/>
+    <tok fileIndex="0" linenr="240" column="19" str=";"/>
+    <tok fileIndex="0" linenr="240" column="21" str="/**&lt; Valid touch. */"/>
+    <tok fileIndex="0" linenr="241" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="241" column="13" str="x"/>
+    <tok fileIndex="0" linenr="241" column="14" str=";"/>
+    <tok fileIndex="0" linenr="241" column="16" str="/**&lt; x coordinate location. */"/>
+    <tok fileIndex="0" linenr="242" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="242" column="13" str="y"/>
+    <tok fileIndex="0" linenr="242" column="14" str=";"/>
+    <tok fileIndex="0" linenr="242" column="16" str="/**&lt; y coordinate location. */"/>
+    <tok fileIndex="0" linenr="243" column="1" str="}"/>
+    <tok fileIndex="0" linenr="243" column="3" str="leTouchState"/>
+    <tok fileIndex="0" linenr="243" column="15" str=";"/>
+    <tok fileIndex="0" linenr="245" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="246" column="1" str="/**x * @brief This struct represents input state.x * @details Input state maintains a history of touch states; currently legato keepsx * track of the last touch state only.x */"/>
+    <tok fileIndex="0" linenr="251" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="251" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="251" column="16" str="leInputState"/>
+    <tok fileIndex="0" linenr="252" column="1" str="{"/>
+    <tok fileIndex="0" linenr="253" column="5" str="leBool"/>
+    <tok fileIndex="0" linenr="253" column="12" str="enabled"/>
+    <tok fileIndex="0" linenr="253" column="19" str=";"/>
+    <tok fileIndex="0" linenr="255" column="5" str="leTouchState"/>
+    <tok fileIndex="0" linenr="255" column="18" str="touch"/>
+    <tok fileIndex="0" linenr="255" column="23" str="["/>
+    <tok fileIndex="0" linenr="255" column="24" str="LE_MAX_TOUCH_STATES"/>
+    <tok fileIndex="0" linenr="255" column="43" str="]"/>
+    <tok fileIndex="0" linenr="255" column="44" str=";"/>
+    <tok fileIndex="0" linenr="256" column="5" str="//uint8_t keyState[KEY_LAST];  // change to bitset?"/>
+    <tok fileIndex="0" linenr="257" column="5" str="//leMouseState mouse;"/>
+    <tok fileIndex="0" linenr="259" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="259" column="13" str="driverAdjustX"/>
+    <tok fileIndex="0" linenr="259" column="26" str=";"/>
+    <tok fileIndex="0" linenr="260" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="260" column="13" str="driverAdjustY"/>
+    <tok fileIndex="0" linenr="260" column="26" str=";"/>
+    <tok fileIndex="0" linenr="262" column="1" str="}"/>
+    <tok fileIndex="0" linenr="262" column="3" str="leInputState"/>
+    <tok fileIndex="0" linenr="262" column="15" str=";"/>
+    <tok fileIndex="0" linenr="264" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="265" column="1" str="/**x  * @cond INTERNALx  */"/>
+    <tok fileIndex="0" linenr="268" column="1" str="leInputState"/>
+    <tok fileIndex="0" linenr="268" column="13" str="*"/>
+    <tok fileIndex="0" linenr="268" column="15" str="_leGetInputState"/>
+    <tok fileIndex="0" linenr="268" column="31" str="("/>
+    <tok fileIndex="0" linenr="268" column="32" str="void"/>
+    <tok fileIndex="0" linenr="268" column="36" str=")"/>
+    <tok fileIndex="0" linenr="268" column="37" str=";"/>
+    <tok fileIndex="0" linenr="270" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="270" column="10" str="leInput_Init"/>
+    <tok fileIndex="0" linenr="270" column="22" str="("/>
+    <tok fileIndex="0" linenr="270" column="23" str="void"/>
+    <tok fileIndex="0" linenr="270" column="27" str=")"/>
+    <tok fileIndex="0" linenr="270" column="28" str=";"/>
+    <tok fileIndex="0" linenr="271" column="1" str="void"/>
+    <tok fileIndex="0" linenr="271" column="6" str="leInput_Shutdown"/>
+    <tok fileIndex="0" linenr="271" column="22" str="("/>
+    <tok fileIndex="0" linenr="271" column="23" str="void"/>
+    <tok fileIndex="0" linenr="271" column="27" str=")"/>
+    <tok fileIndex="0" linenr="271" column="28" str=";"/>
+    <tok fileIndex="0" linenr="272" column="1" str="/**x  * @endcondx  *x  */"/>
+    <tok fileIndex="0" linenr="278" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="279" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="280" column="1" str="// Section: Routines"/>
+    <tok fileIndex="0" linenr="281" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="282" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="284" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="285" column="1" str="/* Function:x    leBool leInput_GetEnabled()xx  Summary:x    Returns the input enabled status of the current contextxx  Description:x    Returns the input enabled status of the current contextxx  Parameters:x    x    x  Returns:x    leBoolx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="303" column="1" str="/**x * @brief Get input enabled status.x * @details Returns the input enabled status of the current context.x * @codex * leBool status = leInput_GetEnabled();x * @endcodex * @param void.x * @return LE_TRUE if input is enabled, otherwise LE_FALSE.x */"/>
+    <tok fileIndex="0" linenr="312" column="1" str="leBool"/>
+    <tok fileIndex="0" linenr="312" column="8" str="leInput_GetEnabled"/>
+    <tok fileIndex="0" linenr="312" column="26" str="("/>
+    <tok fileIndex="0" linenr="312" column="27" str="void"/>
+    <tok fileIndex="0" linenr="312" column="31" str=")"/>
+    <tok fileIndex="0" linenr="312" column="32" str=";"/>
+    <tok fileIndex="0" linenr="314" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="315" column="1" str="/* Function:x    leResult leInput_SetEnabled(leBool enable)xx  Summary:x    Sets the input status of the current context with the specified input argument xx  Description:x    Sets the input status of the current context with the specified input argumentxx  Parameters:x    leBoolx    x  Returns:x    leResultx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="333" column="1" str="/**x * @brief Set input enabled status.x * @details Sets the input status of the current context to &lt;span class=&quot;param&quot;&gt;enable&lt;/span&gt;.x * @codex * leBool enable = true;x * leResult res = leInput_SetEnabled(enable);x * @endcodex * @param enable the new status.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="343" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="343" column="10" str="leInput_SetEnabled"/>
+    <tok fileIndex="0" linenr="343" column="28" str="("/>
+    <tok fileIndex="0" linenr="343" column="29" str="leBool"/>
+    <tok fileIndex="0" linenr="343" column="36" str="enable"/>
+    <tok fileIndex="0" linenr="343" column="42" str=")"/>
+    <tok fileIndex="0" linenr="343" column="43" str=";"/>
+    <tok fileIndex="0" linenr="345" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="346" column="1" str="/* Function:x    leResult leInput_InjectTouchDown(uint32_t id, int32_t x, int32_t y)xx  Summary:x    Register and track the touch down event and queue it for handling by associated widgets xx  Description:x    Register and track the touch down event and queue it for handling by associated widgetsxx  Parameters:x    uint32_tx    int32_t xx    int32_t yx    x  Returns:x    leResultx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="366" column="1" str="/**x * @brief Inject touch down event.x * @details Injects a touch down event for &lt;span class=&quot;param&quot;&gt;id&lt;/span&gt;x * at location &lt;span class=&quot;param&quot;&gt;x&lt;/span&gt;, &lt;span class=&quot;param&quot;&gt;y&lt;/span&gt;.x * @codex * leBool enable = true;x * leResult res = leInput_InjectTouchDown(id, x, y);x * @endcodex * @param id is the touch input id.x * @param x is the x coordinate.x * @param y is the y coordinate.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="379" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="379" column="10" str="leInput_InjectTouchDown"/>
+    <tok fileIndex="0" linenr="379" column="33" str="("/>
+    <tok fileIndex="0" linenr="379" column="34" str="uint32_t"/>
+    <tok fileIndex="0" linenr="379" column="43" str="id"/>
+    <tok fileIndex="0" linenr="379" column="45" str=","/>
+    <tok fileIndex="0" linenr="379" column="47" str="int32_t"/>
+    <tok fileIndex="0" linenr="379" column="55" str="x"/>
+    <tok fileIndex="0" linenr="379" column="56" str=","/>
+    <tok fileIndex="0" linenr="379" column="58" str="int32_t"/>
+    <tok fileIndex="0" linenr="379" column="66" str="y"/>
+    <tok fileIndex="0" linenr="379" column="67" str=")"/>
+    <tok fileIndex="0" linenr="379" column="68" str=";"/>
+    <tok fileIndex="0" linenr="381" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="382" column="1" str="/* Function:x    leResult leInput_InjectTouchUp(uint32_t id, int32_t x, int32_t y)xx  Summary:x    Register and track the touch up event and queue it for handling by associated widgetsxx  Description:x    Register and track the touch up event and queue it for handling by associated widgetsxx  Parameters:x    uint32_tx    int32_t xx    int32_t yx    x  Returns:x    leResultx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="402" column="1" str="/**x * @brief Inject touch up event.x * @details Injects a touch up event for &lt;span class=&quot;param&quot;&gt;id&lt;/span&gt;x * at location &lt;span class=&quot;param&quot;&gt;x&lt;/span&gt;, &lt;span class=&quot;param&quot;&gt;y&lt;/span&gt;.x * @codex * leBool enable = true;x * leResult res = leInput_InjectTouchDown(id, x, y);x * @endcodex * @param id is the touch input id.x * @param x is the x coordinate.x * @param y is the y coordinate.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="415" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="415" column="10" str="leInput_InjectTouchUp"/>
+    <tok fileIndex="0" linenr="415" column="31" str="("/>
+    <tok fileIndex="0" linenr="415" column="32" str="uint32_t"/>
+    <tok fileIndex="0" linenr="415" column="41" str="id"/>
+    <tok fileIndex="0" linenr="415" column="43" str=","/>
+    <tok fileIndex="0" linenr="415" column="45" str="int32_t"/>
+    <tok fileIndex="0" linenr="415" column="53" str="x"/>
+    <tok fileIndex="0" linenr="415" column="54" str=","/>
+    <tok fileIndex="0" linenr="415" column="56" str="int32_t"/>
+    <tok fileIndex="0" linenr="415" column="64" str="y"/>
+    <tok fileIndex="0" linenr="415" column="65" str=")"/>
+    <tok fileIndex="0" linenr="415" column="66" str=";"/>
+    <tok fileIndex="0" linenr="417" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="418" column="1" str="/* Function:x    leResult leInput_InjectTouchMoved(uint32_t id, int32_t x, int32_t y)xx  Summary:x    Register and track the touch moved event and queue it for handling by associated widgetsxx  Description:x    Register and track the touch moved event and queue it for handling by associated widgetsxx  Parameters:x    uint32_tx    int32_t xx    int32_t yx    x  Returns:x    leResultx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="438" column="1" str="/**x * @brief Inject touch moved event.x * @details Injects a touch moved event for &lt;span class=&quot;param&quot;&gt;id&lt;/span&gt;x * at location &lt;span class=&quot;param&quot;&gt;x&lt;/span&gt;, &lt;span class=&quot;param&quot;&gt;y&lt;/span&gt;.x * @codex * leBool enable = true;x * leResult res = leInput_InjectTouchDown(id, x, y);x * @endcodex * @param id is the touch input id.x * @param x is the x coordinate.x * @param y is the y coordinate.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="451" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="451" column="10" str="leInput_InjectTouchMoved"/>
+    <tok fileIndex="0" linenr="451" column="34" str="("/>
+    <tok fileIndex="0" linenr="451" column="35" str="uint32_t"/>
+    <tok fileIndex="0" linenr="451" column="44" str="id"/>
+    <tok fileIndex="0" linenr="451" column="46" str=","/>
+    <tok fileIndex="0" linenr="451" column="48" str="int32_t"/>
+    <tok fileIndex="0" linenr="451" column="56" str="x"/>
+    <tok fileIndex="0" linenr="451" column="57" str=","/>
+    <tok fileIndex="0" linenr="451" column="59" str="int32_t"/>
+    <tok fileIndex="0" linenr="451" column="67" str="y"/>
+    <tok fileIndex="0" linenr="451" column="68" str=")"/>
+    <tok fileIndex="0" linenr="451" column="69" str=";"/>
+    <tok fileIndex="0" linenr="453" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="454" column="1" str="/**x  * @cond INTERNALx  *x  */"/>
+    <tok fileIndex="0" linenr="458" column="1" str="// alternative input APIs (not yet implemented)"/>
+    <tok fileIndex="0" linenr="460" column="1" str="/*xleResult leInput_InjectGesture(leGesture id, int32_t x, int32_t y);xxleResult leInput_InjectKeyDown(leKey key);xleResult leInput_InjectKeyUp(leKey key);xxleResult leInput_InjectMouseButtonDown(leMouseButton button);xleResult leInput_InjectMouseButtonUp(leMouseButton button);xleResult leInput_InjectMouseMoved(int32_t x, int32_t y);*/"/>
+    <tok fileIndex="0" linenr="470" column="1" str="leEventResult"/>
+    <tok fileIndex="0" linenr="470" column="15" str="_leInput_HandleInputEvent"/>
+    <tok fileIndex="0" linenr="470" column="40" str="("/>
+    <tok fileIndex="0" linenr="470" column="41" str="leEvent"/>
+    <tok fileIndex="0" linenr="470" column="48" str="*"/>
+    <tok fileIndex="0" linenr="470" column="50" str="evt"/>
+    <tok fileIndex="0" linenr="470" column="53" str=")"/>
+    <tok fileIndex="0" linenr="470" column="54" str=";"/>
+    <tok fileIndex="0" linenr="471" column="1" str="/**x  * @endcondx  *x  */"/>
+    <tok fileIndex="0" linenr="476" column="1" str="#"/>
+    <tok fileIndex="0" linenr="476" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="476" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="477" column="1" str="}"/>
+    <tok fileIndex="0" linenr="478" column="1" str="#"/>
+    <tok fileIndex="0" linenr="478" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="480" column="1" str="#"/>
+    <tok fileIndex="0" linenr="480" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="480" column="8" str="/* LEGATO_INPUT_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="44" str="#ifndef LEGATO_INPUT_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="45" str="#define LEGATO_INPUT_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="47" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="48" str="#include &quot;gfx/legato/core/legato_event.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="58" str="#include &quot;gfx/legato/widget/legato_widget.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="60" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="62" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="68" str="#define LE_INPUT_PRIMARY_ID 0"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="69" str="#define LE_MAX_TOUCH_STATES 2"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="229" str="#define NUM_KEYS KEY_LAST + 1"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="230" str="#define NUM_BUTTONS BUTTON_LAST + 1"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="476" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="478" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_input.h" linenr="480" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LEGATO_INPUT_H" file="../src/config/default/gfx/legato/core/legato_input.h" line="45" column="9" usefile="../src/config/default/gfx/legato/core/legato_input.h" useline="44" usecolumn="9" is-known-value="true"/>
+    <macro name="LE_MAX_TOUCH_STATES" file="../src/config/default/gfx/legato/core/legato_input.h" line="69" column="9" usefile="../src/config/default/gfx/legato/core/legato_input.h" useline="255" usecolumn="24" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531A9100" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="81" column="9" str="enum" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531A9A60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="81" column="14" str="leGestureID" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531A9520" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="82" column="1" str="{" scope="000001EE52CA8130" link="000001EE531AA600"/>
+    <token id="000001EE531AA0C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="83" column="5" str="LE_GESTURE_NONE" scope="000001EE52CA8130" type="name" astParent="000001EE531A99A0"/>
+    <token id="000001EE531A99A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="83" column="21" str="=" scope="000001EE52CA8130" type="op" isAssignmentOp="true" values="000001EE52E168D0" astOperand1="000001EE531AA0C0" astOperand2="000001EE531AA6C0"/>
+    <token id="000001EE531AA6C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="83" column="23" str="0" scope="000001EE52CA8130" type="number" isInt="true" values="000001EE52E16730" astParent="000001EE531A99A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531AA600" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="84" column="1" str="}" scope="000001EE52CA8130" link="000001EE531A9520"/>
+    <token id="000001EE531A96A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="84" column="14" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531A9B80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="104" column="9" str="enum" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531AA7E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="104" column="14" str="leKey" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531A9C40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="105" column="1" str="{" scope="000001EE52CA8130" link="000001EE531AF9A0"/>
+    <token id="000001EE531AA660" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="106" column="5" str="KEY_NULL" scope="000001EE52CA8130" type="name" astParent="000001EE531AA3C0"/>
+    <token id="000001EE531AA3C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="106" column="14" str="=" scope="000001EE52CA8130" type="op" isAssignmentOp="true" values="000001EE52E16770" astParent="000001EE531A9160" astOperand1="000001EE531AA660" astOperand2="000001EE531AA4E0"/>
+    <token id="000001EE531AA4E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="106" column="16" str="0" scope="000001EE52CA8130" type="number" isInt="true" values="000001EE52E167D0" astParent="000001EE531AA3C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531A9160" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="106" column="17" str="," scope="000001EE52CA8130" astParent="000001EE531A91C0" astOperand1="000001EE531AA3C0" astOperand2="000001EE531AA5A0"/>
+    <token id="000001EE531AA5A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="107" column="5" str="KEY_ESCAPE" scope="000001EE52CA8130" type="name" astParent="000001EE531A9160"/>
+    <token id="000001EE531A91C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="107" column="15" str="," scope="000001EE52CA8130" astParent="000001EE531A9700" astOperand1="000001EE531A9160" astOperand2="000001EE531A9220"/>
+    <token id="000001EE531A9220" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="108" column="5" str="KEY_F1" scope="000001EE52CA8130" type="name" astParent="000001EE531A91C0"/>
+    <token id="000001EE531A9700" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="108" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531A9DC0" astOperand1="000001EE531A91C0" astOperand2="000001EE531A9460"/>
+    <token id="000001EE531A9460" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="109" column="5" str="KEY_F2" scope="000001EE52CA8130" type="name" astParent="000001EE531A9700"/>
+    <token id="000001EE531A9DC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="109" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531A9AC0" astOperand1="000001EE531A9700" astOperand2="000001EE531A9940"/>
+    <token id="000001EE531A9940" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="110" column="5" str="KEY_F3" scope="000001EE52CA8130" type="name" astParent="000001EE531A9DC0"/>
+    <token id="000001EE531A9AC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="110" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531A9E20" astOperand1="000001EE531A9DC0" astOperand2="000001EE531A92E0"/>
+    <token id="000001EE531A92E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="111" column="5" str="KEY_F4" scope="000001EE52CA8130" type="name" astParent="000001EE531A9AC0"/>
+    <token id="000001EE531A9E20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="111" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531A9E80" astOperand1="000001EE531A9AC0" astOperand2="000001EE531A9CA0"/>
+    <token id="000001EE531A9CA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="112" column="5" str="KEY_F5" scope="000001EE52CA8130" type="name" astParent="000001EE531A9E20"/>
+    <token id="000001EE531A9E80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="112" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531A9F40" astOperand1="000001EE531A9E20" astOperand2="000001EE531A9EE0"/>
+    <token id="000001EE531A9EE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="113" column="5" str="KEY_F6" scope="000001EE52CA8130" type="name" astParent="000001EE531A9E80"/>
+    <token id="000001EE531A9F40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="113" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531AA120" astOperand1="000001EE531A9E80" astOperand2="000001EE531A9340"/>
+    <token id="000001EE531A9340" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="114" column="5" str="KEY_F7" scope="000001EE52CA8130" type="name" astParent="000001EE531A9F40"/>
+    <token id="000001EE531AA120" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="114" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531AA180" astOperand1="000001EE531A9F40" astOperand2="000001EE531A9FA0"/>
+    <token id="000001EE531A9FA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="115" column="5" str="KEY_F8" scope="000001EE52CA8130" type="name" astParent="000001EE531AA120"/>
+    <token id="000001EE531AA180" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="115" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531AA1E0" astOperand1="000001EE531AA120" astOperand2="000001EE531A9400"/>
+    <token id="000001EE531A9400" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="116" column="5" str="KEY_F9" scope="000001EE52CA8130" type="name" astParent="000001EE531AA180"/>
+    <token id="000001EE531AA1E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="116" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531A94C0" astOperand1="000001EE531AA180" astOperand2="000001EE531AA240"/>
+    <token id="000001EE531AA240" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="117" column="5" str="KEY_F10" scope="000001EE52CA8130" type="name" astParent="000001EE531AA1E0"/>
+    <token id="000001EE531A94C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="117" column="12" str="," scope="000001EE52CA8130" astParent="000001EE531A95E0" astOperand1="000001EE531AA1E0" astOperand2="000001EE531A9580"/>
+    <token id="000001EE531A9580" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="118" column="5" str="KEY_F11" scope="000001EE52CA8130" type="name" astParent="000001EE531A94C0"/>
+    <token id="000001EE531A95E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="118" column="12" str="," scope="000001EE52CA8130" astParent="000001EE531A9760" astOperand1="000001EE531A94C0" astOperand2="000001EE531A9640"/>
+    <token id="000001EE531A9640" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="119" column="5" str="KEY_F12" scope="000001EE52CA8130" type="name" astParent="000001EE531A95E0"/>
+    <token id="000001EE531A9760" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="119" column="12" str="," scope="000001EE52CA8130" astParent="000001EE531AB0E0" astOperand1="000001EE531A95E0" astOperand2="000001EE531A97C0"/>
+    <token id="000001EE531A97C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="120" column="5" str="KEY_PRINTSCREEN" scope="000001EE52CA8130" type="name" astParent="000001EE531A9760"/>
+    <token id="000001EE531AB0E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="120" column="20" str="," scope="000001EE52CA8130" astParent="000001EE531ABF80" astOperand1="000001EE531A9760" astOperand2="000001EE531ABC80"/>
+    <token id="000001EE531ABC80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="121" column="5" str="KEY_SCROLLLOCK" scope="000001EE52CA8130" type="name" astParent="000001EE531AB0E0"/>
+    <token id="000001EE531ABF80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="121" column="19" str="," scope="000001EE52CA8130" astParent="000001EE531AAE40" astOperand1="000001EE531AB0E0" astOperand2="000001EE531AAF60"/>
+    <token id="000001EE531AAF60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="122" column="5" str="KEY_PAUSE" scope="000001EE52CA8130" type="name" astParent="000001EE531ABF80"/>
+    <token id="000001EE531AAE40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="122" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531ABC20" astOperand1="000001EE531ABF80" astOperand2="000001EE531AB140"/>
+    <token id="000001EE531AB140" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="123" column="5" str="KEY_1" scope="000001EE52CA8130" type="name" astParent="000001EE531AAE40"/>
+    <token id="000001EE531ABC20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="123" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531ABA40" astOperand1="000001EE531AAE40" astOperand2="000001EE531AABA0"/>
+    <token id="000001EE531AABA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="124" column="5" str="KEY_2" scope="000001EE52CA8130" type="name" astParent="000001EE531ABC20"/>
+    <token id="000001EE531ABA40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="124" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AAAE0" astOperand1="000001EE531ABC20" astOperand2="000001EE531AB020"/>
+    <token id="000001EE531AB020" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="125" column="5" str="KEY_3" scope="000001EE52CA8130" type="name" astParent="000001EE531ABA40"/>
+    <token id="000001EE531AAAE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="125" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AB860" astOperand1="000001EE531ABA40" astOperand2="000001EE531AAEA0"/>
+    <token id="000001EE531AAEA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="126" column="5" str="KEY_4" scope="000001EE52CA8130" type="name" astParent="000001EE531AAAE0"/>
+    <token id="000001EE531AB860" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="126" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AAC60" astOperand1="000001EE531AAAE0" astOperand2="000001EE531AB8C0"/>
+    <token id="000001EE531AB8C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="127" column="5" str="KEY_5" scope="000001EE52CA8130" type="name" astParent="000001EE531AB860"/>
+    <token id="000001EE531AAC60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="127" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AB560" astOperand1="000001EE531AB860" astOperand2="000001EE531AA9C0"/>
+    <token id="000001EE531AA9C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="128" column="5" str="KEY_6" scope="000001EE52CA8130" type="name" astParent="000001EE531AAC60"/>
+    <token id="000001EE531AB560" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="128" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AB4A0" astOperand1="000001EE531AAC60" astOperand2="000001EE531AAF00"/>
+    <token id="000001EE531AAF00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="129" column="5" str="KEY_7" scope="000001EE52CA8130" type="name" astParent="000001EE531AB560"/>
+    <token id="000001EE531AB4A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="129" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AB6E0" astOperand1="000001EE531AB560" astOperand2="000001EE531AAFC0"/>
+    <token id="000001EE531AAFC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="130" column="5" str="KEY_8" scope="000001EE52CA8130" type="name" astParent="000001EE531AB4A0"/>
+    <token id="000001EE531AB6E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="130" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AB1A0" astOperand1="000001EE531AB4A0" astOperand2="000001EE531AB080"/>
+    <token id="000001EE531AB080" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="131" column="5" str="KEY_9" scope="000001EE52CA8130" type="name" astParent="000001EE531AB6E0"/>
+    <token id="000001EE531AB1A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="131" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AB3E0" astOperand1="000001EE531AB6E0" astOperand2="000001EE531AC040"/>
+    <token id="000001EE531AC040" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="132" column="5" str="KEY_0" scope="000001EE52CA8130" type="name" astParent="000001EE531AB1A0"/>
+    <token id="000001EE531AB3E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="132" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AAD20" astOperand1="000001EE531AB1A0" astOperand2="000001EE531AB200"/>
+    <token id="000001EE531AB200" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="133" column="5" str="KEY_BACKQUOTE" scope="000001EE52CA8130" type="name" astParent="000001EE531AB3E0"/>
+    <token id="000001EE531AAD20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="133" column="18" str="," scope="000001EE52CA8130" astParent="000001EE531AB260" astOperand1="000001EE531AB3E0" astOperand2="000001EE531AB920"/>
+    <token id="000001EE531AB920" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="134" column="5" str="KEY_TAB" scope="000001EE52CA8130" type="name" astParent="000001EE531AAD20"/>
+    <token id="000001EE531AB260" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="134" column="12" str="," scope="000001EE52CA8130" astParent="000001EE531ABE00" astOperand1="000001EE531AAD20" astOperand2="000001EE531ABEC0"/>
+    <token id="000001EE531ABEC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="135" column="5" str="KEY_CAPSLOCK" scope="000001EE52CA8130" type="name" astParent="000001EE531AB260"/>
+    <token id="000001EE531ABE00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="135" column="17" str="," scope="000001EE52CA8130" astParent="000001EE531AB320" astOperand1="000001EE531AB260" astOperand2="000001EE531ABFE0"/>
+    <token id="000001EE531ABFE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="136" column="5" str="KEY_BRACKET_LEFT" scope="000001EE52CA8130" type="name" astParent="000001EE531ABE00"/>
+    <token id="000001EE531AB320" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="136" column="21" str="," scope="000001EE52CA8130" astParent="000001EE531AB380" astOperand1="000001EE531ABE00" astOperand2="000001EE531ABCE0"/>
+    <token id="000001EE531ABCE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="137" column="5" str="KEY_BRACKET_RIGHT" scope="000001EE52CA8130" type="name" astParent="000001EE531AB320"/>
+    <token id="000001EE531AB380" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="137" column="22" str="," scope="000001EE52CA8130" astParent="000001EE531ABB60" astOperand1="000001EE531AB320" astOperand2="000001EE531ABE60"/>
+    <token id="000001EE531ABE60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="138" column="5" str="KEY_SLASH" scope="000001EE52CA8130" type="name" astParent="000001EE531AB380"/>
+    <token id="000001EE531ABB60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="138" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531ABF20" astOperand1="000001EE531AB380" astOperand2="000001EE531ABBC0"/>
+    <token id="000001EE531ABBC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="139" column="5" str="KEY_SEMICOLON" scope="000001EE52CA8130" type="name" astParent="000001EE531ABB60"/>
+    <token id="000001EE531ABF20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="139" column="18" str="," scope="000001EE52CA8130" astParent="000001EE531AC0A0" astOperand1="000001EE531ABB60" astOperand2="000001EE531ABD40"/>
+    <token id="000001EE531ABD40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="140" column="5" str="KEY_QUOTE" scope="000001EE52CA8130" type="name" astParent="000001EE531ABF20"/>
+    <token id="000001EE531AC0A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="140" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AB2C0" astOperand1="000001EE531ABF20" astOperand2="000001EE531ABDA0"/>
+    <token id="000001EE531ABDA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="141" column="5" str="KEY_BACKSLASH" scope="000001EE52CA8130" type="name" astParent="000001EE531AC0A0"/>
+    <token id="000001EE531AB2C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="141" column="18" str="," scope="000001EE52CA8130" astParent="000001EE531AB5C0" astOperand1="000001EE531AC0A0" astOperand2="000001EE531AACC0"/>
+    <token id="000001EE531AACC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="142" column="5" str="KEY_EQUALS" scope="000001EE52CA8130" type="name" astParent="000001EE531AB2C0"/>
+    <token id="000001EE531AB5C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="142" column="15" str="," scope="000001EE52CA8130" astParent="000001EE531AB500" astOperand1="000001EE531AB2C0" astOperand2="000001EE531AB440"/>
+    <token id="000001EE531AB440" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="143" column="5" str="KEY_BACKSPACE" scope="000001EE52CA8130" type="name" astParent="000001EE531AB5C0"/>
+    <token id="000001EE531AB500" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="143" column="18" str="," scope="000001EE52CA8130" astParent="000001EE531AB620" astOperand1="000001EE531AB5C0" astOperand2="000001EE531AA900"/>
+    <token id="000001EE531AA900" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="144" column="5" str="KEY_MINUS" scope="000001EE52CA8130" type="name" astParent="000001EE531AB500"/>
+    <token id="000001EE531AB620" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="144" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AB740" astOperand1="000001EE531AB500" astOperand2="000001EE531AB680"/>
+    <token id="000001EE531AB680" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="145" column="5" str="KEY_COMMA" scope="000001EE52CA8130" type="name" astParent="000001EE531AB620"/>
+    <token id="000001EE531AB740" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="145" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AA960" astOperand1="000001EE531AB620" astOperand2="000001EE531AB800"/>
+    <token id="000001EE531AB800" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="146" column="5" str="KEY_ENTER" scope="000001EE52CA8130" type="name" astParent="000001EE531AB740"/>
+    <token id="000001EE531AA960" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="146" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AB980" astOperand1="000001EE531AB740" astOperand2="000001EE531AB7A0"/>
+    <token id="000001EE531AB7A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="147" column="5" str="KEY_PERIOD" scope="000001EE52CA8130" type="name" astParent="000001EE531AA960"/>
+    <token id="000001EE531AB980" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="147" column="15" str="," scope="000001EE52CA8130" astParent="000001EE531AAD80" astOperand1="000001EE531AA960" astOperand2="000001EE531AB9E0"/>
+    <token id="000001EE531AB9E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="148" column="5" str="KEY_A" scope="000001EE52CA8130" type="name" astParent="000001EE531AB980"/>
+    <token id="000001EE531AAD80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="148" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531ABAA0" astOperand1="000001EE531AB980" astOperand2="000001EE531AAA20"/>
+    <token id="000001EE531AAA20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="149" column="5" str="KEY_B" scope="000001EE52CA8130" type="name" astParent="000001EE531AAD80"/>
+    <token id="000001EE531ABAA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="149" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AADE0" astOperand1="000001EE531AAD80" astOperand2="000001EE531AAB40"/>
+    <token id="000001EE531AAB40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="150" column="5" str="KEY_C" scope="000001EE52CA8130" type="name" astParent="000001EE531ABAA0"/>
+    <token id="000001EE531AADE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="150" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AAC00" astOperand1="000001EE531ABAA0" astOperand2="000001EE531AAA80"/>
+    <token id="000001EE531AAA80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="151" column="5" str="KEY_D" scope="000001EE52CA8130" type="name" astParent="000001EE531AADE0"/>
+    <token id="000001EE531AAC00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="151" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC160" astOperand1="000001EE531AADE0" astOperand2="000001EE531ABB00"/>
+    <token id="000001EE531ABB00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="152" column="5" str="KEY_E" scope="000001EE52CA8130" type="name" astParent="000001EE531AAC00"/>
+    <token id="000001EE531AC160" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="152" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531ACFA0" astOperand1="000001EE531AAC00" astOperand2="000001EE531ACBE0"/>
+    <token id="000001EE531ACBE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="153" column="5" str="KEY_F" scope="000001EE52CA8130" type="name" astParent="000001EE531AC160"/>
+    <token id="000001EE531ACFA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="153" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC1C0" astOperand1="000001EE531AC160" astOperand2="000001EE531AC220"/>
+    <token id="000001EE531AC220" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="154" column="5" str="KEY_G" scope="000001EE52CA8130" type="name" astParent="000001EE531ACFA0"/>
+    <token id="000001EE531AC1C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="154" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC280" astOperand1="000001EE531ACFA0" astOperand2="000001EE531ACD60"/>
+    <token id="000001EE531ACD60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="155" column="5" str="KEY_H" scope="000001EE52CA8130" type="name" astParent="000001EE531AC1C0"/>
+    <token id="000001EE531AC280" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="155" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC700" astOperand1="000001EE531AC1C0" astOperand2="000001EE531ACD00"/>
+    <token id="000001EE531ACD00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="156" column="5" str="KEY_I" scope="000001EE52CA8130" type="name" astParent="000001EE531AC280"/>
+    <token id="000001EE531AC700" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="156" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC460" astOperand1="000001EE531AC280" astOperand2="000001EE531AD720"/>
+    <token id="000001EE531AD720" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="157" column="5" str="KEY_J" scope="000001EE52CA8130" type="name" astParent="000001EE531AC700"/>
+    <token id="000001EE531AC460" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="157" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AD5A0" astOperand1="000001EE531AC700" astOperand2="000001EE531AD540"/>
+    <token id="000001EE531AD540" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="158" column="5" str="KEY_K" scope="000001EE52CA8130" type="name" astParent="000001EE531AC460"/>
+    <token id="000001EE531AD5A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="158" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AD060" astOperand1="000001EE531AC460" astOperand2="000001EE531AC400"/>
+    <token id="000001EE531AC400" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="159" column="5" str="KEY_L" scope="000001EE52CA8130" type="name" astParent="000001EE531AD5A0"/>
+    <token id="000001EE531AD060" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="159" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AD120" astOperand1="000001EE531AD5A0" astOperand2="000001EE531AD600"/>
+    <token id="000001EE531AD600" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="160" column="5" str="KEY_M" scope="000001EE52CA8130" type="name" astParent="000001EE531AD060"/>
+    <token id="000001EE531AD120" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="160" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC640" astOperand1="000001EE531AD060" astOperand2="000001EE531AC820"/>
+    <token id="000001EE531AC820" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="161" column="5" str="KEY_N" scope="000001EE52CA8130" type="name" astParent="000001EE531AD120"/>
+    <token id="000001EE531AC640" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="161" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC3A0" astOperand1="000001EE531AD120" astOperand2="000001EE531AD420"/>
+    <token id="000001EE531AD420" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="162" column="5" str="KEY_O" scope="000001EE52CA8130" type="name" astParent="000001EE531AC640"/>
+    <token id="000001EE531AC3A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="162" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC940" astOperand1="000001EE531AC640" astOperand2="000001EE531ACDC0"/>
+    <token id="000001EE531ACDC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="163" column="5" str="KEY_P" scope="000001EE52CA8130" type="name" astParent="000001EE531AC3A0"/>
+    <token id="000001EE531AC940" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="163" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC4C0" astOperand1="000001EE531AC3A0" astOperand2="000001EE531AC340"/>
+    <token id="000001EE531AC340" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="164" column="5" str="KEY_Q" scope="000001EE52CA8130" type="name" astParent="000001EE531AC940"/>
+    <token id="000001EE531AC4C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="164" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531ACAC0" astOperand1="000001EE531AC940" astOperand2="000001EE531AC580"/>
+    <token id="000001EE531AC580" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="165" column="5" str="KEY_R" scope="000001EE52CA8130" type="name" astParent="000001EE531AC4C0"/>
+    <token id="000001EE531ACAC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="165" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AD7E0" astOperand1="000001EE531AC4C0" astOperand2="000001EE531AC760"/>
+    <token id="000001EE531AC760" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="166" column="5" str="KEY_S" scope="000001EE52CA8130" type="name" astParent="000001EE531ACAC0"/>
+    <token id="000001EE531AD7E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="166" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC7C0" astOperand1="000001EE531ACAC0" astOperand2="000001EE531AD840"/>
+    <token id="000001EE531AD840" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="167" column="5" str="KEY_T" scope="000001EE52CA8130" type="name" astParent="000001EE531AD7E0"/>
+    <token id="000001EE531AC7C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="167" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC2E0" astOperand1="000001EE531AD7E0" astOperand2="000001EE531AC880"/>
+    <token id="000001EE531AC880" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="168" column="5" str="KEY_U" scope="000001EE52CA8130" type="name" astParent="000001EE531AC7C0"/>
+    <token id="000001EE531AC2E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="168" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AC100" astOperand1="000001EE531AC7C0" astOperand2="000001EE531AD8A0"/>
+    <token id="000001EE531AD8A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="169" column="5" str="KEY_V" scope="000001EE52CA8130" type="name" astParent="000001EE531AC2E0"/>
+    <token id="000001EE531AC100" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="169" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531ACA00" astOperand1="000001EE531AC2E0" astOperand2="000001EE531AC8E0"/>
+    <token id="000001EE531AC8E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="170" column="5" str="KEY_W" scope="000001EE52CA8130" type="name" astParent="000001EE531AC100"/>
+    <token id="000001EE531ACA00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="170" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531ACA60" astOperand1="000001EE531AC100" astOperand2="000001EE531ACE20"/>
+    <token id="000001EE531ACE20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="171" column="5" str="KEY_X" scope="000001EE52CA8130" type="name" astParent="000001EE531ACA00"/>
+    <token id="000001EE531ACA60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="171" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531ACB20" astOperand1="000001EE531ACA00" astOperand2="000001EE531AD2A0"/>
+    <token id="000001EE531AD2A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="172" column="5" str="KEY_Y" scope="000001EE52CA8130" type="name" astParent="000001EE531ACA60"/>
+    <token id="000001EE531ACB20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="172" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AD240" astOperand1="000001EE531ACA60" astOperand2="000001EE531AD480"/>
+    <token id="000001EE531AD480" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="173" column="5" str="KEY_Z" scope="000001EE52CA8130" type="name" astParent="000001EE531ACB20"/>
+    <token id="000001EE531AD240" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="173" column="10" str="," scope="000001EE52CA8130" astParent="000001EE531AD1E0" astOperand1="000001EE531ACB20" astOperand2="000001EE531ACE80"/>
+    <token id="000001EE531ACE80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="174" column="5" str="KEY_SPACE" scope="000001EE52CA8130" type="name" astParent="000001EE531AD240"/>
+    <token id="000001EE531AD1E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="174" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AD0C0" astOperand1="000001EE531AD240" astOperand2="000001EE531AD000"/>
+    <token id="000001EE531AD000" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="175" column="5" str="KEY_LCTRL" scope="000001EE52CA8130" type="name" astParent="000001EE531AD1E0"/>
+    <token id="000001EE531AD0C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="175" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AD180" astOperand1="000001EE531AD1E0" astOperand2="000001EE531AD300"/>
+    <token id="000001EE531AD300" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="176" column="5" str="KEY_RCTRL" scope="000001EE52CA8130" type="name" astParent="000001EE531AD0C0"/>
+    <token id="000001EE531AD180" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="176" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AD3C0" astOperand1="000001EE531AD0C0" astOperand2="000001EE531AD360"/>
+    <token id="000001EE531AD360" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="177" column="5" str="KEY_LSHIFT" scope="000001EE52CA8130" type="name" astParent="000001EE531AD180"/>
+    <token id="000001EE531AD3C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="177" column="15" str="," scope="000001EE52CA8130" astParent="000001EE531AEDA0" astOperand1="000001EE531AD180" astOperand2="000001EE531AE080"/>
+    <token id="000001EE531AE080" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="178" column="5" str="KEY_RSHIFT" scope="000001EE52CA8130" type="name" astParent="000001EE531AD3C0"/>
+    <token id="000001EE531AEDA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="178" column="15" str="," scope="000001EE52CA8130" astParent="000001EE531AE0E0" astOperand1="000001EE531AD3C0" astOperand2="000001EE531AE8C0"/>
+    <token id="000001EE531AE8C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="179" column="5" str="KEY_LALT" scope="000001EE52CA8130" type="name" astParent="000001EE531AEDA0"/>
+    <token id="000001EE531AE0E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="179" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AEC20" astOperand1="000001EE531AEDA0" astOperand2="000001EE531AE500"/>
+    <token id="000001EE531AE500" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="180" column="5" str="KEY_RALT" scope="000001EE52CA8130" type="name" astParent="000001EE531AE0E0"/>
+    <token id="000001EE531AEC20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="180" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AE9E0" astOperand1="000001EE531AE0E0" astOperand2="000001EE531AE800"/>
+    <token id="000001EE531AE800" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="181" column="5" str="KEY_LMETA" scope="000001EE52CA8130" type="name" astParent="000001EE531AEC20"/>
+    <token id="000001EE531AE9E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="181" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AE7A0" astOperand1="000001EE531AEC20" astOperand2="000001EE531AE3E0"/>
+    <token id="000001EE531AE3E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="182" column="5" str="KEY_RMETA" scope="000001EE52CA8130" type="name" astParent="000001EE531AE9E0"/>
+    <token id="000001EE531AE7A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="182" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AEB60" astOperand1="000001EE531AE9E0" astOperand2="000001EE531AE200"/>
+    <token id="000001EE531AE200" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="183" column="5" str="KEY_INSERT" scope="000001EE52CA8130" type="name" astParent="000001EE531AE7A0"/>
+    <token id="000001EE531AEB60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="183" column="15" str="," scope="000001EE52CA8130" astParent="000001EE531AEFE0" astOperand1="000001EE531AE7A0" astOperand2="000001EE531AD960"/>
+    <token id="000001EE531AD960" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="184" column="5" str="KEY_HOME" scope="000001EE52CA8130" type="name" astParent="000001EE531AEB60"/>
+    <token id="000001EE531AEFE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="184" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AEC80" astOperand1="000001EE531AEB60" astOperand2="000001EE531AE140"/>
+    <token id="000001EE531AE140" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="185" column="5" str="KEY_PAGEUP" scope="000001EE52CA8130" type="name" astParent="000001EE531AEFE0"/>
+    <token id="000001EE531AEC80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="185" column="15" str="," scope="000001EE52CA8130" astParent="000001EE531ADF60" astOperand1="000001EE531AEFE0" astOperand2="000001EE531AEF80"/>
+    <token id="000001EE531AEF80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="186" column="5" str="KEY_END" scope="000001EE52CA8130" type="name" astParent="000001EE531AEC80"/>
+    <token id="000001EE531ADF60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="186" column="12" str="," scope="000001EE52CA8130" astParent="000001EE531AE1A0" astOperand1="000001EE531AEC80" astOperand2="000001EE531ADE40"/>
+    <token id="000001EE531ADE40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="187" column="5" str="KEY_PAGEDOWN" scope="000001EE52CA8130" type="name" astParent="000001EE531ADF60"/>
+    <token id="000001EE531AE1A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="187" column="17" str="," scope="000001EE52CA8130" astParent="000001EE531ADBA0" astOperand1="000001EE531ADF60" astOperand2="000001EE531AECE0"/>
+    <token id="000001EE531AECE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="188" column="5" str="KEY_RIGHT" scope="000001EE52CA8130" type="name" astParent="000001EE531AE1A0"/>
+    <token id="000001EE531ADBA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="188" column="14" str="," scope="000001EE52CA8130" astParent="000001EE531AE020" astOperand1="000001EE531AE1A0" astOperand2="000001EE531AEA40"/>
+    <token id="000001EE531AEA40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="189" column="5" str="KEY_LEFT" scope="000001EE52CA8130" type="name" astParent="000001EE531ADBA0"/>
+    <token id="000001EE531AE020" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="189" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531ADEA0" astOperand1="000001EE531ADBA0" astOperand2="000001EE531ADAE0"/>
+    <token id="000001EE531ADAE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="190" column="5" str="KEY_DOWN" scope="000001EE52CA8130" type="name" astParent="000001EE531AE020"/>
+    <token id="000001EE531ADEA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="190" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AE920" astOperand1="000001EE531AE020" astOperand2="000001EE531AE860"/>
+    <token id="000001EE531AE860" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="191" column="5" str="KEY_UP" scope="000001EE52CA8130" type="name" astParent="000001EE531ADEA0"/>
+    <token id="000001EE531AE920" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="191" column="11" str="," scope="000001EE52CA8130" astParent="000001EE531AD9C0" astOperand1="000001EE531ADEA0" astOperand2="000001EE531ADC60"/>
+    <token id="000001EE531ADC60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="192" column="5" str="KEY_NUMLOCK" scope="000001EE52CA8130" type="name" astParent="000001EE531AE920"/>
+    <token id="000001EE531AD9C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="192" column="16" str="," scope="000001EE52CA8130" astParent="000001EE531ADF00" astOperand1="000001EE531AE920" astOperand2="000001EE531AE560"/>
+    <token id="000001EE531AE560" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="193" column="5" str="KEY_KP_DIVIDE" scope="000001EE52CA8130" type="name" astParent="000001EE531AD9C0"/>
+    <token id="000001EE531ADF00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="193" column="18" str="," scope="000001EE52CA8130" astParent="000001EE531ADFC0" astOperand1="000001EE531AD9C0" astOperand2="000001EE531AE4A0"/>
+    <token id="000001EE531AE4A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="194" column="5" str="KEY_KP_MULTIPLY" scope="000001EE52CA8130" type="name" astParent="000001EE531ADF00"/>
+    <token id="000001EE531ADFC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="194" column="20" str="," scope="000001EE52CA8130" astParent="000001EE531AE260" astOperand1="000001EE531ADF00" astOperand2="000001EE531AE6E0"/>
+    <token id="000001EE531AE6E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="195" column="5" str="KEY_KP_MINUS" scope="000001EE52CA8130" type="name" astParent="000001EE531ADFC0"/>
+    <token id="000001EE531AE260" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="195" column="17" str="," scope="000001EE52CA8130" astParent="000001EE531AF040" astOperand1="000001EE531ADFC0" astOperand2="000001EE531AE2C0"/>
+    <token id="000001EE531AE2C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="196" column="5" str="KEY_KP_PLUS" scope="000001EE52CA8130" type="name" astParent="000001EE531AE260"/>
+    <token id="000001EE531AF040" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="196" column="16" str="," scope="000001EE52CA8130" astParent="000001EE531AE320" astOperand1="000001EE531AE260" astOperand2="000001EE531AE440"/>
+    <token id="000001EE531AE440" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="197" column="5" str="KEY_KP_ENTER" scope="000001EE52CA8130" type="name" astParent="000001EE531AF040"/>
+    <token id="000001EE531AE320" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="197" column="17" str="," scope="000001EE52CA8130" astParent="000001EE531AE980" astOperand1="000001EE531AF040" astOperand2="000001EE531ADD20"/>
+    <token id="000001EE531ADD20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="198" column="5" str="KEY_KP_1" scope="000001EE52CA8130" type="name" astParent="000001EE531AE320"/>
+    <token id="000001EE531AE980" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="198" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AEEC0" astOperand1="000001EE531AE320" astOperand2="000001EE531AE380"/>
+    <token id="000001EE531AE380" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="199" column="5" str="KEY_KP_2" scope="000001EE52CA8130" type="name" astParent="000001EE531AE980"/>
+    <token id="000001EE531AEEC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="199" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AE5C0" astOperand1="000001EE531AE980" astOperand2="000001EE531AEE00"/>
+    <token id="000001EE531AEE00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="200" column="5" str="KEY_KP_3" scope="000001EE52CA8130" type="name" astParent="000001EE531AEEC0"/>
+    <token id="000001EE531AE5C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="200" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AE740" astOperand1="000001EE531AEEC0" astOperand2="000001EE531AE620"/>
+    <token id="000001EE531AE620" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="201" column="5" str="KEY_KP_4" scope="000001EE52CA8130" type="name" astParent="000001EE531AE5C0"/>
+    <token id="000001EE531AE740" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="201" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AF0A0" astOperand1="000001EE531AE5C0" astOperand2="000001EE531AEAA0"/>
+    <token id="000001EE531AEAA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="202" column="5" str="KEY_KP_5" scope="000001EE52CA8130" type="name" astParent="000001EE531AE740"/>
+    <token id="000001EE531AF0A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="202" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AEE60" astOperand1="000001EE531AE740" astOperand2="000001EE531AEB00"/>
+    <token id="000001EE531AEB00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="203" column="5" str="KEY_KP_6" scope="000001EE52CA8130" type="name" astParent="000001EE531AF0A0"/>
+    <token id="000001EE531AEE60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="203" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AED40" astOperand1="000001EE531AF0A0" astOperand2="000001EE531AEBC0"/>
+    <token id="000001EE531AEBC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="204" column="5" str="KEY_KP_7" scope="000001EE52CA8130" type="name" astParent="000001EE531AEE60"/>
+    <token id="000001EE531AED40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="204" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531AD900" astOperand1="000001EE531AEE60" astOperand2="000001EE531AEF20"/>
+    <token id="000001EE531AEF20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="205" column="5" str="KEY_KP_8" scope="000001EE52CA8130" type="name" astParent="000001EE531AED40"/>
+    <token id="000001EE531AD900" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="205" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531ADA80" astOperand1="000001EE531AED40" astOperand2="000001EE531ADA20"/>
+    <token id="000001EE531ADA20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="206" column="5" str="KEY_KP_9" scope="000001EE52CA8130" type="name" astParent="000001EE531AD900"/>
+    <token id="000001EE531ADA80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="206" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531ADCC0" astOperand1="000001EE531AD900" astOperand2="000001EE531ADB40"/>
+    <token id="000001EE531ADB40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="207" column="5" str="KEY_KP_0" scope="000001EE52CA8130" type="name" astParent="000001EE531ADA80"/>
+    <token id="000001EE531ADCC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="207" column="13" str="," scope="000001EE52CA8130" astParent="000001EE531ADD80" astOperand1="000001EE531ADA80" astOperand2="000001EE531ADC00"/>
+    <token id="000001EE531ADC00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="208" column="5" str="KEY_KP_PERIOD" scope="000001EE52CA8130" type="name" astParent="000001EE531ADCC0"/>
+    <token id="000001EE531ADD80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="208" column="18" str="," scope="000001EE52CA8130" astOperand1="000001EE531ADCC0" astOperand2="000001EE531B0720"/>
+    <token id="000001EE531ADDE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="209" column="5" str="KEY_LAST" scope="000001EE52CA8130" type="name" astParent="000001EE531B0720"/>
+    <token id="000001EE531B0720" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="209" column="14" str="=" scope="000001EE52CA8130" type="op" isAssignmentOp="true" astParent="000001EE531ADD80" astOperand1="000001EE531ADDE0" astOperand2="000001EE531AFE20"/>
+    <token id="000001EE531AFE20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="209" column="16" str="KEY_KP_PERIOD" scope="000001EE52CA8130" type="name" astParent="000001EE531B0720"/>
+    <token id="000001EE531AF9A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="210" column="1" str="}" scope="000001EE52CA8130" link="000001EE531A9C40"/>
+    <token id="000001EE531B0000" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="210" column="8" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B05A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="218" column="9" str="enum" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0060" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="218" column="14" str="leMouseButton" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531AFAC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="219" column="1" str="{" scope="000001EE52CA8130" link="000001EE531B0540"/>
+    <token id="000001EE531AF580" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="220" column="5" str="BUTTON_NONE" scope="000001EE52CA8130" type="name" astParent="000001EE531AF220"/>
+    <token id="000001EE531AF220" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="220" column="17" str="=" scope="000001EE52CA8130" type="op" isAssignmentOp="true" values="000001EE52E16790" astParent="000001EE531AF2E0" astOperand1="000001EE531AF580" astOperand2="000001EE531B00C0"/>
+    <token id="000001EE531B00C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="220" column="19" str="0" scope="000001EE52CA8130" type="number" isInt="true" values="000001EE52E16930" astParent="000001EE531AF220" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531AF2E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="220" column="20" str="," scope="000001EE52CA8130" astParent="000001EE531B0360" astOperand1="000001EE531AF220" astOperand2="000001EE531AF5E0"/>
+    <token id="000001EE531AF5E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="221" column="5" str="BUTTON_LEFT" scope="000001EE52CA8130" type="name" astParent="000001EE531AF2E0"/>
+    <token id="000001EE531B0360" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="221" column="16" str="," scope="000001EE52CA8130" astParent="000001EE531AFCA0" astOperand1="000001EE531AF2E0" astOperand2="000001EE531B03C0"/>
+    <token id="000001EE531B03C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="222" column="5" str="BUTTON_MIDDLE" scope="000001EE52CA8130" type="name" astParent="000001EE531B0360"/>
+    <token id="000001EE531AFCA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="222" column="18" str="," scope="000001EE52CA8130" astParent="000001EE531AFBE0" astOperand1="000001EE531B0360" astOperand2="000001EE531AF160"/>
+    <token id="000001EE531AF160" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="223" column="5" str="BUTTON_RIGHT" scope="000001EE52CA8130" type="name" astParent="000001EE531AFCA0"/>
+    <token id="000001EE531AFBE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="223" column="17" str="," scope="000001EE52CA8130" astParent="000001EE531AF280" astOperand1="000001EE531AFCA0" astOperand2="000001EE531B0120"/>
+    <token id="000001EE531B0120" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="224" column="5" str="BUTTON_WHEEL_UP" scope="000001EE52CA8130" type="name" astParent="000001EE531AFBE0"/>
+    <token id="000001EE531AF280" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="224" column="20" str="," scope="000001EE52CA8130" astParent="000001EE531AF340" astOperand1="000001EE531AFBE0" astOperand2="000001EE531B0180"/>
+    <token id="000001EE531B0180" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="225" column="5" str="BUTTON_WHEEL_DOWN" scope="000001EE52CA8130" type="name" astParent="000001EE531AF280"/>
+    <token id="000001EE531AF340" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="225" column="22" str="," scope="000001EE52CA8130" astOperand1="000001EE531AF280" astOperand2="000001EE531AF6A0"/>
+    <token id="000001EE531AFD00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="226" column="5" str="BUTTON_LAST" scope="000001EE52CA8130" type="name" astParent="000001EE531AF6A0"/>
+    <token id="000001EE531AF6A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="226" column="17" str="=" scope="000001EE52CA8130" type="op" isAssignmentOp="true" astParent="000001EE531AF340" astOperand1="000001EE531AFD00" astOperand2="000001EE531AFD60"/>
+    <token id="000001EE531AFD60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="226" column="19" str="BUTTON_WHEEL_DOWN" scope="000001EE52CA8130" type="name" astParent="000001EE531AF6A0"/>
+    <token id="000001EE531B0540" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="227" column="1" str="}" scope="000001EE52CA8130" link="000001EE531AFAC0"/>
+    <token id="000001EE531AF400" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="227" column="16" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B01E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="238" column="9" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0240" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="238" column="16" str="leTouchState" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531AF820" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="239" column="1" str="{" scope="000001EE52CA8130" link="000001EE531AF760"/>
+    <token id="000001EE531AF640" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="240" column="5" str="uint32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0420" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="240" column="14" str="valid" scope="000001EE52CA8130" type="name" varId="1" exprId="1"/>
+    <token id="000001EE531AF3A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="240" column="19" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B0300" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="241" column="5" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531AF940" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="241" column="13" str="x" scope="000001EE52CA8130" type="name" varId="2" exprId="2"/>
+    <token id="000001EE531AF4C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="241" column="14" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531AF520" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="242" column="5" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531AF700" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="242" column="13" str="y" scope="000001EE52CA8130" type="name" varId="3" exprId="3"/>
+    <token id="000001EE531AFB20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="242" column="14" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531AF760" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="243" column="1" str="}" scope="000001EE52CA8130" link="000001EE531AF820"/>
+    <token id="000001EE531B0780" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="243" column="15" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531AF7C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="251" column="9" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531AF8E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="251" column="16" str="leInputState" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B07E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="252" column="1" str="{" scope="000001EE52CA8130" link="000001EE531B0C00"/>
+    <token id="000001EE531B0840" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="253" column="5" str="leBool" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531AFB80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="253" column="12" str="enabled" scope="000001EE52CA8130" type="name" varId="4" exprId="4"/>
+    <token id="000001EE531B08A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="253" column="19" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B0480" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="255" column="5" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B3060" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="255" column="5" str="leTouchState" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0D80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="255" column="18" str="touch" scope="000001EE52CA8130" type="name" varId="5" exprId="5" astParent="000001EE531B1AA0"/>
+    <token id="000001EE531B1AA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="255" column="23" str="[" scope="000001EE52CA8130" link="000001EE531B1C20" astOperand1="000001EE531B0D80" astOperand2="000001EE531B1200"/>
+    <token id="000001EE531B1200" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="255" column="24" str="2" scope="000001EE52CA8130" type="number" isInt="true" isExpandedMacro="true" values="000001EE52E16CB0" astParent="000001EE531B1AA0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531B1C20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="255" column="43" str="]" scope="000001EE52CA8130" link="000001EE531B1AA0"/>
+    <token id="000001EE531B1A40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="255" column="44" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B1320" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="259" column="5" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B1140" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="259" column="13" str="driverAdjustX" scope="000001EE52CA8130" type="name" varId="6" exprId="6"/>
+    <token id="000001EE531B0B40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="259" column="26" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B0BA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="260" column="5" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0CC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="260" column="13" str="driverAdjustY" scope="000001EE52CA8130" type="name" varId="7" exprId="7"/>
+    <token id="000001EE531B12C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="260" column="26" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B0C00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="262" column="1" str="}" scope="000001EE52CA8130" link="000001EE531B07E0"/>
+    <token id="000001EE531B1D40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="262" column="15" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B0D20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="268" column="1" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B21C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="268" column="1" str="leInputState" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0EA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="268" column="13" str="*" scope="000001EE52CA8130" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531B1F20" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="268" column="15" str="_leGetInputState" scope="000001EE52CA8130" type="name" function="000001EE52D9B030"/>
+    <token id="000001EE531B1FE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="268" column="31" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531B2040" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531B2040" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="268" column="36" str=")" scope="000001EE52CA8130" link="000001EE531B1FE0"/>
+    <token id="000001EE531B1440" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="268" column="37" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B0DE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="270" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B1B00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="270" column="10" str="leInput_Init" scope="000001EE52CA8130" type="name" function="000001EE52D9B7B0"/>
+    <token id="000001EE531B1260" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="270" column="22" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531B1B60"/>
+    <token id="000001EE531B1B60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="270" column="27" str=")" scope="000001EE52CA8130" link="000001EE531B1260"/>
+    <token id="000001EE531B1380" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="270" column="28" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B19E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="271" column="1" str="void" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0F00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="271" column="6" str="leInput_Shutdown" scope="000001EE52CA8130" type="name" function="000001EE52D9AB30"/>
+    <token id="000001EE531B13E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="271" column="22" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531B1DA0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531B1DA0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="271" column="27" str=")" scope="000001EE52CA8130" link="000001EE531B13E0"/>
+    <token id="000001EE531B18C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="271" column="28" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B10E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="312" column="1" str="leBool" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B14A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="312" column="8" str="leInput_GetEnabled" scope="000001EE52CA8130" type="name" function="000001EE52D9C610"/>
+    <token id="000001EE531B1800" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="312" column="26" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531B1500"/>
+    <token id="000001EE531B1500" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="312" column="31" str=")" scope="000001EE52CA8130" link="000001EE531B1800"/>
+    <token id="000001EE531B17A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="312" column="32" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B1560" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="343" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0F60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="343" column="10" str="leInput_SetEnabled" scope="000001EE52CA8130" type="name" function="000001EE52D9B2B0"/>
+    <token id="000001EE531B20A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="343" column="28" str="(" scope="000001EE52CA8130" link="000001EE531B1F80"/>
+    <token id="000001EE531B11A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="343" column="29" str="leBool" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B1CE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="343" column="36" str="enable" scope="000001EE52CA8130" type="name" varId="8" exprId="8" variable="000001EE531B0A20"/>
+    <token id="000001EE531B1F80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="343" column="42" str=")" scope="000001EE52CA8130" link="000001EE531B20A0"/>
+    <token id="000001EE531B0FC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="343" column="43" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B0E40" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B1E60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="10" str="leInput_InjectTouchDown" scope="000001EE52CA8130" type="name" function="000001EE52D9B710"/>
+    <token id="000001EE531B0C60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="33" str="(" scope="000001EE52CA8130" link="000001EE531B1680"/>
+    <token id="000001EE531B1EC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="34" str="uint32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B1020" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="43" str="id" scope="000001EE52CA8130" type="name" varId="9" exprId="9" variable="000001EE5273AB50" values="000001EE52E16AD0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B0AE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="45" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531B15C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="47" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B1860" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="55" str="x" scope="000001EE52CA8130" type="name" varId="10" exprId="10" variable="000001EE5273ABA8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531B1920" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="56" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531B1620" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="58" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B09C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="66" str="y" scope="000001EE52CA8130" type="name" varId="11" exprId="11" variable="000001EE5273AC00" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531B1680" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="67" str=")" scope="000001EE52CA8130" link="000001EE531B0C60"/>
+    <token id="000001EE531B16E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="379" column="68" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B1740" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B1980" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="10" str="leInput_InjectTouchUp" scope="000001EE52CA8130" type="name" function="000001EE52D9BB70"/>
+    <token id="000001EE531B0900" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="31" str="(" scope="000001EE52CA8130" link="000001EE531B3600"/>
+    <token id="000001EE531B0960" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="32" str="uint32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B0A80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="41" str="id" scope="000001EE52CA8130" type="name" varId="12" exprId="12" variable="000001EE5273BA30" values="000001EE52E16B10" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B2BE0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="43" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531B2A00" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="45" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B2520" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="53" str="x" scope="000001EE52CA8130" type="name" varId="13" exprId="13" variable="000001EE5273BA88" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531B30C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="54" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531B29A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="56" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B36C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="64" str="y" scope="000001EE52CA8130" type="name" varId="14" exprId="14" variable="000001EE5273BAE0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531B3600" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="65" str=")" scope="000001EE52CA8130" link="000001EE531B0900"/>
+    <token id="000001EE531B2880" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="415" column="66" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B26A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B2760" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="10" str="leInput_InjectTouchMoved" scope="000001EE52CA8130" type="name" function="000001EE52D9A3B0"/>
+    <token id="000001EE531B37E0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="34" str="(" scope="000001EE52CA8130" link="000001EE531B2700"/>
+    <token id="000001EE531B2B80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="35" str="uint32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B3660" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="44" str="id" scope="000001EE52CA8130" type="name" varId="15" exprId="15" variable="000001EE5273B0A0" values="000001EE52E16B90" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531B3360" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="46" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531B33C0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="48" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B3840" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="56" str="x" scope="000001EE52CA8130" type="name" varId="16" exprId="16" variable="000001EE5273B0F8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531B3420" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="57" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531B38A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="59" str="int32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B35A0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="67" str="y" scope="000001EE52CA8130" type="name" varId="17" exprId="17" variable="000001EE5273B150" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531B2700" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="68" str=")" scope="000001EE52CA8130" link="000001EE531B37E0"/>
+    <token id="000001EE531B2460" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="451" column="69" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531B2D60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="470" column="1" str="leEventResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531B3480" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="470" column="15" str="_leInput_HandleInputEvent" scope="000001EE52CA8130" type="name" function="000001EE52D9C7F0"/>
+    <token id="000001EE531B2100" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="470" column="40" str="(" scope="000001EE52CA8130" link="000001EE531B3000"/>
+    <token id="000001EE531B2E80" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="470" column="41" str="leEvent" scope="000001EE52CA8130" type="name" astParent="000001EE531B2A60"/>
+    <token id="000001EE531B2A60" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="470" column="48" str="*" scope="000001EE52CA8130" type="op" isArithmeticalOp="true" astOperand1="000001EE531B2E80" astOperand2="000001EE531B2AC0"/>
+    <token id="000001EE531B2AC0" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="470" column="50" str="evt" scope="000001EE52CA8130" type="name" varId="18" exprId="18" variable="000001EE531B1080" astParent="000001EE531B2A60"/>
+    <token id="000001EE531B3000" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="470" column="53" str=")" scope="000001EE52CA8130" link="000001EE531B2100"/>
+    <token id="000001EE531B2160" file="../src/config/default/gfx/legato/core/legato_input.h" linenr="470" column="54" str=";" scope="000001EE52CA8130"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52CA8130" type="Global">
+      <functionList>
+        <function id="000001EE52D9B030" token="0000000000000000" tokenDef="000001EE531B1F20" name="_leGetInputState" type="Function" access="Public"/>
+        <function id="000001EE52D9B7B0" token="0000000000000000" tokenDef="000001EE531B1B00" name="leInput_Init" type="Function" access="Public"/>
+        <function id="000001EE52D9AB30" token="0000000000000000" tokenDef="000001EE531B0F00" name="leInput_Shutdown" type="Function" access="Public"/>
+        <function id="000001EE52D9C610" token="0000000000000000" tokenDef="000001EE531B14A0" name="leInput_GetEnabled" type="Function" access="Public"/>
+        <function id="000001EE52D9B2B0" token="0000000000000000" tokenDef="000001EE531B0F60" name="leInput_SetEnabled" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531B0A20"/>
+        </function>
+        <function id="000001EE52D9B710" token="0000000000000000" tokenDef="000001EE531B1E60" name="leInput_InjectTouchDown" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273AB50"/>
+          <arg nr="2" variable="000001EE5273ABA8"/>
+          <arg nr="3" variable="000001EE5273AC00"/>
+        </function>
+        <function id="000001EE52D9BB70" token="0000000000000000" tokenDef="000001EE531B1980" name="leInput_InjectTouchUp" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BA30"/>
+          <arg nr="2" variable="000001EE5273BA88"/>
+          <arg nr="3" variable="000001EE5273BAE0"/>
+        </function>
+        <function id="000001EE52D9A3B0" token="0000000000000000" tokenDef="000001EE531B2760" name="leInput_InjectTouchMoved" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273B0A0"/>
+          <arg nr="2" variable="000001EE5273B0F8"/>
+          <arg nr="3" variable="000001EE5273B150"/>
+        </function>
+        <function id="000001EE52D9C7F0" token="0000000000000000" tokenDef="000001EE531B3480" name="_leInput_HandleInputEvent" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531B1080"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273AB50" nameToken="000001EE531B1020" typeStartToken="000001EE531B1EC0" typeEndToken="000001EE531B1EC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273ABA8" nameToken="000001EE531B1860" typeStartToken="000001EE531B15C0" typeEndToken="000001EE531B15C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AC00" nameToken="000001EE531B09C0" typeStartToken="000001EE531B1620" typeEndToken="000001EE531B1620" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B0A0" nameToken="000001EE531B3660" typeStartToken="000001EE531B2B80" typeEndToken="000001EE531B2B80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B0F8" nameToken="000001EE531B3840" typeStartToken="000001EE531B33C0" typeEndToken="000001EE531B33C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B150" nameToken="000001EE531B35A0" typeStartToken="000001EE531B38A0" typeEndToken="000001EE531B38A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BA30" nameToken="000001EE531B0A80" typeStartToken="000001EE531B0960" typeEndToken="000001EE531B0960" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BA88" nameToken="000001EE531B2520" typeStartToken="000001EE531B2A00" typeEndToken="000001EE531B2A00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BAE0" nameToken="000001EE531B36C0" typeStartToken="000001EE531B29A0" typeEndToken="000001EE531B29A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531B0A20" nameToken="000001EE531B1CE0" typeStartToken="000001EE531B11A0" typeEndToken="000001EE531B11A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531B1080" nameToken="000001EE531B2AC0" typeStartToken="000001EE531B2E80" typeEndToken="000001EE531B2A60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE52E168D0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16730">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16770">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E167D0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16790">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16930">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16CB0">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16AD0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16B10">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E16B90">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leGestureID" file="../src/config/default/gfx/legato/core/legato_input.h" line="81" column="1" used="0"/>
+    <info name="leInputState" file="../src/config/default/gfx/legato/core/legato_input.h" line="251" column="1" used="1"/>
+    <info name="leKey" file="../src/config/default/gfx/legato/core/legato_input.h" line="104" column="1" used="0"/>
+    <info name="leMouseButton" file="../src/config/default/gfx/legato/core/legato_input.h" line="218" column="1" used="0"/>
+    <info name="leTouchState" file="../src/config/default/gfx/legato/core/legato_input.h" line="238" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

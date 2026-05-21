@@ -1,0 +1,1077 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/core/legato_stream.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="23" column="1" str="/** \file legato_stream.hx * @brief Defines a common header for all stream operations.x *x * @details .x */"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="29" column="9" str="LE_STREAM_H"/>
+    <tok fileIndex="0" linenr="30" column="1" str="#"/>
+    <tok fileIndex="0" linenr="30" column="2" str="define"/>
+    <tok fileIndex="0" linenr="30" column="9" str="LE_STREAM_H"/>
+    <tok fileIndex="0" linenr="32" column="1" str="#"/>
+    <tok fileIndex="0" linenr="32" column="2" str="include"/>
+    <tok fileIndex="0" linenr="32" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="34" column="1" str="#"/>
+    <tok fileIndex="0" linenr="34" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="34" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="35" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="35" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="35" column="12" str="{"/>
+    <tok fileIndex="0" linenr="36" column="1" str="#"/>
+    <tok fileIndex="0" linenr="36" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="38" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="39" column="1" str="/* Structure:x    leStreamDescriptorxx  Summary:x    Defines a common header for all stream operations.xx  Description:x    dataLocation - indicates the location of the data.  0 is alwaysx                   internal flash.  any other number must be understoodx                   by the applicationxx    dataAddress  - the address at which the data resides.  may be a local pointerx                   or a location in some external storage location not in thex                   local memory map.xx    dataSize     - the size of the data in bytesx*/"/>
+    <tok fileIndex="0" linenr="56" column="1" str="/**x * @brief This struct represents a stream descriptorx * @details A stream descriptor contains data location, address and size.x */"/>
+    <tok fileIndex="0" linenr="60" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="60" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="60" column="16" str="leStreamDescriptor"/>
+    <tok fileIndex="0" linenr="61" column="1" str="{"/>
+    <tok fileIndex="0" linenr="62" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="62" column="14" str="location"/>
+    <tok fileIndex="0" linenr="62" column="22" str=";"/>
+    <tok fileIndex="0" linenr="62" column="24" str="/**&lt; indicates the location of the data. */"/>
+    <tok fileIndex="0" linenr="63" column="5" str="void"/>
+    <tok fileIndex="0" linenr="63" column="9" str="*"/>
+    <tok fileIndex="0" linenr="63" column="11" str="address"/>
+    <tok fileIndex="0" linenr="63" column="18" str=";"/>
+    <tok fileIndex="0" linenr="63" column="20" str="/**&lt;  the address at which the data resides. */"/>
+    <tok fileIndex="0" linenr="64" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="64" column="14" str="size"/>
+    <tok fileIndex="0" linenr="64" column="18" str=";"/>
+    <tok fileIndex="0" linenr="64" column="20" str="/**&lt;  the size of the data in bytes */"/>
+    <tok fileIndex="0" linenr="65" column="1" str="}"/>
+    <tok fileIndex="0" linenr="65" column="3" str="leStreamDescriptor"/>
+    <tok fileIndex="0" linenr="65" column="21" str=";"/>
+    <tok fileIndex="0" linenr="67" column="1" str="/**x * @brief leEventResultx * @details Defines the string location id.x */"/>
+    <tok fileIndex="0" linenr="71" column="1" str="#"/>
+    <tok fileIndex="0" linenr="71" column="2" str="define"/>
+    <tok fileIndex="0" linenr="71" column="9" str="LE_STREAM_LOCATION_ID_INTERNAL"/>
+    <tok fileIndex="0" linenr="71" column="40" str="0"/>
+    <tok fileIndex="0" linenr="73" column="1" str="/**  * @cond INTERNAL  *  */"/>
+    <tok fileIndex="0" linenr="77" column="1" str="#"/>
+    <tok fileIndex="0" linenr="77" column="2" str="if"/>
+    <tok fileIndex="0" linenr="77" column="5" str="LE_STREAMING_ENABLED"/>
+    <tok fileIndex="0" linenr="77" column="26" str="=="/>
+    <tok fileIndex="0" linenr="77" column="29" str="1"/>
+    <tok fileIndex="0" linenr="79" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="80" column="1" str="/* enum:x    leStreamStatexx  Summary:x    Enumerates stream state machine states.xx    LE_STREAM_CLOSED    - stream isn&apos;t currently openx    LE_STREAM_READY     - stream is ready to fetch datax    LE_STREAM_WAITING   - stream is waiting for a memory operation to completex    LE_STREAM_DATAREADY - stream has data ready for usex    LE_STREAM_ERROR     - stream encountered an unrecoverable errorx*/"/>
+    <tok fileIndex="0" linenr="92" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="92" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="92" column="14" str="leStreamState"/>
+    <tok fileIndex="0" linenr="93" column="1" str="{"/>
+    <tok fileIndex="0" linenr="94" column="5" str="LE_STREAM_CLOSED"/>
+    <tok fileIndex="0" linenr="94" column="26" str="="/>
+    <tok fileIndex="0" linenr="94" column="28" str="1"/>
+    <tok fileIndex="0" linenr="94" column="30" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="94" column="33" str="0"/>
+    <tok fileIndex="0" linenr="94" column="34" str=","/>
+    <tok fileIndex="0" linenr="95" column="5" str="LE_STREAM_READY"/>
+    <tok fileIndex="0" linenr="95" column="26" str="="/>
+    <tok fileIndex="0" linenr="95" column="28" str="1"/>
+    <tok fileIndex="0" linenr="95" column="30" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="95" column="33" str="1"/>
+    <tok fileIndex="0" linenr="95" column="34" str=","/>
+    <tok fileIndex="0" linenr="96" column="5" str="LE_STREAM_WAITING"/>
+    <tok fileIndex="0" linenr="96" column="26" str="="/>
+    <tok fileIndex="0" linenr="96" column="28" str="1"/>
+    <tok fileIndex="0" linenr="96" column="30" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="96" column="33" str="2"/>
+    <tok fileIndex="0" linenr="96" column="34" str=","/>
+    <tok fileIndex="0" linenr="97" column="5" str="LE_STREAM_DATAREADY"/>
+    <tok fileIndex="0" linenr="97" column="26" str="="/>
+    <tok fileIndex="0" linenr="97" column="28" str="1"/>
+    <tok fileIndex="0" linenr="97" column="30" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="97" column="33" str="3"/>
+    <tok fileIndex="0" linenr="97" column="34" str=","/>
+    <tok fileIndex="0" linenr="98" column="5" str="LE_STREAM_ERROR"/>
+    <tok fileIndex="0" linenr="98" column="26" str="="/>
+    <tok fileIndex="0" linenr="98" column="28" str="1"/>
+    <tok fileIndex="0" linenr="98" column="30" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="98" column="33" str="4"/>
+    <tok fileIndex="0" linenr="98" column="34" str=","/>
+    <tok fileIndex="0" linenr="99" column="1" str="}"/>
+    <tok fileIndex="0" linenr="99" column="3" str="leStreamState"/>
+    <tok fileIndex="0" linenr="99" column="16" str=";"/>
+    <tok fileIndex="0" linenr="101" column="1" str="struct"/>
+    <tok fileIndex="0" linenr="101" column="8" str="leStream"/>
+    <tok fileIndex="0" linenr="101" column="16" str=";"/>
+    <tok fileIndex="0" linenr="103" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="103" column="9" str="void"/>
+    <tok fileIndex="0" linenr="103" column="14" str="("/>
+    <tok fileIndex="0" linenr="103" column="15" str="*"/>
+    <tok fileIndex="0" linenr="103" column="16" str="leStream_DataReadyCallback"/>
+    <tok fileIndex="0" linenr="103" column="42" str=")"/>
+    <tok fileIndex="0" linenr="103" column="43" str="("/>
+    <tok fileIndex="0" linenr="103" column="44" str="struct"/>
+    <tok fileIndex="0" linenr="103" column="51" str="leStream"/>
+    <tok fileIndex="0" linenr="103" column="59" str="*"/>
+    <tok fileIndex="0" linenr="103" column="61" str="strm"/>
+    <tok fileIndex="0" linenr="103" column="65" str=")"/>
+    <tok fileIndex="0" linenr="103" column="66" str=";"/>
+    <tok fileIndex="0" linenr="105" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="106" column="1" str="/* Structure:x    enum leStreamFlagxx  Summary:x    Defines the base description of an stream reader.  Specific readerx    implementations will build on this foundation for each decoder type.xx  Description:x    SF_NONE - no flagsxx    SF_BLOCKING - indicates that this stream can operate in blocking modex                  this method is much faster than non-blocking as it canx                  stream data without having to self-preemptx*/"/>
+    <tok fileIndex="0" linenr="121" column="1" str="enum"/>
+    <tok fileIndex="0" linenr="121" column="6" str="leStreamFlag"/>
+    <tok fileIndex="0" linenr="122" column="1" str="{"/>
+    <tok fileIndex="0" linenr="123" column="5" str="SF_NONE"/>
+    <tok fileIndex="0" linenr="123" column="17" str="="/>
+    <tok fileIndex="0" linenr="123" column="19" str="0"/>
+    <tok fileIndex="0" linenr="123" column="20" str=","/>
+    <tok fileIndex="0" linenr="124" column="5" str="SF_BLOCKING"/>
+    <tok fileIndex="0" linenr="124" column="17" str="="/>
+    <tok fileIndex="0" linenr="124" column="19" str="1"/>
+    <tok fileIndex="0" linenr="124" column="21" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="124" column="24" str="0"/>
+    <tok fileIndex="0" linenr="125" column="1" str="}"/>
+    <tok fileIndex="0" linenr="125" column="2" str=";"/>
+    <tok fileIndex="0" linenr="127" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="128" column="1" str="/* Structure:x    struct leStreamxx  Summary:x    Defines the base description of an stream reader.  Specific readerx    implementations will build on this foundation for each decoder type.xx  Description:x    data - the data being streamedxx    status - the overall status of the stream state machinexx    dataReady - signals that the requested data is ready.  if NULL then the streamx                is a blocking-type stream and cannot preempt itselfxx    flags - configuration flags for the streamxx    userData - any kind of user or application data attached to this readerxx*/"/>
+    <tok fileIndex="0" linenr="148" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="148" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="148" column="16" str="leStream"/>
+    <tok fileIndex="0" linenr="149" column="1" str="{"/>
+    <tok fileIndex="0" linenr="150" column="5" str="const"/>
+    <tok fileIndex="0" linenr="150" column="11" str="leStreamDescriptor"/>
+    <tok fileIndex="0" linenr="150" column="29" str="*"/>
+    <tok fileIndex="0" linenr="150" column="31" str="desc"/>
+    <tok fileIndex="0" linenr="150" column="35" str=";"/>
+    <tok fileIndex="0" linenr="152" column="5" str="enum"/>
+    <tok fileIndex="0" linenr="152" column="10" str="leStreamState"/>
+    <tok fileIndex="0" linenr="152" column="24" str="state"/>
+    <tok fileIndex="0" linenr="152" column="29" str=";"/>
+    <tok fileIndex="0" linenr="154" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="154" column="13" str="result"/>
+    <tok fileIndex="0" linenr="154" column="19" str=";"/>
+    <tok fileIndex="0" linenr="156" column="5" str="struct"/>
+    <tok fileIndex="0" linenr="157" column="5" str="{"/>
+    <tok fileIndex="0" linenr="158" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="158" column="18" str="size"/>
+    <tok fileIndex="0" linenr="158" column="22" str=";"/>
+    <tok fileIndex="0" linenr="159" column="9" str="uint8_t"/>
+    <tok fileIndex="0" linenr="159" column="16" str="*"/>
+    <tok fileIndex="0" linenr="159" column="18" str="buf"/>
+    <tok fileIndex="0" linenr="159" column="21" str=";"/>
+    <tok fileIndex="0" linenr="160" column="9" str="leStream_DataReadyCallback"/>
+    <tok fileIndex="0" linenr="160" column="36" str="dataReadyCB"/>
+    <tok fileIndex="0" linenr="160" column="47" str=";"/>
+    <tok fileIndex="0" linenr="161" column="5" str="}"/>
+    <tok fileIndex="0" linenr="161" column="7" str="readRequest"/>
+    <tok fileIndex="0" linenr="161" column="18" str=";"/>
+    <tok fileIndex="0" linenr="163" column="5" str="struct"/>
+    <tok fileIndex="0" linenr="164" column="5" str="{"/>
+    <tok fileIndex="0" linenr="165" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="165" column="18" str="physicalSize"/>
+    <tok fileIndex="0" linenr="165" column="30" str=";"/>
+    <tok fileIndex="0" linenr="166" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="166" column="18" str="baseAddress"/>
+    <tok fileIndex="0" linenr="166" column="29" str=";"/>
+    <tok fileIndex="0" linenr="167" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="167" column="18" str="logicalSize"/>
+    <tok fileIndex="0" linenr="167" column="29" str=";"/>
+    <tok fileIndex="0" linenr="168" column="9" str="uint8_t"/>
+    <tok fileIndex="0" linenr="168" column="16" str="*"/>
+    <tok fileIndex="0" linenr="168" column="18" str="ptr"/>
+    <tok fileIndex="0" linenr="168" column="21" str=";"/>
+    <tok fileIndex="0" linenr="169" column="5" str="}"/>
+    <tok fileIndex="0" linenr="169" column="7" str="cache"/>
+    <tok fileIndex="0" linenr="169" column="12" str=";"/>
+    <tok fileIndex="0" linenr="171" column="5" str="enum"/>
+    <tok fileIndex="0" linenr="171" column="10" str="leStreamFlag"/>
+    <tok fileIndex="0" linenr="171" column="23" str="flags"/>
+    <tok fileIndex="0" linenr="171" column="28" str=";"/>
+    <tok fileIndex="0" linenr="173" column="5" str="void"/>
+    <tok fileIndex="0" linenr="173" column="9" str="*"/>
+    <tok fileIndex="0" linenr="173" column="11" str="userData"/>
+    <tok fileIndex="0" linenr="173" column="19" str=";"/>
+    <tok fileIndex="0" linenr="174" column="1" str="}"/>
+    <tok fileIndex="0" linenr="174" column="3" str="leStream"/>
+    <tok fileIndex="0" linenr="174" column="11" str=";"/>
+    <tok fileIndex="0" linenr="176" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="177" column="1" str="/* Function:x    void leStream_Init(leStream* stream,x                       const leStreamDescriptor* desc,x                       uint32_t cacheSize,x                       uint8_t* cacheBuf,x                       void* userData)xx  Summary:x    Initialize a stream objectxx  Description:x    A stream object is a construct that is capable of making external datax    read requests to the application.  It is responsible for opening, readingx    from, and closing an external device to the standard application datax    streaming interface.xx    It can also be configured to manage a local data cache for fasterx    data streaming speed.xx  Parameters:x    leStream* stream - the stream struct to initializex    const leStreamDescriptor* desc - the stream descriptor to read fromx    uint32_t cacheSize - the size of the cache being passed inx    uint8_t* cacheBuf - a buffer to use as a local cachex    void* userData - a user data pointer for general purpose usexx  Returns:xxx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="209" column="1" str="void"/>
+    <tok fileIndex="0" linenr="209" column="6" str="leStream_Init"/>
+    <tok fileIndex="0" linenr="209" column="19" str="("/>
+    <tok fileIndex="0" linenr="209" column="20" str="leStream"/>
+    <tok fileIndex="0" linenr="209" column="28" str="*"/>
+    <tok fileIndex="0" linenr="209" column="30" str="stream"/>
+    <tok fileIndex="0" linenr="209" column="36" str=","/>
+    <tok fileIndex="0" linenr="210" column="20" str="const"/>
+    <tok fileIndex="0" linenr="210" column="26" str="leStreamDescriptor"/>
+    <tok fileIndex="0" linenr="210" column="44" str="*"/>
+    <tok fileIndex="0" linenr="210" column="46" str="desc"/>
+    <tok fileIndex="0" linenr="210" column="50" str=","/>
+    <tok fileIndex="0" linenr="211" column="20" str="uint32_t"/>
+    <tok fileIndex="0" linenr="211" column="29" str="cacheSize"/>
+    <tok fileIndex="0" linenr="211" column="38" str=","/>
+    <tok fileIndex="0" linenr="212" column="20" str="uint8_t"/>
+    <tok fileIndex="0" linenr="212" column="27" str="*"/>
+    <tok fileIndex="0" linenr="212" column="29" str="cacheBuf"/>
+    <tok fileIndex="0" linenr="212" column="37" str=","/>
+    <tok fileIndex="0" linenr="213" column="20" str="void"/>
+    <tok fileIndex="0" linenr="213" column="24" str="*"/>
+    <tok fileIndex="0" linenr="213" column="26" str="userData"/>
+    <tok fileIndex="0" linenr="213" column="34" str=")"/>
+    <tok fileIndex="0" linenr="213" column="35" str=";"/>
+    <tok fileIndex="0" linenr="215" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="216" column="1" str="/* Function:x    void leStream_Open(leStream* stream)xx  Summary:x    Opens a stream objectxx  Description:x    Instructs the stream object to attempt to open the data source through thex    leApplication_MediaOpenRequest API.xx  Parameters:x    leStream* stream - the stream to openxx  Returns:xxx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="235" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="235" column="10" str="leStream_Open"/>
+    <tok fileIndex="0" linenr="235" column="23" str="("/>
+    <tok fileIndex="0" linenr="235" column="24" str="leStream"/>
+    <tok fileIndex="0" linenr="235" column="32" str="*"/>
+    <tok fileIndex="0" linenr="235" column="34" str="stream"/>
+    <tok fileIndex="0" linenr="235" column="40" str=")"/>
+    <tok fileIndex="0" linenr="235" column="41" str=";"/>
+    <tok fileIndex="0" linenr="237" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="238" column="1" str="/* Function:x    void leStream_IsOpen(leStream* stream)xx  Summary:x    Tests a stream to see if it is openxx  Description:x    Tests a stream to see if it is openxx  Parameters:x    leStream* stream - the stream to testxx  Returns:x    leBool - true if openxx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="256" column="1" str="leBool"/>
+    <tok fileIndex="0" linenr="256" column="8" str="leStream_IsOpen"/>
+    <tok fileIndex="0" linenr="256" column="23" str="("/>
+    <tok fileIndex="0" linenr="256" column="24" str="leStream"/>
+    <tok fileIndex="0" linenr="256" column="32" str="*"/>
+    <tok fileIndex="0" linenr="256" column="34" str="stream"/>
+    <tok fileIndex="0" linenr="256" column="40" str=")"/>
+    <tok fileIndex="0" linenr="256" column="41" str=";"/>
+    <tok fileIndex="0" linenr="258" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="259" column="1" str="/* Function:x    leResult leStream_Read(leStream* stream,x                           size_t addr,x                           uint32_t size,x                           uint8_t* buf,x                           leStream_DataReadyCallback cb)xx  Summary:x    Read from a stream object.xx  Description:x    Instructs a stream object to attempt to read from its data source using thex    leApplication_MediaReadRequest API.xx  Parameters:x    leStream* stream - the stream to read fromx    size_t addr - the address to read fromx    uint32_t size - the size to readx    uint8_t* buf - the destination buffer to read tox    leStream_DataReadyCallback cb - a callback to indicate that the data is readyxxx  Returns:xxx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="287" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="287" column="10" str="leStream_Read"/>
+    <tok fileIndex="0" linenr="287" column="23" str="("/>
+    <tok fileIndex="0" linenr="287" column="24" str="leStream"/>
+    <tok fileIndex="0" linenr="287" column="32" str="*"/>
+    <tok fileIndex="0" linenr="287" column="34" str="stream"/>
+    <tok fileIndex="0" linenr="287" column="40" str=","/>
+    <tok fileIndex="0" linenr="288" column="24" str="size_t"/>
+    <tok fileIndex="0" linenr="288" column="31" str="addr"/>
+    <tok fileIndex="0" linenr="288" column="35" str=","/>
+    <tok fileIndex="0" linenr="289" column="24" str="uint32_t"/>
+    <tok fileIndex="0" linenr="289" column="33" str="size"/>
+    <tok fileIndex="0" linenr="289" column="37" str=","/>
+    <tok fileIndex="0" linenr="290" column="24" str="uint8_t"/>
+    <tok fileIndex="0" linenr="290" column="31" str="*"/>
+    <tok fileIndex="0" linenr="290" column="33" str="buf"/>
+    <tok fileIndex="0" linenr="290" column="36" str=","/>
+    <tok fileIndex="0" linenr="291" column="24" str="leStream_DataReadyCallback"/>
+    <tok fileIndex="0" linenr="291" column="51" str="cb"/>
+    <tok fileIndex="0" linenr="291" column="53" str=")"/>
+    <tok fileIndex="0" linenr="291" column="54" str=";"/>
+    <tok fileIndex="0" linenr="293" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="294" column="1" str="/* Function:x    leBool leStream_IsBlocking(leStream* stream)xx  Summary:x    Indicates of this stream is capable of operating in blocking mode.xx  Description:x    Indicates of this stream is capable of operating in blocking mode.xx  Parameters:x    leStream* stream - the stream to queryxx  Returns:x    leBool - LE_TRUE if the stream can blockxx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="312" column="1" str="leBool"/>
+    <tok fileIndex="0" linenr="312" column="8" str="leStream_IsBlocking"/>
+    <tok fileIndex="0" linenr="312" column="27" str="("/>
+    <tok fileIndex="0" linenr="312" column="28" str="leStream"/>
+    <tok fileIndex="0" linenr="312" column="36" str="*"/>
+    <tok fileIndex="0" linenr="312" column="38" str="stream"/>
+    <tok fileIndex="0" linenr="312" column="44" str=")"/>
+    <tok fileIndex="0" linenr="312" column="45" str=";"/>
+    <tok fileIndex="0" linenr="314" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="315" column="1" str="/* Function:x    leBool leStream_IsDataReady(leStream* stream)xx  Summary:x    Polls the state of the stream to see if the data request is read.  Usedx    if a data ready callback was not provided.xx  Description:x    Polls the state of the stream to see if the data request is read.  Usedx    if a data ready callback was not provided.xx  Parameters:x    leStream* stream - the stream to pollxx  Returns:x    leBool - LE_TRUE if the stream data is readyxx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="335" column="1" str="leBool"/>
+    <tok fileIndex="0" linenr="335" column="8" str="leStream_IsDataReady"/>
+    <tok fileIndex="0" linenr="335" column="28" str="("/>
+    <tok fileIndex="0" linenr="335" column="29" str="leStream"/>
+    <tok fileIndex="0" linenr="335" column="37" str="*"/>
+    <tok fileIndex="0" linenr="335" column="39" str="stream"/>
+    <tok fileIndex="0" linenr="335" column="45" str=")"/>
+    <tok fileIndex="0" linenr="335" column="46" str=";"/>
+    <tok fileIndex="0" linenr="337" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="338" column="1" str="/* Function:x    leResult leStream_DataReady(leStream* stream)xx  Summary:x    Notifies a stream that its data is ready.xx  Description:x    Notifies a stream that its data is ready.  Call after filling the stream&apos;sx    destination buffer to the requested size.xx  Parameters:x    leStream* stream - the stream to notifyxx  Returns:xx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="356" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="356" column="10" str="leStream_DataReady"/>
+    <tok fileIndex="0" linenr="356" column="28" str="("/>
+    <tok fileIndex="0" linenr="356" column="29" str="leStream"/>
+    <tok fileIndex="0" linenr="356" column="37" str="*"/>
+    <tok fileIndex="0" linenr="356" column="39" str="stream"/>
+    <tok fileIndex="0" linenr="356" column="45" str=")"/>
+    <tok fileIndex="0" linenr="356" column="46" str=";"/>
+    <tok fileIndex="0" linenr="358" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="359" column="1" str="/* Function:x    leResult leStream_Close(leStream* stream)xx  Summary:x    Closes a stream.xx  Description:x    Closes a stream.  The stream will call the leApplication_MediaCloseRequestx    API to close any open data sources.  If multiple streams use the same datax    source then it is up to the application to determine when all streams arex    finished with source.  The use of a reference counter is advised.xx  Parameters:x    leStream* stream - the stream to closexx  Returns:xx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="379" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="379" column="10" str="leStream_Close"/>
+    <tok fileIndex="0" linenr="379" column="24" str="("/>
+    <tok fileIndex="0" linenr="379" column="25" str="leStream"/>
+    <tok fileIndex="0" linenr="379" column="33" str="*"/>
+    <tok fileIndex="0" linenr="379" column="35" str="stream"/>
+    <tok fileIndex="0" linenr="379" column="41" str=")"/>
+    <tok fileIndex="0" linenr="379" column="42" str=";"/>
+    <tok fileIndex="0" linenr="381" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="382" column="1" str="/* Structure:x    struct leStreamManagerxx  Summary:x    A common interface for a manager object that is capable of managing a streamx    object.xx  Description:x    A manager object that is capable of managing a stream object.  Streamx    managers will typically manage the streaming and decoding of some kindx    of file formatxx    exec - function that runs the stream managerx    isDone - function that queries if the stream manager is finishedx    abort - function that aborts the stream managerxx    onDone - a callback that is called when the stream manager is finishedx    void* userData - general purpose data storagexx*/"/>
+    <tok fileIndex="0" linenr="402" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="402" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="402" column="16" str="leStreamManager"/>
+    <tok fileIndex="0" linenr="403" column="1" str="{"/>
+    <tok fileIndex="0" linenr="404" column="5" str="leResult"/>
+    <tok fileIndex="0" linenr="404" column="14" str="("/>
+    <tok fileIndex="0" linenr="404" column="15" str="*"/>
+    <tok fileIndex="0" linenr="404" column="16" str="exec"/>
+    <tok fileIndex="0" linenr="404" column="20" str=")"/>
+    <tok fileIndex="0" linenr="404" column="21" str="("/>
+    <tok fileIndex="0" linenr="404" column="22" str="struct"/>
+    <tok fileIndex="0" linenr="404" column="29" str="leStreamManager"/>
+    <tok fileIndex="0" linenr="404" column="44" str="*"/>
+    <tok fileIndex="0" linenr="404" column="46" str="mgr"/>
+    <tok fileIndex="0" linenr="404" column="49" str=")"/>
+    <tok fileIndex="0" linenr="404" column="50" str=";"/>
+    <tok fileIndex="0" linenr="405" column="5" str="leBool"/>
+    <tok fileIndex="0" linenr="405" column="12" str="("/>
+    <tok fileIndex="0" linenr="405" column="13" str="*"/>
+    <tok fileIndex="0" linenr="405" column="14" str="isDone"/>
+    <tok fileIndex="0" linenr="405" column="20" str=")"/>
+    <tok fileIndex="0" linenr="405" column="21" str="("/>
+    <tok fileIndex="0" linenr="405" column="22" str="struct"/>
+    <tok fileIndex="0" linenr="405" column="29" str="leStreamManager"/>
+    <tok fileIndex="0" linenr="405" column="44" str="*"/>
+    <tok fileIndex="0" linenr="405" column="46" str="mgr"/>
+    <tok fileIndex="0" linenr="405" column="49" str=")"/>
+    <tok fileIndex="0" linenr="405" column="50" str=";"/>
+    <tok fileIndex="0" linenr="406" column="5" str="void"/>
+    <tok fileIndex="0" linenr="406" column="10" str="("/>
+    <tok fileIndex="0" linenr="406" column="11" str="*"/>
+    <tok fileIndex="0" linenr="406" column="12" str="abort"/>
+    <tok fileIndex="0" linenr="406" column="17" str=")"/>
+    <tok fileIndex="0" linenr="406" column="18" str="("/>
+    <tok fileIndex="0" linenr="406" column="19" str="struct"/>
+    <tok fileIndex="0" linenr="406" column="26" str="leStreamManager"/>
+    <tok fileIndex="0" linenr="406" column="41" str="*"/>
+    <tok fileIndex="0" linenr="406" column="43" str="mgr"/>
+    <tok fileIndex="0" linenr="406" column="46" str=")"/>
+    <tok fileIndex="0" linenr="406" column="47" str=";"/>
+    <tok fileIndex="0" linenr="407" column="5" str="void"/>
+    <tok fileIndex="0" linenr="407" column="10" str="("/>
+    <tok fileIndex="0" linenr="407" column="11" str="*"/>
+    <tok fileIndex="0" linenr="407" column="12" str="cleanup"/>
+    <tok fileIndex="0" linenr="407" column="19" str=")"/>
+    <tok fileIndex="0" linenr="407" column="20" str="("/>
+    <tok fileIndex="0" linenr="407" column="21" str="struct"/>
+    <tok fileIndex="0" linenr="407" column="28" str="leStreamManager"/>
+    <tok fileIndex="0" linenr="407" column="43" str="*"/>
+    <tok fileIndex="0" linenr="407" column="45" str="mgr"/>
+    <tok fileIndex="0" linenr="407" column="48" str=")"/>
+    <tok fileIndex="0" linenr="407" column="49" str=";"/>
+    <tok fileIndex="0" linenr="409" column="5" str="void"/>
+    <tok fileIndex="0" linenr="409" column="10" str="("/>
+    <tok fileIndex="0" linenr="409" column="11" str="*"/>
+    <tok fileIndex="0" linenr="409" column="12" str="onDone"/>
+    <tok fileIndex="0" linenr="409" column="18" str=")"/>
+    <tok fileIndex="0" linenr="409" column="19" str="("/>
+    <tok fileIndex="0" linenr="409" column="20" str="struct"/>
+    <tok fileIndex="0" linenr="409" column="27" str="leStreamManager"/>
+    <tok fileIndex="0" linenr="409" column="42" str="*"/>
+    <tok fileIndex="0" linenr="409" column="44" str="mgr"/>
+    <tok fileIndex="0" linenr="409" column="47" str=")"/>
+    <tok fileIndex="0" linenr="409" column="48" str=";"/>
+    <tok fileIndex="0" linenr="410" column="5" str="void"/>
+    <tok fileIndex="0" linenr="410" column="9" str="*"/>
+    <tok fileIndex="0" linenr="410" column="11" str="userData"/>
+    <tok fileIndex="0" linenr="410" column="19" str=";"/>
+    <tok fileIndex="0" linenr="411" column="1" str="}"/>
+    <tok fileIndex="0" linenr="411" column="3" str="leStreamManager"/>
+    <tok fileIndex="0" linenr="411" column="18" str=";"/>
+    <tok fileIndex="0" linenr="415" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="416" column="1" str="/* typedef:x    leApplication_MediaOpenRequestxx  Summary:x    A callback that indicates that a stream wishes to read from an externalx    source and that the application should prepare that source.xx    If the result is false then the stream will abort.xx    stream - the reader that is requesting to stream datax*/"/>
+    <tok fileIndex="0" linenr="427" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="427" column="10" str="leApplication_MediaOpenRequest"/>
+    <tok fileIndex="0" linenr="427" column="40" str="("/>
+    <tok fileIndex="0" linenr="427" column="41" str="leStream"/>
+    <tok fileIndex="0" linenr="427" column="49" str="*"/>
+    <tok fileIndex="0" linenr="427" column="51" str="stream"/>
+    <tok fileIndex="0" linenr="427" column="57" str=")"/>
+    <tok fileIndex="0" linenr="427" column="58" str=";"/>
+    <tok fileIndex="0" linenr="429" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="430" column="1" str="/* typedef:x    leMemoryReadRequest_FnPtrxx  Summary:x    A memory read request function is a request that is issued by anything thatx    needs external support to access data that is stored in some externalx    location.  For instance, an image may be stored in an SPI memory chip.x    A JPEG decoder has no knowledge of what SPI is.  This read request is issuedx    to the application so that the application can then assume responsibility forx    communication with the peripherial to retrieve the data.xx    From the reader the handler can determine which asset is being decoded andx    which media it resides in.xx    stream - the stream requesting the media datax    address - the requested source addressx    size - the requested data sizex    buf - the destination data addressxx    The application servicing the request should call leStream_DataReadyx    when it has finished streaming from the peripheral.x*/"/>
+    <tok fileIndex="0" linenr="452" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="452" column="10" str="leApplication_MediaReadRequest"/>
+    <tok fileIndex="0" linenr="452" column="40" str="("/>
+    <tok fileIndex="0" linenr="452" column="41" str="leStream"/>
+    <tok fileIndex="0" linenr="452" column="49" str="*"/>
+    <tok fileIndex="0" linenr="452" column="51" str="stream"/>
+    <tok fileIndex="0" linenr="452" column="57" str=","/>
+    <tok fileIndex="0" linenr="452" column="59" str="// stream reader"/>
+    <tok fileIndex="0" linenr="453" column="41" str="uint32_t"/>
+    <tok fileIndex="0" linenr="453" column="50" str="address"/>
+    <tok fileIndex="0" linenr="453" column="57" str=","/>
+    <tok fileIndex="0" linenr="453" column="60" str="// address"/>
+    <tok fileIndex="0" linenr="454" column="41" str="uint32_t"/>
+    <tok fileIndex="0" linenr="454" column="50" str="size"/>
+    <tok fileIndex="0" linenr="454" column="54" str=","/>
+    <tok fileIndex="0" linenr="454" column="57" str="// dest size"/>
+    <tok fileIndex="0" linenr="455" column="41" str="uint8_t"/>
+    <tok fileIndex="0" linenr="455" column="48" str="*"/>
+    <tok fileIndex="0" linenr="455" column="50" str="buf"/>
+    <tok fileIndex="0" linenr="455" column="53" str=")"/>
+    <tok fileIndex="0" linenr="455" column="54" str=";"/>
+    <tok fileIndex="0" linenr="455" column="57" str="// dest buffer);"/>
+    <tok fileIndex="0" linenr="457" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="458" column="1" str="/* typedef:x    leMediaCloseRequest_FnPtrxx  Summary:x    A callback that indicates that a stream is finished with a givenx    media location and that the application can close if it.xx    reader - the reader that was streaming data.x*/"/>
+    <tok fileIndex="0" linenr="467" column="1" str="void"/>
+    <tok fileIndex="0" linenr="467" column="6" str="leApplication_MediaCloseRequest"/>
+    <tok fileIndex="0" linenr="467" column="37" str="("/>
+    <tok fileIndex="0" linenr="467" column="38" str="leStream"/>
+    <tok fileIndex="0" linenr="467" column="46" str="*"/>
+    <tok fileIndex="0" linenr="467" column="48" str="stream"/>
+    <tok fileIndex="0" linenr="467" column="54" str=")"/>
+    <tok fileIndex="0" linenr="467" column="55" str=";"/>
+    <tok fileIndex="0" linenr="470" column="1" str="#"/>
+    <tok fileIndex="0" linenr="470" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="470" column="8" str="/* LE_STREAMING_ENABLED */"/>
+    <tok fileIndex="0" linenr="472" column="1" str="/** * @endcond * */"/>
+    <tok fileIndex="0" linenr="477" column="1" str="#"/>
+    <tok fileIndex="0" linenr="477" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="477" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="478" column="1" str="}"/>
+    <tok fileIndex="0" linenr="479" column="1" str="#"/>
+    <tok fileIndex="0" linenr="479" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="481" column="1" str="#"/>
+    <tok fileIndex="0" linenr="481" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="481" column="8" str="/* LE_STREAM_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="29" str="#ifndef LE_STREAM_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="30" str="#define LE_STREAM_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="32" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="34" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="36" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="71" str="#define LE_STREAM_LOCATION_ID_INTERNAL 0"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="77" str="#if LE_STREAMING_ENABLED == 1"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="470" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="477" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="479" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="481" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_STREAM_H" file="../src/config/default/gfx/legato/core/legato_stream.h" line="30" column="9" usefile="../src/config/default/gfx/legato/core/legato_stream.h" useline="29" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <simplecpp-if-cond>
+    <if-cond file="../src/config/default/gfx/legato/core/legato_stream.h" line="77" column="2" E="LE_STREAMING_ENABLED == 1" result="0"/>
+  </simplecpp-if-cond>
+  <tokenlist>
+    <token id="000001EE533F89E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="60" column="9" str="struct" scope="000001EE53067A90" type="name"/>
+    <token id="000001EE533F9DC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="60" column="16" str="leStreamDescriptor" scope="000001EE53067A90" type="name"/>
+    <token id="000001EE533F95E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="61" column="1" str="{" scope="000001EE53067A90" link="000001EE533F93A0"/>
+    <token id="000001EE533F8EC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="62" column="5" str="uint32_t" scope="000001EE53067A90" type="name"/>
+    <token id="000001EE533F9D00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="62" column="14" str="location" scope="000001EE53067A90" type="name" varId="1" exprId="1"/>
+    <token id="000001EE533F9340" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="62" column="22" str=";" scope="000001EE53067A90"/>
+    <token id="000001EE533F9E20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="63" column="5" str="void" scope="000001EE53067A90" type="name" astParent="000001EE533F8E00"/>
+    <token id="000001EE533F8E00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="63" column="9" str="*" scope="000001EE53067A90" type="op" isArithmeticalOp="true" astOperand1="000001EE533F9E20" astOperand2="000001EE533F9BE0"/>
+    <token id="000001EE533F9BE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="63" column="11" str="address" scope="000001EE53067A90" type="name" varId="2" exprId="2" astParent="000001EE533F8E00"/>
+    <token id="000001EE533F8F20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="63" column="18" str=";" scope="000001EE53067A90"/>
+    <token id="000001EE533F94C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="64" column="5" str="uint32_t" scope="000001EE53067A90" type="name"/>
+    <token id="000001EE533F99A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="64" column="14" str="size" scope="000001EE53067A90" type="name" varId="3" exprId="3"/>
+    <token id="000001EE533F9760" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="64" column="18" str=";" scope="000001EE53067A90"/>
+    <token id="000001EE533F93A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="65" column="1" str="}" scope="000001EE53067A90" link="000001EE533F95E0"/>
+    <token id="000001EE533F9100" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="65" column="21" str=";" scope="000001EE53067A90"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE53067A90" type="Global"/>
+  </scopes>
+  <variables>
+  </variables>
+  <valueflow>
+  </valueflow>
+  <typedef-info>
+    <info name="leStreamDescriptor" file="../src/config/default/gfx/legato/core/legato_stream.h" line="60" column="1" used="0"/>
+  </typedef-info>
+</dump>
+<dump cfg="LE_STREAMING_ENABLED=1">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="29" str="#ifndef LE_STREAM_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="30" str="#define LE_STREAM_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="32" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="34" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="36" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="71" str="#define LE_STREAM_LOCATION_ID_INTERNAL 0"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="77" str="#if LE_STREAMING_ENABLED == 1"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="470" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="477" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="479" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="481" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_STREAMING_ENABLED" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/core/legato_stream.h" useline="77" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_STREAMING_ENABLED" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/core/legato_stream.h" useline="77" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_STREAM_H" file="../src/config/default/gfx/legato/core/legato_stream.h" line="30" column="9" usefile="../src/config/default/gfx/legato/core/legato_stream.h" useline="29" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <simplecpp-if-cond>
+    <if-cond file="../src/config/default/gfx/legato/core/legato_stream.h" line="77" column="2" E="1 == 1" result="1"/>
+  </simplecpp-if-cond>
+  <tokenlist>
+    <token id="000001EE533F8FE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="60" column="9" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533F9AC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="60" column="16" str="leStreamDescriptor" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533F95E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="61" column="1" str="{" scope="000001EE53067590" link="000001EE533F96A0"/>
+    <token id="000001EE533F8F20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="62" column="5" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533F93A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="62" column="14" str="location" scope="000001EE53067590" type="name" varId="1" exprId="1"/>
+    <token id="000001EE533F9BE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="62" column="22" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533F8E60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="63" column="5" str="void" scope="000001EE53067590" type="name" astParent="000001EE533F91C0"/>
+    <token id="000001EE533F91C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="63" column="9" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE533F8E60" astOperand2="000001EE533F8E00"/>
+    <token id="000001EE533F8E00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="63" column="11" str="address" scope="000001EE53067590" type="name" varId="2" exprId="2" astParent="000001EE533F91C0"/>
+    <token id="000001EE533F9E80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="63" column="18" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533F8C20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="64" column="5" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533F8C80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="64" column="14" str="size" scope="000001EE53067590" type="name" varId="3" exprId="3"/>
+    <token id="000001EE533F9940" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="64" column="18" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533F96A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="65" column="1" str="}" scope="000001EE53067590" link="000001EE533F95E0"/>
+    <token id="000001EE533F9040" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="65" column="21" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533F97C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="92" column="9" str="enum" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533F9B80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="92" column="14" str="leStreamState" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FA000" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="93" column="1" str="{" scope="000001EE53067590" link="000001EE533FACC0"/>
+    <token id="000001EE533F8F80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="94" column="5" str="LE_STREAM_CLOSED" scope="000001EE53067590" type="name" astParent="000001EE533F9160"/>
+    <token id="000001EE533F9160" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="94" column="26" str="=" scope="000001EE53067590" type="op" isAssignmentOp="true" values="000001EE5306BEB0" astParent="000001EE533F9100" astOperand1="000001EE533F8F80" astOperand2="000001EE533F9700"/>
+    <token id="000001EE533F90A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="94" column="28" str="1" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306B950" astParent="000001EE533F9700" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9700" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="94" column="30" str="&lt;&lt;" scope="000001EE53067590" type="op" isArithmeticalOp="true" values="000001EE5306B8D0" astParent="000001EE533F9160" astOperand1="000001EE533F90A0" astOperand2="000001EE533F9760" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9760" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="94" column="33" str="0" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306BF10" astParent="000001EE533F9700" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9100" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="94" column="34" str="," scope="000001EE53067590" values="000001EE5306BC90" astParent="000001EE533F9880" astOperand1="000001EE533F9160" astOperand2="000001EE533F9E20"/>
+    <token id="000001EE533F9220" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="95" column="5" str="LE_STREAM_READY" scope="000001EE53067590" type="name" astParent="000001EE533F9E20"/>
+    <token id="000001EE533F9E20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="95" column="26" str="=" scope="000001EE53067590" type="op" isAssignmentOp="true" values="000001EE5306BD90" astParent="000001EE533F9100" astOperand1="000001EE533F9220" astOperand2="000001EE533F9A00"/>
+    <token id="000001EE533F9DC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="95" column="28" str="1" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306BA70" astParent="000001EE533F9A00" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9A00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="95" column="30" str="&lt;&lt;" scope="000001EE53067590" type="op" isArithmeticalOp="true" values="000001EE5306BED0" astParent="000001EE533F9E20" astOperand1="000001EE533F9DC0" astOperand2="000001EE533F9820" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9820" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="95" column="33" str="1" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306BA90" astParent="000001EE533F9A00" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9880" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="95" column="34" str="," scope="000001EE53067590" values="000001EE5306B910" astParent="000001EE533F9CA0" astOperand1="000001EE533F9100" astOperand2="000001EE533FA060"/>
+    <token id="000001EE533F9340" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="96" column="5" str="LE_STREAM_WAITING" scope="000001EE53067590" type="name" astParent="000001EE533FA060"/>
+    <token id="000001EE533FA060" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="96" column="26" str="=" scope="000001EE53067590" type="op" isAssignmentOp="true" values="000001EE5306BC30" astParent="000001EE533F9880" astOperand1="000001EE533F9340" astOperand2="000001EE533F8A40"/>
+    <token id="000001EE533F94C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="96" column="28" str="1" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306BB30" astParent="000001EE533F8A40" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F8A40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="96" column="30" str="&lt;&lt;" scope="000001EE53067590" type="op" isArithmeticalOp="true" values="000001EE5306BB50" astParent="000001EE533FA060" astOperand1="000001EE533F94C0" astOperand2="000001EE533F8B60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F8B60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="96" column="33" str="2" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306BAB0" astParent="000001EE533F8A40" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9CA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="96" column="34" str="," scope="000001EE53067590" values="000001EE5306C1B0" astParent="000001EE533FA0C0" astOperand1="000001EE533F9880" astOperand2="000001EE533F9F40"/>
+    <token id="000001EE533F9D00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="97" column="5" str="LE_STREAM_DATAREADY" scope="000001EE53067590" type="name" astParent="000001EE533F9F40"/>
+    <token id="000001EE533F9F40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="97" column="26" str="=" scope="000001EE53067590" type="op" isAssignmentOp="true" values="000001EE5306C350" astParent="000001EE533F9CA0" astOperand1="000001EE533F9D00" astOperand2="000001EE533F9A60"/>
+    <token id="000001EE533F9520" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="97" column="28" str="1" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306BDB0" astParent="000001EE533F9A60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9A60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="97" column="30" str="&lt;&lt;" scope="000001EE53067590" type="op" isArithmeticalOp="true" values="000001EE5306BF70" astParent="000001EE533F9F40" astOperand1="000001EE533F9520" astOperand2="000001EE533F9D60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533F9D60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="97" column="33" str="3" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306BE30" astParent="000001EE533F9A60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FA0C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="97" column="34" str="," scope="000001EE53067590" values="000001EE5306C3B0" astOperand1="000001EE533F9CA0" astOperand2="000001EE533F89E0"/>
+    <token id="000001EE533F8920" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="98" column="5" str="LE_STREAM_ERROR" scope="000001EE53067590" type="name" astParent="000001EE533F89E0"/>
+    <token id="000001EE533F89E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="98" column="26" str="=" scope="000001EE53067590" type="op" isAssignmentOp="true" values="000001EE5306C270" astParent="000001EE533FA0C0" astOperand1="000001EE533F8920" astOperand2="000001EE533FB560"/>
+    <token id="000001EE533FA300" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="98" column="28" str="1" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306C450" astParent="000001EE533FB560" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FB560" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="98" column="30" str="&lt;&lt;" scope="000001EE53067590" type="op" isArithmeticalOp="true" values="000001EE5306C1F0" astParent="000001EE533F89E0" astOperand1="000001EE533FA300" astOperand2="000001EE533FA180" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FA180" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="98" column="33" str="4" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306C6B0" astParent="000001EE533FB560" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FAC60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="98" column="34" str="," scope="000001EE53067590"/>
+    <token id="000001EE533FACC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="99" column="1" str="}" scope="000001EE53067590" link="000001EE533FA000"/>
+    <token id="000001EE533FAA20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="99" column="16" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FB800" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="101" column="1" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FAEA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="101" column="8" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000"/>
+    <token id="000001EE533FA8A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="101" column="16" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FAA80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="121" column="1" str="enum" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FB2C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="121" column="6" str="leStreamFlag" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FB440" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="122" column="1" str="{" scope="000001EE53067590" link="000001EE533FA480"/>
+    <token id="000001EE533FAF60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="123" column="5" str="SF_NONE" scope="000001EE53067590" type="name" astParent="000001EE533FA840"/>
+    <token id="000001EE533FA840" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="123" column="17" str="=" scope="000001EE53067590" type="op" isAssignmentOp="true" values="000001EE5306C290" astParent="000001EE533FADE0" astOperand1="000001EE533FAF60" astOperand2="000001EE533FA900"/>
+    <token id="000001EE533FA900" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="123" column="19" str="0" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306C370" astParent="000001EE533FA840" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FADE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="123" column="20" str="," scope="000001EE53067590" values="000001EE5306C0D0" astOperand1="000001EE533FA840" astOperand2="000001EE533FB5C0"/>
+    <token id="000001EE533FAE40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="124" column="5" str="SF_BLOCKING" scope="000001EE53067590" type="name" astParent="000001EE533FB5C0"/>
+    <token id="000001EE533FB5C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="124" column="17" str="=" scope="000001EE53067590" type="op" isAssignmentOp="true" values="000001EE5306C770" astParent="000001EE533FADE0" astOperand1="000001EE533FAE40" astOperand2="000001EE533FB500"/>
+    <token id="000001EE533FA420" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="124" column="19" str="1" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306C570" astParent="000001EE533FB500" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FB500" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="124" column="21" str="&lt;&lt;" scope="000001EE53067590" type="op" isArithmeticalOp="true" values="000001EE5306C2B0" astParent="000001EE533FB5C0" astOperand1="000001EE533FA420" astOperand2="000001EE533FAF00" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FAF00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="124" column="24" str="0" scope="000001EE53067590" type="number" isInt="true" values="000001EE5306C2F0" astParent="000001EE533FB500" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FA480" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="125" column="1" str="}" scope="000001EE53067590" link="000001EE533FB440"/>
+    <token id="000001EE533FB860" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="125" column="2" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FB6E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="148" column="9" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FAB40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="148" column="16" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000"/>
+    <token id="000001EE533FB740" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="149" column="1" str="{" scope="000001EE53067590" link="000001EE533FBF20"/>
+    <token id="000001EE533FB7A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="150" column="5" str="const" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FAFC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="150" column="11" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53402220" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="150" column="11" str="leStreamDescriptor" scope="000001EE53067590" type="name" astParent="000001EE533FA5A0"/>
+    <token id="000001EE533FA5A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="150" column="29" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53402220" astOperand2="000001EE533FA360"/>
+    <token id="000001EE533FA360" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="150" column="31" str="desc" scope="000001EE53067590" type="name" varId="4" exprId="4" astParent="000001EE533FA5A0"/>
+    <token id="000001EE533FB380" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="150" column="35" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FB8C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="152" column="5" str="enum" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FA120" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="152" column="10" str="leStreamState" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FB3E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="152" column="24" str="state" scope="000001EE53067590" type="name" varId="5" exprId="5"/>
+    <token id="000001EE533FB080" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="152" column="29" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FA240" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="154" column="5" str="int32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FB4A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="154" column="13" str="result" scope="000001EE53067590" type="name" varId="6" exprId="6"/>
+    <token id="000001EE533FB1A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="154" column="19" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FA2A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="156" column="5" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FB620" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="156" column="0" str="Anonymous0" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FA3C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="157" column="5" str="{" scope="000001EE53067590" link="000001EE533FB920"/>
+    <token id="000001EE533FA600" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="158" column="9" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FB140" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="158" column="18" str="size" scope="000001EE53067590" type="name" varId="7" exprId="7"/>
+    <token id="000001EE533FB260" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="158" column="22" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FA660" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="159" column="9" str="uint8_t" scope="000001EE53067590" type="name" astParent="000001EE533FA720"/>
+    <token id="000001EE533FA720" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="159" column="16" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE533FA660" astOperand2="000001EE533FA960"/>
+    <token id="000001EE533FA960" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="159" column="18" str="buf" scope="000001EE53067590" type="name" varId="8" exprId="8" astParent="000001EE533FA720"/>
+    <token id="000001EE533FA780" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="159" column="21" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FB320" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="9" str="void" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53403AE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="9" str="(" scope="000001EE53067590" link="000001EE534035A0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE53403C00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="9" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533FA7E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="36" str="dataReadyCB" scope="000001EE53067590" type="name" varId="9" exprId="9"/>
+    <token id="000001EE534035A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="36" str=")" scope="000001EE53067590" link="000001EE53403AE0"/>
+    <token id="000001EE534037E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="36" str="(" scope="000001EE53067590" link="000001EE53403DE0"/>
+    <token id="000001EE53403240" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="36" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534040E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="36" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000"/>
+    <token id="000001EE53404260" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="36" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE53403DE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="36" str=")" scope="000001EE53067590" link="000001EE534037E0"/>
+    <token id="000001EE533FC0A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="160" column="47" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FB920" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="161" column="5" str="}" scope="000001EE53067590" link="000001EE533FA3C0"/>
+    <token id="000001EE533FA4E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="161" column="0" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FAD20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="161" column="0" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FA540" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="161" column="0" str="Anonymous0" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FC8E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="161" column="7" str="readRequest" scope="000001EE53067590" type="name" varId="10" exprId="10"/>
+    <token id="000001EE533FCF40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="161" column="18" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FCFA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="163" column="5" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FB680" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="163" column="0" str="Anonymous1" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FCE20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="164" column="5" str="{" scope="000001EE53067590" link="000001EE533FBB00"/>
+    <token id="000001EE533FC880" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="165" column="9" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FBDA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="165" column="18" str="physicalSize" scope="000001EE53067590" type="name" varId="11" exprId="11"/>
+    <token id="000001EE533FBB60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="165" column="30" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FCB80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="166" column="9" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FB9E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="166" column="18" str="baseAddress" scope="000001EE53067590" type="name" varId="12" exprId="12"/>
+    <token id="000001EE533FBA40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="166" column="29" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FCBE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="167" column="9" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FC7C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="167" column="18" str="logicalSize" scope="000001EE53067590" type="name" varId="13" exprId="13"/>
+    <token id="000001EE533FBAA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="167" column="29" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FCCA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="168" column="9" str="uint8_t" scope="000001EE53067590" type="name" astParent="000001EE533FCA00"/>
+    <token id="000001EE533FCA00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="168" column="16" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE533FCCA0" astOperand2="000001EE533FCD00"/>
+    <token id="000001EE533FCD00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="168" column="18" str="ptr" scope="000001EE53067590" type="name" varId="14" exprId="14" astParent="000001EE533FCA00"/>
+    <token id="000001EE533FCEE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="168" column="21" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FBB00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="169" column="5" str="}" scope="000001EE53067590" link="000001EE533FCE20"/>
+    <token id="000001EE533FAAE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="169" column="0" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FA9C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="169" column="0" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FA6C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="169" column="0" str="Anonymous1" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FC2E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="169" column="7" str="cache" scope="000001EE53067590" type="name" varId="15" exprId="15"/>
+    <token id="000001EE533FC5E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="169" column="12" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FBBC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="171" column="5" str="enum" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FCE80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="171" column="10" str="leStreamFlag" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FC280" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="171" column="23" str="flags" scope="000001EE53067590" type="name" varId="16" exprId="16"/>
+    <token id="000001EE533FBCE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="171" column="28" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FBE00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="173" column="5" str="void" scope="000001EE53067590" type="name" astParent="000001EE533FBE60"/>
+    <token id="000001EE533FBE60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="173" column="9" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE533FBE00" astOperand2="000001EE533FBEC0"/>
+    <token id="000001EE533FBEC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="173" column="11" str="userData" scope="000001EE53067590" type="name" varId="17" exprId="17" astParent="000001EE533FBE60"/>
+    <token id="000001EE533FC340" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="173" column="19" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FBF20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="174" column="1" str="}" scope="000001EE53067590" link="000001EE533FB740"/>
+    <token id="000001EE533FC4C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="174" column="11" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FBF80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="209" column="1" str="void" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FBFE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="209" column="6" str="leStream_Init" scope="000001EE53067590" type="name" function="000001EE53437880"/>
+    <token id="000001EE533FC400" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="209" column="19" str="(" scope="000001EE53067590" link="000001EE533FD840" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533FCC40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="209" column="20" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53403960" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="209" column="20" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE533FC460"/>
+    <token id="000001EE533FC460" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="209" column="28" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE533FCB20" astOperand1="000001EE53403960" astOperand2="000001EE533FC520"/>
+    <token id="000001EE533FC520" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="209" column="30" str="stream" scope="000001EE53067590" type="name" varId="18" exprId="18" variable="000001EE52CA8120" astParent="000001EE533FC460" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FCB20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="209" column="36" str="," scope="000001EE53067590" astParent="000001EE533FCD60" astOperand1="000001EE533FC460" astOperand2="000001EE533FC6A0"/>
+    <token id="000001EE533FC580" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="210" column="20" str="const" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FC640" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="210" column="26" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534032A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="210" column="26" str="leStreamDescriptor" scope="000001EE53067590" type="name" astParent="000001EE533FC6A0"/>
+    <token id="000001EE533FC6A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="210" column="44" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE533FCB20" astOperand1="000001EE534032A0" astOperand2="000001EE533FC700"/>
+    <token id="000001EE533FC700" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="210" column="46" str="desc" scope="000001EE53067590" type="name" varId="19" exprId="19" variable="000001EE52CA8178" astParent="000001EE533FC6A0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE533FCD60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="210" column="50" str="," scope="000001EE53067590" values="000001EE5306C710" astParent="000001EE533FD4E0" astOperand1="000001EE533FCB20" astOperand2="000001EE533FCA60"/>
+    <token id="000001EE533FC820" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="211" column="20" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FCA60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="211" column="29" str="cacheSize" scope="000001EE53067590" type="name" varId="20" exprId="20" variable="000001EE52CA81D0" values="000001EE5306C610" astParent="000001EE533FCD60" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE533FD4E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="211" column="38" str="," scope="000001EE53067590" astParent="000001EE533FE0E0" astOperand1="000001EE533FCD60" astOperand2="000001EE533FD3C0"/>
+    <token id="000001EE533FE680" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="212" column="20" str="uint8_t" scope="000001EE53067590" type="name" astParent="000001EE533FD3C0"/>
+    <token id="000001EE533FD3C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="212" column="27" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE533FD4E0" astOperand1="000001EE533FE680" astOperand2="000001EE533FD420"/>
+    <token id="000001EE533FD420" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="212" column="29" str="cacheBuf" scope="000001EE53067590" type="name" varId="21" exprId="21" variable="000001EE52CA8228" astParent="000001EE533FD3C0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FE0E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="212" column="37" str="," scope="000001EE53067590" astOperand1="000001EE533FD4E0" astOperand2="000001EE533FE200"/>
+    <token id="000001EE533FDEA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="213" column="20" str="void" scope="000001EE53067590" type="name" astParent="000001EE533FE200"/>
+    <token id="000001EE533FE200" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="213" column="24" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE533FE0E0" astOperand1="000001EE533FDEA0" astOperand2="000001EE533FD120"/>
+    <token id="000001EE533FD120" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="213" column="26" str="userData" scope="000001EE53067590" type="name" varId="22" exprId="22" variable="000001EE52CA8280" astParent="000001EE533FE200" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FD840" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="213" column="34" str=")" scope="000001EE53067590" link="000001EE533FC400"/>
+    <token id="000001EE533FDFC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="213" column="35" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FD6C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FE2C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="10" str="leStream_Open" scope="000001EE53067590" type="name" function="000001EE53439680"/>
+    <token id="000001EE533FE800" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="23" str="(" scope="000001EE53067590" link="000001EE533FD780"/>
+    <token id="000001EE533FD2A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="24" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53403180" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="24" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE533FDD20"/>
+    <token id="000001EE533FDD20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="32" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53403180" astOperand2="000001EE533FD960"/>
+    <token id="000001EE533FD960" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="34" str="stream" scope="000001EE53067590" type="name" varId="23" exprId="23" variable="000001EE533FAD80" astParent="000001EE533FDD20" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FD780" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="40" str=")" scope="000001EE53067590" link="000001EE533FE800"/>
+    <token id="000001EE533FDD80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="235" column="41" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FDF00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="1" str="leBool" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FD540" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="8" str="leStream_IsOpen" scope="000001EE53067590" type="name" function="000001EE534388C0"/>
+    <token id="000001EE533FDA20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="23" str="(" scope="000001EE53067590" link="000001EE533FDDE0"/>
+    <token id="000001EE533FE620" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="24" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534041A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="24" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE533FE5C0"/>
+    <token id="000001EE533FE5C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="32" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE534041A0" astOperand2="000001EE533FE260"/>
+    <token id="000001EE533FE260" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="34" str="stream" scope="000001EE53067590" type="name" varId="24" exprId="24" variable="000001EE533FABA0" astParent="000001EE533FE5C0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FDDE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="40" str=")" scope="000001EE53067590" link="000001EE533FDA20"/>
+    <token id="000001EE533FDF60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="256" column="41" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FE6E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="287" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FE020" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="287" column="10" str="leStream_Read" scope="000001EE53067590" type="name" function="000001EE53437920"/>
+    <token id="000001EE533FE860" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="287" column="23" str="(" scope="000001EE53067590" link="000001EE533FDCC0"/>
+    <token id="000001EE533FD480" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="287" column="24" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534038A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="287" column="24" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE533FD240"/>
+    <token id="000001EE533FD240" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="287" column="32" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE533FE440" astOperand1="000001EE534038A0" astOperand2="000001EE533FD300"/>
+    <token id="000001EE533FD300" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="287" column="34" str="stream" scope="000001EE53067590" type="name" varId="25" exprId="25" variable="000001EE52CA8560" astParent="000001EE533FD240" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FE440" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="287" column="40" str="," scope="000001EE53067590" values="000001EE5306C650" astParent="000001EE533FE740" astOperand1="000001EE533FD240" astOperand2="000001EE533FE320"/>
+    <token id="000001EE533FD5A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="288" column="24" str="long" scope="000001EE53067590" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533FE320" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="288" column="31" str="addr" scope="000001EE53067590" type="name" varId="26" exprId="26" variable="000001EE52CA85B8" values="000001EE5306C5B0" astParent="000001EE533FE440" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE533FE740" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="288" column="35" str="," scope="000001EE53067590" values="000001EE5306C5D0" astParent="000001EE533FDC00" astOperand1="000001EE533FE440" astOperand2="000001EE533FE380"/>
+    <token id="000001EE533FD9C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="289" column="24" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FE380" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="289" column="33" str="size" scope="000001EE53067590" type="name" varId="27" exprId="27" variable="000001EE52CA8610" values="000001EE5306C0B0" astParent="000001EE533FE740" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE533FDC00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="289" column="37" str="," scope="000001EE53067590" astParent="000001EE533FD600" astOperand1="000001EE533FE740" astOperand2="000001EE533FD360"/>
+    <token id="000001EE533FD8A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="290" column="24" str="uint8_t" scope="000001EE53067590" type="name" astParent="000001EE533FD360"/>
+    <token id="000001EE533FD360" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="290" column="31" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE533FDC00" astOperand1="000001EE533FD8A0" astOperand2="000001EE533FD900"/>
+    <token id="000001EE533FD900" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="290" column="33" str="buf" scope="000001EE53067590" type="name" varId="28" exprId="28" variable="000001EE52CA8668" astParent="000001EE533FD360" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FD600" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="290" column="36" str="," scope="000001EE53067590" astOperand1="000001EE533FDC00" astOperand2="000001EE534034E0"/>
+    <token id="000001EE533FE7A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="24" str="void" scope="000001EE53067590" type="name" astParent="000001EE534036C0"/>
+    <token id="000001EE534036C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="24" str="(" scope="000001EE53067590" link="000001EE53403CC0" astParent="000001EE534034E0" astOperand1="000001EE533FE7A0" astOperand2="000001EE53403300" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE53403300" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="24" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE534036C0" astOperand1="000001EE533FDC60" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533FDC60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="51" str="cb" scope="000001EE53067590" type="name" varId="29" exprId="29" variable="000001EE52CA86C0" astParent="000001EE53403300" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53403CC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="51" str=")" scope="000001EE53067590" link="000001EE534036C0"/>
+    <token id="000001EE534034E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="51" str="(" scope="000001EE53067590" link="000001EE534039C0" astParent="000001EE533FD600" astOperand1="000001EE534036C0" astOperand2="000001EE53404680"/>
+    <token id="000001EE53403B40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="51" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53404680" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="51" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE534034E0"/>
+    <token id="000001EE53403BA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="51" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE534039C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="51" str=")" scope="000001EE53067590" link="000001EE534034E0"/>
+    <token id="000001EE533FDCC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="53" str=")" scope="000001EE53067590" link="000001EE533FE860"/>
+    <token id="000001EE533FD660" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="291" column="54" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FDAE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="1" str="leBool" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FE3E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="8" str="leStream_IsBlocking" scope="000001EE53067590" type="name" function="000001EE53439900"/>
+    <token id="000001EE533FDB40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="27" str="(" scope="000001EE53067590" link="000001EE533FD720"/>
+    <token id="000001EE533FD180" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="28" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53404200" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="28" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE533FDE40"/>
+    <token id="000001EE533FDE40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="36" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53404200" astOperand2="000001EE533FE4A0"/>
+    <token id="000001EE533FE4A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="38" str="stream" scope="000001EE53067590" type="name" varId="30" exprId="30" variable="000001EE533FAC00" astParent="000001EE533FDE40" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FD720" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="44" str=")" scope="000001EE53067590" link="000001EE533FDB40"/>
+    <token id="000001EE533FD7E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="312" column="45" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FE080" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="1" str="leBool" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FE140" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="8" str="leStream_IsDataReady" scope="000001EE53067590" type="name" function="000001EE534379C0"/>
+    <token id="000001EE533FE8C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="28" str="(" scope="000001EE53067590" link="000001EE533FE560"/>
+    <token id="000001EE533FDBA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="29" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53403900" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="29" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE533FE1A0"/>
+    <token id="000001EE533FE1A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="37" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53403900" astOperand2="000001EE533FE500"/>
+    <token id="000001EE533FE500" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="39" str="stream" scope="000001EE53067590" type="name" varId="31" exprId="31" variable="000001EE533FA1E0" astParent="000001EE533FE1A0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FE560" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="45" str=")" scope="000001EE53067590" link="000001EE533FE8C0"/>
+    <token id="000001EE533FD1E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="335" column="46" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FF280" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FF9A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="10" str="leStream_DataReady" scope="000001EE53067590" type="name" function="000001EE53438320"/>
+    <token id="000001EE533FF760" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="28" str="(" scope="000001EE53067590" link="000001EE533FF400"/>
+    <token id="000001EE533FF040" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="29" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53403FC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="29" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE533FF100"/>
+    <token id="000001EE533FF100" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="37" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53403FC0" astOperand2="000001EE533FF3A0"/>
+    <token id="000001EE533FF3A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="39" str="stream" scope="000001EE53067590" type="name" varId="32" exprId="32" variable="000001EE533FB020" astParent="000001EE533FF100" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FF400" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="45" str=")" scope="000001EE53067590" link="000001EE533FF760"/>
+    <token id="000001EE533FFDC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="356" column="46" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FEC20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FFD00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="10" str="leStream_Close" scope="000001EE53067590" type="name" function="000001EE53438640"/>
+    <token id="000001EE533FF580" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="24" str="(" scope="000001EE53067590" link="000001EE533FFD60"/>
+    <token id="000001EE533FEC80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="25" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53403480" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="25" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE53400000"/>
+    <token id="000001EE53400000" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="33" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53403480" astOperand2="000001EE533FFE80"/>
+    <token id="000001EE533FFE80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="35" str="stream" scope="000001EE53067590" type="name" varId="33" exprId="33" variable="000001EE533FB0E0" astParent="000001EE53400000" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533FFD60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="41" str=")" scope="000001EE53067590" link="000001EE533FF580"/>
+    <token id="000001EE533FF2E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="379" column="42" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FF0A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="402" column="9" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FFB20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="402" column="16" str="leStreamManager" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FEDA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="403" column="1" str="{" scope="000001EE53067590" link="000001EE53401860"/>
+    <token id="000001EE533FECE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="5" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FFAC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="14" str="(" scope="000001EE53067590" link="000001EE533FF160"/>
+    <token id="000001EE533FF520" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="15" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533FF340" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="16" str="exec" scope="000001EE53067590" type="name" varId="34" exprId="34"/>
+    <token id="000001EE533FF160" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="20" str=")" scope="000001EE53067590" link="000001EE533FFAC0"/>
+    <token id="000001EE533FF7C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="21" str="(" scope="000001EE53067590" link="000001EE53400060"/>
+    <token id="000001EE533FED40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="22" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FF940" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="29" str="leStreamManager" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FE980" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="44" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE53400060" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="49" str=")" scope="000001EE53067590" link="000001EE533FF7C0"/>
+    <token id="000001EE533FFC40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="404" column="50" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FF1C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="5" str="leBool" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FE920" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="12" str="(" scope="000001EE53067590" link="000001EE533FFB80"/>
+    <token id="000001EE533FE9E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="13" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533FFA00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="14" str="isDone" scope="000001EE53067590" type="name" varId="35" exprId="35"/>
+    <token id="000001EE533FFB80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="20" str=")" scope="000001EE53067590" link="000001EE533FE920"/>
+    <token id="000001EE533FF220" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="21" str="(" scope="000001EE53067590" link="000001EE533FEBC0"/>
+    <token id="000001EE533FF460" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="22" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FEE00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="29" str="leStreamManager" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FF4C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="44" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533FEBC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="49" str=")" scope="000001EE53067590" link="000001EE533FF220"/>
+    <token id="000001EE533FFEE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="405" column="50" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FFBE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="5" str="void" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FEE60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="10" str="(" scope="000001EE53067590" link="000001EE533FF640" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533FFF40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="11" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533FF5E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="12" str="abort" scope="000001EE53067590" type="name" varId="36" exprId="36"/>
+    <token id="000001EE533FF640" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="17" str=")" scope="000001EE53067590" link="000001EE533FEE60"/>
+    <token id="000001EE533FEB60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="18" str="(" scope="000001EE53067590" link="000001EE533FEEC0"/>
+    <token id="000001EE533FFFA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="19" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534000C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="26" str="leStreamManager" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FF6A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="41" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533FEEC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="46" str=")" scope="000001EE53067590" link="000001EE533FEB60"/>
+    <token id="000001EE533FEFE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="406" column="47" str=";" scope="000001EE53067590"/>
+    <token id="000001EE533FEA40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="5" str="void" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FF8E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="10" str="(" scope="000001EE53067590" link="000001EE533FF880" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533FEAA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="11" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533FF820" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="12" str="cleanup" scope="000001EE53067590" type="name" varId="37" exprId="37"/>
+    <token id="000001EE533FF880" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="19" str=")" scope="000001EE53067590" link="000001EE533FF8E0"/>
+    <token id="000001EE533FEB00" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="20" str="(" scope="000001EE53067590" link="000001EE53401440"/>
+    <token id="000001EE533FEF20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="21" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE533FEF80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="28" str="leStreamManager" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534008A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="43" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE53401440" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="48" str=")" scope="000001EE53067590" link="000001EE533FEB00"/>
+    <token id="000001EE53401500" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="407" column="49" str=";" scope="000001EE53067590"/>
+    <token id="000001EE53400DE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="5" str="void" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53401320" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="10" str="(" scope="000001EE53067590" link="000001EE53401800" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE534002A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="11" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE53400720" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="12" str="onDone" scope="000001EE53067590" type="name" varId="38" exprId="38"/>
+    <token id="000001EE53401800" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="18" str=")" scope="000001EE53067590" link="000001EE53401320"/>
+    <token id="000001EE53401380" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="19" str="(" scope="000001EE53067590" link="000001EE534014A0"/>
+    <token id="000001EE53400960" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="20" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534011A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="27" str="leStreamManager" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534013E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="42" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE534014A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="47" str=")" scope="000001EE53067590" link="000001EE53401380"/>
+    <token id="000001EE53400900" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="409" column="48" str=";" scope="000001EE53067590"/>
+    <token id="000001EE53400840" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="410" column="5" str="void" scope="000001EE53067590" type="name" astParent="000001EE53400A20"/>
+    <token id="000001EE53400A20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="410" column="9" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53400840" astOperand2="000001EE53401560"/>
+    <token id="000001EE53401560" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="410" column="11" str="userData" scope="000001EE53067590" type="name" varId="39" exprId="39" astParent="000001EE53400A20"/>
+    <token id="000001EE53400C60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="410" column="19" str=";" scope="000001EE53067590"/>
+    <token id="000001EE53401860" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="411" column="1" str="}" scope="000001EE53067590" link="000001EE533FEDA0"/>
+    <token id="000001EE53400480" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="411" column="18" str=";" scope="000001EE53067590"/>
+    <token id="000001EE53400E40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534016E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="10" str="leApplication_MediaOpenRequest" scope="000001EE53067590" type="name" function="000001EE53438F00"/>
+    <token id="000001EE534015C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="40" str="(" scope="000001EE53067590" link="000001EE53400EA0"/>
+    <token id="000001EE53400660" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="41" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53403A80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="41" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE53401620"/>
+    <token id="000001EE53401620" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="49" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53403A80" astOperand2="000001EE534004E0"/>
+    <token id="000001EE534004E0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="51" str="stream" scope="000001EE53067590" type="name" varId="40" exprId="40" variable="000001EE533FB200" astParent="000001EE53401620" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53400EA0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="57" str=")" scope="000001EE53067590" link="000001EE534015C0"/>
+    <token id="000001EE53401140" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="427" column="58" str=";" scope="000001EE53067590"/>
+    <token id="000001EE534018C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="452" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53400F60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="452" column="10" str="leApplication_MediaReadRequest" scope="000001EE53067590" type="name" function="000001EE53438D20"/>
+    <token id="000001EE534009C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="452" column="40" str="(" scope="000001EE53067590" link="000001EE53401080"/>
+    <token id="000001EE53400180" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="452" column="41" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53403F60" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="452" column="41" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE53400300"/>
+    <token id="000001EE53400300" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="452" column="49" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE53401020" astOperand1="000001EE53403F60" astOperand2="000001EE53400FC0"/>
+    <token id="000001EE53400FC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="452" column="51" str="stream" scope="000001EE53067590" type="name" varId="41" exprId="41" variable="000001EE52E0E1E0" astParent="000001EE53400300" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53401020" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="452" column="57" str="," scope="000001EE53067590" values="000001EE5306C690" astParent="000001EE534005A0" astOperand1="000001EE53400300" astOperand2="000001EE53400360"/>
+    <token id="000001EE53400120" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="453" column="41" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53400360" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="453" column="50" str="address" scope="000001EE53067590" type="name" varId="42" exprId="42" variable="000001EE52E0E238" values="000001EE5306C670" astParent="000001EE53401020" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE534005A0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="453" column="57" str="," scope="000001EE53067590" values="000001EE5306C790" astParent="000001EE53400A80" astOperand1="000001EE53401020" astOperand2="000001EE534006C0"/>
+    <token id="000001EE53400600" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="454" column="41" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE534006C0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="454" column="50" str="size" scope="000001EE53067590" type="name" varId="43" exprId="43" variable="000001EE52E0E290" values="000001EE5306C6D0" astParent="000001EE534005A0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE53400A80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="454" column="54" str="," scope="000001EE53067590" astOperand1="000001EE534005A0" astOperand2="000001EE53400B40"/>
+    <token id="000001EE53400AE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="455" column="41" str="uint8_t" scope="000001EE53067590" type="name" astParent="000001EE53400B40"/>
+    <token id="000001EE53400B40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="455" column="48" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE53400A80" astOperand1="000001EE53400AE0" astOperand2="000001EE53400CC0"/>
+    <token id="000001EE53400CC0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="455" column="50" str="buf" scope="000001EE53067590" type="name" varId="44" exprId="44" variable="000001EE52E0E2E8" astParent="000001EE53400B40" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53401080" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="455" column="53" str=")" scope="000001EE53067590" link="000001EE534009C0"/>
+    <token id="000001EE53401C20" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="455" column="54" str=";" scope="000001EE53067590"/>
+    <token id="000001EE53402340" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="1" str="void" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53401C80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="6" str="leApplication_MediaCloseRequest" scope="000001EE53067590" type="name" function="000001EE53439360"/>
+    <token id="000001EE53402100" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="37" str="(" scope="000001EE53067590" link="000001EE53401FE0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE53401CE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="38" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE53404380" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="38" str="leStream" scope="000001EE53067590" type="name" type-scope="0000000000000000" astParent="000001EE53401D40"/>
+    <token id="000001EE53401D40" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="46" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE53404380" astOperand2="000001EE53401F80"/>
+    <token id="000001EE53401F80" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="48" str="stream" scope="000001EE53067590" type="name" varId="45" exprId="45" variable="000001EE533FC940" astParent="000001EE53401D40" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53401FE0" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="54" str=")" scope="000001EE53067590" link="000001EE53402100"/>
+    <token id="000001EE53402040" file="../src/config/default/gfx/legato/core/legato_stream.h" linenr="467" column="55" str=";" scope="000001EE53067590"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE53067590" type="Global">
+      <functionList>
+        <function id="000001EE53437880" token="0000000000000000" tokenDef="000001EE533FBFE0" name="leStream_Init" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52CA8120"/>
+          <arg nr="2" variable="000001EE52CA8178"/>
+          <arg nr="3" variable="000001EE52CA81D0"/>
+          <arg nr="4" variable="000001EE52CA8228"/>
+          <arg nr="5" variable="000001EE52CA8280"/>
+        </function>
+        <function id="000001EE53439680" token="0000000000000000" tokenDef="000001EE533FE2C0" name="leStream_Open" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533FAD80"/>
+        </function>
+        <function id="000001EE534388C0" token="0000000000000000" tokenDef="000001EE533FD540" name="leStream_IsOpen" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533FABA0"/>
+        </function>
+        <function id="000001EE53437920" token="0000000000000000" tokenDef="000001EE533FE020" name="leStream_Read" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52CA8560"/>
+          <arg nr="2" variable="000001EE52CA85B8"/>
+          <arg nr="3" variable="000001EE52CA8610"/>
+          <arg nr="4" variable="000001EE52CA8668"/>
+          <arg nr="5" variable="000001EE52CA86C0"/>
+        </function>
+        <function id="000001EE53439900" token="0000000000000000" tokenDef="000001EE533FE3E0" name="leStream_IsBlocking" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533FAC00"/>
+        </function>
+        <function id="000001EE534379C0" token="0000000000000000" tokenDef="000001EE533FE140" name="leStream_IsDataReady" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533FA1E0"/>
+        </function>
+        <function id="000001EE53438320" token="0000000000000000" tokenDef="000001EE533FF9A0" name="leStream_DataReady" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533FB020"/>
+        </function>
+        <function id="000001EE53438640" token="0000000000000000" tokenDef="000001EE533FFD00" name="leStream_Close" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533FB0E0"/>
+        </function>
+        <function id="000001EE53438F00" token="0000000000000000" tokenDef="000001EE534016E0" name="leApplication_MediaOpenRequest" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533FB200"/>
+        </function>
+        <function id="000001EE53438D20" token="0000000000000000" tokenDef="000001EE53400F60" name="leApplication_MediaReadRequest" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52E0E1E0"/>
+          <arg nr="2" variable="000001EE52E0E238"/>
+          <arg nr="3" variable="000001EE52E0E290"/>
+          <arg nr="4" variable="000001EE52E0E2E8"/>
+        </function>
+        <function id="000001EE53439360" token="0000000000000000" tokenDef="000001EE53401C80" name="leApplication_MediaCloseRequest" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533FC940"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <types>
+    <type id="000001EE5322FB90" classScope="0000000000000000"/>
+  </types>
+  <variables>
+    <var id="000001EE52CA8120" nameToken="000001EE533FC520" typeStartToken="000001EE53403960" typeEndToken="000001EE533FC460" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8178" nameToken="000001EE533FC700" typeStartToken="000001EE534032A0" typeEndToken="000001EE533FC6A0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA81D0" nameToken="000001EE533FCA60" typeStartToken="000001EE533FC820" typeEndToken="000001EE533FC820" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8228" nameToken="000001EE533FD420" typeStartToken="000001EE533FE680" typeEndToken="000001EE533FD3C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8280" nameToken="000001EE533FD120" typeStartToken="000001EE533FDEA0" typeEndToken="000001EE533FE200" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8560" nameToken="000001EE533FD300" typeStartToken="000001EE534038A0" typeEndToken="000001EE533FD240" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA85B8" nameToken="000001EE533FE320" typeStartToken="000001EE533FD5A0" typeEndToken="000001EE533FD5A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8610" nameToken="000001EE533FE380" typeStartToken="000001EE533FD9C0" typeEndToken="000001EE533FD9C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA8668" nameToken="000001EE533FD900" typeStartToken="000001EE533FD8A0" typeEndToken="000001EE533FD360" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52CA86C0" nameToken="000001EE533FDC60" typeStartToken="000001EE533FE7A0" typeEndToken="000001EE53403300" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E1E0" nameToken="000001EE53400FC0" typeStartToken="000001EE53403F60" typeEndToken="000001EE53400300" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E238" nameToken="000001EE53400360" typeStartToken="000001EE53400120" typeEndToken="000001EE53400120" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E290" nameToken="000001EE534006C0" typeStartToken="000001EE53400600" typeEndToken="000001EE53400600" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E2E8" nameToken="000001EE53400CC0" typeStartToken="000001EE53400AE0" typeEndToken="000001EE53400B40" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533FA1E0" nameToken="000001EE533FE500" typeStartToken="000001EE53403900" typeEndToken="000001EE533FE1A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533FABA0" nameToken="000001EE533FE260" typeStartToken="000001EE534041A0" typeEndToken="000001EE533FE5C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533FAC00" nameToken="000001EE533FE4A0" typeStartToken="000001EE53404200" typeEndToken="000001EE533FDE40" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533FAD80" nameToken="000001EE533FD960" typeStartToken="000001EE53403180" typeEndToken="000001EE533FDD20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533FB020" nameToken="000001EE533FF3A0" typeStartToken="000001EE53403FC0" typeEndToken="000001EE533FF100" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533FB0E0" nameToken="000001EE533FFE80" typeStartToken="000001EE53403480" typeEndToken="000001EE53400000" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533FB200" nameToken="000001EE534004E0" typeStartToken="000001EE53403A80" typeEndToken="000001EE53401620" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533FC940" nameToken="000001EE53401F80" typeStartToken="000001EE53404380" typeEndToken="000001EE53401D40" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE5306BEB0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306B950">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306B8D0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BF10">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BC90">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BD90">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BA70">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BED0">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BA90">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306B910">
+      <value intvalue="4" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BC30">
+      <value intvalue="4" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BB30">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BB50">
+      <value intvalue="4" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BAB0">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C1B0">
+      <value intvalue="8" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C350">
+      <value intvalue="8" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BDB0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BF70">
+      <value intvalue="8" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306BE30">
+      <value intvalue="3" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C3B0">
+      <value intvalue="16" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C270">
+      <value intvalue="16" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C450">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C1F0">
+      <value intvalue="16" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C6B0">
+      <value intvalue="4" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C290">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C370">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C0D0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C770">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C570">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C2B0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C2F0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C710">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C610">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C650">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C5B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C5D0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C0B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C690">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C670">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C790">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C6D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leStream" file="../src/config/default/gfx/legato/core/legato_stream.h" line="148" column="1" used="1"/>
+    <info name="leStreamDescriptor" file="../src/config/default/gfx/legato/core/legato_stream.h" line="60" column="1" used="1"/>
+    <info name="leStreamManager" file="../src/config/default/gfx/legato/core/legato_stream.h" line="402" column="1" used="0"/>
+    <info name="leStreamState" file="../src/config/default/gfx/legato/core/legato_stream.h" line="92" column="1" used="0"/>
+    <info name="leStream_DataReadyCallback" file="../src/config/default/gfx/legato/core/legato_stream.h" line="103" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

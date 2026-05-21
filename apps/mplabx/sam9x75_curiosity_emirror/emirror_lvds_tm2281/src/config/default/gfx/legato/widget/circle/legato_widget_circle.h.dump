@@ -1,0 +1,478 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/widget/circle/legato_widget_circle.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/*******************************************************************************x Module for Microchip Graphics Library - Legato User Interface Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    legato_widget_circle.hxx  Summary:xxx  Description:x    This module implements circle drawing widget functions.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="40" column="1" str="/** \file legato_widget_circle.hx * @brief Circle widget functions and definitions.x *x * @details This module implements circle drawing widget functions.x */"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="46" column="9" str="LEGATO_CIRCLE_H"/>
+    <tok fileIndex="0" linenr="47" column="1" str="#"/>
+    <tok fileIndex="0" linenr="47" column="2" str="define"/>
+    <tok fileIndex="0" linenr="47" column="9" str="LEGATO_CIRCLE_H"/>
+    <tok fileIndex="0" linenr="49" column="1" str="#"/>
+    <tok fileIndex="0" linenr="49" column="2" str="include"/>
+    <tok fileIndex="0" linenr="49" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="51" column="1" str="#"/>
+    <tok fileIndex="0" linenr="51" column="2" str="if"/>
+    <tok fileIndex="0" linenr="51" column="5" str="LE_CIRCLE_WIDGET_ENABLED"/>
+    <tok fileIndex="0" linenr="51" column="30" str="=="/>
+    <tok fileIndex="0" linenr="51" column="33" str="1"/>
+    <tok fileIndex="0" linenr="53" column="1" str="#"/>
+    <tok fileIndex="0" linenr="53" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="53" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="54" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="54" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="54" column="12" str="{"/>
+    <tok fileIndex="0" linenr="55" column="1" str="#"/>
+    <tok fileIndex="0" linenr="55" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="57" column="1" str="#"/>
+    <tok fileIndex="0" linenr="57" column="2" str="include"/>
+    <tok fileIndex="0" linenr="57" column="10" str="&quot;gfx/legato/widget/legato_widget.h&quot;"/>
+    <tok fileIndex="0" linenr="59" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="60" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="61" column="1" str="// Section: Data Types and Constants"/>
+    <tok fileIndex="0" linenr="62" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="63" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="65" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="66" column="1" str="/**x  * @cond INTERNALx  *x  */"/>
+    <tok fileIndex="0" linenr="69" column="5" str="typedef"/>
+    <tok fileIndex="0" linenr="69" column="13" str="struct"/>
+    <tok fileIndex="0" linenr="69" column="20" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="69" column="35" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="69" column="49" str=";"/>
+    <tok fileIndex="0" linenr="71" column="1" str="#"/>
+    <tok fileIndex="0" linenr="71" column="2" str="define"/>
+    <tok fileIndex="0" linenr="71" column="9" str="LE_CIRCLEWIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="71" column="31" str="("/>
+    <tok fileIndex="0" linenr="71" column="32" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="41" str=")"/>
+    <tok fileIndex="0" linenr="71" column="48" str="LE_WIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="71" column="64" str="("/>
+    <tok fileIndex="0" linenr="71" column="65" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="74" str=")"/>
+    <tok fileIndex="0" linenr="71" column="86" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="103" str="("/>
+    <tok fileIndex="0" linenr="71" column="104" str="*"/>
+    <tok fileIndex="0" linenr="71" column="105" str="getOrigin"/>
+    <tok fileIndex="0" linenr="71" column="114" str=")"/>
+    <tok fileIndex="0" linenr="71" column="115" str="("/>
+    <tok fileIndex="0" linenr="71" column="116" str="const"/>
+    <tok fileIndex="0" linenr="71" column="122" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="131" str="*"/>
+    <tok fileIndex="0" linenr="71" column="133" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="138" str=","/>
+    <tok fileIndex="0" linenr="71" column="140" str="lePoint"/>
+    <tok fileIndex="0" linenr="71" column="147" str="*"/>
+    <tok fileIndex="0" linenr="71" column="149" str="pnt"/>
+    <tok fileIndex="0" linenr="71" column="152" str=")"/>
+    <tok fileIndex="0" linenr="71" column="153" str=";"/>
+    <tok fileIndex="0" linenr="71" column="160" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="177" str="("/>
+    <tok fileIndex="0" linenr="71" column="178" str="*"/>
+    <tok fileIndex="0" linenr="71" column="179" str="setOrigin"/>
+    <tok fileIndex="0" linenr="71" column="188" str=")"/>
+    <tok fileIndex="0" linenr="71" column="189" str="("/>
+    <tok fileIndex="0" linenr="71" column="190" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="199" str="*"/>
+    <tok fileIndex="0" linenr="71" column="201" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="206" str=","/>
+    <tok fileIndex="0" linenr="71" column="208" str="const"/>
+    <tok fileIndex="0" linenr="71" column="214" str="lePoint"/>
+    <tok fileIndex="0" linenr="71" column="222" str="org"/>
+    <tok fileIndex="0" linenr="71" column="225" str=")"/>
+    <tok fileIndex="0" linenr="71" column="226" str=";"/>
+    <tok fileIndex="0" linenr="71" column="233" str="int32_t"/>
+    <tok fileIndex="0" linenr="71" column="250" str="("/>
+    <tok fileIndex="0" linenr="71" column="251" str="*"/>
+    <tok fileIndex="0" linenr="71" column="252" str="getOriginX"/>
+    <tok fileIndex="0" linenr="71" column="262" str=")"/>
+    <tok fileIndex="0" linenr="71" column="263" str="("/>
+    <tok fileIndex="0" linenr="71" column="264" str="const"/>
+    <tok fileIndex="0" linenr="71" column="270" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="279" str="*"/>
+    <tok fileIndex="0" linenr="71" column="281" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="286" str=")"/>
+    <tok fileIndex="0" linenr="71" column="287" str=";"/>
+    <tok fileIndex="0" linenr="71" column="294" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="311" str="("/>
+    <tok fileIndex="0" linenr="71" column="312" str="*"/>
+    <tok fileIndex="0" linenr="71" column="313" str="setOriginX"/>
+    <tok fileIndex="0" linenr="71" column="323" str=")"/>
+    <tok fileIndex="0" linenr="71" column="324" str="("/>
+    <tok fileIndex="0" linenr="71" column="325" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="334" str="*"/>
+    <tok fileIndex="0" linenr="71" column="336" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="341" str=","/>
+    <tok fileIndex="0" linenr="71" column="343" str="const"/>
+    <tok fileIndex="0" linenr="71" column="349" str="int32_t"/>
+    <tok fileIndex="0" linenr="71" column="357" str="x"/>
+    <tok fileIndex="0" linenr="71" column="358" str=")"/>
+    <tok fileIndex="0" linenr="71" column="359" str=";"/>
+    <tok fileIndex="0" linenr="71" column="366" str="int32_t"/>
+    <tok fileIndex="0" linenr="71" column="383" str="("/>
+    <tok fileIndex="0" linenr="71" column="384" str="*"/>
+    <tok fileIndex="0" linenr="71" column="385" str="getOriginY"/>
+    <tok fileIndex="0" linenr="71" column="395" str=")"/>
+    <tok fileIndex="0" linenr="71" column="396" str="("/>
+    <tok fileIndex="0" linenr="71" column="397" str="const"/>
+    <tok fileIndex="0" linenr="71" column="403" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="412" str="*"/>
+    <tok fileIndex="0" linenr="71" column="414" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="419" str=")"/>
+    <tok fileIndex="0" linenr="71" column="420" str=";"/>
+    <tok fileIndex="0" linenr="71" column="427" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="444" str="("/>
+    <tok fileIndex="0" linenr="71" column="445" str="*"/>
+    <tok fileIndex="0" linenr="71" column="446" str="setOriginY"/>
+    <tok fileIndex="0" linenr="71" column="456" str=")"/>
+    <tok fileIndex="0" linenr="71" column="457" str="("/>
+    <tok fileIndex="0" linenr="71" column="458" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="467" str="*"/>
+    <tok fileIndex="0" linenr="71" column="469" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="474" str=","/>
+    <tok fileIndex="0" linenr="71" column="476" str="const"/>
+    <tok fileIndex="0" linenr="71" column="482" str="int32_t"/>
+    <tok fileIndex="0" linenr="71" column="490" str="y"/>
+    <tok fileIndex="0" linenr="71" column="491" str=")"/>
+    <tok fileIndex="0" linenr="71" column="492" str=";"/>
+    <tok fileIndex="0" linenr="71" column="499" str="uint32_t"/>
+    <tok fileIndex="0" linenr="71" column="516" str="("/>
+    <tok fileIndex="0" linenr="71" column="517" str="*"/>
+    <tok fileIndex="0" linenr="71" column="518" str="getRadius"/>
+    <tok fileIndex="0" linenr="71" column="527" str=")"/>
+    <tok fileIndex="0" linenr="71" column="528" str="("/>
+    <tok fileIndex="0" linenr="71" column="529" str="const"/>
+    <tok fileIndex="0" linenr="71" column="535" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="544" str="*"/>
+    <tok fileIndex="0" linenr="71" column="546" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="551" str=")"/>
+    <tok fileIndex="0" linenr="71" column="552" str=";"/>
+    <tok fileIndex="0" linenr="71" column="559" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="576" str="("/>
+    <tok fileIndex="0" linenr="71" column="577" str="*"/>
+    <tok fileIndex="0" linenr="71" column="578" str="setRadius"/>
+    <tok fileIndex="0" linenr="71" column="587" str=")"/>
+    <tok fileIndex="0" linenr="71" column="588" str="("/>
+    <tok fileIndex="0" linenr="71" column="589" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="598" str="*"/>
+    <tok fileIndex="0" linenr="71" column="600" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="605" str=","/>
+    <tok fileIndex="0" linenr="71" column="607" str="uint32_t"/>
+    <tok fileIndex="0" linenr="71" column="616" str="rad"/>
+    <tok fileIndex="0" linenr="71" column="619" str=")"/>
+    <tok fileIndex="0" linenr="71" column="620" str=";"/>
+    <tok fileIndex="0" linenr="71" column="627" str="uint32_t"/>
+    <tok fileIndex="0" linenr="71" column="644" str="("/>
+    <tok fileIndex="0" linenr="71" column="645" str="*"/>
+    <tok fileIndex="0" linenr="71" column="646" str="getThickness"/>
+    <tok fileIndex="0" linenr="71" column="658" str=")"/>
+    <tok fileIndex="0" linenr="71" column="659" str="("/>
+    <tok fileIndex="0" linenr="71" column="660" str="const"/>
+    <tok fileIndex="0" linenr="71" column="666" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="675" str="*"/>
+    <tok fileIndex="0" linenr="71" column="677" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="682" str=")"/>
+    <tok fileIndex="0" linenr="71" column="683" str=";"/>
+    <tok fileIndex="0" linenr="71" column="690" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="707" str="("/>
+    <tok fileIndex="0" linenr="71" column="708" str="*"/>
+    <tok fileIndex="0" linenr="71" column="709" str="setThickness"/>
+    <tok fileIndex="0" linenr="71" column="721" str=")"/>
+    <tok fileIndex="0" linenr="71" column="722" str="("/>
+    <tok fileIndex="0" linenr="71" column="723" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="732" str="*"/>
+    <tok fileIndex="0" linenr="71" column="734" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="739" str=","/>
+    <tok fileIndex="0" linenr="71" column="741" str="uint32_t"/>
+    <tok fileIndex="0" linenr="71" column="750" str="thk"/>
+    <tok fileIndex="0" linenr="71" column="753" str=")"/>
+    <tok fileIndex="0" linenr="71" column="754" str=";"/>
+    <tok fileIndex="0" linenr="71" column="761" str="leBool"/>
+    <tok fileIndex="0" linenr="71" column="778" str="("/>
+    <tok fileIndex="0" linenr="71" column="779" str="*"/>
+    <tok fileIndex="0" linenr="71" column="780" str="getFilled"/>
+    <tok fileIndex="0" linenr="71" column="789" str=")"/>
+    <tok fileIndex="0" linenr="71" column="790" str="("/>
+    <tok fileIndex="0" linenr="71" column="791" str="const"/>
+    <tok fileIndex="0" linenr="71" column="797" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="806" str="*"/>
+    <tok fileIndex="0" linenr="71" column="808" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="813" str=")"/>
+    <tok fileIndex="0" linenr="71" column="814" str=";"/>
+    <tok fileIndex="0" linenr="71" column="821" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="838" str="("/>
+    <tok fileIndex="0" linenr="71" column="839" str="*"/>
+    <tok fileIndex="0" linenr="71" column="840" str="setFilled"/>
+    <tok fileIndex="0" linenr="71" column="849" str=")"/>
+    <tok fileIndex="0" linenr="71" column="850" str="("/>
+    <tok fileIndex="0" linenr="71" column="851" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="860" str="*"/>
+    <tok fileIndex="0" linenr="71" column="862" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="867" str=","/>
+    <tok fileIndex="0" linenr="71" column="869" str="leBool"/>
+    <tok fileIndex="0" linenr="71" column="876" str="fill"/>
+    <tok fileIndex="0" linenr="71" column="880" str=")"/>
+    <tok fileIndex="0" linenr="71" column="881" str=";"/>
+    <tok fileIndex="0" linenr="87" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="87" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="87" column="16" str="leCircleWidgetVTable"/>
+    <tok fileIndex="0" linenr="88" column="1" str="{"/>
+    <tok fileIndex="0" linenr="89" column="5" str="LE_CIRCLEWIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="89" column="27" str="("/>
+    <tok fileIndex="0" linenr="89" column="28" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="89" column="42" str=")"/>
+    <tok fileIndex="0" linenr="90" column="1" str="}"/>
+    <tok fileIndex="0" linenr="90" column="3" str="leCircleWidgetVTable"/>
+    <tok fileIndex="0" linenr="90" column="23" str=";"/>
+    <tok fileIndex="0" linenr="92" column="1" str="/**x  * @endcondx  *x  */"/>
+    <tok fileIndex="0" linenr="97" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="98" column="1" str="/* Structure:x    leCircleWidgetxx  Summary:x    Implementation of a circle widget.xx  Description:x    A circle widget draws a circle of the specified origin and radius insidex    the widget bounds.  All coordinates are expressed in local widget space.xx    The color of the circle is determined by the widget scheme&apos;s &apos;foreground&apos;x    color.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="114" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="114" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="114" column="16" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="115" column="1" str="{"/>
+    <tok fileIndex="0" linenr="116" column="5" str="leWidget"/>
+    <tok fileIndex="0" linenr="116" column="14" str="widget"/>
+    <tok fileIndex="0" linenr="116" column="20" str=";"/>
+    <tok fileIndex="0" linenr="116" column="22" str="// base widget header"/>
+    <tok fileIndex="0" linenr="118" column="5" str="const"/>
+    <tok fileIndex="0" linenr="118" column="11" str="leCircleWidgetVTable"/>
+    <tok fileIndex="0" linenr="118" column="31" str="*"/>
+    <tok fileIndex="0" linenr="118" column="33" str="fn"/>
+    <tok fileIndex="0" linenr="118" column="35" str=";"/>
+    <tok fileIndex="0" linenr="120" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="120" column="13" str="x"/>
+    <tok fileIndex="0" linenr="120" column="14" str=";"/>
+    <tok fileIndex="0" linenr="120" column="16" str="// the origin x cooridnate"/>
+    <tok fileIndex="0" linenr="121" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="121" column="13" str="y"/>
+    <tok fileIndex="0" linenr="121" column="14" str=";"/>
+    <tok fileIndex="0" linenr="121" column="16" str="// the origin y coordinate"/>
+    <tok fileIndex="0" linenr="122" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="122" column="14" str="radius"/>
+    <tok fileIndex="0" linenr="122" column="20" str=";"/>
+    <tok fileIndex="0" linenr="122" column="22" str="// the radius of the circle"/>
+    <tok fileIndex="0" linenr="123" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="123" column="14" str="thickness"/>
+    <tok fileIndex="0" linenr="123" column="23" str=";"/>
+    <tok fileIndex="0" linenr="123" column="25" str="// the thickness of the circle outline"/>
+    <tok fileIndex="0" linenr="124" column="5" str="leBool"/>
+    <tok fileIndex="0" linenr="124" column="12" str="filled"/>
+    <tok fileIndex="0" linenr="124" column="18" str=";"/>
+    <tok fileIndex="0" linenr="124" column="20" str="// fills the circle area"/>
+    <tok fileIndex="0" linenr="125" column="1" str="}"/>
+    <tok fileIndex="0" linenr="125" column="3" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="125" column="17" str=";"/>
+    <tok fileIndex="0" linenr="127" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="128" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="129" column="1" str="// Section: Routines"/>
+    <tok fileIndex="0" linenr="130" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="131" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="133" column="1" str="/**x * @brief Create widget.x * @details Creates a new leCircleWidget and allocates memory for the widget through thex * current active context.  Application is responsible for managing the widgetx * pointer until the widget is added to a widget tree.x * @remark use leWidget_Delete() to free this pointer.x * @codex * leCircleWidget* wgt = leCircleWidget_New();x * @endcodex * @return a widget object pointer.x */"/>
+    <tok fileIndex="0" linenr="144" column="1" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="144" column="15" str="*"/>
+    <tok fileIndex="0" linenr="144" column="17" str="leCircleWidget_New"/>
+    <tok fileIndex="0" linenr="144" column="35" str="("/>
+    <tok fileIndex="0" linenr="144" column="36" str="void"/>
+    <tok fileIndex="0" linenr="144" column="40" str=")"/>
+    <tok fileIndex="0" linenr="144" column="41" str=";"/>
+    <tok fileIndex="0" linenr="146" column="1" str="/**x * @brief Initialize widget.x * @details Initializes the leCircleWidget &lt;span class=&quot;param&quot;&gt;wgt&lt;/span&gt;.x * @codex * leCircleWidget* wgt;x * leCircleWidget_Constructor(wgt);x * @endcodex * @param wgt is the widget to initializex * @return void.x */"/>
+    <tok fileIndex="0" linenr="156" column="1" str="void"/>
+    <tok fileIndex="0" linenr="156" column="6" str="leCircleWidget_Constructor"/>
+    <tok fileIndex="0" linenr="156" column="32" str="("/>
+    <tok fileIndex="0" linenr="156" column="33" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="156" column="47" str="*"/>
+    <tok fileIndex="0" linenr="156" column="49" str="cir"/>
+    <tok fileIndex="0" linenr="156" column="52" str=")"/>
+    <tok fileIndex="0" linenr="156" column="53" str=";"/>
+    <tok fileIndex="0" linenr="158" column="1" str="#"/>
+    <tok fileIndex="0" linenr="158" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="158" column="8" str="_DOXYGEN_"/>
+    <tok fileIndex="0" linenr="159" column="1" str="#"/>
+    <tok fileIndex="0" linenr="159" column="2" str="define"/>
+    <tok fileIndex="0" linenr="159" column="9" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="159" column="19" str="struct"/>
+    <tok fileIndex="0" linenr="159" column="26" str="leWidget"/>
+    <tok fileIndex="0" linenr="162" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="163" column="1" str="/**x * @brief Get circle origin.x * @details Gets the circle origin using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCircleWidget* _this;x * lePoint point = _this-&gt;fn-&gt;getOrigin(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the origin.x */"/>
+    <tok fileIndex="0" linenr="173" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="173" column="9" str="lePoint"/>
+    <tok fileIndex="0" linenr="173" column="17" str="getOrigin"/>
+    <tok fileIndex="0" linenr="173" column="26" str="("/>
+    <tok fileIndex="0" linenr="173" column="27" str="const"/>
+    <tok fileIndex="0" linenr="173" column="33" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="173" column="49" str="*"/>
+    <tok fileIndex="0" linenr="173" column="51" str="_this"/>
+    <tok fileIndex="0" linenr="173" column="56" str=")"/>
+    <tok fileIndex="0" linenr="173" column="57" str=";"/>
+    <tok fileIndex="0" linenr="176" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="177" column="1" str="/**x * @brief Set circle origin.x * @details Sets the circle origin tox * &lt;span class=&quot;param&quot;&gt;org&lt;/span&gt; using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCircleWidget* _this;x * const lePoint org;x * leResult res = _this-&gt;fn-&gt;setOrigin(_this, org);x * @endcodex * @param _this is the widget pointer to modify.x * @param org the circle origin.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="190" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="190" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="190" column="18" str="setOrigin"/>
+    <tok fileIndex="0" linenr="190" column="27" str="("/>
+    <tok fileIndex="0" linenr="190" column="28" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="190" column="42" str="*"/>
+    <tok fileIndex="0" linenr="190" column="44" str="_this"/>
+    <tok fileIndex="0" linenr="190" column="49" str=","/>
+    <tok fileIndex="0" linenr="191" column="28" str="const"/>
+    <tok fileIndex="0" linenr="191" column="34" str="lePoint"/>
+    <tok fileIndex="0" linenr="191" column="42" str="org"/>
+    <tok fileIndex="0" linenr="191" column="45" str=")"/>
+    <tok fileIndex="0" linenr="191" column="46" str=";"/>
+    <tok fileIndex="0" linenr="194" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="195" column="1" str="/**x * @brief Get X origin.x * @details Gets the X origin using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCircleWidget* _this;x * int32_t xOrigin = _this-&gt;fn-&gt;getOriginX(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the X origin.x */"/>
+    <tok fileIndex="0" linenr="205" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="205" column="9" str="int32_t"/>
+    <tok fileIndex="0" linenr="205" column="17" str="getOriginX"/>
+    <tok fileIndex="0" linenr="205" column="27" str="("/>
+    <tok fileIndex="0" linenr="205" column="28" str="const"/>
+    <tok fileIndex="0" linenr="205" column="34" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="205" column="50" str="*"/>
+    <tok fileIndex="0" linenr="205" column="52" str="_this"/>
+    <tok fileIndex="0" linenr="205" column="57" str=")"/>
+    <tok fileIndex="0" linenr="205" column="58" str=";"/>
+    <tok fileIndex="0" linenr="208" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="209" column="1" str="/**x * @brief Set X value of the circle origin.x * @details Sets the X value of the circle origin tox * &lt;span class=&quot;param&quot;&gt;x&lt;/span&gt; using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCircleWidget* _this;x * int32_t x;x * leResult res = _this-&gt;fn-&gt;setRadius(_this, x);x * @endcodex * @param _this is the widget pointer to modify.x * @param x the X value of the circle origin.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="222" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="222" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="222" column="18" str="setOriginY"/>
+    <tok fileIndex="0" linenr="222" column="28" str="("/>
+    <tok fileIndex="0" linenr="222" column="29" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="222" column="43" str="*"/>
+    <tok fileIndex="0" linenr="222" column="45" str="_this"/>
+    <tok fileIndex="0" linenr="222" column="50" str=","/>
+    <tok fileIndex="0" linenr="223" column="29" str="const"/>
+    <tok fileIndex="0" linenr="223" column="35" str="int32_t"/>
+    <tok fileIndex="0" linenr="223" column="43" str="x"/>
+    <tok fileIndex="0" linenr="223" column="44" str=")"/>
+    <tok fileIndex="0" linenr="223" column="45" str=";"/>
+    <tok fileIndex="0" linenr="226" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="227" column="1" str="/**x * @brief Get Y value of the circle origin.x * @details Gets the Y value of the circle origin using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCircleWidget* _this;x * int32_t xOrigin = _this-&gt;fn-&gt;getOriginY(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the Y origin.x */"/>
+    <tok fileIndex="0" linenr="237" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="237" column="9" str="int32_t"/>
+    <tok fileIndex="0" linenr="237" column="17" str="getOriginY"/>
+    <tok fileIndex="0" linenr="237" column="27" str="("/>
+    <tok fileIndex="0" linenr="237" column="28" str="const"/>
+    <tok fileIndex="0" linenr="237" column="34" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="237" column="48" str="*"/>
+    <tok fileIndex="0" linenr="237" column="50" str="_this"/>
+    <tok fileIndex="0" linenr="237" column="55" str=")"/>
+    <tok fileIndex="0" linenr="237" column="56" str=";"/>
+    <tok fileIndex="0" linenr="239" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="240" column="1" str="/**x * @brief Set Y value of the circle origin.x * @details Sets the Y value of the circle origin tox * &lt;span class=&quot;param&quot;&gt;y&lt;/span&gt; using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCircleWidget* _this;x * int32_t y;x * leResult res = _this-&gt;fn-&gt;setRadius(_this, y);x * @endcodex * @param _this is the widget pointer to modify.x * @param y the Y value of the circle origin.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="253" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="253" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="253" column="18" str="setOriginY"/>
+    <tok fileIndex="0" linenr="253" column="28" str="("/>
+    <tok fileIndex="0" linenr="253" column="29" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="253" column="43" str="*"/>
+    <tok fileIndex="0" linenr="253" column="45" str="_this"/>
+    <tok fileIndex="0" linenr="253" column="50" str=","/>
+    <tok fileIndex="0" linenr="254" column="29" str="const"/>
+    <tok fileIndex="0" linenr="254" column="35" str="int32_t"/>
+    <tok fileIndex="0" linenr="254" column="43" str="y"/>
+    <tok fileIndex="0" linenr="254" column="44" str=")"/>
+    <tok fileIndex="0" linenr="254" column="45" str=";"/>
+    <tok fileIndex="0" linenr="257" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="258" column="1" str="/**x * @brief Get radius.x * @details Gets the radius using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCircleWidget* _this;x * uint32_t radius = _this-&gt;fn-&gt;getRadius(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the radius.x */"/>
+    <tok fileIndex="0" linenr="268" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="268" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="268" column="18" str="getRadius"/>
+    <tok fileIndex="0" linenr="268" column="27" str="("/>
+    <tok fileIndex="0" linenr="268" column="28" str="const"/>
+    <tok fileIndex="0" linenr="268" column="34" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="268" column="48" str="*"/>
+    <tok fileIndex="0" linenr="268" column="50" str="_this"/>
+    <tok fileIndex="0" linenr="268" column="55" str=")"/>
+    <tok fileIndex="0" linenr="268" column="56" str=";"/>
+    <tok fileIndex="0" linenr="271" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="272" column="1" str="/**x * @brief Set circle radius.x * @details Sets the circle radius tox * &lt;span class=&quot;param&quot;&gt;rad&lt;/span&gt; using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCircleWidget* _this;x * uint32_t rad;x * leResult res = _this-&gt;fn-&gt;setRadius(_this, rad);x * @endcodex * @param _this is the widget pointer to modify.x * @param rad the circle radius.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="285" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="285" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="285" column="18" str="setRadius"/>
+    <tok fileIndex="0" linenr="285" column="27" str="("/>
+    <tok fileIndex="0" linenr="285" column="28" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="285" column="42" str="*"/>
+    <tok fileIndex="0" linenr="285" column="44" str="_this"/>
+    <tok fileIndex="0" linenr="285" column="49" str=","/>
+    <tok fileIndex="0" linenr="286" column="28" str="uint32_t"/>
+    <tok fileIndex="0" linenr="286" column="37" str="rad"/>
+    <tok fileIndex="0" linenr="286" column="40" str=")"/>
+    <tok fileIndex="0" linenr="286" column="41" str=";"/>
+    <tok fileIndex="0" linenr="289" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="290" column="1" str="/**x * @brief Get thickness.x * @details Gets the thickness using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCircleWidget* _this;x * uint32_t thickness = _this-&gt;fn-&gt;getThickness(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the thickness.x */"/>
+    <tok fileIndex="0" linenr="300" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="300" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="300" column="18" str="getThickness"/>
+    <tok fileIndex="0" linenr="300" column="30" str="("/>
+    <tok fileIndex="0" linenr="300" column="31" str="const"/>
+    <tok fileIndex="0" linenr="300" column="37" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="300" column="51" str="*"/>
+    <tok fileIndex="0" linenr="300" column="53" str="_this"/>
+    <tok fileIndex="0" linenr="300" column="58" str=")"/>
+    <tok fileIndex="0" linenr="300" column="59" str=";"/>
+    <tok fileIndex="0" linenr="303" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="304" column="1" str="/**x * @brief Set circle thickness.x * @details Sets the circle thickness tox * &lt;span class=&quot;param&quot;&gt;thk&lt;/span&gt; using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCircleWidget* _this;x * uint32_t thk;x * leResult res = _this-&gt;fn-&gt;setThickness(_this, thk);x * @endcodex * @param _this is the widget pointer to modify.x * @param thk the thickness value.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="317" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="317" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="317" column="18" str="setThickness"/>
+    <tok fileIndex="0" linenr="317" column="30" str="("/>
+    <tok fileIndex="0" linenr="317" column="31" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="317" column="45" str="*"/>
+    <tok fileIndex="0" linenr="317" column="47" str="_this"/>
+    <tok fileIndex="0" linenr="317" column="52" str=","/>
+    <tok fileIndex="0" linenr="318" column="31" str="uint32_t"/>
+    <tok fileIndex="0" linenr="318" column="40" str="thk"/>
+    <tok fileIndex="0" linenr="318" column="43" str=")"/>
+    <tok fileIndex="0" linenr="318" column="44" str=";"/>
+    <tok fileIndex="0" linenr="321" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="322" column="1" str="/**x * @brief Get filled setting.x * @details Gets the filled setting using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCircleWidget* _this;x * leBool filled = _this-&gt;fn-&gt;getFilled(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns LE_TRUE if set, otherwise LE_FALSE.x */"/>
+    <tok fileIndex="0" linenr="332" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="332" column="9" str="leBool"/>
+    <tok fileIndex="0" linenr="332" column="16" str="getFilled"/>
+    <tok fileIndex="0" linenr="332" column="25" str="("/>
+    <tok fileIndex="0" linenr="332" column="26" str="const"/>
+    <tok fileIndex="0" linenr="332" column="32" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="332" column="46" str="*"/>
+    <tok fileIndex="0" linenr="332" column="48" str="_this"/>
+    <tok fileIndex="0" linenr="332" column="53" str=")"/>
+    <tok fileIndex="0" linenr="332" column="54" str=";"/>
+    <tok fileIndex="0" linenr="334" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="335" column="1" str="/**x * @brief Set filled setting.x * @details Sets the filled setting using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; tox * &lt;span class=&quot;param&quot;&gt;fill&lt;/span&gt;.x * @codex * leCircleWidget* _this;x * leBool fill;x * leResult res = _this-&gt;fn-&gt;setFilled(_this, fill);x * @endcodex * @param _this is the widget pointer to modify.x * @param fill the filled setting.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="348" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="348" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="348" column="18" str="setFilled"/>
+    <tok fileIndex="0" linenr="348" column="27" str="("/>
+    <tok fileIndex="0" linenr="348" column="28" str="leCircleWidget"/>
+    <tok fileIndex="0" linenr="348" column="42" str="*"/>
+    <tok fileIndex="0" linenr="348" column="44" str="_this"/>
+    <tok fileIndex="0" linenr="348" column="49" str=","/>
+    <tok fileIndex="0" linenr="349" column="28" str="leBool"/>
+    <tok fileIndex="0" linenr="349" column="35" str="fill"/>
+    <tok fileIndex="0" linenr="349" column="39" str=")"/>
+    <tok fileIndex="0" linenr="349" column="40" str=";"/>
+    <tok fileIndex="0" linenr="352" column="1" str="#"/>
+    <tok fileIndex="0" linenr="352" column="2" str="undef"/>
+    <tok fileIndex="0" linenr="352" column="8" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="353" column="1" str="#"/>
+    <tok fileIndex="0" linenr="353" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="355" column="1" str="#"/>
+    <tok fileIndex="0" linenr="355" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="355" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="356" column="1" str="}"/>
+    <tok fileIndex="0" linenr="357" column="1" str="#"/>
+    <tok fileIndex="0" linenr="357" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="359" column="1" str="#"/>
+    <tok fileIndex="0" linenr="359" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="359" column="8" str="// LE_CIRCLE_WIDGET_ENABLED"/>
+    <tok fileIndex="0" linenr="360" column="1" str="#"/>
+    <tok fileIndex="0" linenr="360" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="360" column="8" str="/* LEGATO_CIRCLE_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+</dumps>

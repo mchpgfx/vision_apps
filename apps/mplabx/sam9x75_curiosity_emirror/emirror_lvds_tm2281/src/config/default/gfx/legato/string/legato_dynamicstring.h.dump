@@ -1,0 +1,171 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/string/legato_dynamicstring.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/** \file legato_dynamicstring.hx * @brief Dynamic string functions and definitions.x * @detailsx */"/>
+    <tok fileIndex="0" linenr="28" column="1" str="#"/>
+    <tok fileIndex="0" linenr="28" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="28" column="9" str="LEGATO_DYNAMICSTRING_H"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="define"/>
+    <tok fileIndex="0" linenr="29" column="9" str="LEGATO_DYNAMICSTRING_H"/>
+    <tok fileIndex="0" linenr="31" column="1" str="#"/>
+    <tok fileIndex="0" linenr="31" column="2" str="include"/>
+    <tok fileIndex="0" linenr="31" column="10" str="&quot;gfx/legato/string/legato_string.h&quot;"/>
+    <tok fileIndex="0" linenr="33" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="34" column="1" str="/**x  * @cond INTERNALx  */"/>
+    <tok fileIndex="0" linenr="37" column="1" str="struct"/>
+    <tok fileIndex="0" linenr="37" column="8" str="leDynamicString"/>
+    <tok fileIndex="0" linenr="37" column="23" str=";"/>
+    <tok fileIndex="0" linenr="39" column="1" str="#"/>
+    <tok fileIndex="0" linenr="39" column="2" str="define"/>
+    <tok fileIndex="0" linenr="39" column="9" str="LE_DYNAMICSTRING_VTABLE"/>
+    <tok fileIndex="0" linenr="39" column="32" str="("/>
+    <tok fileIndex="0" linenr="39" column="33" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="39" column="42" str=")"/>
+    <tok fileIndex="0" linenr="39" column="49" str="LE_STRING_VTABLE"/>
+    <tok fileIndex="0" linenr="39" column="65" str="("/>
+    <tok fileIndex="0" linenr="39" column="66" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="39" column="75" str=")"/>
+    <tok fileIndex="0" linenr="39" column="91" str="uint32_t"/>
+    <tok fileIndex="0" linenr="39" column="100" str="("/>
+    <tok fileIndex="0" linenr="39" column="101" str="*"/>
+    <tok fileIndex="0" linenr="39" column="102" str="getCapacity"/>
+    <tok fileIndex="0" linenr="39" column="113" str=")"/>
+    <tok fileIndex="0" linenr="39" column="114" str="("/>
+    <tok fileIndex="0" linenr="39" column="115" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="39" column="124" str="*"/>
+    <tok fileIndex="0" linenr="39" column="126" str="str"/>
+    <tok fileIndex="0" linenr="39" column="129" str=")"/>
+    <tok fileIndex="0" linenr="39" column="130" str=";"/>
+    <tok fileIndex="0" linenr="39" column="141" str="leResult"/>
+    <tok fileIndex="0" linenr="39" column="150" str="("/>
+    <tok fileIndex="0" linenr="39" column="151" str="*"/>
+    <tok fileIndex="0" linenr="39" column="152" str="setCapacity"/>
+    <tok fileIndex="0" linenr="39" column="163" str=")"/>
+    <tok fileIndex="0" linenr="39" column="164" str="("/>
+    <tok fileIndex="0" linenr="39" column="165" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="39" column="174" str="*"/>
+    <tok fileIndex="0" linenr="39" column="176" str="str"/>
+    <tok fileIndex="0" linenr="39" column="179" str=","/>
+    <tok fileIndex="0" linenr="39" column="181" str="uint32_t"/>
+    <tok fileIndex="0" linenr="39" column="190" str="cap"/>
+    <tok fileIndex="0" linenr="39" column="193" str=")"/>
+    <tok fileIndex="0" linenr="39" column="194" str=";"/>
+    <tok fileIndex="0" linenr="45" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="45" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="45" column="16" str="leDynamicStringVTable"/>
+    <tok fileIndex="0" linenr="46" column="1" str="{"/>
+    <tok fileIndex="0" linenr="47" column="2" str="LE_DYNAMICSTRING_VTABLE"/>
+    <tok fileIndex="0" linenr="47" column="25" str="("/>
+    <tok fileIndex="0" linenr="47" column="26" str="struct"/>
+    <tok fileIndex="0" linenr="47" column="33" str="leDynamicString"/>
+    <tok fileIndex="0" linenr="47" column="48" str=")"/>
+    <tok fileIndex="0" linenr="48" column="1" str="}"/>
+    <tok fileIndex="0" linenr="48" column="3" str="leDynamicStringVTable"/>
+    <tok fileIndex="0" linenr="48" column="24" str=";"/>
+    <tok fileIndex="0" linenr="49" column="1" str="/**x  * @endcondx  */"/>
+    <tok fileIndex="0" linenr="53" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="54" column="1" str="/**x * @brief This struct represents a dynamic string.x * @details String type that dynamically allocates internal memory to accommodatex * dynamic string operationsx */"/>
+    <tok fileIndex="0" linenr="59" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="59" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="59" column="16" str="leDynamicString"/>
+    <tok fileIndex="0" linenr="60" column="1" str="{"/>
+    <tok fileIndex="0" linenr="61" column="5" str="leString"/>
+    <tok fileIndex="0" linenr="61" column="14" str="base"/>
+    <tok fileIndex="0" linenr="61" column="18" str=";"/>
+    <tok fileIndex="0" linenr="61" column="41" str="/**&lt; base data */"/>
+    <tok fileIndex="0" linenr="62" column="5" str="const"/>
+    <tok fileIndex="0" linenr="62" column="11" str="leDynamicStringVTable"/>
+    <tok fileIndex="0" linenr="62" column="32" str="*"/>
+    <tok fileIndex="0" linenr="62" column="34" str="fn"/>
+    <tok fileIndex="0" linenr="62" column="36" str=";"/>
+    <tok fileIndex="0" linenr="62" column="41" str="/**&lt; function table */"/>
+    <tok fileIndex="0" linenr="63" column="5" str="leChar"/>
+    <tok fileIndex="0" linenr="63" column="11" str="*"/>
+    <tok fileIndex="0" linenr="63" column="17" str="data"/>
+    <tok fileIndex="0" linenr="63" column="21" str=";"/>
+    <tok fileIndex="0" linenr="63" column="41" str="/**&lt; data storage */"/>
+    <tok fileIndex="0" linenr="64" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="64" column="17" str="capacity"/>
+    <tok fileIndex="0" linenr="64" column="25" str=";"/>
+    <tok fileIndex="0" linenr="64" column="41" str="/**&lt; string capacity */"/>
+    <tok fileIndex="0" linenr="65" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="65" column="17" str="length"/>
+    <tok fileIndex="0" linenr="65" column="23" str=";"/>
+    <tok fileIndex="0" linenr="65" column="41" str="/**&lt; string length */"/>
+    <tok fileIndex="0" linenr="66" column="5" str="const"/>
+    <tok fileIndex="0" linenr="66" column="11" str="leFont"/>
+    <tok fileIndex="0" linenr="66" column="17" str="*"/>
+    <tok fileIndex="0" linenr="66" column="20" str="font"/>
+    <tok fileIndex="0" linenr="66" column="24" str=";"/>
+    <tok fileIndex="0" linenr="66" column="41" str="/**&lt; string font */"/>
+    <tok fileIndex="0" linenr="67" column="1" str="}"/>
+    <tok fileIndex="0" linenr="67" column="3" str="leDynamicString"/>
+    <tok fileIndex="0" linenr="67" column="18" str=";"/>
+    <tok fileIndex="0" linenr="69" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="70" column="1" str="/**x * @brief Create a new dynamic string.x * @details Creates a new leDynamicString and automatically callsx * its constructor function.x * @remark Caller is responsible for freeing the memory allocated byx * this function.x * @see leDynamicString_Delete()x * @codex * leDynamicString * str = leDynamicString_New(void);x * @endcodex * @return pointer to the newly allocated stringx */"/>
+    <tok fileIndex="0" linenr="82" column="1" str="leDynamicString"/>
+    <tok fileIndex="0" linenr="82" column="16" str="*"/>
+    <tok fileIndex="0" linenr="82" column="18" str="leDynamicString_New"/>
+    <tok fileIndex="0" linenr="82" column="37" str="("/>
+    <tok fileIndex="0" linenr="82" column="38" str="void"/>
+    <tok fileIndex="0" linenr="82" column="42" str=")"/>
+    <tok fileIndex="0" linenr="82" column="43" str=";"/>
+    <tok fileIndex="0" linenr="84" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="85" column="1" str="/**x * @brief Consructs a dynamic string.x * @details Allocates a memory for an existing &lt;span style=&quot;color: #820a32&quot;&gt;&lt;em&gt;str&lt;/em&gt;&lt;/span&gt;.x * @remark It is assumed that the pointer provided is being managed by the caller.x * Use the destructor member function to destroy the string.x * @codex * leDynamicString* str;x * leDynamicString_Constructor(str);x * @endcodex * @param str the string to construct.x * @return voidx */"/>
+    <tok fileIndex="0" linenr="97" column="1" str="void"/>
+    <tok fileIndex="0" linenr="97" column="6" str="leDynamicString_Constructor"/>
+    <tok fileIndex="0" linenr="97" column="33" str="("/>
+    <tok fileIndex="0" linenr="97" column="34" str="leDynamicString"/>
+    <tok fileIndex="0" linenr="97" column="49" str="*"/>
+    <tok fileIndex="0" linenr="97" column="51" str="str"/>
+    <tok fileIndex="0" linenr="97" column="54" str=")"/>
+    <tok fileIndex="0" linenr="97" column="55" str=";"/>
+    <tok fileIndex="0" linenr="100" column="1" str="#"/>
+    <tok fileIndex="0" linenr="100" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="100" column="8" str="_DOXYGEN_"/>
+    <tok fileIndex="0" linenr="101" column="1" str="#"/>
+    <tok fileIndex="0" linenr="101" column="2" str="define"/>
+    <tok fileIndex="0" linenr="101" column="9" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="101" column="19" str="struct"/>
+    <tok fileIndex="0" linenr="101" column="26" str="leWidget"/>
+    <tok fileIndex="0" linenr="103" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="104" column="1" str="/**x * @brief Get capacity of the dynamic string.x * @details Gets the capacity of &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leDynamicString* _this;x * uint32_t cap = _this-&gt;fn-&gt;getCapacity(_this);x * @endcodex * @param  str is the string to operate onx * @return the current string capacity.x */"/>
+    <tok fileIndex="0" linenr="114" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="114" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="114" column="18" str="getCapacity"/>
+    <tok fileIndex="0" linenr="114" column="29" str="("/>
+    <tok fileIndex="0" linenr="114" column="30" str="leDynamicString"/>
+    <tok fileIndex="0" linenr="114" column="45" str="*"/>
+    <tok fileIndex="0" linenr="114" column="47" str="_this"/>
+    <tok fileIndex="0" linenr="114" column="52" str=")"/>
+    <tok fileIndex="0" linenr="114" column="53" str=";"/>
+    <tok fileIndex="0" linenr="116" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="117" column="1" str="/**x * @brief Set capacity of the dynamic string.x * @details Sets capacity of &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; to &lt;span class=&quot;param&quot;&gt;cap&lt;/span&gt;.x * @codex * leDynamicString* _this;x * uint32_t cap;x * leResult res = _this-&gt;fn-&gt;setCapacity(_this, cap);x * @endcodex * @param  _this is the string to operate on;x * @param cap is the desired capacity;x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="129" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="129" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="129" column="18" str="setCapacity"/>
+    <tok fileIndex="0" linenr="129" column="29" str="("/>
+    <tok fileIndex="0" linenr="129" column="30" str="leDynamicString"/>
+    <tok fileIndex="0" linenr="129" column="45" str="*"/>
+    <tok fileIndex="0" linenr="129" column="47" str="_this"/>
+    <tok fileIndex="0" linenr="129" column="52" str=","/>
+    <tok fileIndex="0" linenr="130" column="30" str="uint32_t"/>
+    <tok fileIndex="0" linenr="130" column="39" str="cap"/>
+    <tok fileIndex="0" linenr="130" column="42" str=")"/>
+    <tok fileIndex="0" linenr="130" column="43" str=";"/>
+    <tok fileIndex="0" linenr="132" column="1" str="#"/>
+    <tok fileIndex="0" linenr="132" column="2" str="undef"/>
+    <tok fileIndex="0" linenr="132" column="8" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="133" column="1" str="#"/>
+    <tok fileIndex="0" linenr="133" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="135" column="1" str="#"/>
+    <tok fileIndex="0" linenr="135" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="135" column="8" str="/* LEGATO_DYNAMICSTRING_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+</dumps>

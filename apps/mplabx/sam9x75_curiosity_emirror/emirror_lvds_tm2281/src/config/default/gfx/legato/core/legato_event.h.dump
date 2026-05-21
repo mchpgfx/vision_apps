@@ -1,0 +1,674 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/core/legato_event.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/*******************************************************************************x Module for Microchip Graphics Library - Legato User Interface Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    legato_event.hxx  Summary:x    Defines events that are used in the UI library.  Events are created andx    stored for later processing during a library context&apos;s update loop.xx*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="39" column="1" str="/** \file legato_event.hx * @brief Legato event definitions.x *x * @details Defines events that are used in the UI library.  Eventsx * are created and stored for later processing during a library context&apos;s update loop.x */"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="46" column="9" str="LEGATO_EVENT_H"/>
+    <tok fileIndex="0" linenr="47" column="1" str="#"/>
+    <tok fileIndex="0" linenr="47" column="2" str="define"/>
+    <tok fileIndex="0" linenr="47" column="9" str="LEGATO_EVENT_H"/>
+    <tok fileIndex="0" linenr="49" column="1" str="#"/>
+    <tok fileIndex="0" linenr="49" column="2" str="include"/>
+    <tok fileIndex="0" linenr="49" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="50" column="1" str="#"/>
+    <tok fileIndex="0" linenr="50" column="2" str="include"/>
+    <tok fileIndex="0" linenr="50" column="10" str="&quot;gfx/legato/datastructure/legato_list.h&quot;"/>
+    <tok fileIndex="0" linenr="52" column="1" str="#"/>
+    <tok fileIndex="0" linenr="52" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="52" column="8" str="LEGATO_USE_OSAL"/>
+    <tok fileIndex="0" linenr="53" column="1" str="#"/>
+    <tok fileIndex="0" linenr="53" column="2" str="include"/>
+    <tok fileIndex="0" linenr="53" column="10" str="&quot;osal/osal.h&quot;"/>
+    <tok fileIndex="0" linenr="54" column="1" str="#"/>
+    <tok fileIndex="0" linenr="54" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="56" column="1" str="#"/>
+    <tok fileIndex="0" linenr="56" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="56" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="57" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="57" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="57" column="12" str="{"/>
+    <tok fileIndex="0" linenr="58" column="1" str="#"/>
+    <tok fileIndex="0" linenr="58" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="60" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="61" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="62" column="1" str="// Section: Data Types and Constants"/>
+    <tok fileIndex="0" linenr="63" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="64" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="66" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="68" column="1" str="/**x * @brief This enum represents valid event IDs.x * @details Event IDs are used for internal and widget events are as follows:x */"/>
+    <tok fileIndex="0" linenr="72" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="72" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="72" column="14" str="leEventID"/>
+    <tok fileIndex="0" linenr="73" column="1" str="{"/>
+    <tok fileIndex="0" linenr="74" column="5" str="// internal events"/>
+    <tok fileIndex="0" linenr="75" column="5" str="LE_EVENT_NONE"/>
+    <tok fileIndex="0" linenr="75" column="18" str=","/>
+    <tok fileIndex="0" linenr="75" column="20" str="/**&lt; No event found. */"/>
+    <tok fileIndex="0" linenr="76" column="5" str="LE_EVENT_TOUCH_DOWN"/>
+    <tok fileIndex="0" linenr="76" column="24" str=","/>
+    <tok fileIndex="0" linenr="76" column="26" str="/**&lt; Touch down event. */"/>
+    <tok fileIndex="0" linenr="77" column="5" str="LE_EVENT_TOUCH_UP"/>
+    <tok fileIndex="0" linenr="77" column="22" str=","/>
+    <tok fileIndex="0" linenr="77" column="24" str="/**&lt; Touch up event. */"/>
+    <tok fileIndex="0" linenr="78" column="5" str="LE_EVENT_TOUCH_MOVE"/>
+    <tok fileIndex="0" linenr="78" column="24" str=","/>
+    <tok fileIndex="0" linenr="78" column="26" str="/**&lt; Touch move event. */"/>
+    <tok fileIndex="0" linenr="79" column="5" str="LE_EVENT_LANGUAGE_CHANGED"/>
+    <tok fileIndex="0" linenr="79" column="30" str=","/>
+    <tok fileIndex="0" linenr="79" column="32" str="/**&lt; Language changed. */"/>
+    <tok fileIndex="0" linenr="81" column="5" str="// widget events"/>
+    <tok fileIndex="0" linenr="82" column="5" str="LE_WIDGET_EVENT_PAINT"/>
+    <tok fileIndex="0" linenr="82" column="27" str="="/>
+    <tok fileIndex="0" linenr="82" column="29" str="100"/>
+    <tok fileIndex="0" linenr="82" column="32" str=","/>
+    <tok fileIndex="0" linenr="82" column="34" str="/**&lt; Paint event. */"/>
+    <tok fileIndex="0" linenr="83" column="5" str="LE_WIDGET_EVENT_MOVED"/>
+    <tok fileIndex="0" linenr="83" column="26" str=","/>
+    <tok fileIndex="0" linenr="83" column="28" str="/**&lt; Moved event. */"/>
+    <tok fileIndex="0" linenr="84" column="5" str="LE_WIDGET_EVENT_RESIZED"/>
+    <tok fileIndex="0" linenr="84" column="28" str=","/>
+    <tok fileIndex="0" linenr="84" column="30" str="/**&lt; Resized event. */"/>
+    <tok fileIndex="0" linenr="85" column="5" str="LE_WIDGET_EVENT_FOCUS_GAINED"/>
+    <tok fileIndex="0" linenr="85" column="33" str=","/>
+    <tok fileIndex="0" linenr="85" column="35" str="/**&lt; Focus gained event. */"/>
+    <tok fileIndex="0" linenr="86" column="5" str="LE_WIDGET_EVENT_FOCUS_LOST"/>
+    <tok fileIndex="0" linenr="86" column="31" str=","/>
+    <tok fileIndex="0" linenr="86" column="33" str="/**&lt; Focus lost event. */"/>
+    <tok fileIndex="0" linenr="87" column="1" str="}"/>
+    <tok fileIndex="0" linenr="87" column="3" str="leEventID"/>
+    <tok fileIndex="0" linenr="87" column="12" str=";"/>
+    <tok fileIndex="0" linenr="90" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="91" column="1" str="/**x * @brief This enum presents a event.x * An event contains valid event ids.x */"/>
+    <tok fileIndex="0" linenr="95" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="95" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="95" column="16" str="leEvent"/>
+    <tok fileIndex="0" linenr="96" column="1" str="{"/>
+    <tok fileIndex="0" linenr="97" column="5" str="leEventID"/>
+    <tok fileIndex="0" linenr="97" column="15" str="id"/>
+    <tok fileIndex="0" linenr="97" column="17" str=";"/>
+    <tok fileIndex="0" linenr="97" column="19" str="/**&lt; Event id#id. */"/>
+    <tok fileIndex="0" linenr="98" column="1" str="}"/>
+    <tok fileIndex="0" linenr="98" column="3" str="leEvent"/>
+    <tok fileIndex="0" linenr="98" column="10" str=";"/>
+    <tok fileIndex="0" linenr="100" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="101" column="1" str="/**x * @brief FilterEvent function pointerx *x * @details Function pointer to define an event filter.x * Event filters allow a receiver to discard undesirable eventsx */"/>
+    <tok fileIndex="0" linenr="107" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="107" column="9" str="leBool"/>
+    <tok fileIndex="0" linenr="107" column="16" str="("/>
+    <tok fileIndex="0" linenr="107" column="17" str="*"/>
+    <tok fileIndex="0" linenr="107" column="19" str="leEvent_FilterEvent"/>
+    <tok fileIndex="0" linenr="107" column="38" str=")"/>
+    <tok fileIndex="0" linenr="107" column="39" str="("/>
+    <tok fileIndex="0" linenr="107" column="40" str="leEvent"/>
+    <tok fileIndex="0" linenr="107" column="47" str="*"/>
+    <tok fileIndex="0" linenr="107" column="48" str=")"/>
+    <tok fileIndex="0" linenr="107" column="49" str=";"/>
+    <tok fileIndex="0" linenr="109" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="111" column="1" str="/**x * @brief This struct represents an event state.x * @details Structure to manage the event lists, state and call back pointers.x *x */"/>
+    <tok fileIndex="0" linenr="116" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="116" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="116" column="16" str="leEventState"/>
+    <tok fileIndex="0" linenr="117" column="1" str="{"/>
+    <tok fileIndex="0" linenr="118" column="1" str="#"/>
+    <tok fileIndex="0" linenr="118" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="118" column="9" str="_WIN32"/>
+    <tok fileIndex="0" linenr="119" column="1" str="#"/>
+    <tok fileIndex="0" linenr="119" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="119" column="8" str="LEGATO_USE_OSAL"/>
+    <tok fileIndex="0" linenr="120" column="5" str="OSAL_SEM_HANDLE_TYPE"/>
+    <tok fileIndex="0" linenr="120" column="26" str="eventCountSem"/>
+    <tok fileIndex="0" linenr="120" column="39" str=";"/>
+    <tok fileIndex="0" linenr="121" column="5" str="OSAL_MUTEX_HANDLE_TYPE"/>
+    <tok fileIndex="0" linenr="121" column="28" str="eventLock"/>
+    <tok fileIndex="0" linenr="121" column="37" str=";"/>
+    <tok fileIndex="0" linenr="122" column="1" str="#"/>
+    <tok fileIndex="0" linenr="122" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="123" column="1" str="#"/>
+    <tok fileIndex="0" linenr="123" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="124" column="5" str="leList"/>
+    <tok fileIndex="0" linenr="124" column="12" str="events"/>
+    <tok fileIndex="0" linenr="124" column="18" str=";"/>
+    <tok fileIndex="0" linenr="124" column="20" str="/**&lt; Some documentation for the member BoxStruct#a. */"/>
+    <tok fileIndex="0" linenr="125" column="5" str="leEvent_FilterEvent"/>
+    <tok fileIndex="0" linenr="125" column="25" str="filter"/>
+    <tok fileIndex="0" linenr="125" column="31" str=";"/>
+    <tok fileIndex="0" linenr="125" column="33" str="/**&lt; Some documentation for the member BoxStruct#a. */"/>
+    <tok fileIndex="0" linenr="126" column="1" str="}"/>
+    <tok fileIndex="0" linenr="126" column="3" str="leEventState"/>
+    <tok fileIndex="0" linenr="126" column="15" str=";"/>
+    <tok fileIndex="0" linenr="128" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="129" column="1" str="/**x  * @cond INTERNALx  *x  */"/>
+    <tok fileIndex="0" linenr="133" column="1" str="leEventState"/>
+    <tok fileIndex="0" linenr="133" column="13" str="*"/>
+    <tok fileIndex="0" linenr="133" column="15" str="_leGetEventState"/>
+    <tok fileIndex="0" linenr="133" column="31" str="("/>
+    <tok fileIndex="0" linenr="133" column="32" str="void"/>
+    <tok fileIndex="0" linenr="133" column="36" str=")"/>
+    <tok fileIndex="0" linenr="133" column="37" str=";"/>
+    <tok fileIndex="0" linenr="134" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="134" column="10" str="leEvent_Init"/>
+    <tok fileIndex="0" linenr="134" column="22" str="("/>
+    <tok fileIndex="0" linenr="134" column="23" str="void"/>
+    <tok fileIndex="0" linenr="134" column="27" str=")"/>
+    <tok fileIndex="0" linenr="134" column="28" str=";"/>
+    <tok fileIndex="0" linenr="135" column="1" str="void"/>
+    <tok fileIndex="0" linenr="135" column="6" str="leEvent_Shutdown"/>
+    <tok fileIndex="0" linenr="135" column="22" str="("/>
+    <tok fileIndex="0" linenr="135" column="23" str="void"/>
+    <tok fileIndex="0" linenr="135" column="27" str=")"/>
+    <tok fileIndex="0" linenr="135" column="28" str=";"/>
+    <tok fileIndex="0" linenr="136" column="1" str="void"/>
+    <tok fileIndex="0" linenr="136" column="6" str="leEvent_Lock"/>
+    <tok fileIndex="0" linenr="136" column="18" str="("/>
+    <tok fileIndex="0" linenr="136" column="19" str="void"/>
+    <tok fileIndex="0" linenr="136" column="23" str=")"/>
+    <tok fileIndex="0" linenr="136" column="24" str=";"/>
+    <tok fileIndex="0" linenr="137" column="1" str="void"/>
+    <tok fileIndex="0" linenr="137" column="6" str="leEvent_Unlock"/>
+    <tok fileIndex="0" linenr="137" column="20" str="("/>
+    <tok fileIndex="0" linenr="137" column="21" str="void"/>
+    <tok fileIndex="0" linenr="137" column="25" str=")"/>
+    <tok fileIndex="0" linenr="137" column="26" str=";"/>
+    <tok fileIndex="0" linenr="138" column="1" str="/**x  * @endcondx  *x  */"/>
+    <tok fileIndex="0" linenr="143" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="144" column="1" str="/* Enumeration:x    leEventResultxx  Summary:x    Defines what happened when processing an eventx*/"/>
+    <tok fileIndex="0" linenr="151" column="1" str="/**x * @brief This enum represents an event result.x * @details Event result is used to define the possible internal event states.x */"/>
+    <tok fileIndex="0" linenr="155" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="155" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="155" column="14" str="leEventResult"/>
+    <tok fileIndex="0" linenr="156" column="1" str="{"/>
+    <tok fileIndex="0" linenr="157" column="5" str="// internal events"/>
+    <tok fileIndex="0" linenr="158" column="5" str="LE_EVENT_HANDLED"/>
+    <tok fileIndex="0" linenr="158" column="21" str=","/>
+    <tok fileIndex="0" linenr="158" column="27" str="/**&lt; the event was handled. */"/>
+    <tok fileIndex="0" linenr="159" column="5" str="LE_EVENT_DEFERRED"/>
+    <tok fileIndex="0" linenr="159" column="22" str=","/>
+    <tok fileIndex="0" linenr="159" column="27" str="/**&lt; the event needs to wait. */"/>
+    <tok fileIndex="0" linenr="160" column="5" str="LE_EVENT_RESET_QUEUE"/>
+    <tok fileIndex="0" linenr="160" column="27" str="/**&lt; the entire event queue should be flushed and reset. */"/>
+    <tok fileIndex="0" linenr="161" column="1" str="}"/>
+    <tok fileIndex="0" linenr="161" column="3" str="leEventResult"/>
+    <tok fileIndex="0" linenr="161" column="16" str=";"/>
+    <tok fileIndex="0" linenr="164" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="165" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="166" column="1" str="// Section: Routines"/>
+    <tok fileIndex="0" linenr="167" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="168" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="170" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="171" column="1" str="/* Function:x    uint32_t leEvent_GetCount()xx  Summary:x    Returns the number of events listed in the current contextxx  Description:x    Returns the number of events listed in the current contextxx  Parameters:x    voidx    x  Returns:x    uint32_tx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="190" column="1" str="/**x * @brief Get Event Count.x * @details Returns the number of events listed in the current context.x * @codex * uint32_t nbr = leEvent_GetCount();x * @endcodex * @return number of events.x */"/>
+    <tok fileIndex="0" linenr="198" column="1" str="uint32_t"/>
+    <tok fileIndex="0" linenr="198" column="10" str="leEvent_GetCount"/>
+    <tok fileIndex="0" linenr="198" column="26" str="("/>
+    <tok fileIndex="0" linenr="198" column="27" str="void"/>
+    <tok fileIndex="0" linenr="198" column="31" str=")"/>
+    <tok fileIndex="0" linenr="198" column="32" str=";"/>
+    <tok fileIndex="0" linenr="200" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="201" column="1" str="/* Function:x    leResult leEvent_SetFilter(leEvent_FilterEvent cb)xx  Summary:x    Set callback pointer for current context filter event xx  Description:x    Set callback pointer for current context filter event x  Parameters:x    leEvent_FilterEventx    x  Returns:x    leResultx  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="218" column="1" str="/**x * @brief Set filter event callback.x * @details Set filter event callback to &lt;span class=&quot;param&quot;&gt;cb&lt;/span&gt;.x * @codex * leEvent_FilterEvent cb;x * leResult result = leEvent_SetFilter(cb);x * @param cb the event callbackx * @endcodex * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="228" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="228" column="10" str="leEvent_SetFilter"/>
+    <tok fileIndex="0" linenr="228" column="27" str="("/>
+    <tok fileIndex="0" linenr="228" column="28" str="leEvent_FilterEvent"/>
+    <tok fileIndex="0" linenr="228" column="48" str="cb"/>
+    <tok fileIndex="0" linenr="228" column="50" str=")"/>
+    <tok fileIndex="0" linenr="228" column="51" str=";"/>
+    <tok fileIndex="0" linenr="230" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="231" column="1" str="/* Function:x    leResult leEvent_AddEvent(leEvent* evt)xx  Summary:x    Add the mentioned event callback to the list of events maintained by the current contextxx  Description:x    Add the mentioned event callback to the list of events maintained by the current contextxx  Parameters:x    leEvent*x    x  Returns:x    leResultx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="250" column="1" str="/**x * @brief Add event.x * @details Adds &lt;span class=&quot;param&quot;&gt;event&lt;/span&gt; to the list of eventsx * maintained by the current context.x * @codex * leResult result = leEvent_AddEvent(evt);x * @endcodex * @param void.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="260" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="260" column="10" str="leEvent_AddEvent"/>
+    <tok fileIndex="0" linenr="260" column="26" str="("/>
+    <tok fileIndex="0" linenr="260" column="27" str="leEvent"/>
+    <tok fileIndex="0" linenr="260" column="34" str="*"/>
+    <tok fileIndex="0" linenr="260" column="36" str="evt"/>
+    <tok fileIndex="0" linenr="260" column="39" str=")"/>
+    <tok fileIndex="0" linenr="260" column="40" str=";"/>
+    <tok fileIndex="0" linenr="262" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="263" column="1" str="/* Function:x    leResult leEvent_ClearList()xx  Summary:x    Clear the event list maintained by the current context.xx  Description:x    Clear the event list maintained by the current context.xx  Parameters:x    voidx    x  Returns:x    leResultx    x  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="282" column="1" str="/**x * @brief Clear event list.x * @details Clears the event list maintained by the current context.x * @codex * leResult result = leEvent_ClearList();x * @endcodex * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="290" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="290" column="10" str="leEvent_ClearList"/>
+    <tok fileIndex="0" linenr="290" column="27" str="("/>
+    <tok fileIndex="0" linenr="290" column="28" str="void"/>
+    <tok fileIndex="0" linenr="290" column="32" str=")"/>
+    <tok fileIndex="0" linenr="290" column="33" str=";"/>
+    <tok fileIndex="0" linenr="292" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="293" column="1" str="/* Function:x    leResult leEvent_ProcessEvents()xx  Summary:x    Processes any pending eventsxx  Description:x    Processes any pending eventsxx  Parameters:x    voidx    x  Returns:x    leResultxx  Remarks:x    x*/"/>
+    <tok fileIndex="0" linenr="312" column="1" str="/**x * @brief Process events.x * @details Processes any pending events.x * @codex * leResult result = leEvent_ProcessEvents();x * @endcodex * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="320" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="320" column="10" str="leEvent_ProcessEvents"/>
+    <tok fileIndex="0" linenr="320" column="31" str="("/>
+    <tok fileIndex="0" linenr="320" column="32" str="void"/>
+    <tok fileIndex="0" linenr="320" column="36" str=")"/>
+    <tok fileIndex="0" linenr="320" column="37" str=";"/>
+    <tok fileIndex="0" linenr="322" column="1" str="#"/>
+    <tok fileIndex="0" linenr="322" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="322" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="323" column="1" str="}"/>
+    <tok fileIndex="0" linenr="324" column="1" str="#"/>
+    <tok fileIndex="0" linenr="324" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="326" column="1" str="#"/>
+    <tok fileIndex="0" linenr="326" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="326" column="8" str="/* LEGATO_EVENT_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="46" str="#ifndef LEGATO_EVENT_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="47" str="#define LEGATO_EVENT_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="49" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="50" str="#include &quot;gfx/legato/datastructure/legato_list.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="52" str="#ifdef LEGATO_USE_OSAL"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="53" str="#include &quot;osal/osal.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="54" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="56" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="58" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="118" str="#ifndef _WIN32"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="119" str="#ifdef LEGATO_USE_OSAL"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="122" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="123" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="322" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="324" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="326" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LEGATO_EVENT_H" file="../src/config/default/gfx/legato/core/legato_event.h" line="47" column="9" usefile="../src/config/default/gfx/legato/core/legato_event.h" useline="46" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531CBC40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="72" column="9" str="enum" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CBF40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="72" column="14" str="leEventID" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CBFA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="73" column="1" str="{" scope="000001EE52CA8130" link="000001EE531CD860"/>
+    <token id="000001EE531CC000" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="75" column="5" str="LE_EVENT_NONE" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CC060" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="75" column="18" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531CC0C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="76" column="5" str="LE_EVENT_TOUCH_DOWN" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CA920" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="76" column="24" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531CA9E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="77" column="5" str="LE_EVENT_TOUCH_UP" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CAA40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="77" column="22" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531CC300" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="78" column="5" str="LE_EVENT_TOUCH_MOVE" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CCA20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="78" column="24" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531CD1A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="79" column="5" str="LE_EVENT_LANGUAGE_CHANGED" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CC360" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="79" column="30" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531CD080" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="82" column="5" str="LE_WIDGET_EVENT_PAINT" scope="000001EE52CA8130" type="name" astParent="000001EE531CD0E0"/>
+    <token id="000001EE531CD0E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="82" column="27" str="=" scope="000001EE52CA8130" type="op" isAssignmentOp="true" values="000001EE52E16010" astParent="000001EE531CCC00" astOperand1="000001EE531CD080" astOperand2="000001EE531CC8A0"/>
+    <token id="000001EE531CC8A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="82" column="29" str="100" scope="000001EE52CA8130" type="number" isInt="true" values="000001EE52E15FD0" astParent="000001EE531CD0E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CCC00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="82" column="32" str="," scope="000001EE52CA8130" astParent="000001EE531CC420" astOperand1="000001EE531CD0E0" astOperand2="000001EE531CCFC0"/>
+    <token id="000001EE531CCFC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="83" column="5" str="LE_WIDGET_EVENT_MOVED" scope="000001EE52CA8130" type="name" astParent="000001EE531CCC00"/>
+    <token id="000001EE531CC420" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="83" column="26" str="," scope="000001EE52CA8130" astParent="000001EE531CC3C0" astOperand1="000001EE531CCC00" astOperand2="000001EE531CD2C0"/>
+    <token id="000001EE531CD2C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="84" column="5" str="LE_WIDGET_EVENT_RESIZED" scope="000001EE52CA8130" type="name" astParent="000001EE531CC420"/>
+    <token id="000001EE531CC3C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="84" column="28" str="," scope="000001EE52CA8130" astParent="000001EE531CD200" astOperand1="000001EE531CC420" astOperand2="000001EE531CD6E0"/>
+    <token id="000001EE531CD6E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="85" column="5" str="LE_WIDGET_EVENT_FOCUS_GAINED" scope="000001EE52CA8130" type="name" astParent="000001EE531CC3C0"/>
+    <token id="000001EE531CD200" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="85" column="33" str="," scope="000001EE52CA8130" astOperand1="000001EE531CC3C0" astOperand2="000001EE531CC480"/>
+    <token id="000001EE531CC480" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="86" column="5" str="LE_WIDGET_EVENT_FOCUS_LOST" scope="000001EE52CA8130" type="name" astParent="000001EE531CD200"/>
+    <token id="000001EE531CCF60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="86" column="31" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531CD860" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="87" column="1" str="}" scope="000001EE52CA8130" link="000001EE531CBFA0"/>
+    <token id="000001EE531CCD80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="87" column="12" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CC4E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="95" column="9" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CD7A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="95" column="16" str="leEvent" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CD680" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="96" column="1" str="{" scope="000001EE52CA8130" link="000001EE531CC960"/>
+    <token id="000001EE531CCDE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="97" column="5" str="enum" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CF360" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="97" column="5" str="leEventID" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CC540" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="97" column="15" str="id" scope="000001EE52CA8130" type="name" varId="1" exprId="1"/>
+    <token id="000001EE531CCE40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="97" column="17" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CC960" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="98" column="1" str="}" scope="000001EE52CA8130" link="000001EE531CD680"/>
+    <token id="000001EE531CD140" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="98" column="10" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CC780" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="116" column="9" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CD320" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="116" column="16" str="leEventState" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CC2A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="117" column="1" str="{" scope="000001EE52CA8130" link="000001EE531CD740"/>
+    <token id="000001EE531CC9C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="124" column="5" str="leList" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CCA80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="124" column="12" str="events" scope="000001EE52CA8130" type="name" varId="2" exprId="2"/>
+    <token id="000001EE531CD8C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="124" column="18" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CCAE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="5" str="leBool" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CFD80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="5" str="(" scope="000001EE52CA8130" link="000001EE531D06E0"/>
+    <token id="000001EE531CF480" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="5" str="*" scope="000001EE52CA8130" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531CCB40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="filter" scope="000001EE52CA8130" type="name" varId="3" exprId="3"/>
+    <token id="000001EE531D06E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str=")" scope="000001EE52CA8130" link="000001EE531CFD80"/>
+    <token id="000001EE531D00E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="(" scope="000001EE52CA8130" link="000001EE531CF900"/>
+    <token id="000001EE531CF300" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CFE40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="leEvent" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CF6C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="*" scope="000001EE52CA8130" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531CF900" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str=")" scope="000001EE52CA8130" link="000001EE531D00E0"/>
+    <token id="000001EE531CCBA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="31" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CD740" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="126" column="1" str="}" scope="000001EE52CA8130" link="000001EE531CC2A0"/>
+    <token id="000001EE531CCD20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="126" column="15" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CD500" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="1" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CF3C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="1" str="leEventState" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CD440" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="13" str="*" scope="000001EE52CA8130" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531CD020" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="15" str="_leGetEventState" scope="000001EE52CA8130" type="name" function="000001EE52CA6A60"/>
+    <token id="000001EE531CD560" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="31" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531CD800" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CD800" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="36" str=")" scope="000001EE52CA8130" link="000001EE531CD560"/>
+    <token id="000001EE531CC120" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="37" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CC240" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CC180" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="10" str="leEvent_Init" scope="000001EE52CA8130" type="name" function="000001EE52CA6E20"/>
+    <token id="000001EE531CDB00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="22" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531CE7C0"/>
+    <token id="000001EE531CE7C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="27" str=")" scope="000001EE52CA8130" link="000001EE531CDB00"/>
+    <token id="000001EE531CD920" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="28" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CDAA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="1" str="void" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CDB60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="6" str="leEvent_Shutdown" scope="000001EE52CA8130" type="name" function="000001EE52CA7460"/>
+    <token id="000001EE531CDBC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="22" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531CE760" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531CE760" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="27" str=")" scope="000001EE52CA8130" link="000001EE531CDBC0"/>
+    <token id="000001EE531CE820" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="28" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CDC20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="1" str="void" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CDFE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="6" str="leEvent_Lock" scope="000001EE52CA8130" type="name" function="000001EE52CA75A0"/>
+    <token id="000001EE531CE8E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="18" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531CE5E0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531CE5E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="23" str=")" scope="000001EE52CA8130" link="000001EE531CE8E0"/>
+    <token id="000001EE531CEDC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="24" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CEA60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="1" str="void" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CEBE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="6" str="leEvent_Unlock" scope="000001EE52CA8130" type="name" function="000001EE52CA7140"/>
+    <token id="000001EE531CEAC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="20" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531CDC80" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531CDC80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="25" str=")" scope="000001EE52CA8130" link="000001EE531CEAC0"/>
+    <token id="000001EE531CE100" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="26" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CE1C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="155" column="9" str="enum" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CDA40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="155" column="14" str="leEventResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CEC40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="156" column="1" str="{" scope="000001EE52CA8130" link="000001EE531CE520"/>
+    <token id="000001EE531CE220" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="158" column="5" str="LE_EVENT_HANDLED" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CE880" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="158" column="21" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531CEE20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="159" column="5" str="LE_EVENT_DEFERRED" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CE160" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="159" column="22" str="," scope="000001EE52CA8130"/>
+    <token id="000001EE531CE6A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="160" column="5" str="LE_EVENT_RESET_QUEUE" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CE520" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="161" column="1" str="}" scope="000001EE52CA8130" link="000001EE531CEC40"/>
+    <token id="000001EE531CE400" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="161" column="16" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CECA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="1" str="uint32_t" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CF000" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="10" str="leEvent_GetCount" scope="000001EE52CA8130" type="name" function="000001EE52CA7640"/>
+    <token id="000001EE531CED00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="26" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531CE700" values="000001EE52E16A90" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CE700" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="31" str=")" scope="000001EE52CA8130" link="000001EE531CED00"/>
+    <token id="000001EE531CE2E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="32" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CDCE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CDD40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="10" str="leEvent_SetFilter" scope="000001EE52CA8130" type="name" function="000001EE53481BC0"/>
+    <token id="000001EE531CDDA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="27" str="(" scope="000001EE52CA8130" link="000001EE531CDF20"/>
+    <token id="000001EE531CEE80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="28" str="leBool" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CF4E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="28" str="(" scope="000001EE52CA8130" link="000001EE531CF240"/>
+    <token id="000001EE531CF8A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="28" str="*" scope="000001EE52CA8130" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531CDE00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="cb" scope="000001EE52CA8130" type="name" varId="4" exprId="4" variable="000001EE531CFC60"/>
+    <token id="000001EE531CF240" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str=")" scope="000001EE52CA8130" link="000001EE531CF4E0"/>
+    <token id="000001EE531D01A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="(" scope="000001EE52CA8130" link="000001EE531CFFC0"/>
+    <token id="000001EE531CF540" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531D0320" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="leEvent" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CFA80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="*" scope="000001EE52CA8130" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531CFFC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str=")" scope="000001EE52CA8130" link="000001EE531D01A0"/>
+    <token id="000001EE531CDF20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="50" str=")" scope="000001EE52CA8130" link="000001EE531CDDA0"/>
+    <token id="000001EE531CE940" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="51" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CDF80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CE340" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="10" str="leEvent_AddEvent" scope="000001EE52CA8130" type="name" function="000001EE53481120"/>
+    <token id="000001EE531CE040" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="26" str="(" scope="000001EE52CA8130" link="000001EE531CF0C0"/>
+    <token id="000001EE531CEF40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="27" str="struct" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531D0020" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="27" str="leEvent" scope="000001EE52CA8130" type="name" astParent="000001EE531CF060"/>
+    <token id="000001EE531CF060" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="34" str="*" scope="000001EE52CA8130" type="op" isArithmeticalOp="true" astOperand1="000001EE531D0020" astOperand2="000001EE531CE9A0"/>
+    <token id="000001EE531CE9A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="36" str="evt" scope="000001EE52CA8130" type="name" varId="5" exprId="5" variable="000001EE531CFAE0" astParent="000001EE531CF060" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CF0C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="39" str=")" scope="000001EE52CA8130" link="000001EE531CE040"/>
+    <token id="000001EE531CEA00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="40" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CED60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CE3A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="10" str="leEvent_ClearList" scope="000001EE52CA8130" type="name" function="000001EE534828E0"/>
+    <token id="000001EE531CE4C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="27" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531CE640"/>
+    <token id="000001EE531CE640" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="32" str=")" scope="000001EE52CA8130" link="000001EE531CE4C0"/>
+    <token id="000001EE531CEFA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="33" str=";" scope="000001EE52CA8130"/>
+    <token id="000001EE531CD9E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="1" str="leResult" scope="000001EE52CA8130" type="name"/>
+    <token id="000001EE531CF600" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="10" str="leEvent_ProcessEvents" scope="000001EE52CA8130" type="name" function="000001EE53482D40"/>
+    <token id="000001EE531CFD20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="31" str="(" scope="000001EE52CA8130" isRemovedVoidParameter="true" link="000001EE531CF840"/>
+    <token id="000001EE531CF840" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="36" str=")" scope="000001EE52CA8130" link="000001EE531CFD20"/>
+    <token id="000001EE531CFF00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="37" str=";" scope="000001EE52CA8130"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52CA8130" type="Global">
+      <functionList>
+        <function id="000001EE52CA6A60" token="0000000000000000" tokenDef="000001EE531CD020" name="_leGetEventState" type="Function" access="Public"/>
+        <function id="000001EE52CA6E20" token="0000000000000000" tokenDef="000001EE531CC180" name="leEvent_Init" type="Function" access="Public"/>
+        <function id="000001EE52CA7460" token="0000000000000000" tokenDef="000001EE531CDB60" name="leEvent_Shutdown" type="Function" access="Public"/>
+        <function id="000001EE52CA75A0" token="0000000000000000" tokenDef="000001EE531CDFE0" name="leEvent_Lock" type="Function" access="Public"/>
+        <function id="000001EE52CA7140" token="0000000000000000" tokenDef="000001EE531CEBE0" name="leEvent_Unlock" type="Function" access="Public"/>
+        <function id="000001EE52CA7640" token="0000000000000000" tokenDef="000001EE531CF000" name="leEvent_GetCount" type="Function" access="Public"/>
+        <function id="000001EE53481BC0" token="0000000000000000" tokenDef="000001EE531CDD40" name="leEvent_SetFilter" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CFC60"/>
+        </function>
+        <function id="000001EE53481120" token="0000000000000000" tokenDef="000001EE531CE340" name="leEvent_AddEvent" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CFAE0"/>
+        </function>
+        <function id="000001EE534828E0" token="0000000000000000" tokenDef="000001EE531CE3A0" name="leEvent_ClearList" type="Function" access="Public"/>
+        <function id="000001EE53482D40" token="0000000000000000" tokenDef="000001EE531CF600" name="leEvent_ProcessEvents" type="Function" access="Public"/>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE531CFAE0" nameToken="000001EE531CE9A0" typeStartToken="000001EE531D0020" typeEndToken="000001EE531CF060" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531CFC60" nameToken="000001EE531CDE00" typeStartToken="000001EE531CEE80" typeEndToken="000001EE531CF8A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE52E16010">
+      <value intvalue="100" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E15FD0">
+      <value intvalue="100" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16A90">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leEvent" file="../src/config/default/gfx/legato/core/legato_event.h" line="95" column="1" used="1"/>
+    <info name="leEventID" file="../src/config/default/gfx/legato/core/legato_event.h" line="72" column="1" used="1"/>
+    <info name="leEventResult" file="../src/config/default/gfx/legato/core/legato_event.h" line="155" column="1" used="0"/>
+    <info name="leEventState" file="../src/config/default/gfx/legato/core/legato_event.h" line="116" column="1" used="1"/>
+    <info name="leEvent_FilterEvent" file="../src/config/default/gfx/legato/core/legato_event.h" line="107" column="1" used="1"/>
+  </typedef-info>
+</dump>
+<dump cfg="LEGATO_USE_OSAL">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="46" str="#ifndef LEGATO_EVENT_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="47" str="#define LEGATO_EVENT_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="49" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="50" str="#include &quot;gfx/legato/datastructure/legato_list.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="52" str="#ifdef LEGATO_USE_OSAL"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="53" str="#include &quot;osal/osal.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="54" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="56" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="58" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="118" str="#ifndef _WIN32"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="119" str="#ifdef LEGATO_USE_OSAL"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="122" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="123" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="322" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="324" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_event.h" linenr="326" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LEGATO_USE_OSAL" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/core/legato_event.h" useline="52" usecolumn="8" is-known-value="false"/>
+    <macro name="LEGATO_USE_OSAL" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/core/legato_event.h" useline="119" usecolumn="8" is-known-value="false"/>
+    <macro name="LEGATO_EVENT_H" file="../src/config/default/gfx/legato/core/legato_event.h" line="47" column="9" usefile="../src/config/default/gfx/legato/core/legato_event.h" useline="46" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531CF840" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="72" column="9" str="enum" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D02C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="72" column="14" str="leEventID" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0620" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="73" column="1" str="{" scope="000001EE52CA88B0" link="000001EE531D05C0"/>
+    <token id="000001EE531CFE40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="75" column="5" str="LE_EVENT_NONE" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531CF9C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="75" column="18" str="," scope="000001EE52CA88B0"/>
+    <token id="000001EE531D06E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="76" column="5" str="LE_EVENT_TOUCH_DOWN" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531CF780" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="76" column="24" str="," scope="000001EE52CA88B0"/>
+    <token id="000001EE531CF6C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="77" column="5" str="LE_EVENT_TOUCH_UP" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0320" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="77" column="22" str="," scope="000001EE52CA88B0"/>
+    <token id="000001EE531D0020" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="78" column="5" str="LE_EVENT_TOUCH_MOVE" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0740" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="78" column="24" str="," scope="000001EE52CA88B0"/>
+    <token id="000001EE531D0860" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="79" column="5" str="LE_EVENT_LANGUAGE_CHANGED" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D04A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="79" column="30" str="," scope="000001EE52CA88B0"/>
+    <token id="000001EE531CF360" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="82" column="5" str="LE_WIDGET_EVENT_PAINT" scope="000001EE52CA88B0" type="name" astParent="000001EE531CF7E0"/>
+    <token id="000001EE531CF7E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="82" column="27" str="=" scope="000001EE52CA88B0" type="op" isAssignmentOp="true" values="000001EE52E167F0" astParent="000001EE531CFF00" astOperand1="000001EE531CF360" astOperand2="000001EE531D0140"/>
+    <token id="000001EE531D0140" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="82" column="29" str="100" scope="000001EE52CA88B0" type="number" isInt="true" values="000001EE52E16E10" astParent="000001EE531CF7E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CFF00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="82" column="32" str="," scope="000001EE52CA88B0" astParent="000001EE531CF240" astOperand1="000001EE531CF7E0" astOperand2="000001EE531CF300"/>
+    <token id="000001EE531CF300" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="83" column="5" str="LE_WIDGET_EVENT_MOVED" scope="000001EE52CA88B0" type="name" astParent="000001EE531CFF00"/>
+    <token id="000001EE531CF240" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="83" column="26" str="," scope="000001EE52CA88B0" astParent="000001EE531CFA80" astOperand1="000001EE531CFF00" astOperand2="000001EE531D0500"/>
+    <token id="000001EE531D0500" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="84" column="5" str="LE_WIDGET_EVENT_RESIZED" scope="000001EE52CA88B0" type="name" astParent="000001EE531CF240"/>
+    <token id="000001EE531CFA80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="84" column="28" str="," scope="000001EE52CA88B0" astParent="000001EE531CF3C0" astOperand1="000001EE531CF240" astOperand2="000001EE531CF480"/>
+    <token id="000001EE531CF480" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="85" column="5" str="LE_WIDGET_EVENT_FOCUS_GAINED" scope="000001EE52CA88B0" type="name" astParent="000001EE531CFA80"/>
+    <token id="000001EE531CF3C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="85" column="33" str="," scope="000001EE52CA88B0" astOperand1="000001EE531CFA80" astOperand2="000001EE531CFFC0"/>
+    <token id="000001EE531CFFC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="86" column="5" str="LE_WIDGET_EVENT_FOCUS_LOST" scope="000001EE52CA88B0" type="name" astParent="000001EE531CF3C0"/>
+    <token id="000001EE531CFB40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="86" column="31" str="," scope="000001EE52CA88B0"/>
+    <token id="000001EE531D05C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="87" column="1" str="}" scope="000001EE52CA88B0" link="000001EE531D0620"/>
+    <token id="000001EE531D0200" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="87" column="12" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531CF8A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="95" column="9" str="struct" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0440" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="95" column="16" str="leEvent" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531CF4E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="96" column="1" str="{" scope="000001EE52CA88B0" link="000001EE531CF600"/>
+    <token id="000001EE531CF900" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="97" column="5" str="enum" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D24E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="97" column="5" str="leEventID" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531CF540" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="97" column="15" str="id" scope="000001EE52CA88B0" type="name" varId="1" exprId="1"/>
+    <token id="000001EE531D0680" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="97" column="17" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531CF600" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="98" column="1" str="}" scope="000001EE52CA88B0" link="000001EE531CF4E0"/>
+    <token id="000001EE531D07A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="98" column="10" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531CFD80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="116" column="9" str="struct" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D1A60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="116" column="16" str="leEventState" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D1B80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="117" column="1" str="{" scope="000001EE52CA88B0" link="000001EE531D1040"/>
+    <token id="000001EE531D2060" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="120" column="5" str="OSAL_SEM_HANDLE_TYPE" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0B60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="120" column="26" str="eventCountSem" scope="000001EE52CA88B0" type="name" varId="2" exprId="2"/>
+    <token id="000001EE531D1100" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="120" column="39" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D14C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="121" column="5" str="OSAL_MUTEX_HANDLE_TYPE" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0A40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="121" column="28" str="eventLock" scope="000001EE52CA88B0" type="name" varId="3" exprId="3"/>
+    <token id="000001EE531D1AC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="121" column="37" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D10A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="124" column="5" str="leList" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D1D60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="124" column="12" str="events" scope="000001EE52CA88B0" type="name" varId="4" exprId="4"/>
+    <token id="000001EE531D1880" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="124" column="18" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D1E20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="5" str="leBool" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D2FC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="5" str="(" scope="000001EE52CA88B0" link="000001EE531D3680"/>
+    <token id="000001EE531D2C00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="5" str="*" scope="000001EE52CA88B0" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531D1160" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="filter" scope="000001EE52CA88B0" type="name" varId="5" exprId="5"/>
+    <token id="000001EE531D3680" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str=")" scope="000001EE52CA88B0" link="000001EE531D2FC0"/>
+    <token id="000001EE531D2C60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="(" scope="000001EE52CA88B0" link="000001EE531D3800"/>
+    <token id="000001EE531D2CC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="struct" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D2D20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="leEvent" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D3380" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str="*" scope="000001EE52CA88B0" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531D3800" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="25" str=")" scope="000001EE52CA88B0" link="000001EE531D2C60"/>
+    <token id="000001EE531D1B20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="125" column="31" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D1040" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="126" column="1" str="}" scope="000001EE52CA88B0" link="000001EE531D1B80"/>
+    <token id="000001EE531D0E60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="126" column="15" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D1400" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="1" str="struct" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D2180" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="1" str="leEventState" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D1CA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="13" str="*" scope="000001EE52CA88B0" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531D2000" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="15" str="_leGetEventState" scope="000001EE52CA88B0" type="name" function="000001EE534843C0"/>
+    <token id="000001EE531D1BE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="31" str="(" scope="000001EE52CA88B0" isRemovedVoidParameter="true" link="000001EE531D1700" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D1700" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="36" str=")" scope="000001EE52CA88B0" link="000001EE531D1BE0"/>
+    <token id="000001EE531D11C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="133" column="37" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D0BC0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="1" str="leResult" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D1760" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="10" str="leEvent_Init" scope="000001EE52CA88B0" type="name" function="000001EE53484AA0"/>
+    <token id="000001EE531D1A00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="22" str="(" scope="000001EE52CA88B0" isRemovedVoidParameter="true" link="000001EE531D0D40"/>
+    <token id="000001EE531D0D40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="27" str=")" scope="000001EE52CA88B0" link="000001EE531D1A00"/>
+    <token id="000001EE531D1C40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="134" column="28" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D0C20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="1" str="void" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0AA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="6" str="leEvent_Shutdown" scope="000001EE52CA88B0" type="name" function="000001EE53485360"/>
+    <token id="000001EE531D0B00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="22" str="(" scope="000001EE52CA88B0" isRemovedVoidParameter="true" link="000001EE531D18E0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531D18E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="27" str=")" scope="000001EE52CA88B0" link="000001EE531D0B00"/>
+    <token id="000001EE531D0F20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="135" column="28" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D1F40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="1" str="void" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D20C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="6" str="leEvent_Lock" scope="000001EE52CA88B0" type="name" function="000001EE534839C0"/>
+    <token id="000001EE531D17C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="18" str="(" scope="000001EE52CA88B0" isRemovedVoidParameter="true" link="000001EE531D1820" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531D1820" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="23" str=")" scope="000001EE52CA88B0" link="000001EE531D17C0"/>
+    <token id="000001EE531D1940" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="136" column="24" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D1FA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="1" str="void" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D1D00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="6" str="leEvent_Unlock" scope="000001EE52CA88B0" type="name" function="000001EE53486D00"/>
+    <token id="000001EE531D1220" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="20" str="(" scope="000001EE52CA88B0" isRemovedVoidParameter="true" link="000001EE531D1640" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531D1640" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="25" str=")" scope="000001EE52CA88B0" link="000001EE531D1220"/>
+    <token id="000001EE531D1E80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="137" column="26" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D1340" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="155" column="9" str="enum" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D19A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="155" column="14" str="leEventResult" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D1580" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="156" column="1" str="{" scope="000001EE52CA88B0" link="000001EE531D0C80"/>
+    <token id="000001EE531D13A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="158" column="5" str="LE_EVENT_HANDLED" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0980" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="158" column="21" str="," scope="000001EE52CA88B0"/>
+    <token id="000001EE531D1460" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="159" column="5" str="LE_EVENT_DEFERRED" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D16A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="159" column="22" str="," scope="000001EE52CA88B0"/>
+    <token id="000001EE531D09E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="160" column="5" str="LE_EVENT_RESET_QUEUE" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0C80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="161" column="1" str="}" scope="000001EE52CA88B0" link="000001EE531D1580"/>
+    <token id="000001EE531D0F80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="161" column="16" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D0E00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="1" str="uint32_t" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D0FE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="10" str="leEvent_GetCount" scope="000001EE52CA88B0" type="name" function="000001EE53487160"/>
+    <token id="000001EE531D2780" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="26" str="(" scope="000001EE52CA88B0" isRemovedVoidParameter="true" link="000001EE531D2A20" values="000001EE52E12F50" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D2A20" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="31" str=")" scope="000001EE52CA88B0" link="000001EE531D2780"/>
+    <token id="000001EE531D2F60" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="198" column="32" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D3860" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="1" str="leResult" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D2960" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="10" str="leEvent_SetFilter" scope="000001EE52CA88B0" type="name" function="000001EE534881A0"/>
+    <token id="000001EE531D3020" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="27" str="(" scope="000001EE52CA88B0" link="000001EE531D2A80"/>
+    <token id="000001EE531D2900" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="28" str="leBool" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D2540" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="28" str="(" scope="000001EE52CA88B0" link="000001EE531D2300"/>
+    <token id="000001EE531D30E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="28" str="*" scope="000001EE52CA88B0" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531D2E40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="cb" scope="000001EE52CA88B0" type="name" varId="6" exprId="6" variable="000001EE531D3440"/>
+    <token id="000001EE531D2300" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str=")" scope="000001EE52CA88B0" link="000001EE531D2540"/>
+    <token id="000001EE531D2D80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="(" scope="000001EE52CA88B0" link="000001EE531D21E0"/>
+    <token id="000001EE531D3140" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="struct" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D33E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="leEvent" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D2DE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str="*" scope="000001EE52CA88B0" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531D21E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="48" str=")" scope="000001EE52CA88B0" link="000001EE531D2D80"/>
+    <token id="000001EE531D2A80" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="50" str=")" scope="000001EE52CA88B0" link="000001EE531D3020"/>
+    <token id="000001EE531D3080" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="228" column="51" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D2840" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="1" str="leResult" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D28A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="10" str="leEvent_AddEvent" scope="000001EE52CA88B0" type="name" function="000001EE534886A0"/>
+    <token id="000001EE531D3620" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="26" str="(" scope="000001EE52CA88B0" link="000001EE531D32C0"/>
+    <token id="000001EE531D2EA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="27" str="struct" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D31A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="27" str="leEvent" scope="000001EE52CA88B0" type="name" astParent="000001EE531D29C0"/>
+    <token id="000001EE531D29C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="34" str="*" scope="000001EE52CA88B0" type="op" isArithmeticalOp="true" astOperand1="000001EE531D31A0" astOperand2="000001EE531D2AE0"/>
+    <token id="000001EE531D2AE0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="36" str="evt" scope="000001EE52CA88B0" type="name" varId="7" exprId="7" variable="000001EE531D3200" astParent="000001EE531D29C0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D32C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="39" str=")" scope="000001EE52CA88B0" link="000001EE531D3620"/>
+    <token id="000001EE531D2720" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="260" column="40" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D38C0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="1" str="leResult" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D2B40" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="10" str="leEvent_ClearList" scope="000001EE52CA88B0" type="name" function="000001EE534872A0"/>
+    <token id="000001EE531D2660" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="27" str="(" scope="000001EE52CA88B0" isRemovedVoidParameter="true" link="000001EE531D3740"/>
+    <token id="000001EE531D3740" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="32" str=")" scope="000001EE52CA88B0" link="000001EE531D2660"/>
+    <token id="000001EE531D2F00" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="290" column="33" str=";" scope="000001EE52CA88B0"/>
+    <token id="000001EE531D2BA0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="1" str="leResult" scope="000001EE52CA88B0" type="name"/>
+    <token id="000001EE531D36E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="10" str="leEvent_ProcessEvents" scope="000001EE52CA88B0" type="name" function="000001EE53487520"/>
+    <token id="000001EE531D27E0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="31" str="(" scope="000001EE52CA88B0" isRemovedVoidParameter="true" link="000001EE531D37A0"/>
+    <token id="000001EE531D37A0" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="36" str=")" scope="000001EE52CA88B0" link="000001EE531D27E0"/>
+    <token id="000001EE531D3320" file="../src/config/default/gfx/legato/core/legato_event.h" linenr="320" column="37" str=";" scope="000001EE52CA88B0"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52CA88B0" type="Global">
+      <functionList>
+        <function id="000001EE534843C0" token="0000000000000000" tokenDef="000001EE531D2000" name="_leGetEventState" type="Function" access="Public"/>
+        <function id="000001EE53484AA0" token="0000000000000000" tokenDef="000001EE531D1760" name="leEvent_Init" type="Function" access="Public"/>
+        <function id="000001EE53485360" token="0000000000000000" tokenDef="000001EE531D0AA0" name="leEvent_Shutdown" type="Function" access="Public"/>
+        <function id="000001EE534839C0" token="0000000000000000" tokenDef="000001EE531D20C0" name="leEvent_Lock" type="Function" access="Public"/>
+        <function id="000001EE53486D00" token="0000000000000000" tokenDef="000001EE531D1D00" name="leEvent_Unlock" type="Function" access="Public"/>
+        <function id="000001EE53487160" token="0000000000000000" tokenDef="000001EE531D0FE0" name="leEvent_GetCount" type="Function" access="Public"/>
+        <function id="000001EE534881A0" token="0000000000000000" tokenDef="000001EE531D2960" name="leEvent_SetFilter" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D3440"/>
+        </function>
+        <function id="000001EE534886A0" token="0000000000000000" tokenDef="000001EE531D28A0" name="leEvent_AddEvent" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D3200"/>
+        </function>
+        <function id="000001EE534872A0" token="0000000000000000" tokenDef="000001EE531D2B40" name="leEvent_ClearList" type="Function" access="Public"/>
+        <function id="000001EE53487520" token="0000000000000000" tokenDef="000001EE531D36E0" name="leEvent_ProcessEvents" type="Function" access="Public"/>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE531D3200" nameToken="000001EE531D2AE0" typeStartToken="000001EE531D31A0" typeEndToken="000001EE531D29C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D3440" nameToken="000001EE531D2E40" typeStartToken="000001EE531D2900" typeEndToken="000001EE531D30E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE52E167F0">
+      <value intvalue="100" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E16E10">
+      <value intvalue="100" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E12F50">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leEvent" file="../src/config/default/gfx/legato/core/legato_event.h" line="95" column="1" used="1"/>
+    <info name="leEventID" file="../src/config/default/gfx/legato/core/legato_event.h" line="72" column="1" used="1"/>
+    <info name="leEventResult" file="../src/config/default/gfx/legato/core/legato_event.h" line="155" column="1" used="0"/>
+    <info name="leEventState" file="../src/config/default/gfx/legato/core/legato_event.h" line="116" column="1" used="1"/>
+    <info name="leEvent_FilterEvent" file="../src/config/default/gfx/legato/core/legato_event.h" line="107" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

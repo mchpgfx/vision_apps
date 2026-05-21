@@ -1,0 +1,4 @@
+{"summary": "MisraMacro", "data": [{"name": "LE_VECTOR_KERNEL_H", "used": true, "file": "../src/config/default/gfx/legato/vector/legato_vector_kernel.h", "line": 2, "column": 0}]}
+{"summary": "MisraExternalIdentifiers", "data": [{"name": "leVector_Kernel_Exec", "file": "../src/config/default/gfx/legato/vector/legato_vector_kernel.h", "line": 30, "column": 6, "decl": true}]}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": [{"name": "krn", "file": "../src/config/default/gfx/legato/vector/legato_vector_kernel.h", "line": 30, "column": 51}]}

@@ -1,20 +1,20 @@
 
-![](../../../images/mh.png)
+![](../../../../images/mh.png)
 
 libcamera_lvds_newvision.X
 
 Defining the Architecture
 -------------------------
-![](../../../images/achitecture_diagrams_vision_sam9x75_curiosity.jpg)
+![](../../../../images/achitecture_diagrams_vision_sam9x75_curiosity.jpg)
 
 This application demonstrates the integration and functionality of MIPI CSI, CSI2DC, ISC, and LVDS peripherals. It utilizes Sony IMX219 image sensor as the camera module and the 10-inch NewVision LVDS display. The primary function of this application is to capture raw video frames at 720p resolution directly from the Sony IMX219 camera module via the MIPI CSI2 interface. After capturing, the video frames undergo a post-processing sequence through the Sam9x75 Image Sensor Controller (ISC) before being displayed on the 10-inch NewVision LVDS screen. The entire process is efficiently managed by the SAM9x75-Curiosity board, ensuring smooth and effective operation.
 
 |Hardware components|Images|Details|
 |:-------------------|:------------------|:------------------|
-| Development Board | ![](../../../images/sam9x75-Curiosity_EV31H43A.jpg) | [SAM9x75-Curiosity](https://www.microchip.com/en-us/development-tool/EV31H43A)|
-| Camera Module | ![](../../../images/imx219.png) | [imx219 image sensor](https://www.raspberrypi.com/products/camera-module-v2/) |
-| camera Cable | ![](../../../images/ribbon_cable_uc_376.jpg) | [Camera Cable](https://a.co/d/do5Gegh) is specifically designed for MIPI camera module with one end is 15 Pin 1.0mm Pitch interface and the other end is 22 Pin 0.5mm interface|
-| NewVision LVDS display | ![](../../../images/newvision_lvds_display.jpg) | [NewVision LVDS Display 1280x800](https://www.microchipdirect.com/dev-tools/AC69T88A?allDevTools=true)|
+| Development Board | ![](../../../../images/sam9x75-Curiosity_EV31H43A.jpg) | [SAM9x75-Curiosity](https://www.microchip.com/en-us/development-tool/EV31H43A)|
+| Camera Module | ![](../../../../images/imx219.png) | [imx219 image sensor](https://www.raspberrypi.com/products/camera-module-v2/) |
+| camera Cable | ![](../../../../images/ribbon_cable_uc_376.jpg) | [Camera Cable](https://a.co/d/do5Gegh) is specifically designed for MIPI camera module with one end is 15 Pin 1.0mm Pitch interface and the other end is 22 Pin 0.5mm interface|
+| NewVision LVDS display | ![](../../../../images/newvision_lvds_display.jpg) | [NewVision LVDS Display 1280x800](https://www.microchipdirect.com/dev-tools/AC69T88A?allDevTools=true)|
 
 
 ### Demonstration Features
@@ -31,7 +31,7 @@ Creating the Project Graph
 --------------------------
 The Project Graph illustrate the various Harmony components incorporated within this application. Interconnecting lines represent dependencies, where one component requires a functionality provided by another.
 
-![](../../../images/project_graph_sam9x75_curiosity_imx219_newvision_lvds.jpg)
+![](../../../../images/project_graph_sam9x75_curiosity_imx219_newvision_lvds.jpg)
 
 The pin configuration has been established using the MCC Pin Configuration tool as follows:
 
@@ -100,7 +100,7 @@ The following table lists configuration properties:
 
 Prebuilt binaries 
 -------------------------
-Latest release prebuilt binaries are available for a [SAM9X75-Curiosity](https://www.microchip.com/en-us/development-tool/EV31H43A) board is [here](https://microchiptechnology-my.sharepoint.com/:u:/g/personal/sandeepsheriker_mallikarjun_microchip_com/EZSReLNnjA1Kqf89YBi70UAB1tfx59QT_fMkpfkZDYPUfg?e=1pOir4)
+Latest release prebuilt binaries are available for a [SAM9X75-Curiosity](https://www.microchip.com/en-us/development-tool/EV31H43A) board is [here](https://github.com/mchpgfx/Vision-binaries/blob/main/Vision_Release_v3.2.2/sam9x75_curiosity/livecam_imx219_lvds_nvd_tm2281.zip)
 
 
 Configuring the Hardware
@@ -123,6 +123,6 @@ Running the Demonstration
 -------------------------
 Upon successful power-on, the LCD is expected to exhibit a live feed from the camera. Please refer to the provided reference image.
 
-![](../../../images/sam9x75-Curiosity_imx219_newvision_lvds.jpg)
+![](../../../../images/sam9x75-Curiosity_imx219_newvision_lvds.jpg)
 
 * * * * *

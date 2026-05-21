@@ -1,0 +1,6 @@
+{"summary": "MisraTypedefInfo", "data": [{"name": "leStreamDescriptor", "file": "../src/config/default/gfx/legato/core/legato_stream.h", "line": 60, "column": 1, "used": false}]}
+{"summary": "MisraMacro", "data": [{"name": "LE_STREAM_H", "used": true, "file": "../src/config/default/gfx/legato/core/legato_stream.h", "line": 30, "column": 0}, {"name": "LE_STREAM_LOCATION_ID_INTERNAL", "used": false, "file": "../src/config/default/gfx/legato/core/legato_stream.h", "line": 71, "column": 0}]}
+{"summary": "MisraExternalIdentifiers", "data": []}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": []}
+{"summary": "MisraMacro", "data": [{"name": "LE_STREAM_H", "used": true, "file": "../src/config/default/gfx/legato/core/legato_stream.h", "line": 30, "column": 0}, {"name": "LE_STREAM_LOCATION_ID_INTERNAL", "used": false, "file": "../src/config/default/gfx/legato/core/legato_stream.h", "line": 71, "column": 0}]}

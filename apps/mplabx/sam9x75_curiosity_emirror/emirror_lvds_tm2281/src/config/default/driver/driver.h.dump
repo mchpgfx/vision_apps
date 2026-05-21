@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/driver/driver.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x  Driver Layer Interface Headerxx  Company:x    Microchip Technology Inc.xx  File Name:x    driver.hxx  Summary:x    Driver layer data types and definitions.xx  Description:x    This file defines the common macros and definitions for the driver layerx    modules.xx  Remarks:x    The parent directory to the &quot;driver&quot; directory should be added to thex    compiler&apos;s search path for header files such that the following includex    statement will successfully include this file.xx    #include &quot;driver/driver.h&quot;x  *************************************************************************/"/>
+    <tok fileIndex="0" linenr="25" column="1" str="//DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="26" column="1" str="/*******************************************************************************x* Copyright (C) 2018 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x *******************************************************************************/"/>
+    <tok fileIndex="0" linenr="48" column="1" str="//DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="50" column="1" str="#"/>
+    <tok fileIndex="0" linenr="50" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="50" column="9" str="DRIVER_H"/>
+    <tok fileIndex="0" linenr="51" column="1" str="#"/>
+    <tok fileIndex="0" linenr="51" column="2" str="define"/>
+    <tok fileIndex="0" linenr="51" column="9" str="DRIVER_H"/>
+    <tok fileIndex="0" linenr="54" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="55" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="56" column="1" str="// Section: Included Files"/>
+    <tok fileIndex="0" linenr="57" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="58" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="60" column="1" str="#"/>
+    <tok fileIndex="0" linenr="60" column="2" str="include"/>
+    <tok fileIndex="0" linenr="60" column="10" str="&quot;driver/driver_common.h&quot;"/>
+    <tok fileIndex="0" linenr="63" column="1" str="#"/>
+    <tok fileIndex="0" linenr="63" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="63" column="8" str="// DRIVER_H"/>
+    <tok fileIndex="0" linenr="64" column="1" str="/******************************************************************************* End of File*/"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+</dumps>

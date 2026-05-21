@@ -1,0 +1,295 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/renderer/legato_gpu.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/** \file legato_gpu.hx * @brief Defines wrapper for interfacing with Harmony GPU interface.x *x * @details This file contains wrappers for Harmony&apos;s GPU interface draw functions.x */"/>
+    <tok fileIndex="0" linenr="30" column="1" str="#"/>
+    <tok fileIndex="0" linenr="30" column="2" str="include"/>
+    <tok fileIndex="0" linenr="30" column="10" str="&quot;gfx/legato/renderer/legato_renderer.h&quot;"/>
+    <tok fileIndex="0" linenr="32" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="32" column="10" str="leGPU_DrawLine"/>
+    <tok fileIndex="0" linenr="32" column="24" str="("/>
+    <tok fileIndex="0" linenr="32" column="25" str="int32_t"/>
+    <tok fileIndex="0" linenr="32" column="33" str="x0"/>
+    <tok fileIndex="0" linenr="32" column="35" str=","/>
+    <tok fileIndex="0" linenr="33" column="25" str="int32_t"/>
+    <tok fileIndex="0" linenr="33" column="33" str="y0"/>
+    <tok fileIndex="0" linenr="33" column="35" str=","/>
+    <tok fileIndex="0" linenr="34" column="25" str="int32_t"/>
+    <tok fileIndex="0" linenr="34" column="33" str="x1"/>
+    <tok fileIndex="0" linenr="34" column="35" str=","/>
+    <tok fileIndex="0" linenr="35" column="25" str="int32_t"/>
+    <tok fileIndex="0" linenr="35" column="33" str="y2"/>
+    <tok fileIndex="0" linenr="35" column="35" str=","/>
+    <tok fileIndex="0" linenr="36" column="25" str="const"/>
+    <tok fileIndex="0" linenr="36" column="31" str="leRect"/>
+    <tok fileIndex="0" linenr="36" column="37" str="*"/>
+    <tok fileIndex="0" linenr="36" column="39" str="clip"/>
+    <tok fileIndex="0" linenr="36" column="43" str=","/>
+    <tok fileIndex="0" linenr="37" column="25" str="leColor"/>
+    <tok fileIndex="0" linenr="37" column="33" str="clr"/>
+    <tok fileIndex="0" linenr="37" column="36" str=","/>
+    <tok fileIndex="0" linenr="38" column="25" str="uint32_t"/>
+    <tok fileIndex="0" linenr="38" column="34" str="a"/>
+    <tok fileIndex="0" linenr="38" column="35" str=")"/>
+    <tok fileIndex="0" linenr="38" column="36" str=";"/>
+    <tok fileIndex="0" linenr="40" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="40" column="10" str="leGPU_FillRect"/>
+    <tok fileIndex="0" linenr="40" column="24" str="("/>
+    <tok fileIndex="0" linenr="40" column="25" str="const"/>
+    <tok fileIndex="0" linenr="40" column="31" str="leRect"/>
+    <tok fileIndex="0" linenr="40" column="37" str="*"/>
+    <tok fileIndex="0" linenr="40" column="39" str="rect"/>
+    <tok fileIndex="0" linenr="40" column="43" str=","/>
+    <tok fileIndex="0" linenr="41" column="25" str="leColor"/>
+    <tok fileIndex="0" linenr="41" column="33" str="clr"/>
+    <tok fileIndex="0" linenr="41" column="36" str=","/>
+    <tok fileIndex="0" linenr="42" column="25" str="uint32_t"/>
+    <tok fileIndex="0" linenr="42" column="34" str="a"/>
+    <tok fileIndex="0" linenr="42" column="35" str=")"/>
+    <tok fileIndex="0" linenr="42" column="36" str=";"/>
+    <tok fileIndex="0" linenr="44" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="44" column="10" str="leGPU_BlitBuffer"/>
+    <tok fileIndex="0" linenr="44" column="26" str="("/>
+    <tok fileIndex="0" linenr="44" column="27" str="const"/>
+    <tok fileIndex="0" linenr="44" column="33" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="44" column="46" str="*"/>
+    <tok fileIndex="0" linenr="44" column="48" str="sourceBuffer"/>
+    <tok fileIndex="0" linenr="44" column="60" str=","/>
+    <tok fileIndex="0" linenr="45" column="27" str="const"/>
+    <tok fileIndex="0" linenr="45" column="33" str="leRect"/>
+    <tok fileIndex="0" linenr="45" column="39" str="*"/>
+    <tok fileIndex="0" linenr="45" column="41" str="sourceRect"/>
+    <tok fileIndex="0" linenr="45" column="51" str=","/>
+    <tok fileIndex="0" linenr="46" column="27" str="const"/>
+    <tok fileIndex="0" linenr="46" column="33" str="leRect"/>
+    <tok fileIndex="0" linenr="46" column="39" str="*"/>
+    <tok fileIndex="0" linenr="46" column="41" str="destRect"/>
+    <tok fileIndex="0" linenr="46" column="49" str=","/>
+    <tok fileIndex="0" linenr="47" column="27" str="uint32_t"/>
+    <tok fileIndex="0" linenr="47" column="36" str="a"/>
+    <tok fileIndex="0" linenr="47" column="37" str=")"/>
+    <tok fileIndex="0" linenr="47" column="38" str=";"/>
+    <tok fileIndex="0" linenr="49" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="49" column="10" str="leGPU_BlitStretchBuffer"/>
+    <tok fileIndex="0" linenr="49" column="33" str="("/>
+    <tok fileIndex="0" linenr="49" column="34" str="const"/>
+    <tok fileIndex="0" linenr="49" column="40" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="49" column="53" str="*"/>
+    <tok fileIndex="0" linenr="49" column="55" str="sourceBuffer"/>
+    <tok fileIndex="0" linenr="49" column="67" str=","/>
+    <tok fileIndex="0" linenr="50" column="34" str="const"/>
+    <tok fileIndex="0" linenr="50" column="40" str="leRect"/>
+    <tok fileIndex="0" linenr="50" column="46" str="*"/>
+    <tok fileIndex="0" linenr="50" column="48" str="sourceRect"/>
+    <tok fileIndex="0" linenr="50" column="58" str=","/>
+    <tok fileIndex="0" linenr="51" column="34" str="const"/>
+    <tok fileIndex="0" linenr="51" column="40" str="leRect"/>
+    <tok fileIndex="0" linenr="51" column="46" str="*"/>
+    <tok fileIndex="0" linenr="51" column="48" str="destRect"/>
+    <tok fileIndex="0" linenr="51" column="56" str=","/>
+    <tok fileIndex="0" linenr="52" column="34" str="uint32_t"/>
+    <tok fileIndex="0" linenr="52" column="43" str="a"/>
+    <tok fileIndex="0" linenr="52" column="44" str=")"/>
+    <tok fileIndex="0" linenr="52" column="45" str=";"/>
+    <tok fileIndex="0" linenr="54" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="54" column="10" str="leGPU_ClearBuffer"/>
+    <tok fileIndex="0" linenr="54" column="27" str="("/>
+    <tok fileIndex="0" linenr="54" column="28" str="lePixelBuffer"/>
+    <tok fileIndex="0" linenr="54" column="41" str="*"/>
+    <tok fileIndex="0" linenr="54" column="43" str="buf"/>
+    <tok fileIndex="0" linenr="54" column="46" str=")"/>
+    <tok fileIndex="0" linenr="54" column="47" str=";"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="30" str="#include &quot;gfx/legato/renderer/legato_renderer.h&quot;"/>
+  </directivelist>
+  <tokenlist>
+    <token id="000001EE53B2D170" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="32" column="1" str="leResult" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2D830" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="32" column="10" str="leGPU_DrawLine" scope="000001EE52FFE530" type="name" function="000001EE53AE8A60"/>
+    <token id="000001EE53B2E130" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="32" column="24" str="(" scope="000001EE52FFE530" link="000001EE53B2E5B0"/>
+    <token id="000001EE53B2DA10" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="32" column="25" str="int32_t" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2D890" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="32" column="33" str="x0" scope="000001EE52FFE530" type="name" varId="1" exprId="1" variable="000001EE537AC6A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE53B2E070" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="32" column="35" str="," scope="000001EE52FFE530"/>
+    <token id="000001EE53B2E0D0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="33" column="25" str="int32_t" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2E670" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="33" column="33" str="y0" scope="000001EE52FFE530" type="name" varId="2" exprId="2" variable="000001EE537AC6F8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE53B2DA70" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="33" column="35" str="," scope="000001EE52FFE530"/>
+    <token id="000001EE53B2D110" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="34" column="25" str="int32_t" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2DAD0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="34" column="33" str="x1" scope="000001EE52FFE530" type="name" varId="3" exprId="3" variable="000001EE537AC750" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE53B2DD10" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="34" column="35" str="," scope="000001EE52FFE530"/>
+    <token id="000001EE53B2D8F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="35" column="25" str="int32_t" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2E310" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="35" column="33" str="y2" scope="000001EE52FFE530" type="name" varId="4" exprId="4" variable="000001EE537AC7A8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE53B2DDD0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="35" column="35" str="," scope="000001EE52FFE530"/>
+    <token id="000001EE53B2E790" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="36" column="25" str="const" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2E190" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="36" column="31" str="leRect" scope="000001EE52FFE530" type="name" astParent="000001EE53B2D590"/>
+    <token id="000001EE53B2D590" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="36" column="37" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astParent="000001EE53B2E850" astOperand1="000001EE53B2E190" astOperand2="000001EE53B2E550"/>
+    <token id="000001EE53B2E550" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="36" column="39" str="clip" scope="000001EE52FFE530" type="name" varId="5" exprId="5" variable="000001EE537AC800" astParent="000001EE53B2D590"/>
+    <token id="000001EE53B2E850" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="36" column="43" str="," scope="000001EE52FFE530" astParent="000001EE53B2E1F0" astOperand1="000001EE53B2D590" astOperand2="000001EE53B2E6D0"/>
+    <token id="000001EE53B2D4D0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="37" column="25" str="leColor" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2E6D0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="37" column="33" str="clr" scope="000001EE52FFE530" type="name" varId="6" exprId="6" variable="000001EE537AC858" astParent="000001EE53B2E850"/>
+    <token id="000001EE53B2E1F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="37" column="36" str="," scope="000001EE52FFE530" values="000001EE55502C30" astOperand1="000001EE53B2E850" astOperand2="000001EE53B2D5F0"/>
+    <token id="000001EE53B2E610" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="38" column="25" str="uint32_t" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2D5F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="38" column="34" str="a" scope="000001EE52FFE530" type="name" varId="7" exprId="7" variable="000001EE537AC8B0" values="000001EE55503070" astParent="000001EE53B2E1F0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE53B2E5B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="38" column="35" str=")" scope="000001EE52FFE530" link="000001EE53B2E130"/>
+    <token id="000001EE53B2E250" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="38" column="36" str=";" scope="000001EE52FFE530"/>
+    <token id="000001EE53B2E2B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="40" column="1" str="leResult" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2E7F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="40" column="10" str="leGPU_FillRect" scope="000001EE52FFE530" type="name" function="000001EE53AE7D40"/>
+    <token id="000001EE53B2D9B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="40" column="24" str="(" scope="000001EE52FFE530" link="000001EE53B2DD70"/>
+    <token id="000001EE53B2E8B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="40" column="25" str="const" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2DF50" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="40" column="31" str="leRect" scope="000001EE52FFE530" type="name" astParent="000001EE53B2E370"/>
+    <token id="000001EE53B2E370" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="40" column="37" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astParent="000001EE53B2DBF0" astOperand1="000001EE53B2DF50" astOperand2="000001EE53B2D1D0"/>
+    <token id="000001EE53B2D1D0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="40" column="39" str="rect" scope="000001EE52FFE530" type="name" varId="8" exprId="8" variable="000001EE5273A4F0" astParent="000001EE53B2E370"/>
+    <token id="000001EE53B2DBF0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="40" column="43" str="," scope="000001EE52FFE530" astParent="000001EE53B2DB30" astOperand1="000001EE53B2E370" astOperand2="000001EE53B2DFB0"/>
+    <token id="000001EE53B2D2F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="41" column="25" str="leColor" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2DFB0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="41" column="33" str="clr" scope="000001EE52FFE530" type="name" varId="9" exprId="9" variable="000001EE5273A548" astParent="000001EE53B2DBF0"/>
+    <token id="000001EE53B2DB30" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="41" column="36" str="," scope="000001EE52FFE530" values="000001EE55502D30" astOperand1="000001EE53B2DBF0" astOperand2="000001EE53B2D6B0"/>
+    <token id="000001EE53B2D650" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="42" column="25" str="uint32_t" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2D6B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="42" column="34" str="a" scope="000001EE52FFE530" type="name" varId="10" exprId="10" variable="000001EE5273A5A0" values="000001EE55502E50" astParent="000001EE53B2DB30" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE53B2DD70" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="42" column="35" str=")" scope="000001EE52FFE530" link="000001EE53B2D9B0"/>
+    <token id="000001EE53B2D770" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="42" column="36" str=";" scope="000001EE52FFE530"/>
+    <token id="000001EE53B2E3D0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="44" column="1" str="leResult" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2D230" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="44" column="10" str="leGPU_BlitBuffer" scope="000001EE52FFE530" type="name" function="000001EE53AE7B60"/>
+    <token id="000001EE53B2D410" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="44" column="26" str="(" scope="000001EE52FFE530" link="000001EE53B2F4B0"/>
+    <token id="000001EE53B2D290" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="44" column="27" str="const" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2E490" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="44" column="33" str="lePixelBuffer" scope="000001EE52FFE530" type="name" astParent="000001EE53B2DB90"/>
+    <token id="000001EE53B2DB90" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="44" column="46" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astParent="000001EE53B2D350" astOperand1="000001EE53B2E490" astOperand2="000001EE53B2E4F0"/>
+    <token id="000001EE53B2E4F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="44" column="48" str="sourceBuffer" scope="000001EE52FFE530" type="name" varId="11" exprId="11" variable="000001EE52E0E1E0" astParent="000001EE53B2DB90"/>
+    <token id="000001EE53B2D350" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="44" column="60" str="," scope="000001EE52FFE530" astParent="000001EE53B2D530" astOperand1="000001EE53B2DB90" astOperand2="000001EE53B2DC50"/>
+    <token id="000001EE53B2E010" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="45" column="27" str="const" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2D3B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="45" column="33" str="leRect" scope="000001EE52FFE530" type="name" astParent="000001EE53B2DC50"/>
+    <token id="000001EE53B2DC50" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="45" column="39" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astParent="000001EE53B2D350" astOperand1="000001EE53B2D3B0" astOperand2="000001EE53B2D470"/>
+    <token id="000001EE53B2D470" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="45" column="41" str="sourceRect" scope="000001EE52FFE530" type="name" varId="12" exprId="12" variable="000001EE52E0E238" astParent="000001EE53B2DC50"/>
+    <token id="000001EE53B2D530" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="45" column="51" str="," scope="000001EE52FFE530" astParent="000001EE53B2F090" astOperand1="000001EE53B2D350" astOperand2="000001EE53B2DE90"/>
+    <token id="000001EE53B2DCB0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="46" column="27" str="const" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2DE30" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="46" column="33" str="leRect" scope="000001EE52FFE530" type="name" astParent="000001EE53B2DE90"/>
+    <token id="000001EE53B2DE90" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="46" column="39" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astParent="000001EE53B2D530" astOperand1="000001EE53B2DE30" astOperand2="000001EE53B2DEF0"/>
+    <token id="000001EE53B2DEF0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="46" column="41" str="destRect" scope="000001EE52FFE530" type="name" varId="13" exprId="13" variable="000001EE52E0E290" astParent="000001EE53B2DE90"/>
+    <token id="000001EE53B2F090" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="46" column="49" str="," scope="000001EE52FFE530" values="000001EE55502E70" astOperand1="000001EE53B2D530" astOperand2="000001EE53B2F7B0"/>
+    <token id="000001EE53B2F750" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="47" column="27" str="uint32_t" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2F7B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="47" column="36" str="a" scope="000001EE52FFE530" type="name" varId="14" exprId="14" variable="000001EE52E0E2E8" values="000001EE55502C50" astParent="000001EE53B2F090" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE53B2F4B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="47" column="37" str=")" scope="000001EE52FFE530" link="000001EE53B2D410"/>
+    <token id="000001EE53B2FFF0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="47" column="38" str=";" scope="000001EE52FFE530"/>
+    <token id="000001EE53B2FC90" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="49" column="1" str="leResult" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B300B0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="49" column="10" str="leGPU_BlitStretchBuffer" scope="000001EE52FFE530" type="name" function="000001EE53AE8E20"/>
+    <token id="000001EE53B2F210" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="49" column="33" str="(" scope="000001EE52FFE530" link="000001EE53B2F870"/>
+    <token id="000001EE53B2E9D0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="49" column="34" str="const" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B30050" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="49" column="40" str="lePixelBuffer" scope="000001EE52FFE530" type="name" astParent="000001EE53B2F0F0"/>
+    <token id="000001EE53B2F0F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="49" column="53" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astParent="000001EE53B2ECD0" astOperand1="000001EE53B30050" astOperand2="000001EE53B2F990"/>
+    <token id="000001EE53B2F990" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="49" column="55" str="sourceBuffer" scope="000001EE52FFE530" type="name" varId="15" exprId="15" variable="000001EE52E0E4C0" astParent="000001EE53B2F0F0"/>
+    <token id="000001EE53B2ECD0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="49" column="67" str="," scope="000001EE52FFE530" astParent="000001EE53B2EC10" astOperand1="000001EE53B2F0F0" astOperand2="000001EE53B2EF10"/>
+    <token id="000001EE53B2EEB0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="50" column="34" str="const" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2F2D0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="50" column="40" str="leRect" scope="000001EE52FFE530" type="name" astParent="000001EE53B2EF10"/>
+    <token id="000001EE53B2EF10" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="50" column="46" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astParent="000001EE53B2ECD0" astOperand1="000001EE53B2F2D0" astOperand2="000001EE53B2F270"/>
+    <token id="000001EE53B2F270" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="50" column="48" str="sourceRect" scope="000001EE52FFE530" type="name" varId="16" exprId="16" variable="000001EE52E0E518" astParent="000001EE53B2EF10"/>
+    <token id="000001EE53B2EC10" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="50" column="58" str="," scope="000001EE52FFE530" astParent="000001EE53B2ED90" astOperand1="000001EE53B2ECD0" astOperand2="000001EE53B2FE10"/>
+    <token id="000001EE53B2F3F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="51" column="34" str="const" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2F930" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="51" column="40" str="leRect" scope="000001EE52FFE530" type="name" astParent="000001EE53B2FE10"/>
+    <token id="000001EE53B2FE10" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="51" column="46" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astParent="000001EE53B2EC10" astOperand1="000001EE53B2F930" astOperand2="000001EE53B2F9F0"/>
+    <token id="000001EE53B2F9F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="51" column="48" str="destRect" scope="000001EE52FFE530" type="name" varId="17" exprId="17" variable="000001EE52E0E570" astParent="000001EE53B2FE10"/>
+    <token id="000001EE53B2ED90" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="51" column="56" str="," scope="000001EE52FFE530" values="000001EE55502D50" astOperand1="000001EE53B2EC10" astOperand2="000001EE53B2F570"/>
+    <token id="000001EE53B2FF90" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="52" column="34" str="uint32_t" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2F570" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="52" column="43" str="a" scope="000001EE52FFE530" type="name" varId="18" exprId="18" variable="000001EE52E0E5C8" values="000001EE55502A10" astParent="000001EE53B2ED90" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE53B2F870" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="52" column="44" str=")" scope="000001EE52FFE530" link="000001EE53B2F210"/>
+    <token id="000001EE53B2F150" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="52" column="45" str=";" scope="000001EE52FFE530"/>
+    <token id="000001EE53B2EC70" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="54" column="1" str="leResult" scope="000001EE52FFE530" type="name"/>
+    <token id="000001EE53B2E910" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="54" column="10" str="leGPU_ClearBuffer" scope="000001EE52FFE530" type="name" function="000001EE53AE90A0"/>
+    <token id="000001EE53B2FE70" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="54" column="27" str="(" scope="000001EE52FFE530" link="000001EE53B2F6F0"/>
+    <token id="000001EE53B2FAB0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="54" column="28" str="lePixelBuffer" scope="000001EE52FFE530" type="name" astParent="000001EE53B2FED0"/>
+    <token id="000001EE53B2FED0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="54" column="41" str="*" scope="000001EE52FFE530" type="op" isArithmeticalOp="true" astOperand1="000001EE53B2FAB0" astOperand2="000001EE53B2FB10"/>
+    <token id="000001EE53B2FB10" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="54" column="43" str="buf" scope="000001EE52FFE530" type="name" varId="19" exprId="19" variable="000001EE53B2E970" astParent="000001EE53B2FED0"/>
+    <token id="000001EE53B2F6F0" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="54" column="46" str=")" scope="000001EE52FFE530" link="000001EE53B2FE70"/>
+    <token id="000001EE53B2EF70" file="../src/config/default/gfx/legato/renderer/legato_gpu.h" linenr="54" column="47" str=";" scope="000001EE52FFE530"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52FFE530" type="Global">
+      <functionList>
+        <function id="000001EE53AE8A60" token="0000000000000000" tokenDef="000001EE53B2D830" name="leGPU_DrawLine" type="Function" access="Public">
+          <arg nr="1" variable="000001EE537AC6A0"/>
+          <arg nr="2" variable="000001EE537AC6F8"/>
+          <arg nr="3" variable="000001EE537AC750"/>
+          <arg nr="4" variable="000001EE537AC7A8"/>
+          <arg nr="5" variable="000001EE537AC800"/>
+          <arg nr="6" variable="000001EE537AC858"/>
+          <arg nr="7" variable="000001EE537AC8B0"/>
+        </function>
+        <function id="000001EE53AE7D40" token="0000000000000000" tokenDef="000001EE53B2E7F0" name="leGPU_FillRect" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273A4F0"/>
+          <arg nr="2" variable="000001EE5273A548"/>
+          <arg nr="3" variable="000001EE5273A5A0"/>
+        </function>
+        <function id="000001EE53AE7B60" token="0000000000000000" tokenDef="000001EE53B2D230" name="leGPU_BlitBuffer" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52E0E1E0"/>
+          <arg nr="2" variable="000001EE52E0E238"/>
+          <arg nr="3" variable="000001EE52E0E290"/>
+          <arg nr="4" variable="000001EE52E0E2E8"/>
+        </function>
+        <function id="000001EE53AE8E20" token="0000000000000000" tokenDef="000001EE53B300B0" name="leGPU_BlitStretchBuffer" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52E0E4C0"/>
+          <arg nr="2" variable="000001EE52E0E518"/>
+          <arg nr="3" variable="000001EE52E0E570"/>
+          <arg nr="4" variable="000001EE52E0E5C8"/>
+        </function>
+        <function id="000001EE53AE90A0" token="0000000000000000" tokenDef="000001EE53B2E910" name="leGPU_ClearBuffer" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53B2E970"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273A4F0" nameToken="000001EE53B2D1D0" typeStartToken="000001EE53B2DF50" typeEndToken="000001EE53B2E370" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273A548" nameToken="000001EE53B2DFB0" typeStartToken="000001EE53B2D2F0" typeEndToken="000001EE53B2D2F0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273A5A0" nameToken="000001EE53B2D6B0" typeStartToken="000001EE53B2D650" typeEndToken="000001EE53B2D650" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E1E0" nameToken="000001EE53B2E4F0" typeStartToken="000001EE53B2E490" typeEndToken="000001EE53B2DB90" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E238" nameToken="000001EE53B2D470" typeStartToken="000001EE53B2D3B0" typeEndToken="000001EE53B2DC50" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E290" nameToken="000001EE53B2DEF0" typeStartToken="000001EE53B2DE30" typeEndToken="000001EE53B2DE90" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E2E8" nameToken="000001EE53B2F7B0" typeStartToken="000001EE53B2F750" typeEndToken="000001EE53B2F750" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E4C0" nameToken="000001EE53B2F990" typeStartToken="000001EE53B30050" typeEndToken="000001EE53B2F0F0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E518" nameToken="000001EE53B2F270" typeStartToken="000001EE53B2F2D0" typeEndToken="000001EE53B2EF10" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E570" nameToken="000001EE53B2F9F0" typeStartToken="000001EE53B2F930" typeEndToken="000001EE53B2FE10" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E0E5C8" nameToken="000001EE53B2F570" typeStartToken="000001EE53B2FF90" typeEndToken="000001EE53B2FF90" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE537AC6A0" nameToken="000001EE53B2D890" typeStartToken="000001EE53B2DA10" typeEndToken="000001EE53B2DA10" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE537AC6F8" nameToken="000001EE53B2E670" typeStartToken="000001EE53B2E0D0" typeEndToken="000001EE53B2E0D0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE537AC750" nameToken="000001EE53B2DAD0" typeStartToken="000001EE53B2D110" typeEndToken="000001EE53B2D110" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE537AC7A8" nameToken="000001EE53B2E310" typeStartToken="000001EE53B2D8F0" typeEndToken="000001EE53B2D8F0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE537AC800" nameToken="000001EE53B2E550" typeStartToken="000001EE53B2E190" typeEndToken="000001EE53B2D590" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE537AC858" nameToken="000001EE53B2E6D0" typeStartToken="000001EE53B2D4D0" typeEndToken="000001EE53B2D4D0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE537AC8B0" nameToken="000001EE53B2D5F0" typeStartToken="000001EE53B2E610" typeEndToken="000001EE53B2E610" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53B2E970" nameToken="000001EE53B2FB10" typeStartToken="000001EE53B2FAB0" typeEndToken="000001EE53B2FED0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE55502C30">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503070">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502D30">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502E50">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502E70">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502C50">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502D50">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502A10">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

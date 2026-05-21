@@ -1,4 +1,4 @@
-# Camera Demo Applications
+# SAMA7G54-EK Applications
 
 These application capture video frames from image sensor module either using MIPI CSI2 or Parallel interface interface and save the captured frame in a bmp/jpeg file and copied to a USB drive using below listed development board.
 

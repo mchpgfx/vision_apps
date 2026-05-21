@@ -1,0 +1,928 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x  XLCDC Peripheral Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    plib_xlcdc.hxx  Summary:x    Contains XLCDC peripheral library function declarations.xx  Description:x    This library implements a SUBSET of the register configurationsx    for the XLCDC peripheral.xx    Created with MPLAB Harmony Version 3.0x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="20" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="21" column="1" str="/*******************************************************************************x* Copyright (C) 2023 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="43" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="45" column="1" str="#"/>
+    <tok fileIndex="0" linenr="45" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="45" column="9" str="_PLIB_XLCDC_H"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="define"/>
+    <tok fileIndex="0" linenr="46" column="9" str="_PLIB_XLCDC_H"/>
+    <tok fileIndex="0" linenr="48" column="1" str="#"/>
+    <tok fileIndex="0" linenr="48" column="2" str="include"/>
+    <tok fileIndex="0" linenr="48" column="10" str="&lt;stdint.h&gt;"/>
+    <tok fileIndex="0" linenr="49" column="1" str="#"/>
+    <tok fileIndex="0" linenr="49" column="2" str="include"/>
+    <tok fileIndex="0" linenr="49" column="10" str="&lt;stdbool.h&gt;"/>
+    <tok fileIndex="0" linenr="50" column="1" str="#"/>
+    <tok fileIndex="0" linenr="50" column="2" str="include"/>
+    <tok fileIndex="0" linenr="50" column="10" str="&lt;stddef.h&gt;"/>
+    <tok fileIndex="0" linenr="52" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="53" column="1" str="#"/>
+    <tok fileIndex="0" linenr="53" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="53" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="54" column="5" str="extern"/>
+    <tok fileIndex="0" linenr="54" column="12" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="54" column="16" str="{"/>
+    <tok fileIndex="0" linenr="55" column="1" str="#"/>
+    <tok fileIndex="0" linenr="55" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="56" column="1" str="//DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="58" column="1" str="/*******************************************************************************x  XLCDC Layer Orderxx  Summary:x    Enumerates the layers in order.xx  Description:x    The order depends on the HEO video priority selection.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="70" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="70" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="71" column="1" str="{"/>
+    <tok fileIndex="0" linenr="72" column="5" str="XLCDC_LAYER_BASE"/>
+    <tok fileIndex="0" linenr="72" column="21" str=","/>
+    <tok fileIndex="0" linenr="73" column="5" str="XLCDC_LAYER_HEO"/>
+    <tok fileIndex="0" linenr="73" column="20" str=","/>
+    <tok fileIndex="0" linenr="74" column="5" str="XLCDC_LAYER_OVR1"/>
+    <tok fileIndex="0" linenr="74" column="21" str=","/>
+    <tok fileIndex="0" linenr="75" column="5" str="XLCDC_LAYER_OVR2"/>
+    <tok fileIndex="0" linenr="75" column="21" str=","/>
+    <tok fileIndex="0" linenr="76" column="1" str="}"/>
+    <tok fileIndex="0" linenr="76" column="3" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="76" column="14" str=";"/>
+    <tok fileIndex="0" linenr="78" column="1" str="/*******************************************************************************x  XLCDC CLUT Color Modesxx  Summary:x    Enumerates the supported color modes.xx  Description:x    This enumeration lists the available CLUT color modes on XLCDC Layers.xx  Remarks:x    Applies to all layersx*/"/>
+    <tok fileIndex="0" linenr="90" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="90" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="91" column="1" str="{"/>
+    <tok fileIndex="0" linenr="92" column="5" str="XLCDC_CLUT_COLOR_MODE_1BPP"/>
+    <tok fileIndex="0" linenr="92" column="31" str=","/>
+    <tok fileIndex="0" linenr="93" column="5" str="XLCDC_CLUT_COLOR_MODE_2BPP"/>
+    <tok fileIndex="0" linenr="93" column="31" str=","/>
+    <tok fileIndex="0" linenr="94" column="5" str="XLCDC_CLUT_COLOR_MODE_3BPP"/>
+    <tok fileIndex="0" linenr="94" column="31" str=","/>
+    <tok fileIndex="0" linenr="95" column="5" str="XLCDC_CLUT_COLOR_MODE_4BPP"/>
+    <tok fileIndex="0" linenr="95" column="31" str=","/>
+    <tok fileIndex="0" linenr="96" column="1" str="}"/>
+    <tok fileIndex="0" linenr="96" column="3" str="XLCDC_CLUT_COLOR_MODE"/>
+    <tok fileIndex="0" linenr="96" column="24" str=";"/>
+    <tok fileIndex="0" linenr="98" column="1" str="/*******************************************************************************x  XLCDC RGB Color Modesxx  Summary:x    Enumerates the supported color modes.xx  Description:x    This enumeration lists the available RGB color modes on XLCDC Layers.xx  Remarks:x    Applies to all layersx*/"/>
+    <tok fileIndex="0" linenr="110" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="110" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="111" column="1" str="{"/>
+    <tok fileIndex="0" linenr="112" column="5" str="XLCDC_RGB_COLOR_MODE_CLUT"/>
+    <tok fileIndex="0" linenr="112" column="31" str="="/>
+    <tok fileIndex="0" linenr="112" column="33" str="-"/>
+    <tok fileIndex="0" linenr="112" column="34" str="1"/>
+    <tok fileIndex="0" linenr="112" column="35" str=","/>
+    <tok fileIndex="0" linenr="113" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_444"/>
+    <tok fileIndex="0" linenr="113" column="33" str=","/>
+    <tok fileIndex="0" linenr="114" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_4444"/>
+    <tok fileIndex="0" linenr="114" column="35" str=","/>
+    <tok fileIndex="0" linenr="115" column="5" str="XLCDC_RGB_COLOR_MODE_RGBA_4444"/>
+    <tok fileIndex="0" linenr="115" column="35" str=","/>
+    <tok fileIndex="0" linenr="116" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_565"/>
+    <tok fileIndex="0" linenr="116" column="33" str=","/>
+    <tok fileIndex="0" linenr="117" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_1555"/>
+    <tok fileIndex="0" linenr="117" column="35" str=","/>
+    <tok fileIndex="0" linenr="118" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_666"/>
+    <tok fileIndex="0" linenr="118" column="33" str=","/>
+    <tok fileIndex="0" linenr="119" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_666_PACKED"/>
+    <tok fileIndex="0" linenr="119" column="40" str=","/>
+    <tok fileIndex="0" linenr="120" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_1666"/>
+    <tok fileIndex="0" linenr="120" column="35" str=","/>
+    <tok fileIndex="0" linenr="121" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_1666_PACKED"/>
+    <tok fileIndex="0" linenr="121" column="42" str=","/>
+    <tok fileIndex="0" linenr="122" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_888"/>
+    <tok fileIndex="0" linenr="122" column="33" str=","/>
+    <tok fileIndex="0" linenr="123" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_888_PACKED"/>
+    <tok fileIndex="0" linenr="123" column="40" str=","/>
+    <tok fileIndex="0" linenr="124" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_1888"/>
+    <tok fileIndex="0" linenr="124" column="35" str=","/>
+    <tok fileIndex="0" linenr="125" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_8888"/>
+    <tok fileIndex="0" linenr="125" column="35" str=","/>
+    <tok fileIndex="0" linenr="126" column="5" str="XLCDC_RGB_COLOR_MODE_RGBA_8888"/>
+    <tok fileIndex="0" linenr="126" column="35" str=","/>
+    <tok fileIndex="0" linenr="127" column="1" str="}"/>
+    <tok fileIndex="0" linenr="127" column="3" str="XLCDC_RGB_COLOR_MODE"/>
+    <tok fileIndex="0" linenr="127" column="23" str=";"/>
+    <tok fileIndex="0" linenr="129" column="1" str="/*******************************************************************************x  XLCDC HEO RGB Surface Descriptorxx  Summary:x    Parameters required to descibe an HEO RGB surface.x*/"/>
+    <tok fileIndex="0" linenr="135" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="135" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="136" column="1" str="{"/>
+    <tok fileIndex="0" linenr="137" column="5" str="XLCDC_RGB_COLOR_MODE"/>
+    <tok fileIndex="0" linenr="137" column="26" str="colorMode"/>
+    <tok fileIndex="0" linenr="137" column="35" str=";"/>
+    <tok fileIndex="0" linenr="138" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="138" column="14" str="windowStartX"/>
+    <tok fileIndex="0" linenr="138" column="26" str=";"/>
+    <tok fileIndex="0" linenr="139" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="139" column="14" str="windowStartY"/>
+    <tok fileIndex="0" linenr="139" column="26" str=";"/>
+    <tok fileIndex="0" linenr="140" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="140" column="14" str="windowSizeX"/>
+    <tok fileIndex="0" linenr="140" column="25" str=";"/>
+    <tok fileIndex="0" linenr="141" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="141" column="14" str="windowSizeY"/>
+    <tok fileIndex="0" linenr="141" column="25" str=";"/>
+    <tok fileIndex="0" linenr="142" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="142" column="14" str="imageSizeX"/>
+    <tok fileIndex="0" linenr="142" column="24" str=";"/>
+    <tok fileIndex="0" linenr="143" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="143" column="14" str="imageSizeY"/>
+    <tok fileIndex="0" linenr="143" column="24" str=";"/>
+    <tok fileIndex="0" linenr="144" column="5" str="void"/>
+    <tok fileIndex="0" linenr="144" column="10" str="*"/>
+    <tok fileIndex="0" linenr="144" column="11" str="imageAddress"/>
+    <tok fileIndex="0" linenr="144" column="23" str=";"/>
+    <tok fileIndex="0" linenr="145" column="5" str="bool"/>
+    <tok fileIndex="0" linenr="145" column="10" str="scaleToWindow"/>
+    <tok fileIndex="0" linenr="145" column="23" str=";"/>
+    <tok fileIndex="0" linenr="146" column="1" str="}"/>
+    <tok fileIndex="0" linenr="146" column="3" str="XLCDC_HEO_RGB_SURFACE"/>
+    <tok fileIndex="0" linenr="146" column="24" str=";"/>
+    <tok fileIndex="0" linenr="148" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_EnableClocks(void)xx   Summary:x    Enables XLCDC clocks.xx   Description:x    Enables and configures Peripheral, Pixel and PWM clocks.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="170" column="1" str="void"/>
+    <tok fileIndex="0" linenr="170" column="6" str="XLCDC_EnableClocks"/>
+    <tok fileIndex="0" linenr="170" column="24" str="("/>
+    <tok fileIndex="0" linenr="170" column="25" str="void"/>
+    <tok fileIndex="0" linenr="170" column="29" str=")"/>
+    <tok fileIndex="0" linenr="170" column="30" str=";"/>
+    <tok fileIndex="0" linenr="172" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_SetupTimingEngine(void)xx   Summary:x    Configures the XLCDC Timing Engine.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="194" column="1" str="void"/>
+    <tok fileIndex="0" linenr="194" column="6" str="XLCDC_SetupTimingEngine"/>
+    <tok fileIndex="0" linenr="194" column="29" str="("/>
+    <tok fileIndex="0" linenr="194" column="30" str="void"/>
+    <tok fileIndex="0" linenr="194" column="34" str=")"/>
+    <tok fileIndex="0" linenr="194" column="35" str=";"/>
+    <tok fileIndex="0" linenr="196" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_SetupBaseLayer(void)xx   Summary:x    Enables the XLCDC Base Layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="218" column="1" str="void"/>
+    <tok fileIndex="0" linenr="218" column="6" str="XLCDC_SetupBaseLayer"/>
+    <tok fileIndex="0" linenr="218" column="26" str="("/>
+    <tok fileIndex="0" linenr="218" column="27" str="void"/>
+    <tok fileIndex="0" linenr="218" column="31" str=")"/>
+    <tok fileIndex="0" linenr="218" column="32" str=";"/>
+    <tok fileIndex="0" linenr="220" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_SetupOVR1Layer(void)xx   Summary:x    Enables the XLCDC OVR1 Layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="242" column="1" str="void"/>
+    <tok fileIndex="0" linenr="242" column="6" str="XLCDC_SetupOVR1Layer"/>
+    <tok fileIndex="0" linenr="242" column="26" str="("/>
+    <tok fileIndex="0" linenr="242" column="27" str="void"/>
+    <tok fileIndex="0" linenr="242" column="31" str=")"/>
+    <tok fileIndex="0" linenr="242" column="32" str=";"/>
+    <tok fileIndex="0" linenr="244" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_SetupOVR2Layer(void)xx   Summary:x    Enables the XLCDC OVR2 Layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="266" column="1" str="void"/>
+    <tok fileIndex="0" linenr="266" column="6" str="XLCDC_SetupOVR2Layer"/>
+    <tok fileIndex="0" linenr="266" column="26" str="("/>
+    <tok fileIndex="0" linenr="266" column="27" str="void"/>
+    <tok fileIndex="0" linenr="266" column="31" str=")"/>
+    <tok fileIndex="0" linenr="266" column="32" str=";"/>
+    <tok fileIndex="0" linenr="268" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_SetupHEOLayer(void)xx   Summary:x    Enables the XLCDC HEO Layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="290" column="1" str="void"/>
+    <tok fileIndex="0" linenr="290" column="6" str="XLCDC_SetupHEOLayer"/>
+    <tok fileIndex="0" linenr="290" column="25" str="("/>
+    <tok fileIndex="0" linenr="290" column="26" str="void"/>
+    <tok fileIndex="0" linenr="290" column="30" str=")"/>
+    <tok fileIndex="0" linenr="290" column="31" str=";"/>
+    <tok fileIndex="0" linenr="292" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_EnableBacklight(void)xx   Summary:x    Enables the XLCDC Backlight.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="314" column="1" str="void"/>
+    <tok fileIndex="0" linenr="314" column="6" str="XLCDC_EnableBacklight"/>
+    <tok fileIndex="0" linenr="314" column="27" str="("/>
+    <tok fileIndex="0" linenr="314" column="28" str="void"/>
+    <tok fileIndex="0" linenr="314" column="32" str=")"/>
+    <tok fileIndex="0" linenr="314" column="33" str=";"/>
+    <tok fileIndex="0" linenr="316" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_DisableBacklight(void)xx   Summary:x    Disables the XLCDC Backlight.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="338" column="1" str="void"/>
+    <tok fileIndex="0" linenr="338" column="6" str="XLCDC_DisableBacklight"/>
+    <tok fileIndex="0" linenr="338" column="28" str="("/>
+    <tok fileIndex="0" linenr="338" column="29" str="void"/>
+    <tok fileIndex="0" linenr="338" column="33" str=")"/>
+    <tok fileIndex="0" linenr="338" column="34" str=";"/>
+    <tok fileIndex="0" linenr="340" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_SetBacklightBrightness(uint8_t brightness)xx   Summary:x    Sets the XLCDC Backlight Brightness.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    brightness - Brightness in the range of 0 to 255.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="362" column="1" str="void"/>
+    <tok fileIndex="0" linenr="362" column="6" str="XLCDC_SetBacklightBrightness"/>
+    <tok fileIndex="0" linenr="362" column="34" str="("/>
+    <tok fileIndex="0" linenr="362" column="35" str="uint8_t"/>
+    <tok fileIndex="0" linenr="362" column="43" str="brightness"/>
+    <tok fileIndex="0" linenr="362" column="53" str=")"/>
+    <tok fileIndex="0" linenr="362" column="54" str=";"/>
+    <tok fileIndex="0" linenr="364" column="1" str="/*******************************************************************************x  Function:x    bool XLCDC_SetLayerEnable(XLCDC_LAYER layer, bool enable, bool update)xx   Summary:x    Enable an XLCDC layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    enable - If True, enables layer. If False, disables layer.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="389" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="389" column="6" str="XLCDC_SetLayerEnable"/>
+    <tok fileIndex="0" linenr="389" column="26" str="("/>
+    <tok fileIndex="0" linenr="389" column="27" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="389" column="39" str="layer"/>
+    <tok fileIndex="0" linenr="389" column="44" str=","/>
+    <tok fileIndex="0" linenr="389" column="46" str="bool"/>
+    <tok fileIndex="0" linenr="389" column="51" str="enable"/>
+    <tok fileIndex="0" linenr="389" column="57" str=","/>
+    <tok fileIndex="0" linenr="389" column="59" str="bool"/>
+    <tok fileIndex="0" linenr="389" column="64" str="update"/>
+    <tok fileIndex="0" linenr="389" column="70" str=")"/>
+    <tok fileIndex="0" linenr="389" column="71" str=";"/>
+    <tok fileIndex="0" linenr="391" column="1" str="/*******************************************************************************x  Function:x    bool XLCDC_SetLayerOpts(XLCDC_LAYER layer, uint8_t alpha, bool enable_dma, bool update)xx   Summary:x    Sets the alpha value and enables/disables the DMA of a selected layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    alpha - Alpha in the range of 0 to 255.x    enable_dma - If True, enables DMA.x                 If False, disables DMA.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    Base layer does not support alpha, alpha only affects the layer window.x*/"/>
+    <tok fileIndex="0" linenr="418" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="418" column="6" str="XLCDC_SetLayerOpts"/>
+    <tok fileIndex="0" linenr="418" column="24" str="("/>
+    <tok fileIndex="0" linenr="418" column="25" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="418" column="37" str="layer"/>
+    <tok fileIndex="0" linenr="418" column="42" str=","/>
+    <tok fileIndex="0" linenr="418" column="44" str="uint8_t"/>
+    <tok fileIndex="0" linenr="418" column="52" str="alpha"/>
+    <tok fileIndex="0" linenr="418" column="57" str=","/>
+    <tok fileIndex="0" linenr="418" column="59" str="bool"/>
+    <tok fileIndex="0" linenr="418" column="64" str="enable_dma"/>
+    <tok fileIndex="0" linenr="418" column="74" str=","/>
+    <tok fileIndex="0" linenr="418" column="76" str="bool"/>
+    <tok fileIndex="0" linenr="418" column="81" str="update"/>
+    <tok fileIndex="0" linenr="418" column="87" str=")"/>
+    <tok fileIndex="0" linenr="418" column="88" str=";"/>
+    <tok fileIndex="0" linenr="420" column="1" str="/*******************************************************************************x  Function:x    bool XLCDC_SetLayerRGBColorMode(XLCDC_LAYER layer, XLCDC_RGB_COLOR_MODE mode, bool update)xx   Summary:x    Sets the RGB color mode of the selected layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    mode - Any XLCDC_RGB_COLOR_MODE type.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    Does not effect YUV or CLUT modes.x*/"/>
+    <tok fileIndex="0" linenr="445" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="445" column="6" str="XLCDC_SetLayerRGBColorMode"/>
+    <tok fileIndex="0" linenr="445" column="32" str="("/>
+    <tok fileIndex="0" linenr="445" column="33" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="445" column="45" str="layer"/>
+    <tok fileIndex="0" linenr="445" column="50" str=","/>
+    <tok fileIndex="0" linenr="445" column="52" str="XLCDC_RGB_COLOR_MODE"/>
+    <tok fileIndex="0" linenr="445" column="73" str="mode"/>
+    <tok fileIndex="0" linenr="445" column="77" str=","/>
+    <tok fileIndex="0" linenr="445" column="79" str="bool"/>
+    <tok fileIndex="0" linenr="445" column="84" str="update"/>
+    <tok fileIndex="0" linenr="445" column="90" str=")"/>
+    <tok fileIndex="0" linenr="445" column="91" str=";"/>
+    <tok fileIndex="0" linenr="447" column="1" str="/*******************************************************************************x  Function:x    bool XLCDC_SetLayerWindowXYPos(XLCDC_LAYER layer, uint32_t xpos, uint32_t ypos, bool update)xx   Summary:x    Sets the Window X, Y Position of the selected layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    xpos - Integer specifying Window X Position.x    ypos - Integer specifying Window Y Position.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="473" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="473" column="6" str="XLCDC_SetLayerWindowXYPos"/>
+    <tok fileIndex="0" linenr="473" column="31" str="("/>
+    <tok fileIndex="0" linenr="473" column="32" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="473" column="44" str="layer"/>
+    <tok fileIndex="0" linenr="473" column="49" str=","/>
+    <tok fileIndex="0" linenr="473" column="51" str="uint32_t"/>
+    <tok fileIndex="0" linenr="473" column="60" str="xpos"/>
+    <tok fileIndex="0" linenr="473" column="64" str=","/>
+    <tok fileIndex="0" linenr="473" column="66" str="uint32_t"/>
+    <tok fileIndex="0" linenr="473" column="75" str="ypos"/>
+    <tok fileIndex="0" linenr="473" column="79" str=","/>
+    <tok fileIndex="0" linenr="473" column="81" str="bool"/>
+    <tok fileIndex="0" linenr="473" column="86" str="update"/>
+    <tok fileIndex="0" linenr="473" column="92" str=")"/>
+    <tok fileIndex="0" linenr="473" column="93" str=";"/>
+    <tok fileIndex="0" linenr="475" column="1" str="/*******************************************************************************x  Function:x    bool XLCDC_SetLayerWindowXYSize(XLCDC_LAYER layer, uint32_t xsize, uint32_t ysize, bool update)xx   Summary:x    Sets the Window X, Y Size of the selected layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    xsize - Integer specifying Window X Size.x    ysize - Integer specifying Window Y Size.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="501" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="501" column="6" str="XLCDC_SetLayerWindowXYSize"/>
+    <tok fileIndex="0" linenr="501" column="32" str="("/>
+    <tok fileIndex="0" linenr="501" column="33" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="501" column="45" str="layer"/>
+    <tok fileIndex="0" linenr="501" column="50" str=","/>
+    <tok fileIndex="0" linenr="501" column="52" str="uint32_t"/>
+    <tok fileIndex="0" linenr="501" column="61" str="xsize"/>
+    <tok fileIndex="0" linenr="501" column="66" str=","/>
+    <tok fileIndex="0" linenr="501" column="68" str="uint32_t"/>
+    <tok fileIndex="0" linenr="501" column="77" str="ysize"/>
+    <tok fileIndex="0" linenr="501" column="82" str=","/>
+    <tok fileIndex="0" linenr="501" column="84" str="bool"/>
+    <tok fileIndex="0" linenr="501" column="89" str="update"/>
+    <tok fileIndex="0" linenr="501" column="95" str=")"/>
+    <tok fileIndex="0" linenr="501" column="96" str=";"/>
+    <tok fileIndex="0" linenr="503" column="1" str="/*******************************************************************************x  Function:x    bool XLCDC_SetLayerXStride(XLCDC_LAYER layer, uint32_t xstride, bool update)xx   Summary:x    Sets the row stride of the selected layer.xx   Description:x    Specifies row striding offset in bytes.xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    xstride - Integer specifying row stride in bytes.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="528" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="528" column="6" str="XLCDC_SetLayerXStride"/>
+    <tok fileIndex="0" linenr="528" column="27" str="("/>
+    <tok fileIndex="0" linenr="528" column="28" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="528" column="40" str="layer"/>
+    <tok fileIndex="0" linenr="528" column="45" str=","/>
+    <tok fileIndex="0" linenr="528" column="47" str="uint32_t"/>
+    <tok fileIndex="0" linenr="528" column="56" str="xstride"/>
+    <tok fileIndex="0" linenr="528" column="63" str=","/>
+    <tok fileIndex="0" linenr="528" column="65" str="bool"/>
+    <tok fileIndex="0" linenr="528" column="70" str="update"/>
+    <tok fileIndex="0" linenr="528" column="76" str=")"/>
+    <tok fileIndex="0" linenr="528" column="77" str=";"/>
+    <tok fileIndex="0" linenr="530" column="1" str="/*******************************************************************************x  Function:x    bool XLCDC_SetLayerPStride(XLCDC_LAYER layer, uint32_t pstride, bool update)xx   Summary:x    Sets the pixel stride of the selected layer.xx   Description:x    Specifies pixel striding offset in bytes(between consecutive pixels).xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    pstride - Integer specifying pixel stride in bytes.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="555" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="555" column="6" str="XLCDC_SetLayerPStride"/>
+    <tok fileIndex="0" linenr="555" column="27" str="("/>
+    <tok fileIndex="0" linenr="555" column="28" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="555" column="40" str="layer"/>
+    <tok fileIndex="0" linenr="555" column="45" str=","/>
+    <tok fileIndex="0" linenr="555" column="47" str="uint32_t"/>
+    <tok fileIndex="0" linenr="555" column="56" str="pstride"/>
+    <tok fileIndex="0" linenr="555" column="63" str=","/>
+    <tok fileIndex="0" linenr="555" column="65" str="bool"/>
+    <tok fileIndex="0" linenr="555" column="70" str="update"/>
+    <tok fileIndex="0" linenr="555" column="76" str=")"/>
+    <tok fileIndex="0" linenr="555" column="77" str=";"/>
+    <tok fileIndex="0" linenr="557" column="1" str="/*******************************************************************************x  Function:x    bool XLCDC_SetLayerAddress(XLCDC_LAYER layer, uint32_t address, bool update)xx   Summary:x    Sets the frame buffer address of the selected layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    address - Integer specifying the frame buffer address in memory.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    Ensure address is 32-byte aligned.x*/"/>
+    <tok fileIndex="0" linenr="582" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="582" column="6" str="XLCDC_SetLayerAddress"/>
+    <tok fileIndex="0" linenr="582" column="27" str="("/>
+    <tok fileIndex="0" linenr="582" column="28" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="582" column="40" str="layer"/>
+    <tok fileIndex="0" linenr="582" column="45" str=","/>
+    <tok fileIndex="0" linenr="582" column="47" str="uint32_t"/>
+    <tok fileIndex="0" linenr="582" column="56" str="address"/>
+    <tok fileIndex="0" linenr="582" column="63" str=","/>
+    <tok fileIndex="0" linenr="582" column="65" str="bool"/>
+    <tok fileIndex="0" linenr="582" column="70" str="update"/>
+    <tok fileIndex="0" linenr="582" column="76" str=")"/>
+    <tok fileIndex="0" linenr="582" column="77" str=";"/>
+    <tok fileIndex="0" linenr="584" column="1" str="/*******************************************************************************x  Function:x   bool XLCDC_UpdateLayerAttributes(XLCDC_LAYER layer, bool update);xx   Summary:x    Updates the attributes of the selected layer.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    layer - One the four XLCDC layers of type XLCDC_LAYER.x    update - If True, updates attributes immediately.x             If False, update manually using XLCDC_UpdateLayerAttributes(layer).xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="608" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="608" column="6" str="XLCDC_UpdateLayerAttributes"/>
+    <tok fileIndex="0" linenr="608" column="33" str="("/>
+    <tok fileIndex="0" linenr="608" column="34" str="XLCDC_LAYER"/>
+    <tok fileIndex="0" linenr="608" column="46" str="layer"/>
+    <tok fileIndex="0" linenr="608" column="51" str=")"/>
+    <tok fileIndex="0" linenr="608" column="52" str=";"/>
+    <tok fileIndex="0" linenr="610" column="1" str="/*******************************************************************************x  Function:x   bool XLCDC_DisplayHEORGBSurface(XLCDC_HEO_RGB_SURFACE *surface);xx   Summary:x    Displays a HEO RGB Surface on the High-End Overlay.xx   Description:x    Displays a surface on HEO and performs scaling if required.xx   Precondition:x    None.xx   Parameters:x    surface - Pointer to XLCDC YCbCr Surface Descriptor.xx   Returns:x    0, on success. 1, on failure.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="632" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="632" column="6" str="XLCDC_DisplayHEORGBSurface"/>
+    <tok fileIndex="0" linenr="632" column="32" str="("/>
+    <tok fileIndex="0" linenr="632" column="33" str="XLCDC_HEO_RGB_SURFACE"/>
+    <tok fileIndex="0" linenr="632" column="55" str="*"/>
+    <tok fileIndex="0" linenr="632" column="56" str="surface"/>
+    <tok fileIndex="0" linenr="632" column="63" str=")"/>
+    <tok fileIndex="0" linenr="632" column="64" str=";"/>
+    <tok fileIndex="0" linenr="634" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_MIPIColorModeSignalEnable(bool enable)xx   Summary:x    Enable or Disable the MIPI DSI Host&apos;s Color Mode On signal.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    enable - If True, enables Color Mode On signal.x             If False, disables Color Mode On signal.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="657" column="1" str="void"/>
+    <tok fileIndex="0" linenr="657" column="6" str="XLCDC_MIPIColorModeSignalEnable"/>
+    <tok fileIndex="0" linenr="657" column="37" str="("/>
+    <tok fileIndex="0" linenr="657" column="38" str="bool"/>
+    <tok fileIndex="0" linenr="657" column="43" str="enable"/>
+    <tok fileIndex="0" linenr="657" column="49" str=")"/>
+    <tok fileIndex="0" linenr="657" column="50" str=";"/>
+    <tok fileIndex="0" linenr="659" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_Stop(void)xx   Summary:x    Stops the XLCDC peripheral.xx   Description:x    Disables the XLCDC digital blocks.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="681" column="1" str="void"/>
+    <tok fileIndex="0" linenr="681" column="6" str="XLCDC_Stop"/>
+    <tok fileIndex="0" linenr="681" column="16" str="("/>
+    <tok fileIndex="0" linenr="681" column="17" str="void"/>
+    <tok fileIndex="0" linenr="681" column="21" str=")"/>
+    <tok fileIndex="0" linenr="681" column="22" str=";"/>
+    <tok fileIndex="0" linenr="683" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_Start(void)xx   Summary:x    Starts the XLCDC peripheral.xx   Description:x    Enables the XLCDC digital blocks.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="705" column="1" str="void"/>
+    <tok fileIndex="0" linenr="705" column="6" str="XLCDC_Start"/>
+    <tok fileIndex="0" linenr="705" column="17" str="("/>
+    <tok fileIndex="0" linenr="705" column="18" str="void"/>
+    <tok fileIndex="0" linenr="705" column="22" str=")"/>
+    <tok fileIndex="0" linenr="705" column="23" str=";"/>
+    <tok fileIndex="0" linenr="707" column="1" str="/*******************************************************************************x  Function:x    void XLCDC_Initialize(void)xx   Summary:x    Initializes the XLCDC peripheral.xx   Description:x    None.xx   Precondition:x    None.xx   Parameters:x    None.xx   Returns:x    None.xx   Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="729" column="1" str="void"/>
+    <tok fileIndex="0" linenr="729" column="6" str="XLCDC_Initialize"/>
+    <tok fileIndex="0" linenr="729" column="22" str="("/>
+    <tok fileIndex="0" linenr="729" column="23" str="void"/>
+    <tok fileIndex="0" linenr="729" column="27" str=")"/>
+    <tok fileIndex="0" linenr="729" column="28" str=";"/>
+    <tok fileIndex="0" linenr="731" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="732" column="1" str="#"/>
+    <tok fileIndex="0" linenr="732" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="732" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="733" column="5" str="}"/>
+    <tok fileIndex="0" linenr="734" column="1" str="#"/>
+    <tok fileIndex="0" linenr="734" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="735" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="737" column="1" str="#"/>
+    <tok fileIndex="0" linenr="737" column="2" str="endif"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="45" str="#ifndef _PLIB_XLCDC_H"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="46" str="#define _PLIB_XLCDC_H"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="48" str="#include &lt;stdint.h&gt;"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="49" str="#include &lt;stdbool.h&gt;"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="50" str="#include &lt;stddef.h&gt;"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="53" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="55" str="#endif"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="732" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="734" str="#endif"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="737" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="_PLIB_XLCDC_H" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" line="46" column="9" usefile="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" useline="45" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE52ED5490" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="70" column="9" str="enum" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED6DB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="70" column="0" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED48F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="71" column="1" str="{" scope="000001EE52FFE170" link="000001EE52ED4290"/>
+    <token id="000001EE52ED56D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="72" column="5" str="XLCDC_LAYER_BASE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED5670" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="72" column="21" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED5790" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="73" column="5" str="XLCDC_LAYER_HEO" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED52B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="73" column="20" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED4170" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="74" column="5" str="XLCDC_LAYER_OVR1" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED49B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="74" column="21" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED5310" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="75" column="5" str="XLCDC_LAYER_OVR2" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED4110" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="75" column="21" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED4290" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="76" column="1" str="}" scope="000001EE52FFE170" link="000001EE52ED48F0"/>
+    <token id="000001EE52EDC510" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="76" column="0" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDCA50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="90" column="9" str="enum" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED4AD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="90" column="0" str="XLCDC_CLUT_COLOR_MODE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED4B90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="91" column="1" str="{" scope="000001EE52FFE170" link="000001EE52ED68D0"/>
+    <token id="000001EE52ED4410" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="92" column="5" str="XLCDC_CLUT_COLOR_MODE_1BPP" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED42F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="92" column="31" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED4350" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="93" column="5" str="XLCDC_CLUT_COLOR_MODE_2BPP" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED54F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="93" column="31" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED7050" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="94" column="5" str="XLCDC_CLUT_COLOR_MODE_3BPP" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED6A50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="94" column="31" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED5D30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="95" column="5" str="XLCDC_CLUT_COLOR_MODE_4BPP" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED6FF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="95" column="31" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED68D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="96" column="1" str="}" scope="000001EE52FFE170" link="000001EE52ED4B90"/>
+    <token id="000001EE52ED4BF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="96" column="0" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED5070" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="110" column="9" str="enum" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED5C70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="110" column="0" str="XLCDC_RGB_COLOR_MODE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED5AF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="111" column="1" str="{" scope="000001EE52FFE170" link="000001EE52ED6810"/>
+    <token id="000001EE52ED6BD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="112" column="5" str="XLCDC_RGB_COLOR_MODE_CLUT" scope="000001EE52FFE170" type="name" astParent="000001EE52ED6630"/>
+    <token id="000001EE52ED6630" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="112" column="31" str="=" scope="000001EE52FFE170" type="op" isAssignmentOp="true" values="000001EE52E13ED0" astParent="000001EE52ED6AB0" astOperand1="000001EE52ED6BD0" astOperand2="000001EE52ED6ED0"/>
+    <token id="000001EE52ED6ED0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="112" column="34" str="-1" scope="000001EE52FFE170" type="number" isInt="true" values="000001EE52E13EB0" astParent="000001EE52ED6630" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52ED6AB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="112" column="35" str="," scope="000001EE52FFE170" astParent="000001EE52ED69F0" astOperand1="000001EE52ED6630" astOperand2="000001EE52ED6150"/>
+    <token id="000001EE52ED6150" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="113" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_444" scope="000001EE52FFE170" type="name" astParent="000001EE52ED6AB0"/>
+    <token id="000001EE52ED69F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="113" column="33" str="," scope="000001EE52FFE170" astParent="000001EE52ED58B0" astOperand1="000001EE52ED6AB0" astOperand2="000001EE52ED60F0"/>
+    <token id="000001EE52ED60F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="114" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_4444" scope="000001EE52FFE170" type="name" astParent="000001EE52ED69F0"/>
+    <token id="000001EE52ED58B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="114" column="35" str="," scope="000001EE52FFE170" astParent="000001EE52ED66F0" astOperand1="000001EE52ED69F0" astOperand2="000001EE52ED6690"/>
+    <token id="000001EE52ED6690" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="115" column="5" str="XLCDC_RGB_COLOR_MODE_RGBA_4444" scope="000001EE52FFE170" type="name" astParent="000001EE52ED58B0"/>
+    <token id="000001EE52ED66F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="115" column="35" str="," scope="000001EE52FFE170" astParent="000001EE52ED6990" astOperand1="000001EE52ED58B0" astOperand2="000001EE52ED6F90"/>
+    <token id="000001EE52ED6F90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="116" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_565" scope="000001EE52FFE170" type="name" astParent="000001EE52ED66F0"/>
+    <token id="000001EE52ED6990" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="116" column="33" str="," scope="000001EE52FFE170" astParent="000001EE52ED5B50" astOperand1="000001EE52ED66F0" astOperand2="000001EE52ED6750"/>
+    <token id="000001EE52ED6750" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="117" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_1555" scope="000001EE52FFE170" type="name" astParent="000001EE52ED6990"/>
+    <token id="000001EE52ED5B50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="117" column="35" str="," scope="000001EE52FFE170" astParent="000001EE52ED61B0" astOperand1="000001EE52ED6990" astOperand2="000001EE52ED6C30"/>
+    <token id="000001EE52ED6C30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="118" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_666" scope="000001EE52FFE170" type="name" astParent="000001EE52ED5B50"/>
+    <token id="000001EE52ED61B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="118" column="33" str="," scope="000001EE52FFE170" astParent="000001EE52ED59D0" astOperand1="000001EE52ED5B50" astOperand2="000001EE52ED67B0"/>
+    <token id="000001EE52ED67B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="119" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_666_PACKED" scope="000001EE52FFE170" type="name" astParent="000001EE52ED61B0"/>
+    <token id="000001EE52ED59D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="119" column="40" str="," scope="000001EE52FFE170" astParent="000001EE52ED5970" astOperand1="000001EE52ED61B0" astOperand2="000001EE52ED5910"/>
+    <token id="000001EE52ED5910" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="120" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_1666" scope="000001EE52FFE170" type="name" astParent="000001EE52ED59D0"/>
+    <token id="000001EE52ED5970" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="120" column="35" str="," scope="000001EE52FFE170" astParent="000001EE52ED6870" astOperand1="000001EE52ED59D0" astOperand2="000001EE52ED5A30"/>
+    <token id="000001EE52ED5A30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="121" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_1666_PACKED" scope="000001EE52FFE170" type="name" astParent="000001EE52ED5970"/>
+    <token id="000001EE52ED6870" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="121" column="42" str="," scope="000001EE52FFE170" astParent="000001EE52ED6930" astOperand1="000001EE52ED5970" astOperand2="000001EE52ED6C90"/>
+    <token id="000001EE52ED6C90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="122" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_888" scope="000001EE52FFE170" type="name" astParent="000001EE52ED6870"/>
+    <token id="000001EE52ED6930" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="122" column="33" str="," scope="000001EE52FFE170" astParent="000001EE52ED5E50" astOperand1="000001EE52ED6870" astOperand2="000001EE52ED5A90"/>
+    <token id="000001EE52ED5A90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="123" column="5" str="XLCDC_RGB_COLOR_MODE_RGB_888_PACKED" scope="000001EE52FFE170" type="name" astParent="000001EE52ED6930"/>
+    <token id="000001EE52ED5E50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="123" column="40" str="," scope="000001EE52FFE170" astParent="000001EE52ED6CF0" astOperand1="000001EE52ED6930" astOperand2="000001EE52ED6570"/>
+    <token id="000001EE52ED6570" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="124" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_1888" scope="000001EE52FFE170" type="name" astParent="000001EE52ED5E50"/>
+    <token id="000001EE52ED6CF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="124" column="35" str="," scope="000001EE52FFE170" astParent="000001EE52ED5BB0" astOperand1="000001EE52ED5E50" astOperand2="000001EE52ED6D50"/>
+    <token id="000001EE52ED6D50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="125" column="5" str="XLCDC_RGB_COLOR_MODE_ARGB_8888" scope="000001EE52FFE170" type="name" astParent="000001EE52ED6CF0"/>
+    <token id="000001EE52ED5BB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="125" column="35" str="," scope="000001EE52FFE170" astOperand1="000001EE52ED6CF0" astOperand2="000001EE52ED6E10"/>
+    <token id="000001EE52ED6E10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="126" column="5" str="XLCDC_RGB_COLOR_MODE_RGBA_8888" scope="000001EE52FFE170" type="name" astParent="000001EE52ED5BB0"/>
+    <token id="000001EE52ED5DF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="126" column="35" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED6810" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="127" column="1" str="}" scope="000001EE52FFE170" link="000001EE52ED5AF0"/>
+    <token id="000001EE52ED6F30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="127" column="0" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED6B70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="135" column="9" str="struct" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED6B10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="135" column="0" str="XLCDC_HEO_RGB_SURFACE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED5CD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="136" column="1" str="{" scope="000001EE52FFE170" link="000001EE52ED74D0"/>
+    <token id="000001EE52ED5D90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="137" column="5" str="XLCDC_RGB_COLOR_MODE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED5EB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="137" column="26" str="colorMode" scope="000001EE52FFE170" type="name" varId="1" exprId="1"/>
+    <token id="000001EE52ED5F10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="137" column="35" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED5F70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="138" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED5FD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="138" column="14" str="windowStartX" scope="000001EE52FFE170" type="name" varId="2" exprId="2"/>
+    <token id="000001EE52ED6030" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="138" column="26" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED6090" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="139" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED6270" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="139" column="14" str="windowStartY" scope="000001EE52FFE170" type="name" varId="3" exprId="3"/>
+    <token id="000001EE52ED62D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="139" column="26" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED6330" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="140" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED6390" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="140" column="14" str="windowSizeX" scope="000001EE52FFE170" type="name" varId="4" exprId="4"/>
+    <token id="000001EE52ED63F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="140" column="25" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED6450" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="141" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED64B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="141" column="14" str="windowSizeY" scope="000001EE52FFE170" type="name" varId="5" exprId="5"/>
+    <token id="000001EE52ED6510" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="141" column="25" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED7770" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="142" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED7170" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="142" column="14" str="imageSizeX" scope="000001EE52FFE170" type="name" varId="6" exprId="6"/>
+    <token id="000001EE52ED72F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="142" column="24" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED7890" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="143" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED7D70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="143" column="14" str="imageSizeY" scope="000001EE52FFE170" type="name" varId="7" exprId="7"/>
+    <token id="000001EE52ED7350" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="143" column="24" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED7DD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="144" column="5" str="void" scope="000001EE52FFE170" type="name" astParent="000001EE52ED8370"/>
+    <token id="000001EE52ED8370" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="144" column="10" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true" astOperand1="000001EE52ED7DD0" astOperand2="000001EE52ED7650"/>
+    <token id="000001EE52ED7650" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="144" column="11" str="imageAddress" scope="000001EE52FFE170" type="name" varId="8" exprId="8" astParent="000001EE52ED8370"/>
+    <token id="000001EE52ED7AD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="144" column="23" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED85B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="145" column="5" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED77D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="145" column="10" str="scaleToWindow" scope="000001EE52FFE170" type="name" varId="9" exprId="9"/>
+    <token id="000001EE52ED8550" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="145" column="23" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED74D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="146" column="1" str="}" scope="000001EE52FFE170" link="000001EE52ED5CD0"/>
+    <token id="000001EE52ED6E70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="146" column="0" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED7830" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="170" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8730" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="170" column="6" str="XLCDC_EnableClocks" scope="000001EE52FFE170" type="name" function="000001EE52F9EB70"/>
+    <token id="000001EE52ED73B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="170" column="24" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52ED7470" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED7470" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="170" column="29" str=")" scope="000001EE52FFE170" link="000001EE52ED73B0"/>
+    <token id="000001EE52ED78F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="170" column="30" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED7530" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="194" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED7110" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="194" column="6" str="XLCDC_SetupTimingEngine" scope="000001EE52FFE170" type="name" function="000001EE52F9ED50"/>
+    <token id="000001EE52ED7CB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="194" column="29" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52ED83D0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED83D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="194" column="34" str=")" scope="000001EE52FFE170" link="000001EE52ED7CB0"/>
+    <token id="000001EE52ED7410" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="194" column="35" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED8850" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="218" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8610" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="218" column="6" str="XLCDC_SetupBaseLayer" scope="000001EE52FFE170" type="name" function="000001EE52F9EDF0"/>
+    <token id="000001EE52ED7C50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="218" column="26" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52ED79B0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED79B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="218" column="31" str=")" scope="000001EE52FFE170" link="000001EE52ED7C50"/>
+    <token id="000001EE52ED7230" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="218" column="32" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED7D10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="242" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8670" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="242" column="6" str="XLCDC_SetupOVR1Layer" scope="000001EE52FFE170" type="name" function="000001EE52F9EE90"/>
+    <token id="000001EE52ED8250" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="242" column="26" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52ED7590" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED7590" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="242" column="31" str=")" scope="000001EE52FFE170" link="000001EE52ED8250"/>
+    <token id="000001EE52ED7290" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="242" column="32" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED84F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="266" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED86D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="266" column="6" str="XLCDC_SetupOVR2Layer" scope="000001EE52FFE170" type="name" function="000001EE52F9DB30"/>
+    <token id="000001EE52ED8790" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="266" column="26" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52ED76B0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED76B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="266" column="31" str=")" scope="000001EE52FFE170" link="000001EE52ED8790"/>
+    <token id="000001EE52ED7E30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="266" column="32" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED75F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="290" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8490" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="290" column="6" str="XLCDC_SetupHEOLayer" scope="000001EE52FFE170" type="name" function="000001EE52F9E0D0"/>
+    <token id="000001EE52ED7710" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="290" column="25" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52ED70B0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED70B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="290" column="30" str=")" scope="000001EE52FFE170" link="000001EE52ED7710"/>
+    <token id="000001EE52ED7B90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="290" column="31" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED7BF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="314" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8130" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="314" column="6" str="XLCDC_EnableBacklight" scope="000001EE52FFE170" type="name" function="000001EE52F9EF30"/>
+    <token id="000001EE52ED7E90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="314" column="27" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52ED7FB0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED7FB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="314" column="32" str=")" scope="000001EE52FFE170" link="000001EE52ED7E90"/>
+    <token id="000001EE52ED81F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="314" column="33" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED8010" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="338" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8070" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="338" column="6" str="XLCDC_DisableBacklight" scope="000001EE52FFE170" type="name" function="000001EE530646E0"/>
+    <token id="000001EE52ED8190" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="338" column="28" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52ED82B0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED82B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="338" column="33" str=")" scope="000001EE52FFE170" link="000001EE52ED8190"/>
+    <token id="000001EE52ED8310" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="338" column="34" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED8DF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="362" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED93F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="362" column="6" str="XLCDC_SetBacklightBrightness" scope="000001EE52FFE170" type="name" function="000001EE53064820"/>
+    <token id="000001EE52ED9B10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="362" column="34" str="(" scope="000001EE52FFE170" link="000001EE52ED9FF0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52ED9E10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="362" column="35" str="uint8_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9BD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="362" column="43" str="brightness" scope="000001EE52FFE170" type="name" varId="10" exprId="10" variable="000001EE52EDBF70" values="000001EE52E13930" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52ED9FF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="362" column="53" str=")" scope="000001EE52FFE170" link="000001EE52ED9B10"/>
+    <token id="000001EE52EDA050" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="362" column="54" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED9270" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9690" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="6" str="XLCDC_SetLayerEnable" scope="000001EE52FFE170" type="name" function="000001EE53063880"/>
+    <token id="000001EE52ED9D50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="26" str="(" scope="000001EE52FFE170" link="000001EE52ED9C30" values="000001EE52E13A90" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED9210" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="27" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED99F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="39" str="layer" scope="000001EE52FFE170" type="name" varId="11" exprId="11" variable="000001EE5273AF90"/>
+    <token id="000001EE52ED9F30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="44" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED88B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="46" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED96F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="51" str="enable" scope="000001EE52FFE170" type="name" varId="12" exprId="12" variable="000001EE5273AFE8" values="000001EE52E13AB0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED8910" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="57" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED9450" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="59" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9ED0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="64" str="update" scope="000001EE52FFE170" type="name" varId="13" exprId="13" variable="000001EE5273B040" values="000001EE52E13AD0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED9C30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="70" str=")" scope="000001EE52FFE170" link="000001EE52ED9D50"/>
+    <token id="000001EE52ED9C90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="389" column="71" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED8D30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9F90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="6" str="XLCDC_SetLayerOpts" scope="000001EE52FFE170" type="name" function="000001EE53064A00"/>
+    <token id="000001EE52ED9A50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="24" str="(" scope="000001EE52FFE170" link="000001EE52ED8A30" values="000001EE52E13B10" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED9150" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="25" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED94B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="37" str="layer" scope="000001EE52FFE170" type="name" varId="14" exprId="14" variable="000001EE52AA3500"/>
+    <token id="000001EE52ED91B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="42" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED92D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="44" str="uint8_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8E50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="52" str="alpha" scope="000001EE52FFE170" type="name" varId="15" exprId="15" variable="000001EE52AA3558" values="000001EE52E13B30" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52ED89D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="57" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED9E70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="59" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED97B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="64" str="enable_dma" scope="000001EE52FFE170" type="name" varId="16" exprId="16" variable="000001EE52AA35B0" values="000001EE52E14490" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED9CF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="74" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED8BB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="76" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8970" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="81" str="update" scope="000001EE52FFE170" type="name" varId="17" exprId="17" variable="000001EE52AA3608" values="000001EE52E140D0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED8A30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="87" str=")" scope="000001EE52FFE170" link="000001EE52ED9A50"/>
+    <token id="000001EE52ED9570" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="418" column="88" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED8A90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9DB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="6" str="XLCDC_SetLayerRGBColorMode" scope="000001EE52FFE170" type="name" function="000001EE53064AA0"/>
+    <token id="000001EE52ED9330" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="32" str="(" scope="000001EE52FFE170" link="000001EE52ED8CD0" values="000001EE52E14670" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED8AF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="33" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9990" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="45" str="layer" scope="000001EE52FFE170" type="name" varId="18" exprId="18" variable="000001EE5273AD70"/>
+    <token id="000001EE52ED8B50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="50" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED9870" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="52" str="XLCDC_RGB_COLOR_MODE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8F70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="73" str="mode" scope="000001EE52FFE170" type="name" varId="19" exprId="19" variable="000001EE5273ADC8"/>
+    <token id="000001EE52ED8EB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="77" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED8C10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="79" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8C70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="84" str="update" scope="000001EE52FFE170" type="name" varId="20" exprId="20" variable="000001EE5273AE20" values="000001EE52E141D0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED8CD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="90" str=")" scope="000001EE52FFE170" link="000001EE52ED9330"/>
+    <token id="000001EE52ED9930" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="445" column="91" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52ED9630" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8D90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="6" str="XLCDC_SetLayerWindowXYPos" scope="000001EE52FFE170" type="name" function="000001EE53063C40"/>
+    <token id="000001EE52ED9390" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="31" str="(" scope="000001EE52FFE170" link="000001EE52ED9B70" values="000001EE52E14070" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED90F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="32" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED8F10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="44" str="layer" scope="000001EE52FFE170" type="name" varId="21" exprId="21" variable="000001EE52AA3670"/>
+    <token id="000001EE52ED8FD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="49" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED9090" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="51" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9510" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="60" str="xpos" scope="000001EE52FFE170" type="name" varId="22" exprId="22" variable="000001EE52AA36C8" values="000001EE52E13FD0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52ED95D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="64" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED9030" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="66" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9750" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="75" str="ypos" scope="000001EE52FFE170" type="name" varId="23" exprId="23" variable="000001EE52AA3720" values="000001EE52E14170" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52ED9810" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="79" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52ED98D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="81" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52ED9AB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="86" str="update" scope="000001EE52FFE170" type="name" varId="24" exprId="24" variable="000001EE52AA3778" values="000001EE52E14590" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52ED9B70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="92" str=")" scope="000001EE52FFE170" link="000001EE52ED9390"/>
+    <token id="000001EE52EDA890" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="473" column="93" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDB550" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDB850" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="6" str="XLCDC_SetLayerWindowXYSize" scope="000001EE52FFE170" type="name" function="000001EE53064BE0"/>
+    <token id="000001EE52EDB250" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="32" str="(" scope="000001EE52FFE170" link="000001EE52EDB010" values="000001EE52E13F50" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDAE90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="33" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDA1D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="45" str="layer" scope="000001EE52FFE170" type="name" varId="25" exprId="25" variable="000001EE52AA37E0"/>
+    <token id="000001EE52EDB7F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="50" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDB0D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="52" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDA530" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="61" str="xsize" scope="000001EE52FFE170" type="name" varId="26" exprId="26" variable="000001EE52AA3838" values="000001EE52E13F30" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52EDADD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="66" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDA470" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="68" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDB370" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="77" str="ysize" scope="000001EE52FFE170" type="name" varId="27" exprId="27" variable="000001EE52AA3890" values="000001EE52E14530" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52EDAE30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="82" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDA2F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="84" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDAB30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="89" str="update" scope="000001EE52FFE170" type="name" varId="28" exprId="28" variable="000001EE52AA38E8" values="000001EE52E144B0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDB010" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="95" str=")" scope="000001EE52FFE170" link="000001EE52EDB250"/>
+    <token id="000001EE52EDAEF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="501" column="96" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDB5B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDA350" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="6" str="XLCDC_SetLayerXStride" scope="000001EE52FFE170" type="name" function="000001EE53064280"/>
+    <token id="000001EE52EDA7D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="27" str="(" scope="000001EE52FFE170" link="000001EE52EDA290" values="000001EE52E141F0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDB670" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="28" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDB1F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="40" str="layer" scope="000001EE52FFE170" type="name" varId="29" exprId="29" variable="000001EE5273BE70"/>
+    <token id="000001EE52EDB070" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="45" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDB3D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="47" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDA0B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="56" str="xstride" scope="000001EE52FFE170" type="name" varId="30" exprId="30" variable="000001EE5273BEC8" values="000001EE52E14470" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52EDACB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="63" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDA5F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="65" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDAF50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="70" str="update" scope="000001EE52FFE170" type="name" varId="31" exprId="31" variable="000001EE5273BF20" values="000001EE52E13F70" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDA290" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="76" str=")" scope="000001EE52FFE170" link="000001EE52EDA7D0"/>
+    <token id="000001EE52EDB490" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="528" column="77" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDB190" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDAFB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="6" str="XLCDC_SetLayerPStride" scope="000001EE52FFE170" type="name" function="000001EE53064B40"/>
+    <token id="000001EE52EDA3B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="27" str="(" scope="000001EE52FFE170" link="000001EE52EDA110" values="000001EE52E145F0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDB2B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="28" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDB4F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="40" str="layer" scope="000001EE52FFE170" type="name" varId="32" exprId="32" variable="000001EE5273B810"/>
+    <token id="000001EE52EDA9B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="45" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDB610" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="47" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDB430" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="56" str="pstride" scope="000001EE52FFE170" type="name" varId="33" exprId="33" variable="000001EE5273B868" values="000001EE52E14630" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52EDA230" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="63" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDAAD0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="65" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDA410" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="70" str="update" scope="000001EE52FFE170" type="name" varId="34" exprId="34" variable="000001EE5273B8C0" values="000001EE52E14090" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDA110" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="76" str=")" scope="000001EE52FFE170" link="000001EE52EDA3B0"/>
+    <token id="000001EE52EDA830" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="555" column="77" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDB6D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDB130" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="6" str="XLCDC_SetLayerAddress" scope="000001EE52FFE170" type="name" function="000001EE53063B00"/>
+    <token id="000001EE52EDA4D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="27" str="(" scope="000001EE52FFE170" link="000001EE52EDA710" values="000001EE52E13FF0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDB310" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="28" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDA590" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="40" str="layer" scope="000001EE52FFE170" type="name" varId="35" exprId="35" variable="000001EE5273BD60"/>
+    <token id="000001EE52EDA170" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="45" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDA650" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="47" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDAD70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="56" str="address" scope="000001EE52FFE170" type="name" varId="36" exprId="36" variable="000001EE5273BDB8" values="000001EE52E146B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52EDB730" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="63" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EDB790" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="65" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDA6B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="70" str="update" scope="000001EE52FFE170" type="name" varId="37" exprId="37" variable="000001EE5273BE10" values="000001EE52E13EF0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDA710" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="76" str=")" scope="000001EE52FFE170" link="000001EE52EDA4D0"/>
+    <token id="000001EE52EDA770" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="582" column="77" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDA8F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="608" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDA950" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="608" column="6" str="XLCDC_UpdateLayerAttributes" scope="000001EE52FFE170" type="name" function="000001EE530639C0"/>
+    <token id="000001EE52EDAA10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="608" column="33" str="(" scope="000001EE52FFE170" link="000001EE52EDABF0" values="000001EE52E13FB0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDAB90" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="608" column="34" str="XLCDC_LAYER" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDAA70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="608" column="46" str="layer" scope="000001EE52FFE170" type="name" varId="38" exprId="38" variable="000001EE52EDCED0"/>
+    <token id="000001EE52EDABF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="608" column="51" str=")" scope="000001EE52FFE170" link="000001EE52EDAA10"/>
+    <token id="000001EE52EDAC50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="608" column="52" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDAD10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDBEB0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="6" str="XLCDC_DisplayHEORGBSurface" scope="000001EE52FFE170" type="name" function="000001EE53063E20"/>
+    <token id="000001EE52EDC5D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="32" str="(" scope="000001EE52FFE170" link="000001EE52EDB910" values="000001EE52E14210" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDBC70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="33" str="struct" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDC570" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="0" str="XLCDC_HEO_RGB_SURFACE" scope="000001EE52FFE170" type="name" astParent="000001EE52EDC1B0"/>
+    <token id="000001EE52EDC1B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="55" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true" astOperand1="000001EE52EDC570" astOperand2="000001EE52EDC3F0"/>
+    <token id="000001EE52EDC3F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="56" str="surface" scope="000001EE52FFE170" type="name" varId="39" exprId="39" variable="000001EE52EDCBD0" astParent="000001EE52EDC1B0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE52EDB910" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="63" str=")" scope="000001EE52FFE170" link="000001EE52EDC5D0"/>
+    <token id="000001EE52EDC0F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="632" column="64" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDCCF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="657" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDCB70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="657" column="6" str="XLCDC_MIPIColorModeSignalEnable" scope="000001EE52FFE170" type="name" function="000001EE53063D80"/>
+    <token id="000001EE52EDC030" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="657" column="37" str="(" scope="000001EE52FFE170" link="000001EE52EDC6F0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EDD050" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="657" column="38" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDCE10" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="657" column="43" str="enable" scope="000001EE52FFE170" type="name" varId="40" exprId="40" variable="000001EE52EDC690" values="000001EE52E14650" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EDC6F0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="657" column="49" str=")" scope="000001EE52FFE170" link="000001EE52EDC030"/>
+    <token id="000001EE52EDCF30" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="657" column="50" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDC630" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="681" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDC210" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="681" column="6" str="XLCDC_Stop" scope="000001EE52FFE170" type="name" function="000001EE53063EC0"/>
+    <token id="000001EE52EDC270" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="681" column="16" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52EDC450" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EDC450" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="681" column="21" str=")" scope="000001EE52FFE170" link="000001EE52EDC270"/>
+    <token id="000001EE52EDB970" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="681" column="22" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDC150" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="705" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDCD50" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="705" column="6" str="XLCDC_Start" scope="000001EE52FFE170" type="name" function="000001EE53064460"/>
+    <token id="000001EE52EDC750" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="705" column="17" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52EDC090" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EDC090" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="705" column="22" str=")" scope="000001EE52FFE170" link="000001EE52EDC750"/>
+    <token id="000001EE52EDB8B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="705" column="23" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EDCE70" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="729" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EDC4B0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="729" column="6" str="XLCDC_Initialize" scope="000001EE52FFE170" type="name" function="000001EE53064140"/>
+    <token id="000001EE52EDC330" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="729" column="22" str="(" scope="000001EE52FFE170" isRemovedVoidParameter="true" link="000001EE52EDBDF0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EDBDF0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="729" column="27" str=")" scope="000001EE52FFE170" link="000001EE52EDC330"/>
+    <token id="000001EE52EDB9D0" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" linenr="729" column="28" str=";" scope="000001EE52FFE170"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52FFE170" type="Global">
+      <functionList>
+        <function id="000001EE52F9EB70" token="0000000000000000" tokenDef="000001EE52ED8730" name="XLCDC_EnableClocks" type="Function" access="Public"/>
+        <function id="000001EE52F9ED50" token="0000000000000000" tokenDef="000001EE52ED7110" name="XLCDC_SetupTimingEngine" type="Function" access="Public"/>
+        <function id="000001EE52F9EDF0" token="0000000000000000" tokenDef="000001EE52ED8610" name="XLCDC_SetupBaseLayer" type="Function" access="Public"/>
+        <function id="000001EE52F9EE90" token="0000000000000000" tokenDef="000001EE52ED8670" name="XLCDC_SetupOVR1Layer" type="Function" access="Public"/>
+        <function id="000001EE52F9DB30" token="0000000000000000" tokenDef="000001EE52ED86D0" name="XLCDC_SetupOVR2Layer" type="Function" access="Public"/>
+        <function id="000001EE52F9E0D0" token="0000000000000000" tokenDef="000001EE52ED8490" name="XLCDC_SetupHEOLayer" type="Function" access="Public"/>
+        <function id="000001EE52F9EF30" token="0000000000000000" tokenDef="000001EE52ED8130" name="XLCDC_EnableBacklight" type="Function" access="Public"/>
+        <function id="000001EE530646E0" token="0000000000000000" tokenDef="000001EE52ED8070" name="XLCDC_DisableBacklight" type="Function" access="Public"/>
+        <function id="000001EE53064820" token="0000000000000000" tokenDef="000001EE52ED93F0" name="XLCDC_SetBacklightBrightness" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EDBF70"/>
+        </function>
+        <function id="000001EE53063880" token="0000000000000000" tokenDef="000001EE52ED9690" name="XLCDC_SetLayerEnable" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273AF90"/>
+          <arg nr="2" variable="000001EE5273AFE8"/>
+          <arg nr="3" variable="000001EE5273B040"/>
+        </function>
+        <function id="000001EE53064A00" token="0000000000000000" tokenDef="000001EE52ED9F90" name="XLCDC_SetLayerOpts" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52AA3500"/>
+          <arg nr="2" variable="000001EE52AA3558"/>
+          <arg nr="3" variable="000001EE52AA35B0"/>
+          <arg nr="4" variable="000001EE52AA3608"/>
+        </function>
+        <function id="000001EE53064AA0" token="0000000000000000" tokenDef="000001EE52ED9DB0" name="XLCDC_SetLayerRGBColorMode" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273AD70"/>
+          <arg nr="2" variable="000001EE5273ADC8"/>
+          <arg nr="3" variable="000001EE5273AE20"/>
+        </function>
+        <function id="000001EE53063C40" token="0000000000000000" tokenDef="000001EE52ED8D90" name="XLCDC_SetLayerWindowXYPos" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52AA3670"/>
+          <arg nr="2" variable="000001EE52AA36C8"/>
+          <arg nr="3" variable="000001EE52AA3720"/>
+          <arg nr="4" variable="000001EE52AA3778"/>
+        </function>
+        <function id="000001EE53064BE0" token="0000000000000000" tokenDef="000001EE52EDB850" name="XLCDC_SetLayerWindowXYSize" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52AA37E0"/>
+          <arg nr="2" variable="000001EE52AA3838"/>
+          <arg nr="3" variable="000001EE52AA3890"/>
+          <arg nr="4" variable="000001EE52AA38E8"/>
+        </function>
+        <function id="000001EE53064280" token="0000000000000000" tokenDef="000001EE52EDA350" name="XLCDC_SetLayerXStride" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BE70"/>
+          <arg nr="2" variable="000001EE5273BEC8"/>
+          <arg nr="3" variable="000001EE5273BF20"/>
+        </function>
+        <function id="000001EE53064B40" token="0000000000000000" tokenDef="000001EE52EDAFB0" name="XLCDC_SetLayerPStride" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273B810"/>
+          <arg nr="2" variable="000001EE5273B868"/>
+          <arg nr="3" variable="000001EE5273B8C0"/>
+        </function>
+        <function id="000001EE53063B00" token="0000000000000000" tokenDef="000001EE52EDB130" name="XLCDC_SetLayerAddress" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BD60"/>
+          <arg nr="2" variable="000001EE5273BDB8"/>
+          <arg nr="3" variable="000001EE5273BE10"/>
+        </function>
+        <function id="000001EE530639C0" token="0000000000000000" tokenDef="000001EE52EDA950" name="XLCDC_UpdateLayerAttributes" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EDCED0"/>
+        </function>
+        <function id="000001EE53063E20" token="0000000000000000" tokenDef="000001EE52EDBEB0" name="XLCDC_DisplayHEORGBSurface" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EDCBD0"/>
+        </function>
+        <function id="000001EE53063D80" token="0000000000000000" tokenDef="000001EE52EDCB70" name="XLCDC_MIPIColorModeSignalEnable" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EDC690"/>
+        </function>
+        <function id="000001EE53063EC0" token="0000000000000000" tokenDef="000001EE52EDC210" name="XLCDC_Stop" type="Function" access="Public"/>
+        <function id="000001EE53064460" token="0000000000000000" tokenDef="000001EE52EDCD50" name="XLCDC_Start" type="Function" access="Public"/>
+        <function id="000001EE53064140" token="0000000000000000" tokenDef="000001EE52EDC4B0" name="XLCDC_Initialize" type="Function" access="Public"/>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273AD70" nameToken="000001EE52ED9990" typeStartToken="000001EE52ED8AF0" typeEndToken="000001EE52ED8AF0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273ADC8" nameToken="000001EE52ED8F70" typeStartToken="000001EE52ED9870" typeEndToken="000001EE52ED9870" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AE20" nameToken="000001EE52ED8C70" typeStartToken="000001EE52ED8C10" typeEndToken="000001EE52ED8C10" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AF90" nameToken="000001EE52ED99F0" typeStartToken="000001EE52ED9210" typeEndToken="000001EE52ED9210" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AFE8" nameToken="000001EE52ED96F0" typeStartToken="000001EE52ED88B0" typeEndToken="000001EE52ED88B0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B040" nameToken="000001EE52ED9ED0" typeStartToken="000001EE52ED9450" typeEndToken="000001EE52ED9450" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B810" nameToken="000001EE52EDB4F0" typeStartToken="000001EE52EDB2B0" typeEndToken="000001EE52EDB2B0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B868" nameToken="000001EE52EDB430" typeStartToken="000001EE52EDB610" typeEndToken="000001EE52EDB610" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B8C0" nameToken="000001EE52EDA410" typeStartToken="000001EE52EDAAD0" typeEndToken="000001EE52EDAAD0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BD60" nameToken="000001EE52EDA590" typeStartToken="000001EE52EDB310" typeEndToken="000001EE52EDB310" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BDB8" nameToken="000001EE52EDAD70" typeStartToken="000001EE52EDA650" typeEndToken="000001EE52EDA650" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BE10" nameToken="000001EE52EDA6B0" typeStartToken="000001EE52EDB790" typeEndToken="000001EE52EDB790" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BE70" nameToken="000001EE52EDB1F0" typeStartToken="000001EE52EDB670" typeEndToken="000001EE52EDB670" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BEC8" nameToken="000001EE52EDA0B0" typeStartToken="000001EE52EDB3D0" typeEndToken="000001EE52EDB3D0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BF20" nameToken="000001EE52EDAF50" typeStartToken="000001EE52EDA5F0" typeEndToken="000001EE52EDA5F0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA3500" nameToken="000001EE52ED94B0" typeStartToken="000001EE52ED9150" typeEndToken="000001EE52ED9150" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA3558" nameToken="000001EE52ED8E50" typeStartToken="000001EE52ED92D0" typeEndToken="000001EE52ED92D0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA35B0" nameToken="000001EE52ED97B0" typeStartToken="000001EE52ED9E70" typeEndToken="000001EE52ED9E70" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA3608" nameToken="000001EE52ED8970" typeStartToken="000001EE52ED8BB0" typeEndToken="000001EE52ED8BB0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA3670" nameToken="000001EE52ED8F10" typeStartToken="000001EE52ED90F0" typeEndToken="000001EE52ED90F0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA36C8" nameToken="000001EE52ED9510" typeStartToken="000001EE52ED9090" typeEndToken="000001EE52ED9090" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA3720" nameToken="000001EE52ED9750" typeStartToken="000001EE52ED9030" typeEndToken="000001EE52ED9030" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA3778" nameToken="000001EE52ED9AB0" typeStartToken="000001EE52ED98D0" typeEndToken="000001EE52ED98D0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA37E0" nameToken="000001EE52EDA1D0" typeStartToken="000001EE52EDAE90" typeEndToken="000001EE52EDAE90" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA3838" nameToken="000001EE52EDA530" typeStartToken="000001EE52EDB0D0" typeEndToken="000001EE52EDB0D0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA3890" nameToken="000001EE52EDB370" typeStartToken="000001EE52EDA470" typeEndToken="000001EE52EDA470" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52AA38E8" nameToken="000001EE52EDAB30" typeStartToken="000001EE52EDA2F0" typeEndToken="000001EE52EDA2F0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EDBF70" nameToken="000001EE52ED9BD0" typeStartToken="000001EE52ED9E10" typeEndToken="000001EE52ED9E10" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EDC690" nameToken="000001EE52EDCE10" typeStartToken="000001EE52EDD050" typeEndToken="000001EE52EDD050" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EDCBD0" nameToken="000001EE52EDC3F0" typeStartToken="000001EE52EDC570" typeEndToken="000001EE52EDC1B0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EDCED0" nameToken="000001EE52EDAA70" typeStartToken="000001EE52EDAB90" typeEndToken="000001EE52EDAB90" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE52E13ED0">
+      <value intvalue="-1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E13EB0">
+      <value intvalue="-1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E13930">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13A90">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13AB0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13AD0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13B10">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13B30">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14490">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E140D0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14670">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E141D0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14070">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13FD0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14170">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14590">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13F50">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13F30">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14530">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E144B0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E141F0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14470">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13F70">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E145F0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14630">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14090">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13FF0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E146B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13EF0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13FB0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14210">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14650">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="XLCDC_HEO_RGB_SURFACE" file="../src/config/default/gfx/driver/controller/xlcdc/plib/plib_xlcdc.h" line="146" column="3" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

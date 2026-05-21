@@ -1,0 +1,4 @@
+{"summary": "MisraExternalIdentifiers", "data": [{"name": "canvasfb1", "file": "../src/config/default/gfx/canvas/gfx_canvas_config.c", "line": 52, "column": 69, "decl": false}, {"name": "gfxcConfigObjectsInitialize", "file": "../src/config/default/gfx/canvas/gfx_canvas_config.c", "line": 54, "column": 6, "decl": false}]}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": [{"name": "id", "file": "../src/config/default/gfx/canvas/gfx_canvas_config.c", "line": 56, "column": 18}]}
+{"summary": "MisraUsage", "data": [{"name": "canvasfb1", "file": "../src/config/default/gfx/canvas/gfx_canvas_config.c"}]}

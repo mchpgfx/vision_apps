@@ -1,0 +1,5 @@
+{"summary": "MisraTypedefInfo", "data": [{"name": "APP_DATA", "file": "../src/app.h", "line": 99, "column": 3, "used": false}]}
+{"summary": "MisraMacro", "data": [{"name": "_APP_H", "used": true, "file": "../src/app.h", "line": 22, "column": 0}]}
+{"summary": "MisraExternalIdentifiers", "data": [{"name": "APP_Initialize", "file": "../src/app.h", "line": 146, "column": 6, "decl": true}, {"name": "APP_Tasks", "file": "../src/app.h", "line": 179, "column": 6, "decl": true}]}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": []}

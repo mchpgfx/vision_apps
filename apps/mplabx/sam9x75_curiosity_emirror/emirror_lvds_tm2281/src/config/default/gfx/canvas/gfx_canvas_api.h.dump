@@ -1,0 +1,1084 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/canvas/gfx_canvas_api.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="2" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="26" column="1" str="/*******************************************************************************xGFX GLCD Driver Interface Declarations for Static Single Instance DriverxxCompany:xMicrochip Technology Inc.xxFile Name:xgfx_canvas_api.hxxSummary:xGFX Canvas Virtual Display Component private header filexxDescription:xThe GFX Canvas provides a virtual display driver interface.xxRemarks:xNonex*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="45" column="1" str="/** \file gfx_canvas_api.hx* @brief  GFX Canvas Virtual Display definitions and functions.x*x* @details The GFX Canvas provides a virtual display driver interface.x*/"/>
+    <tok fileIndex="0" linenr="51" column="1" str="#"/>
+    <tok fileIndex="0" linenr="51" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="51" column="9" str="_GFX_CANVAS_API_H"/>
+    <tok fileIndex="0" linenr="51" column="30" str="/* Guard against multiple inclusion */"/>
+    <tok fileIndex="0" linenr="52" column="1" str="#"/>
+    <tok fileIndex="0" linenr="52" column="2" str="define"/>
+    <tok fileIndex="0" linenr="52" column="9" str="_GFX_CANVAS_API_H"/>
+    <tok fileIndex="0" linenr="54" column="1" str="#"/>
+    <tok fileIndex="0" linenr="54" column="2" str="include"/>
+    <tok fileIndex="0" linenr="54" column="10" str="&quot;gfx/driver/gfx_driver.h&quot;"/>
+    <tok fileIndex="0" linenr="56" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="57" column="1" str="#"/>
+    <tok fileIndex="0" linenr="57" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="57" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="57" column="21" str="// Provide C++ Compatibility"/>
+    <tok fileIndex="0" linenr="58" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="58" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="58" column="12" str="{"/>
+    <tok fileIndex="0" linenr="59" column="1" str="#"/>
+    <tok fileIndex="0" linenr="59" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="60" column="2" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="62" column="1" str="#"/>
+    <tok fileIndex="0" linenr="62" column="2" str="define"/>
+    <tok fileIndex="0" linenr="62" column="9" str="GFXC_COLOR_FORMAT"/>
+    <tok fileIndex="0" linenr="62" column="27" str="gfxColorMode"/>
+    <tok fileIndex="0" linenr="63" column="1" str="#"/>
+    <tok fileIndex="0" linenr="63" column="2" str="define"/>
+    <tok fileIndex="0" linenr="63" column="9" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="63" column="21" str="gfxResult"/>
+    <tok fileIndex="0" linenr="65" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="66" column="2" str="/* Enumeration:xxGFXC_FX_TYPExxxSummary:xxCanvas effects typesxx*/"/>
+    <tok fileIndex="0" linenr="72" column="2" str="typedef"/>
+    <tok fileIndex="0" linenr="72" column="10" str="enum"/>
+    <tok fileIndex="0" linenr="73" column="2" str="{"/>
+    <tok fileIndex="0" linenr="74" column="3" str="GFXC_FX_FADE"/>
+    <tok fileIndex="0" linenr="74" column="15" str=","/>
+    <tok fileIndex="0" linenr="74" column="23" str="//Fade effect"/>
+    <tok fileIndex="0" linenr="75" column="3" str="GFXC_FX_MOVE"/>
+    <tok fileIndex="0" linenr="75" column="15" str=","/>
+    <tok fileIndex="0" linenr="75" column="23" str="//Move effect"/>
+    <tok fileIndex="0" linenr="76" column="2" str="}"/>
+    <tok fileIndex="0" linenr="76" column="4" str="GFXC_FX_TYPE"/>
+    <tok fileIndex="0" linenr="76" column="16" str=";"/>
+    <tok fileIndex="0" linenr="78" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="79" column="2" str="/* Enumeration:xxGFXC_STATUSxxxSummary:xxCanvas status typesxx*/"/>
+    <tok fileIndex="0" linenr="85" column="2" str="typedef"/>
+    <tok fileIndex="0" linenr="85" column="10" str="enum"/>
+    <tok fileIndex="0" linenr="86" column="2" str="{"/>
+    <tok fileIndex="0" linenr="87" column="3" str="GFXC_STAT_IDLE"/>
+    <tok fileIndex="0" linenr="87" column="18" str="="/>
+    <tok fileIndex="0" linenr="87" column="20" str="0"/>
+    <tok fileIndex="0" linenr="87" column="21" str=","/>
+    <tok fileIndex="0" linenr="88" column="3" str="GFXC_STAT_BUSY"/>
+    <tok fileIndex="0" linenr="88" column="17" str=","/>
+    <tok fileIndex="0" linenr="89" column="2" str="}"/>
+    <tok fileIndex="0" linenr="89" column="4" str="GFXC_STATUS"/>
+    <tok fileIndex="0" linenr="89" column="15" str=";"/>
+    <tok fileIndex="0" linenr="91" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="92" column="2" str="/* Enumeration:xxGFXC_FX_MOVE_TYPExxxSummary:xxCanvas move effects type.xx*/"/>
+    <tok fileIndex="0" linenr="98" column="2" str="typedef"/>
+    <tok fileIndex="0" linenr="98" column="10" str="enum"/>
+    <tok fileIndex="0" linenr="99" column="2" str="{"/>
+    <tok fileIndex="0" linenr="100" column="3" str="GFXC_FX_MOVE_FIXED"/>
+    <tok fileIndex="0" linenr="100" column="21" str=","/>
+    <tok fileIndex="0" linenr="100" column="28" str="//Fixed speed move"/>
+    <tok fileIndex="0" linenr="101" column="3" str="GFXC_FX_MOVE_ACC"/>
+    <tok fileIndex="0" linenr="101" column="19" str=","/>
+    <tok fileIndex="0" linenr="101" column="27" str="//Accelerating move"/>
+    <tok fileIndex="0" linenr="102" column="3" str="GFXC_FX_MOVE_DEC"/>
+    <tok fileIndex="0" linenr="102" column="19" str=","/>
+    <tok fileIndex="0" linenr="102" column="27" str="//Decelerating move"/>
+    <tok fileIndex="0" linenr="103" column="2" str="}"/>
+    <tok fileIndex="0" linenr="103" column="4" str="GFXC_FX_MOVE_TYPE"/>
+    <tok fileIndex="0" linenr="103" column="21" str=";"/>
+    <tok fileIndex="0" linenr="105" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="106" column="2" str="/* Enumeration:xxGFXC_FX_STATUSxxxSummary:xxCanvas effects status.xx*/"/>
+    <tok fileIndex="0" linenr="112" column="2" str="typedef"/>
+    <tok fileIndex="0" linenr="112" column="10" str="enum"/>
+    <tok fileIndex="0" linenr="113" column="2" str="{"/>
+    <tok fileIndex="0" linenr="114" column="3" str="GFXC_FX_IDLE"/>
+    <tok fileIndex="0" linenr="114" column="15" str=","/>
+    <tok fileIndex="0" linenr="114" column="35" str="//Done or idle, no active effects"/>
+    <tok fileIndex="0" linenr="115" column="3" str="GFXC_FX_DONE"/>
+    <tok fileIndex="0" linenr="115" column="16" str="="/>
+    <tok fileIndex="0" linenr="115" column="18" str="GFXC_FX_IDLE"/>
+    <tok fileIndex="0" linenr="115" column="30" str=","/>
+    <tok fileIndex="0" linenr="116" column="3" str="GFXC_FX_START"/>
+    <tok fileIndex="0" linenr="116" column="16" str=","/>
+    <tok fileIndex="0" linenr="116" column="35" str="//Starting effect"/>
+    <tok fileIndex="0" linenr="117" column="3" str="GFXC_FX_RUN"/>
+    <tok fileIndex="0" linenr="117" column="14" str=","/>
+    <tok fileIndex="0" linenr="117" column="35" str="//effect in progress"/>
+    <tok fileIndex="0" linenr="118" column="2" str="}"/>
+    <tok fileIndex="0" linenr="118" column="4" str="GFXC_FX_STATUS"/>
+    <tok fileIndex="0" linenr="118" column="18" str=";"/>
+    <tok fileIndex="0" linenr="120" column="2" str="typedef"/>
+    <tok fileIndex="0" linenr="120" column="10" str="void"/>
+    <tok fileIndex="0" linenr="120" column="14" str="("/>
+    <tok fileIndex="0" linenr="120" column="15" str="*"/>
+    <tok fileIndex="0" linenr="120" column="16" str="gfxcCallback"/>
+    <tok fileIndex="0" linenr="120" column="28" str=")"/>
+    <tok fileIndex="0" linenr="120" column="30" str="("/>
+    <tok fileIndex="0" linenr="120" column="31" str="unsigned"/>
+    <tok fileIndex="0" linenr="120" column="40" str="int"/>
+    <tok fileIndex="0" linenr="120" column="44" str="canvasID"/>
+    <tok fileIndex="0" linenr="120" column="52" str=","/>
+    <tok fileIndex="0" linenr="121" column="3" str="GFXC_FX_TYPE"/>
+    <tok fileIndex="0" linenr="121" column="16" str="effect"/>
+    <tok fileIndex="0" linenr="121" column="22" str=","/>
+    <tok fileIndex="0" linenr="122" column="3" str="GFXC_FX_STATUS"/>
+    <tok fileIndex="0" linenr="122" column="18" str="status"/>
+    <tok fileIndex="0" linenr="122" column="24" str=","/>
+    <tok fileIndex="0" linenr="123" column="3" str="void"/>
+    <tok fileIndex="0" linenr="123" column="8" str="*"/>
+    <tok fileIndex="0" linenr="123" column="10" str="parm"/>
+    <tok fileIndex="0" linenr="123" column="14" str=")"/>
+    <tok fileIndex="0" linenr="123" column="15" str=";"/>
+    <tok fileIndex="0" linenr="125" column="2" str="extern"/>
+    <tok fileIndex="0" linenr="125" column="9" str="const"/>
+    <tok fileIndex="0" linenr="125" column="15" str="gfxDisplayDriver"/>
+    <tok fileIndex="0" linenr="125" column="32" str="gfxDriverInterface"/>
+    <tok fileIndex="0" linenr="125" column="50" str=";"/>
+    <tok fileIndex="0" linenr="127" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="128" column="2" str="/* Function:xxint gfxcCreate(void);xxxSummary:xxReserves an instance of the canvas object. An instance must be availablexxin the canvas list, otherwise this will fail.xxxParameters:xxNonexxxReturns:xxint - the index of the canvas object if successful, -1 if failedxx*/"/>
+    <tok fileIndex="0" linenr="141" column="2" str="int"/>
+    <tok fileIndex="0" linenr="141" column="6" str="gfxcCreate"/>
+    <tok fileIndex="0" linenr="141" column="16" str="("/>
+    <tok fileIndex="0" linenr="141" column="17" str="void"/>
+    <tok fileIndex="0" linenr="141" column="21" str=")"/>
+    <tok fileIndex="0" linenr="141" column="22" str=";"/>
+    <tok fileIndex="0" linenr="143" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="144" column="2" str="/* Function:xxGFXC_RESULT gfxcDestroy(unsigned int canvasID);xxxSummary:xxReleases a reserved canvas object and makes it availablexxxParameters:xxcanvasID - the index of the canvas objectxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="157" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="157" column="14" str="gfxcDestroy"/>
+    <tok fileIndex="0" linenr="157" column="25" str="("/>
+    <tok fileIndex="0" linenr="157" column="26" str="unsigned"/>
+    <tok fileIndex="0" linenr="157" column="35" str="int"/>
+    <tok fileIndex="0" linenr="157" column="39" str="canvasID"/>
+    <tok fileIndex="0" linenr="157" column="47" str=")"/>
+    <tok fileIndex="0" linenr="157" column="48" str=";"/>
+    <tok fileIndex="0" linenr="159" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="160" column="2" str="/* Function:xxGFXC_RESULT gfxcSetPixelBuffer(unsigned int canvasID,xxunsigned int width,xxunsigned int height,xxconst GFXC_COLOR_FORMAT format,xxvoid * buf);xxxSummary:xxInitializes the pixel/frame buffer of the canvasxxxParameters:xxcanvasID - the index of the canvas objectxxwidth - the horizontal resolution of the frame buffer in pixelsxxheight - the vertical resolution of the frame buffer in pixelsxxformat - the color format of the frame buffer in pixelsxxbuf - address of the frame bufferxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="181" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="181" column="14" str="gfxcSetPixelBuffer"/>
+    <tok fileIndex="0" linenr="181" column="32" str="("/>
+    <tok fileIndex="0" linenr="181" column="33" str="unsigned"/>
+    <tok fileIndex="0" linenr="181" column="42" str="int"/>
+    <tok fileIndex="0" linenr="181" column="46" str="canvasID"/>
+    <tok fileIndex="0" linenr="181" column="54" str=","/>
+    <tok fileIndex="0" linenr="182" column="3" str="unsigned"/>
+    <tok fileIndex="0" linenr="182" column="12" str="int"/>
+    <tok fileIndex="0" linenr="182" column="16" str="width"/>
+    <tok fileIndex="0" linenr="182" column="21" str=","/>
+    <tok fileIndex="0" linenr="183" column="3" str="unsigned"/>
+    <tok fileIndex="0" linenr="183" column="12" str="int"/>
+    <tok fileIndex="0" linenr="183" column="16" str="height"/>
+    <tok fileIndex="0" linenr="183" column="22" str=","/>
+    <tok fileIndex="0" linenr="184" column="3" str="const"/>
+    <tok fileIndex="0" linenr="184" column="9" str="GFXC_COLOR_FORMAT"/>
+    <tok fileIndex="0" linenr="184" column="27" str="format"/>
+    <tok fileIndex="0" linenr="184" column="33" str=","/>
+    <tok fileIndex="0" linenr="185" column="3" str="void"/>
+    <tok fileIndex="0" linenr="185" column="8" str="*"/>
+    <tok fileIndex="0" linenr="185" column="10" str="buf"/>
+    <tok fileIndex="0" linenr="185" column="13" str=")"/>
+    <tok fileIndex="0" linenr="185" column="14" str=";"/>
+    <tok fileIndex="0" linenr="187" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="188" column="2" str="/* Function:xxGFXC_RESULT gfxcCopyBuffer(unsigned int srcID,xxunsigned int destID,xxconst gfxRect * srcRect,xxconst gfxRect * destRect);xxxSummary:xxCopies the contents of a canvas pixelbuffer to anotherxxxParameters:xxsrcID - ID of source canvasxxdestID - ID of destination canvasxxsrcRect - rect area in source canvas, must be the same size as destRectxxdestRect - rect area in destination canvas, must be same size srcRectxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="207" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="207" column="14" str="gfxcCopyBuffer"/>
+    <tok fileIndex="0" linenr="207" column="28" str="("/>
+    <tok fileIndex="0" linenr="207" column="29" str="unsigned"/>
+    <tok fileIndex="0" linenr="207" column="38" str="int"/>
+    <tok fileIndex="0" linenr="207" column="42" str="srcID"/>
+    <tok fileIndex="0" linenr="207" column="47" str=","/>
+    <tok fileIndex="0" linenr="208" column="3" str="unsigned"/>
+    <tok fileIndex="0" linenr="208" column="12" str="int"/>
+    <tok fileIndex="0" linenr="208" column="16" str="destID"/>
+    <tok fileIndex="0" linenr="208" column="22" str=","/>
+    <tok fileIndex="0" linenr="209" column="3" str="const"/>
+    <tok fileIndex="0" linenr="209" column="9" str="gfxRect"/>
+    <tok fileIndex="0" linenr="209" column="17" str="*"/>
+    <tok fileIndex="0" linenr="209" column="19" str="srcRect"/>
+    <tok fileIndex="0" linenr="209" column="26" str=","/>
+    <tok fileIndex="0" linenr="210" column="3" str="const"/>
+    <tok fileIndex="0" linenr="210" column="9" str="gfxRect"/>
+    <tok fileIndex="0" linenr="210" column="17" str="*"/>
+    <tok fileIndex="0" linenr="210" column="19" str="destRect"/>
+    <tok fileIndex="0" linenr="210" column="27" str=")"/>
+    <tok fileIndex="0" linenr="210" column="28" str=";"/>
+    <tok fileIndex="0" linenr="213" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="214" column="2" str="/* Function:xxGFXC_RESULT gfxcSetBaseCanvasID(unsigned int base)xxxSummary:xxSets the starting canvas ID for all succeeding library layer operations.xxEx. All library operations on (layer 1) will target canvas (base + 1).xxUse API to assign starting canvas ID for a specific screen in a multi-screenxxproject, that way the library can draw to the right canvas for a screen layer.xxxParameters:xxbase - starting canvas IDxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="230" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="230" column="14" str="gfxcSetBaseCanvasID"/>
+    <tok fileIndex="0" linenr="230" column="33" str="("/>
+    <tok fileIndex="0" linenr="230" column="34" str="unsigned"/>
+    <tok fileIndex="0" linenr="230" column="43" str="int"/>
+    <tok fileIndex="0" linenr="230" column="47" str="base"/>
+    <tok fileIndex="0" linenr="230" column="51" str=")"/>
+    <tok fileIndex="0" linenr="230" column="52" str=";"/>
+    <tok fileIndex="0" linenr="232" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="233" column="2" str="/* Function:xxGFXC_RESULT gfxcSetLayer(unsigned int canvasID, unsigned int layerID);xxxSummary:xxSets the display controller layer that will be used to show the canvas. Thexxdisplay controller must support layers for this function to work.xxxParameters:xxcanvasID - the index of the canvas objectxxlayerID - the layer indexxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="248" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="248" column="14" str="gfxcSetLayer"/>
+    <tok fileIndex="0" linenr="248" column="26" str="("/>
+    <tok fileIndex="0" linenr="248" column="27" str="unsigned"/>
+    <tok fileIndex="0" linenr="248" column="36" str="int"/>
+    <tok fileIndex="0" linenr="248" column="40" str="canvasID"/>
+    <tok fileIndex="0" linenr="248" column="48" str=","/>
+    <tok fileIndex="0" linenr="248" column="50" str="unsigned"/>
+    <tok fileIndex="0" linenr="248" column="59" str="int"/>
+    <tok fileIndex="0" linenr="248" column="63" str="layerID"/>
+    <tok fileIndex="0" linenr="248" column="70" str=")"/>
+    <tok fileIndex="0" linenr="248" column="71" str=";"/>
+    <tok fileIndex="0" linenr="250" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="251" column="2" str="/* Function:xxint gfxcGetlayer(unsigned int canvasID);xxxSummary:xxReturns the index of the layer used to display the canvas objectsxxxParameters:xxcanvasID - the index of the canvas objectxxxReturns:xxint - the index of the layerxx*/"/>
+    <tok fileIndex="0" linenr="263" column="2" str="int"/>
+    <tok fileIndex="0" linenr="263" column="6" str="gfxcGetlayer"/>
+    <tok fileIndex="0" linenr="263" column="18" str="("/>
+    <tok fileIndex="0" linenr="263" column="19" str="unsigned"/>
+    <tok fileIndex="0" linenr="263" column="28" str="int"/>
+    <tok fileIndex="0" linenr="263" column="32" str="canvasID"/>
+    <tok fileIndex="0" linenr="263" column="40" str=")"/>
+    <tok fileIndex="0" linenr="263" column="41" str=";"/>
+    <tok fileIndex="0" linenr="265" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="266" column="2" str="/* Function:xxint gfxcClearLayer(unsigned int canvasID);xxxSummary:xxResets/Clears the layer assigned to the canvas object.xxxParameters:xxcanvasID - the index of the canvas objectxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="279" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="279" column="14" str="gfxcClearLayer"/>
+    <tok fileIndex="0" linenr="279" column="28" str="("/>
+    <tok fileIndex="0" linenr="279" column="29" str="unsigned"/>
+    <tok fileIndex="0" linenr="279" column="38" str="int"/>
+    <tok fileIndex="0" linenr="279" column="42" str="canvasID"/>
+    <tok fileIndex="0" linenr="279" column="50" str=")"/>
+    <tok fileIndex="0" linenr="279" column="51" str=";"/>
+    <tok fileIndex="0" linenr="281" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="282" column="2" str="/* Function:xxGFXC_RESULT gfxcSetWindowAlpha(unsigned int canvasID, uint8_t alpha);xxxSummary:xxSets the window alpha value of the canvas. The display controller layer forxxthe canvas must support per-layer, global alpha valuesxxxParameters:xxcanvasID - the index of the canvas objectxxalpha - the alpha valuexxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="297" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="297" column="14" str="gfxcSetWindowAlpha"/>
+    <tok fileIndex="0" linenr="297" column="32" str="("/>
+    <tok fileIndex="0" linenr="297" column="33" str="unsigned"/>
+    <tok fileIndex="0" linenr="297" column="42" str="int"/>
+    <tok fileIndex="0" linenr="297" column="46" str="canvasID"/>
+    <tok fileIndex="0" linenr="297" column="54" str=","/>
+    <tok fileIndex="0" linenr="297" column="56" str="uint8_t"/>
+    <tok fileIndex="0" linenr="297" column="64" str="alpha"/>
+    <tok fileIndex="0" linenr="297" column="69" str=")"/>
+    <tok fileIndex="0" linenr="297" column="70" str=";"/>
+    <tok fileIndex="0" linenr="299" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="300" column="2" str="/* Function:xxGFXC_RESULT gfxcSetWindowPosition(unsigned int canvasID, int xpos, int ypos);xxxSummary:xxSets the window alpha value of the canvas. The display controller layer forxxthe canvas must support per-layer, positioning of the framexxxParameters:xxcanvasID - the index of the canvas objectxxxpos - the x positionxxypos - the y positionxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="316" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="316" column="14" str="gfxcSetWindowPosition"/>
+    <tok fileIndex="0" linenr="316" column="35" str="("/>
+    <tok fileIndex="0" linenr="316" column="36" str="unsigned"/>
+    <tok fileIndex="0" linenr="316" column="45" str="int"/>
+    <tok fileIndex="0" linenr="316" column="49" str="canvasID"/>
+    <tok fileIndex="0" linenr="316" column="57" str=","/>
+    <tok fileIndex="0" linenr="316" column="59" str="int"/>
+    <tok fileIndex="0" linenr="316" column="63" str="xpos"/>
+    <tok fileIndex="0" linenr="316" column="67" str=","/>
+    <tok fileIndex="0" linenr="316" column="69" str="int"/>
+    <tok fileIndex="0" linenr="316" column="73" str="ypos"/>
+    <tok fileIndex="0" linenr="316" column="77" str=")"/>
+    <tok fileIndex="0" linenr="316" column="78" str=";"/>
+    <tok fileIndex="0" linenr="318" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="319" column="2" str="/* Function:xxGFXC_RESULT gfxcGetWindowPosition(unsigned int canvasID, int* xpos, int* ypos);xxxSummary:xxGets the window position value of the canvas. The display controller layer forxxthe canvas must support per-layer, positioning of the framexxxParameters:xxcanvasID - the index of the canvas objectxxxpos - pointer reference to the x position containerxxypos - pointer reference to the y position containerxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="335" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="335" column="14" str="gfxcGetWindowPosition"/>
+    <tok fileIndex="0" linenr="335" column="35" str="("/>
+    <tok fileIndex="0" linenr="335" column="36" str="unsigned"/>
+    <tok fileIndex="0" linenr="335" column="45" str="int"/>
+    <tok fileIndex="0" linenr="335" column="49" str="canvasID"/>
+    <tok fileIndex="0" linenr="335" column="57" str=","/>
+    <tok fileIndex="0" linenr="335" column="59" str="int"/>
+    <tok fileIndex="0" linenr="335" column="62" str="*"/>
+    <tok fileIndex="0" linenr="335" column="64" str="xpos"/>
+    <tok fileIndex="0" linenr="335" column="68" str=","/>
+    <tok fileIndex="0" linenr="335" column="70" str="int"/>
+    <tok fileIndex="0" linenr="335" column="73" str="*"/>
+    <tok fileIndex="0" linenr="335" column="75" str="ypos"/>
+    <tok fileIndex="0" linenr="335" column="79" str=")"/>
+    <tok fileIndex="0" linenr="335" column="80" str=";"/>
+    <tok fileIndex="0" linenr="337" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="338" column="2" str="/* Function:xxGFXC_RESULT gfxcSetWindowSize(unsigned int canvasID,xxunsigned int width,xxunsigned int height);xxxSummary:xxSets the window size for canvas. The display controller layer forxxthe canvas must support per-layer size setting. If the window is smallerxxthan the canvas size, the canvas will be croppedxxxParameters:xxcanvasID - the index of the canvas objectxxwidth - the horizontal sizexxheight - the vertical sizexxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="357" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="357" column="14" str="gfxcSetWindowSize"/>
+    <tok fileIndex="0" linenr="357" column="31" str="("/>
+    <tok fileIndex="0" linenr="357" column="32" str="unsigned"/>
+    <tok fileIndex="0" linenr="357" column="41" str="int"/>
+    <tok fileIndex="0" linenr="357" column="45" str="canvasID"/>
+    <tok fileIndex="0" linenr="357" column="53" str=","/>
+    <tok fileIndex="0" linenr="357" column="55" str="unsigned"/>
+    <tok fileIndex="0" linenr="357" column="64" str="int"/>
+    <tok fileIndex="0" linenr="357" column="68" str="width"/>
+    <tok fileIndex="0" linenr="357" column="73" str=","/>
+    <tok fileIndex="0" linenr="357" column="75" str="unsigned"/>
+    <tok fileIndex="0" linenr="357" column="84" str="int"/>
+    <tok fileIndex="0" linenr="357" column="88" str="height"/>
+    <tok fileIndex="0" linenr="357" column="94" str=")"/>
+    <tok fileIndex="0" linenr="357" column="95" str=";"/>
+    <tok fileIndex="0" linenr="359" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="360" column="2" str="/* Function:xxGFXC_RESULT gfxcGetWindowSize(unsigned int canvasID,xxunsigned int* width,xxunsigned int* height);xxxSummary:xxGets the window size for canvas. The display controller layer forxxthe canvas must support per-layer size setting. If the window is smallerxxthan the canvas size, the canvas will be croppedxxxParameters:xxcanvasID - the index of the canvas objectxxwidth - pointer reference to the horizontal size containerxxheight - pointer reference to the vertical size containerxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="379" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="379" column="14" str="gfxcGetWindowSize"/>
+    <tok fileIndex="0" linenr="379" column="31" str="("/>
+    <tok fileIndex="0" linenr="379" column="32" str="unsigned"/>
+    <tok fileIndex="0" linenr="379" column="41" str="int"/>
+    <tok fileIndex="0" linenr="379" column="45" str="canvasID"/>
+    <tok fileIndex="0" linenr="379" column="53" str=","/>
+    <tok fileIndex="0" linenr="379" column="55" str="unsigned"/>
+    <tok fileIndex="0" linenr="379" column="64" str="int"/>
+    <tok fileIndex="0" linenr="379" column="67" str="*"/>
+    <tok fileIndex="0" linenr="379" column="69" str="width"/>
+    <tok fileIndex="0" linenr="379" column="74" str=","/>
+    <tok fileIndex="0" linenr="379" column="76" str="unsigned"/>
+    <tok fileIndex="0" linenr="379" column="85" str="int"/>
+    <tok fileIndex="0" linenr="379" column="88" str="*"/>
+    <tok fileIndex="0" linenr="379" column="90" str="height"/>
+    <tok fileIndex="0" linenr="379" column="96" str=")"/>
+    <tok fileIndex="0" linenr="379" column="97" str=";"/>
+    <tok fileIndex="0" linenr="381" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="382" column="2" str="/* Function:xxGFXC_RESULT gfxcSetEffectsCallback(unsigned int canvasID, gfxcCallback cb, void * parm);xxxSummary:xxSets the callback function called to notify of effects statusxxxParameters:xxcanvasID - the index of the canvas objectxxcb - the callback functionxxparm - the callback function parameterxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="397" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="397" column="14" str="gfxcSetEffectsCallback"/>
+    <tok fileIndex="0" linenr="397" column="36" str="("/>
+    <tok fileIndex="0" linenr="397" column="37" str="unsigned"/>
+    <tok fileIndex="0" linenr="397" column="46" str="int"/>
+    <tok fileIndex="0" linenr="397" column="50" str="canvasID"/>
+    <tok fileIndex="0" linenr="397" column="58" str=","/>
+    <tok fileIndex="0" linenr="397" column="60" str="gfxcCallback"/>
+    <tok fileIndex="0" linenr="397" column="73" str="cb"/>
+    <tok fileIndex="0" linenr="397" column="75" str=","/>
+    <tok fileIndex="0" linenr="397" column="77" str="void"/>
+    <tok fileIndex="0" linenr="397" column="82" str="*"/>
+    <tok fileIndex="0" linenr="397" column="84" str="parm"/>
+    <tok fileIndex="0" linenr="397" column="88" str=")"/>
+    <tok fileIndex="0" linenr="397" column="89" str=";"/>
+    <tok fileIndex="0" linenr="399" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="400" column="2" str="/* Function:xxGFXC_RESULT gfxcShowCanvas(unsigned int canvasID);xxxSummary:xxDisplays the canvas on the screen. The layer used to display the canvas mustxxbe set, otherwise it will not be shown.xxxParameters:xxcanvasID - the index of the canvas objectxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="414" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="414" column="14" str="gfxcShowCanvas"/>
+    <tok fileIndex="0" linenr="414" column="28" str="("/>
+    <tok fileIndex="0" linenr="414" column="29" str="unsigned"/>
+    <tok fileIndex="0" linenr="414" column="38" str="int"/>
+    <tok fileIndex="0" linenr="414" column="42" str="canvasID"/>
+    <tok fileIndex="0" linenr="414" column="50" str=")"/>
+    <tok fileIndex="0" linenr="414" column="51" str=";"/>
+    <tok fileIndex="0" linenr="416" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="417" column="2" str="/* Function:xxGFXC_RESULT gfxcHideCanvas(unsigned int canvasID);xxxSummary:xxHides the canvasxxxParameters:xxcanvasID - the index of the canvas objectxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="430" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="430" column="14" str="gfxcHideCanvas"/>
+    <tok fileIndex="0" linenr="430" column="28" str="("/>
+    <tok fileIndex="0" linenr="430" column="29" str="unsigned"/>
+    <tok fileIndex="0" linenr="430" column="38" str="int"/>
+    <tok fileIndex="0" linenr="430" column="42" str="canvasID"/>
+    <tok fileIndex="0" linenr="430" column="50" str=")"/>
+    <tok fileIndex="0" linenr="430" column="51" str=";"/>
+    <tok fileIndex="0" linenr="432" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="433" column="2" str="/* Function:xxGFXC_RESULT gfxcCanvasUpdate(unsigned int canvasID);xxxSummary:xxUpdates the assigned layer with the canvas propertiesxxxParameters:xxcanvasID - the index of the canvas objectxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="446" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="446" column="14" str="gfxcCanvasUpdate"/>
+    <tok fileIndex="0" linenr="446" column="30" str="("/>
+    <tok fileIndex="0" linenr="446" column="31" str="unsigned"/>
+    <tok fileIndex="0" linenr="446" column="40" str="int"/>
+    <tok fileIndex="0" linenr="446" column="44" str="canvasID"/>
+    <tok fileIndex="0" linenr="446" column="52" str=")"/>
+    <tok fileIndex="0" linenr="446" column="53" str=";"/>
+    <tok fileIndex="0" linenr="448" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="449" column="2" str="/* Function:xxGFXC_RESULT gfxcStartEffectFade(unsigned int canvasID,xxuint8_t startAlpha,xxuint8_t endAlpha,xxuint8_t delta);xxxSummary:xxFades in/out the canvas. A valid display controller layer must be assignedxxto the canvas, and the layer must support per-layer, global alpha blendingxxxParameters:xxcanvasID - the index of the canvas objectxxstartAlpha - the starting alpha valuexxendAlpha - the ending alpha valuexxdelta - the step valuexxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="469" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="469" column="14" str="gfxcStartEffectFade"/>
+    <tok fileIndex="0" linenr="469" column="33" str="("/>
+    <tok fileIndex="0" linenr="469" column="34" str="unsigned"/>
+    <tok fileIndex="0" linenr="469" column="43" str="int"/>
+    <tok fileIndex="0" linenr="469" column="47" str="canvasID"/>
+    <tok fileIndex="0" linenr="469" column="55" str=","/>
+    <tok fileIndex="0" linenr="470" column="3" str="uint8_t"/>
+    <tok fileIndex="0" linenr="470" column="11" str="startAlpha"/>
+    <tok fileIndex="0" linenr="470" column="21" str=","/>
+    <tok fileIndex="0" linenr="471" column="3" str="uint8_t"/>
+    <tok fileIndex="0" linenr="471" column="11" str="endAlpha"/>
+    <tok fileIndex="0" linenr="471" column="19" str=","/>
+    <tok fileIndex="0" linenr="472" column="3" str="uint8_t"/>
+    <tok fileIndex="0" linenr="472" column="11" str="delta"/>
+    <tok fileIndex="0" linenr="472" column="16" str=")"/>
+    <tok fileIndex="0" linenr="472" column="17" str=";"/>
+    <tok fileIndex="0" linenr="474" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="475" column="2" str="/* Function:xxGFXC_RESULT gfxcStartEffectMove(unsigned int canvasID,xxGFXC_FX_MOVE_TYPE type,xxint startX, int startY,xxint endX,xxint endY,xxunsigned int delta);xxxSummary:xxMoves the canvas from a start position to the end position using thexxdisplay controller functions. The layer for the canvas must supportxxwindow positioning.xxxParameters:xxcanvasID - the index of the canvas objectxxtype - the move typexxstartX - the starting x positionxxstartY - the starting y positionxxendX - the end x positionxxendY - the end y positionxxdelta - the move delta. For FIXED moves, a small delta will move slower.xxFor ACC moves, a small delta will accelerate faster.xxFor DEC moves, a small delta will decelerate faster.xxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="503" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="503" column="14" str="gfxcStartEffectMove"/>
+    <tok fileIndex="0" linenr="503" column="33" str="("/>
+    <tok fileIndex="0" linenr="503" column="34" str="unsigned"/>
+    <tok fileIndex="0" linenr="503" column="43" str="int"/>
+    <tok fileIndex="0" linenr="503" column="47" str="canvasID"/>
+    <tok fileIndex="0" linenr="503" column="55" str=","/>
+    <tok fileIndex="0" linenr="504" column="3" str="GFXC_FX_MOVE_TYPE"/>
+    <tok fileIndex="0" linenr="504" column="21" str="type"/>
+    <tok fileIndex="0" linenr="504" column="25" str=","/>
+    <tok fileIndex="0" linenr="505" column="3" str="int"/>
+    <tok fileIndex="0" linenr="505" column="7" str="startX"/>
+    <tok fileIndex="0" linenr="505" column="13" str=","/>
+    <tok fileIndex="0" linenr="506" column="3" str="int"/>
+    <tok fileIndex="0" linenr="506" column="7" str="startY"/>
+    <tok fileIndex="0" linenr="506" column="13" str=","/>
+    <tok fileIndex="0" linenr="507" column="3" str="int"/>
+    <tok fileIndex="0" linenr="507" column="7" str="endX"/>
+    <tok fileIndex="0" linenr="507" column="11" str=","/>
+    <tok fileIndex="0" linenr="508" column="3" str="int"/>
+    <tok fileIndex="0" linenr="508" column="7" str="endY"/>
+    <tok fileIndex="0" linenr="508" column="11" str=","/>
+    <tok fileIndex="0" linenr="509" column="3" str="unsigned"/>
+    <tok fileIndex="0" linenr="509" column="12" str="int"/>
+    <tok fileIndex="0" linenr="509" column="16" str="delta"/>
+    <tok fileIndex="0" linenr="509" column="21" str=")"/>
+    <tok fileIndex="0" linenr="509" column="22" str=";"/>
+    <tok fileIndex="0" linenr="511" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="512" column="2" str="/* Function:xxGFXC_RESULT gfxcStopEffect(unsigned int canvasID, GFXC_FX_TYPE effect);xxxSummary:xxStops the specified effect, if activexxxParameters:xxcanvasID - the index of the canvas objectxxeffect - the effectxxxReturns:xxGFX_SUCCESS - successxxGFX_FAILURE - failxx*/"/>
+    <tok fileIndex="0" linenr="526" column="2" str="GFXC_RESULT"/>
+    <tok fileIndex="0" linenr="526" column="14" str="gfxcStopEffect"/>
+    <tok fileIndex="0" linenr="526" column="28" str="("/>
+    <tok fileIndex="0" linenr="526" column="29" str="unsigned"/>
+    <tok fileIndex="0" linenr="526" column="38" str="int"/>
+    <tok fileIndex="0" linenr="526" column="42" str="canvasID"/>
+    <tok fileIndex="0" linenr="526" column="50" str=","/>
+    <tok fileIndex="0" linenr="526" column="52" str="GFXC_FX_TYPE"/>
+    <tok fileIndex="0" linenr="526" column="65" str="effect"/>
+    <tok fileIndex="0" linenr="526" column="71" str=")"/>
+    <tok fileIndex="0" linenr="526" column="72" str=";"/>
+    <tok fileIndex="0" linenr="528" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="529" column="2" str="/* Function:xxGFXC_STATUS gfxcGetStatus(void);xxxSummary:xxReturns the status of the Canvas framework, if any canvas object is busyxxwith pending updates or idle. Use to make sure that all canvas update requestxxare done before sending another update request.xxxParameters:xxNonexxxReturns:xxGFXC_STATUSxx*/"/>
+    <tok fileIndex="0" linenr="543" column="2" str="GFXC_STATUS"/>
+    <tok fileIndex="0" linenr="543" column="14" str="gfxcGetStatus"/>
+    <tok fileIndex="0" linenr="543" column="27" str="("/>
+    <tok fileIndex="0" linenr="543" column="28" str="void"/>
+    <tok fileIndex="0" linenr="543" column="32" str=")"/>
+    <tok fileIndex="0" linenr="543" column="33" str=";"/>
+    <tok fileIndex="0" linenr="545" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="546" column="2" str="/* Function:xxvoid GFX_CANVAS_Initialize(void);xxxSummary:xxInitializes the GFX canvas frameworkxxxParameters:xxNonexxxReturns:xxNonexx*/"/>
+    <tok fileIndex="0" linenr="558" column="2" str="void"/>
+    <tok fileIndex="0" linenr="558" column="7" str="GFX_CANVAS_Initialize"/>
+    <tok fileIndex="0" linenr="558" column="28" str="("/>
+    <tok fileIndex="0" linenr="558" column="29" str="void"/>
+    <tok fileIndex="0" linenr="558" column="33" str=")"/>
+    <tok fileIndex="0" linenr="558" column="34" str=";"/>
+    <tok fileIndex="0" linenr="560" column="2" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="561" column="2" str="/* Function:xxvoid GFX_CANVAS_Task(void);xxxSummary:xxThe canvas taskxxxParameters:xxNonexxxReturns:xxNonexx*/"/>
+    <tok fileIndex="0" linenr="573" column="2" str="void"/>
+    <tok fileIndex="0" linenr="573" column="7" str="GFX_CANVAS_Task"/>
+    <tok fileIndex="0" linenr="573" column="22" str="("/>
+    <tok fileIndex="0" linenr="573" column="23" str="void"/>
+    <tok fileIndex="0" linenr="573" column="27" str=")"/>
+    <tok fileIndex="0" linenr="573" column="28" str=";"/>
+    <tok fileIndex="0" linenr="575" column="2" str="/* Provide C++ Compatibility */"/>
+    <tok fileIndex="0" linenr="576" column="1" str="#"/>
+    <tok fileIndex="0" linenr="576" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="576" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="577" column="1" str="}"/>
+    <tok fileIndex="0" linenr="578" column="1" str="#"/>
+    <tok fileIndex="0" linenr="578" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="580" column="1" str="#"/>
+    <tok fileIndex="0" linenr="580" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="580" column="8" str="/* _GFX_CANVAS_API_H */"/>
+    <tok fileIndex="0" linenr="582" column="1" str="/* *****************************************************************************End of File*/"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="51" str="#ifndef _GFX_CANVAS_API_H"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="52" str="#define _GFX_CANVAS_API_H"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="54" str="#include &quot;gfx/driver/gfx_driver.h&quot;"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="57" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="59" str="#endif"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="62" str="#define GFXC_COLOR_FORMAT gfxColorMode"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="63" str="#define GFXC_RESULT gfxResult"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="576" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="578" str="#endif"/>
+    <directive file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="580" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="157" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="181" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="207" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="230" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="248" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="279" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="297" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="316" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="335" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="357" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="379" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="397" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="414" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="430" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="446" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="469" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="503" usecolumn="2" is-known-value="true"/>
+    <macro name="GFXC_RESULT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="63" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="526" usecolumn="2" is-known-value="true"/>
+    <macro name="_GFX_CANVAS_API_H" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="52" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="51" usecolumn="9" is-known-value="true"/>
+    <macro name="GFXC_COLOR_FORMAT" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="62" column="9" usefile="../src/config/default/gfx/canvas/gfx_canvas_api.h" useline="184" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531DB540" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="72" column="10" str="enum" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DD5E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="72" column="0" str="GFXC_FX_TYPE" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DC6E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="73" column="2" str="{" scope="000001EE52FFDEF0" link="000001EE531DBA80"/>
+    <token id="000001EE531DB900" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="74" column="3" str="GFXC_FX_FADE" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DBD20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="74" column="15" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DBE40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="75" column="3" str="GFXC_FX_MOVE" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DB720" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="75" column="15" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DBA80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="76" column="2" str="}" scope="000001EE52FFDEF0" link="000001EE531DC6E0"/>
+    <token id="000001EE531DDA00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="76" column="0" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DCD40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="85" column="10" str="enum" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DC740" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="85" column="0" str="GFXC_STATUS" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DC200" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="86" column="2" str="{" scope="000001EE52FFDEF0" link="000001EE531DB3C0"/>
+    <token id="000001EE531DC380" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="87" column="3" str="GFXC_STAT_IDLE" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DB240"/>
+    <token id="000001EE531DB240" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="87" column="18" str="=" scope="000001EE52FFDEF0" type="op" isAssignmentOp="true" values="000001EE5306CED0" astParent="000001EE531DBB40" astOperand1="000001EE531DC380" astOperand2="000001EE531DBEA0"/>
+    <token id="000001EE531DBEA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="87" column="20" str="0" scope="000001EE52FFDEF0" type="number" isInt="true" values="000001EE5306CC30" astParent="000001EE531DB240" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DBB40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="87" column="21" str="," scope="000001EE52FFDEF0" astOperand1="000001EE531DB240" astOperand2="000001EE531DB600"/>
+    <token id="000001EE531DB600" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="88" column="3" str="GFXC_STAT_BUSY" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DBB40"/>
+    <token id="000001EE531DC0E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="88" column="17" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DB3C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="89" column="2" str="}" scope="000001EE52FFDEF0" link="000001EE531DC200"/>
+    <token id="000001EE531DB360" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="89" column="0" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DB180" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="98" column="10" str="enum" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DB300" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="98" column="0" str="GFXC_FX_MOVE_TYPE" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DB480" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="99" column="2" str="{" scope="000001EE52FFDEF0" link="000001EE531DC1A0"/>
+    <token id="000001EE531DB780" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="100" column="3" str="GFXC_FX_MOVE_FIXED" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DBC60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="100" column="21" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DB4E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="101" column="3" str="GFXC_FX_MOVE_ACC" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DBCC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="101" column="19" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DBF60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="102" column="3" str="GFXC_FX_MOVE_DEC" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DB5A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="102" column="19" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DC1A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="103" column="2" str="}" scope="000001EE52FFDEF0" link="000001EE531DB480"/>
+    <token id="000001EE531DBC00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="103" column="0" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DC140" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="112" column="10" str="enum" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DDB20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="112" column="0" str="GFXC_FX_STATUS" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DCC80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="113" column="2" str="{" scope="000001EE52FFDEF0" link="000001EE531DD520"/>
+    <token id="000001EE531DD3A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="114" column="3" str="GFXC_FX_IDLE" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DD9A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="114" column="15" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DD460" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="115" column="3" str="GFXC_FX_DONE" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DD4C0"/>
+    <token id="000001EE531DD4C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="115" column="16" str="=" scope="000001EE52FFDEF0" type="op" isAssignmentOp="true" astParent="000001EE531DD0A0" astOperand1="000001EE531DD460" astOperand2="000001EE531DDA60"/>
+    <token id="000001EE531DDA60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="115" column="18" str="GFXC_FX_IDLE" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DD4C0"/>
+    <token id="000001EE531DD0A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="115" column="30" str="," scope="000001EE52FFDEF0" astParent="000001EE531DCC20" astOperand1="000001EE531DD4C0" astOperand2="000001EE531DD580"/>
+    <token id="000001EE531DD580" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="116" column="3" str="GFXC_FX_START" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DD0A0"/>
+    <token id="000001EE531DCC20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="116" column="16" str="," scope="000001EE52FFDEF0" astOperand1="000001EE531DD0A0" astOperand2="000001EE531DC980"/>
+    <token id="000001EE531DC980" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="117" column="3" str="GFXC_FX_RUN" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DCC20"/>
+    <token id="000001EE531DDCA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="117" column="14" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DD520" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="118" column="2" str="}" scope="000001EE52FFDEF0" link="000001EE531DCC80"/>
+    <token id="000001EE531DDB80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="118" column="0" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DCA40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="125" column="2" str="extern" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DCE00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="125" column="9" str="const" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DD2E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="125" column="15" str="gfxDisplayDriver" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DCDA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="125" column="32" str="gfxDriverInterface" scope="000001EE52FFDEF0" type="name" varId="1" exprId="1" variable="000001EE52D4C200"/>
+    <token id="000001EE531DDAC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="125" column="50" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DD340" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="141" column="2" str="int" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DD640" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="141" column="6" str="gfxcCreate" scope="000001EE52FFDEF0" type="name" function="000001EE530D79C0"/>
+    <token id="000001EE531DDDC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="141" column="16" str="(" scope="000001EE52FFDEF0" isRemovedVoidParameter="true" link="000001EE531DC9E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DC9E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="141" column="21" str=")" scope="000001EE52FFDEF0" link="000001EE531DDDC0"/>
+    <token id="000001EE531DD6A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="141" column="22" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DDF40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="157" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531DDFA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="157" column="14" str="gfxcDestroy" scope="000001EE52FFDEF0" type="name" function="000001EE530D6DE0"/>
+    <token id="000001EE531DE060" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="157" column="25" str="(" scope="000001EE52FFDEF0" link="000001EE531DD880"/>
+    <token id="000001EE531DD700" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="157" column="35" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DD7C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="157" column="39" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="2" exprId="2" variable="000001EE531E4BA0" values="000001EE53069890" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DD880" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="157" column="47" str=")" scope="000001EE52FFDEF0" link="000001EE531DE060"/>
+    <token id="000001EE531DD8E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="157" column="48" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DD940" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="181" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531DC920" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="181" column="14" str="gfxcSetPixelBuffer" scope="000001EE52FFDEF0" type="name" function="000001EE530D8500"/>
+    <token id="000001EE531DCAA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="181" column="32" str="(" scope="000001EE52FFDEF0" link="000001EE531DE960"/>
+    <token id="000001EE531DCB60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="181" column="42" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DEAE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="181" column="46" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="3" exprId="3" variable="000001EE52E965C0" values="000001EE53069130" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DF8C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="181" column="54" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DE540" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="182" column="12" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DF080" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="182" column="16" str="width" scope="000001EE52FFDEF0" type="name" varId="4" exprId="4" variable="000001EE52E96618" values="000001EE530696B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DED80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="182" column="21" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DF380" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="183" column="12" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DEA80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="183" column="16" str="height" scope="000001EE52FFDEF0" type="name" varId="5" exprId="5" variable="000001EE52E96670" values="000001EE53069630" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DECC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="183" column="22" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DEB40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="184" column="3" str="const" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DF860" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="184" column="9" str="gfxColorMode" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531DE300" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="184" column="27" str="format" scope="000001EE52FFDEF0" type="name" varId="6" exprId="6" variable="000001EE52E966C8"/>
+    <token id="000001EE531DF440" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="184" column="33" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DF140" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="185" column="3" str="void" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DE360"/>
+    <token id="000001EE531DE360" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="185" column="8" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true" astOperand1="000001EE531DF140" astOperand2="000001EE531DF6E0"/>
+    <token id="000001EE531DF6E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="185" column="10" str="buf" scope="000001EE52FFDEF0" type="name" varId="7" exprId="7" variable="000001EE52E96720" astParent="000001EE531DE360" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531DE960" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="185" column="13" str=")" scope="000001EE52FFDEF0" link="000001EE531DCAA0"/>
+    <token id="000001EE531DF740" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="185" column="14" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DF1A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="207" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531DF560" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="207" column="14" str="gfxcCopyBuffer" scope="000001EE52FFDEF0" type="name" function="000001EE530D85A0"/>
+    <token id="000001EE531DE7E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="207" column="28" str="(" scope="000001EE52FFDEF0" link="000001EE531DEDE0"/>
+    <token id="000001EE531DE3C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="207" column="38" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DF3E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="207" column="42" str="srcID" scope="000001EE52FFDEF0" type="name" varId="8" exprId="8" variable="000001EE527A2240" values="000001EE530691D0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DEC00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="207" column="47" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DF200" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="208" column="12" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DEC60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="208" column="16" str="destID" scope="000001EE52FFDEF0" type="name" varId="9" exprId="9" variable="000001EE527A2298" values="000001EE53069150" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DF500" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="208" column="22" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DE900" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="209" column="3" str="const" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DEEA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="209" column="9" str="gfxRect" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DE4E0"/>
+    <token id="000001EE531DE4E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="209" column="17" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true" astParent="000001EE531DF7A0" astOperand1="000001EE531DEEA0" astOperand2="000001EE531DED20"/>
+    <token id="000001EE531DED20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="209" column="19" str="srcRect" scope="000001EE52FFDEF0" type="name" varId="10" exprId="10" variable="000001EE527A22F0" astParent="000001EE531DE4E0"/>
+    <token id="000001EE531DF7A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="209" column="26" str="," scope="000001EE52FFDEF0" astOperand1="000001EE531DE4E0" astOperand2="000001EE531DE8A0"/>
+    <token id="000001EE531DE420" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="210" column="3" str="const" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DE840" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="210" column="9" str="gfxRect" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DE8A0"/>
+    <token id="000001EE531DE8A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="210" column="17" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true" astParent="000001EE531DF7A0" astOperand1="000001EE531DE840" astOperand2="000001EE531DE480"/>
+    <token id="000001EE531DE480" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="210" column="19" str="destRect" scope="000001EE52FFDEF0" type="name" varId="11" exprId="11" variable="000001EE527A2348" astParent="000001EE531DE8A0"/>
+    <token id="000001EE531DEDE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="210" column="27" str=")" scope="000001EE52FFDEF0" link="000001EE531DE7E0"/>
+    <token id="000001EE531DF800" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="210" column="28" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DEF00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="230" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531DEE40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="230" column="14" str="gfxcSetBaseCanvasID" scope="000001EE52FFDEF0" type="name" function="000001EE530D60C0"/>
+    <token id="000001EE531DE5A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="230" column="33" str="(" scope="000001EE52FFDEF0" link="000001EE531DE120"/>
+    <token id="000001EE531DE720" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="230" column="43" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DEF60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="230" column="47" str="base" scope="000001EE52FFDEF0" type="name" varId="12" exprId="12" variable="000001EE531E46C0" values="000001EE530696F0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DE120" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="230" column="51" str=")" scope="000001EE52FFDEF0" link="000001EE531DE5A0"/>
+    <token id="000001EE531DE9C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="230" column="52" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DF2C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531DEFC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="14" str="gfxcSetLayer" scope="000001EE52FFDEF0" type="name" function="000001EE530D6FC0"/>
+    <token id="000001EE531DE780" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="26" str="(" scope="000001EE52FFDEF0" link="000001EE531DE1E0"/>
+    <token id="000001EE531DF680" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="36" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DE2A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="40" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="13" exprId="13" variable="000001EE53460680" values="000001EE530692B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DF0E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="48" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DE600" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="59" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DE180" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="63" str="layerID" scope="000001EE52FFDEF0" type="name" varId="14" exprId="14" variable="000001EE534606D8" values="000001EE53069650" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DE1E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="70" str=")" scope="000001EE52FFDEF0" link="000001EE531DE780"/>
+    <token id="000001EE531DF260" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="248" column="71" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531DF320" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="263" column="2" str="int" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531DE240" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="263" column="6" str="gfxcGetlayer" scope="000001EE52FFDEF0" type="name" function="000001EE530D6160"/>
+    <token id="000001EE531DEA20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="263" column="18" str="(" scope="000001EE52FFDEF0" link="000001EE531E03A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DFF80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="263" column="28" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DFC80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="263" column="32" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="15" exprId="15" variable="000001EE531E5320" values="000001EE53069710" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E03A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="263" column="40" str=")" scope="000001EE52FFDEF0" link="000001EE531DEA20"/>
+    <token id="000001EE531E09A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="263" column="41" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E0460" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="279" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E04C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="279" column="14" str="gfxcClearLayer" scope="000001EE52FFDEF0" type="name" function="000001EE530D6200"/>
+    <token id="000001EE531E0A60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="279" column="28" str="(" scope="000001EE52FFDEF0" link="000001EE531DF980"/>
+    <token id="000001EE531E00A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="279" column="38" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DFC20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="279" column="42" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="16" exprId="16" variable="000001EE531E4F00" values="000001EE530694D0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DF980" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="279" column="50" str=")" scope="000001EE52FFDEF0" link="000001EE531E0A60"/>
+    <token id="000001EE531E0CA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="279" column="51" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E0520" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E0040" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="14" str="gfxcSetWindowAlpha" scope="000001EE52FFDEF0" type="name" function="000001EE530D6480"/>
+    <token id="000001EE531DFB00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="32" str="(" scope="000001EE52FFDEF0" link="000001EE531E0C40"/>
+    <token id="000001EE531E0D60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="42" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E0100" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="46" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="17" exprId="17" variable="000001EE53460F80" values="000001EE53069730" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DFCE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="54" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E0E80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="56" str="uint8_t" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E0BE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="64" str="alpha" scope="000001EE52FFDEF0" type="name" varId="18" exprId="18" variable="000001EE53460FD8" values="000001EE53069410" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E0C40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="69" str=")" scope="000001EE52FFDEF0" link="000001EE531DFB00"/>
+    <token id="000001EE531DFF20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="297" column="70" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E0B20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E0160" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="14" str="gfxcSetWindowPosition" scope="000001EE52FFDEF0" type="name" function="000001EE530D6E80"/>
+    <token id="000001EE531DFFE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="35" str="(" scope="000001EE52FFDEF0" link="000001EE531DFA40"/>
+    <token id="000001EE531E0E20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="45" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E05E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="49" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="19" exprId="19" variable="000001EE5273AF90" values="000001EE53069430" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531DFE60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="57" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E0B80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="59" str="int" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E0A00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="63" str="xpos" scope="000001EE52FFDEF0" type="name" varId="20" exprId="20" variable="000001EE5273AFE8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E0D00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="67" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E01C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="69" str="int" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E0220" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="73" str="ypos" scope="000001EE52FFDEF0" type="name" varId="21" exprId="21" variable="000001EE5273B040" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DFA40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="77" str=")" scope="000001EE52FFDEF0" link="000001EE531DFFE0"/>
+    <token id="000001EE531DFE00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="316" column="78" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E0DC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531DFB60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="14" str="gfxcGetWindowPosition" scope="000001EE52FFDEF0" type="name" function="000001EE530D6840"/>
+    <token id="000001EE531E0EE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="35" str="(" scope="000001EE52FFDEF0" link="000001EE531E0700"/>
+    <token id="000001EE531E0AC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="45" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E0640" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="49" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="22" exprId="22" variable="000001EE5273B0A0" values="000001EE530694F0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E0F40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="57" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E02E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="59" str="int" scope="000001EE52FFDEF0" type="name" astParent="000001EE531DF9E0"/>
+    <token id="000001EE531DF9E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="62" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true" astParent="000001EE531E0FA0" astOperand1="000001EE531E02E0" astOperand2="000001EE531E06A0"/>
+    <token id="000001EE531E06A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="64" str="xpos" scope="000001EE52FFDEF0" type="name" varId="23" exprId="23" variable="000001EE5273B0F8" astParent="000001EE531DF9E0" valueType-type="int" valueType-sign="signed" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E0FA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="68" str="," scope="000001EE52FFDEF0" astOperand1="000001EE531DF9E0" astOperand2="000001EE531E10C0"/>
+    <token id="000001EE531E1060" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="70" str="int" scope="000001EE52FFDEF0" type="name" astParent="000001EE531E10C0"/>
+    <token id="000001EE531E10C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="73" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true" astParent="000001EE531E0FA0" astOperand1="000001EE531E1060" astOperand2="000001EE531DFD40"/>
+    <token id="000001EE531DFD40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="75" str="ypos" scope="000001EE52FFDEF0" type="name" varId="24" exprId="24" variable="000001EE5273B150" astParent="000001EE531E10C0" valueType-type="int" valueType-sign="signed" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E0700" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="79" str=")" scope="000001EE52FFDEF0" link="000001EE531E0EE0"/>
+    <token id="000001EE531E0760" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="335" column="80" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E0340" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E0400" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="14" str="gfxcSetWindowSize" scope="000001EE52FFDEF0" type="name" function="000001EE530D6660"/>
+    <token id="000001EE531DFAA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="31" str="(" scope="000001EE52FFDEF0" link="000001EE531E1BA0"/>
+    <token id="000001EE531DF920" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="41" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531DFDA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="45" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="25" exprId="25" variable="000001EE5273AD70" values="000001EE53069870" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E07C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="53" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E0880" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="64" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E0940" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="68" str="width" scope="000001EE52FFDEF0" type="name" varId="26" exprId="26" variable="000001EE5273ADC8" values="000001EE53069370" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E16C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="73" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E2080" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="84" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E2380" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="88" str="height" scope="000001EE52FFDEF0" type="name" varId="27" exprId="27" variable="000001EE5273AE20" values="000001EE53069790" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E1BA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="94" str=")" scope="000001EE52FFDEF0" link="000001EE531DFAA0"/>
+    <token id="000001EE531E1A80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="357" column="95" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E1CC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E1720" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="14" str="gfxcGetWindowSize" scope="000001EE52FFDEF0" type="name" function="000001EE530D7060"/>
+    <token id="000001EE531E1300" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="31" str="(" scope="000001EE52FFDEF0" link="000001EE531E2200"/>
+    <token id="000001EE531E2440" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="41" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E1360" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="45" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="28" exprId="28" variable="000001EE5273B3D0" values="000001EE53069750" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E26E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="53" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E1960" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="64" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true" astParent="000001EE531E21A0"/>
+    <token id="000001EE531E21A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="67" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true" astParent="000001EE531E17E0" astOperand1="000001EE531E1960" astOperand2="000001EE531E2560"/>
+    <token id="000001EE531E2560" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="69" str="width" scope="000001EE52FFDEF0" type="name" varId="29" exprId="29" variable="000001EE5273B428" astParent="000001EE531E21A0" valueType-type="int" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E17E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="74" str="," scope="000001EE52FFDEF0" astOperand1="000001EE531E21A0" astOperand2="000001EE531E23E0"/>
+    <token id="000001EE531E13C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="85" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true" astParent="000001EE531E23E0"/>
+    <token id="000001EE531E23E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="88" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true" astParent="000001EE531E17E0" astOperand1="000001EE531E13C0" astOperand2="000001EE531E1C00"/>
+    <token id="000001EE531E1C00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="90" str="height" scope="000001EE52FFDEF0" type="name" varId="30" exprId="30" variable="000001EE5273B480" astParent="000001EE531E23E0" valueType-type="int" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E2200" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="96" str=")" scope="000001EE52FFDEF0" link="000001EE531E1300"/>
+    <token id="000001EE531E24A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="379" column="97" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E1B40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E2620" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="14" str="gfxcSetEffectsCallback" scope="000001EE52FFDEF0" type="name" function="000001EE530D6700"/>
+    <token id="000001EE531E1EA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="36" str="(" scope="000001EE52FFDEF0" link="000001EE531E1780"/>
+    <token id="000001EE531E14E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="46" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E27A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="50" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="31" exprId="31" variable="000001EE5273C090" values="000001EE53069170" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E1420" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="58" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E1840" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="60" str="void" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E53E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="60" str="(" scope="000001EE52FFDEF0" link="000001EE531E4C00" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531E4D20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="60" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531E18A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="cb" scope="000001EE52FFDEF0" type="name" varId="32" exprId="32" variable="000001EE5273C0E8" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E4C00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str=")" scope="000001EE52FFDEF0" link="000001EE531E53E0"/>
+    <token id="000001EE531E4CC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="(" scope="000001EE52FFDEF0" link="000001EE531E4A20"/>
+    <token id="000001EE531E5200" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E4600" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E5080" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="GFXC_FX_TYPE" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E5380" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E52C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="GFXC_FX_STATUS" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E48A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E5800" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="void" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E5260" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531E4A20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="73" str=")" scope="000001EE52FFDEF0" link="000001EE531E4CC0"/>
+    <token id="000001EE531E1480" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="75" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E1D20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="77" str="void" scope="000001EE52FFDEF0" type="name" astParent="000001EE531E2800"/>
+    <token id="000001EE531E2800" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="82" str="*" scope="000001EE52FFDEF0" type="op" isArithmeticalOp="true" astOperand1="000001EE531E1D20" astOperand2="000001EE531E1F00"/>
+    <token id="000001EE531E1F00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="84" str="parm" scope="000001EE52FFDEF0" type="name" varId="33" exprId="33" variable="000001EE5273C140" astParent="000001EE531E2800" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E1780" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="88" str=")" scope="000001EE52FFDEF0" link="000001EE531E1EA0"/>
+    <token id="000001EE531E1E40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="397" column="89" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E1540" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="414" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E1900" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="414" column="14" str="gfxcShowCanvas" scope="000001EE52FFDEF0" type="name" function="000001EE530D6B60"/>
+    <token id="000001EE531E2500" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="414" column="28" str="(" scope="000001EE52FFDEF0" link="000001EE531E22C0"/>
+    <token id="000001EE531E1DE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="414" column="38" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E19C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="414" column="42" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="34" exprId="34" variable="000001EE531E4120" values="000001EE53069530" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E22C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="414" column="50" str=")" scope="000001EE52FFDEF0" link="000001EE531E2500"/>
+    <token id="000001EE531E1AE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="414" column="51" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E1A20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="430" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E2680" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="430" column="14" str="gfxcHideCanvas" scope="000001EE52FFDEF0" type="name" function="000001EE530D7240"/>
+    <token id="000001EE531E1180" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="430" column="28" str="(" scope="000001EE52FFDEF0" link="000001EE531E11E0"/>
+    <token id="000001EE531E28C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="430" column="38" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E1120" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="430" column="42" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="35" exprId="35" variable="000001EE531E5440" values="000001EE53069470" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E11E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="430" column="50" str=")" scope="000001EE52FFDEF0" link="000001EE531E1180"/>
+    <token id="000001EE531E15A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="430" column="51" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E1240" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="446" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E12A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="446" column="14" str="gfxcCanvasUpdate" scope="000001EE52FFDEF0" type="name" function="000001EE530D6980"/>
+    <token id="000001EE531E1600" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="446" column="30" str="(" scope="000001EE52FFDEF0" link="000001EE531E20E0"/>
+    <token id="000001EE531E1660" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="446" column="40" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E2020" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="446" column="44" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="36" exprId="36" variable="000001EE531E4E40" values="000001EE530691F0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E20E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="446" column="52" str=")" scope="000001EE52FFDEF0" link="000001EE531E1600"/>
+    <token id="000001EE531E2320" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="446" column="53" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E2260" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="469" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E32E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="469" column="14" str="gfxcStartEffectFade" scope="000001EE52FFDEF0" type="name" function="000001EE530D72E0"/>
+    <token id="000001EE531E3E20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="469" column="33" str="(" scope="000001EE52FFDEF0" link="000001EE531E3EE0"/>
+    <token id="000001EE531E2EC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="469" column="43" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E2E60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="469" column="47" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="37" exprId="37" variable="000001EE527A2800" values="000001EE530695D0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E3B20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="469" column="55" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E39A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="470" column="3" str="uint8_t" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E3D00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="470" column="11" str="startAlpha" scope="000001EE52FFDEF0" type="name" varId="38" exprId="38" variable="000001EE527A2858" values="000001EE530690D0" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E2F80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="470" column="21" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E30A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="471" column="3" str="uint8_t" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E2A40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="471" column="11" str="endAlpha" scope="000001EE52FFDEF0" type="name" varId="39" exprId="39" variable="000001EE527A28B0" values="000001EE53069450" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E2E00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="471" column="19" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3B80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="472" column="3" str="uint8_t" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E3100" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="472" column="11" str="delta" scope="000001EE52FFDEF0" type="name" varId="40" exprId="40" variable="000001EE527A2908" values="000001EE53069490" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E3EE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="472" column="16" str=")" scope="000001EE52FFDEF0" link="000001EE531E3E20"/>
+    <token id="000001EE531E3DC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="472" column="17" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3AC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="503" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E3160" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="503" column="14" str="gfxcStartEffectMove" scope="000001EE52FFDEF0" type="name" function="000001EE530D7420"/>
+    <token id="000001EE531E3BE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="503" column="33" str="(" scope="000001EE52FFDEF0" link="000001EE531E3F40"/>
+    <token id="000001EE531E31C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="503" column="43" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E36A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="503" column="47" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="41" exprId="41" variable="000001EE5340E320" values="000001EE53069770" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E3C40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="503" column="55" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3CA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="504" column="3" str="GFXC_FX_MOVE_TYPE" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E2D40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="504" column="21" str="type" scope="000001EE52FFDEF0" type="name" varId="42" exprId="42" variable="000001EE5340E378"/>
+    <token id="000001EE531E35E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="504" column="25" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3700" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="505" column="3" str="int" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E3220" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="505" column="7" str="startX" scope="000001EE52FFDEF0" type="name" varId="43" exprId="43" variable="000001EE5340E3D0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E3340" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="505" column="13" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3760" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="506" column="3" str="int" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E2AA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="506" column="7" str="startY" scope="000001EE52FFDEF0" type="name" varId="44" exprId="44" variable="000001EE5340E428" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E3D60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="506" column="13" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3E80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="507" column="3" str="int" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E4000" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="507" column="7" str="endX" scope="000001EE52FFDEF0" type="name" varId="45" exprId="45" variable="000001EE5340E480" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E33A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="507" column="11" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3400" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="508" column="3" str="int" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E40C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="508" column="7" str="endY" scope="000001EE52FFDEF0" type="name" varId="46" exprId="46" variable="000001EE5340E4D8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E2DA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="508" column="11" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E2F20" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="509" column="12" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E3640" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="509" column="16" str="delta" scope="000001EE52FFDEF0" type="name" varId="47" exprId="47" variable="000001EE5340E530" values="000001EE53069510" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E3F40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="509" column="21" str=")" scope="000001EE52FFDEF0" link="000001EE531E3BE0"/>
+    <token id="000001EE531E3460" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="509" column="22" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3280" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="2" str="gfxResult" scope="000001EE52FFDEF0" type="name" isExpandedMacro="true"/>
+    <token id="000001EE531E34C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="14" str="gfxcStopEffect" scope="000001EE52FFDEF0" type="name" function="000001EE530D7560"/>
+    <token id="000001EE531E3520" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="28" str="(" scope="000001EE52FFDEF0" link="000001EE531E37C0"/>
+    <token id="000001EE531E4060" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="38" str="int" scope="000001EE52FFDEF0" type="name" isUnsigned="true"/>
+    <token id="000001EE531E3FA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="42" str="canvasID" scope="000001EE52FFDEF0" type="name" varId="48" exprId="48" variable="000001EE53462840" values="000001EE53069250" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E3940" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="50" str="," scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E2B60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="52" str="GFXC_FX_TYPE" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E2920" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="65" str="effect" scope="000001EE52FFDEF0" type="name" varId="49" exprId="49" variable="000001EE53462898"/>
+    <token id="000001EE531E37C0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="71" str=")" scope="000001EE52FFDEF0" link="000001EE531E3520"/>
+    <token id="000001EE531E2980" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="526" column="72" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3A00" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="543" column="2" str="GFXC_STATUS" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E2BC0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="543" column="14" str="gfxcGetStatus" scope="000001EE52FFDEF0" type="name" function="000001EE530D74C0"/>
+    <token id="000001EE531E2FE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="543" column="27" str="(" scope="000001EE52FFDEF0" isRemovedVoidParameter="true" link="000001EE531E2C80"/>
+    <token id="000001EE531E2C80" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="543" column="32" str=")" scope="000001EE52FFDEF0" link="000001EE531E2FE0"/>
+    <token id="000001EE531E2CE0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="543" column="33" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E3820" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="558" column="2" str="void" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E3A60" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="558" column="7" str="GFX_CANVAS_Initialize" scope="000001EE52FFDEF0" type="name" function="000001EE530D76A0"/>
+    <token id="000001EE531E38E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="558" column="28" str="(" scope="000001EE52FFDEF0" isRemovedVoidParameter="true" link="000001EE531E4900" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531E4900" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="558" column="33" str=")" scope="000001EE52FFDEF0" link="000001EE531E38E0"/>
+    <token id="000001EE531E4EA0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="558" column="34" str=";" scope="000001EE52FFDEF0"/>
+    <token id="000001EE531E44E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="573" column="2" str="void" scope="000001EE52FFDEF0" type="name"/>
+    <token id="000001EE531E4B40" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="573" column="7" str="GFX_CANVAS_Task" scope="000001EE52FFDEF0" type="name" function="000001EE530D9400"/>
+    <token id="000001EE531E57A0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="573" column="22" str="(" scope="000001EE52FFDEF0" isRemovedVoidParameter="true" link="000001EE531E4840" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531E4840" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="573" column="27" str=")" scope="000001EE52FFDEF0" link="000001EE531E57A0"/>
+    <token id="000001EE531E47E0" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" linenr="573" column="28" str=";" scope="000001EE52FFDEF0"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52FFDEF0" type="Global">
+      <functionList>
+        <function id="000001EE530D79C0" token="0000000000000000" tokenDef="000001EE531DD640" name="gfxcCreate" type="Function" access="Public"/>
+        <function id="000001EE530D6DE0" token="0000000000000000" tokenDef="000001EE531DDFA0" name="gfxcDestroy" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531E4BA0"/>
+        </function>
+        <function id="000001EE530D8500" token="0000000000000000" tokenDef="000001EE531DC920" name="gfxcSetPixelBuffer" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52E965C0"/>
+          <arg nr="2" variable="000001EE52E96618"/>
+          <arg nr="3" variable="000001EE52E96670"/>
+          <arg nr="4" variable="000001EE52E966C8"/>
+          <arg nr="5" variable="000001EE52E96720"/>
+        </function>
+        <function id="000001EE530D85A0" token="0000000000000000" tokenDef="000001EE531DF560" name="gfxcCopyBuffer" type="Function" access="Public">
+          <arg nr="1" variable="000001EE527A2240"/>
+          <arg nr="2" variable="000001EE527A2298"/>
+          <arg nr="3" variable="000001EE527A22F0"/>
+          <arg nr="4" variable="000001EE527A2348"/>
+        </function>
+        <function id="000001EE530D60C0" token="0000000000000000" tokenDef="000001EE531DEE40" name="gfxcSetBaseCanvasID" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531E46C0"/>
+        </function>
+        <function id="000001EE530D6FC0" token="0000000000000000" tokenDef="000001EE531DEFC0" name="gfxcSetLayer" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53460680"/>
+          <arg nr="2" variable="000001EE534606D8"/>
+        </function>
+        <function id="000001EE530D6160" token="0000000000000000" tokenDef="000001EE531DE240" name="gfxcGetlayer" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531E5320"/>
+        </function>
+        <function id="000001EE530D6200" token="0000000000000000" tokenDef="000001EE531E04C0" name="gfxcClearLayer" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531E4F00"/>
+        </function>
+        <function id="000001EE530D6480" token="0000000000000000" tokenDef="000001EE531E0040" name="gfxcSetWindowAlpha" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53460F80"/>
+          <arg nr="2" variable="000001EE53460FD8"/>
+        </function>
+        <function id="000001EE530D6E80" token="0000000000000000" tokenDef="000001EE531E0160" name="gfxcSetWindowPosition" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273AF90"/>
+          <arg nr="2" variable="000001EE5273AFE8"/>
+          <arg nr="3" variable="000001EE5273B040"/>
+        </function>
+        <function id="000001EE530D6840" token="0000000000000000" tokenDef="000001EE531DFB60" name="gfxcGetWindowPosition" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273B0A0"/>
+          <arg nr="2" variable="000001EE5273B0F8"/>
+          <arg nr="3" variable="000001EE5273B150"/>
+        </function>
+        <function id="000001EE530D6660" token="0000000000000000" tokenDef="000001EE531E0400" name="gfxcSetWindowSize" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273AD70"/>
+          <arg nr="2" variable="000001EE5273ADC8"/>
+          <arg nr="3" variable="000001EE5273AE20"/>
+        </function>
+        <function id="000001EE530D7060" token="0000000000000000" tokenDef="000001EE531E1720" name="gfxcGetWindowSize" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273B3D0"/>
+          <arg nr="2" variable="000001EE5273B428"/>
+          <arg nr="3" variable="000001EE5273B480"/>
+        </function>
+        <function id="000001EE530D6700" token="0000000000000000" tokenDef="000001EE531E2620" name="gfxcSetEffectsCallback" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273C090"/>
+          <arg nr="2" variable="000001EE5273C0E8"/>
+          <arg nr="3" variable="000001EE5273C140"/>
+        </function>
+        <function id="000001EE530D6B60" token="0000000000000000" tokenDef="000001EE531E1900" name="gfxcShowCanvas" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531E4120"/>
+        </function>
+        <function id="000001EE530D7240" token="0000000000000000" tokenDef="000001EE531E2680" name="gfxcHideCanvas" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531E5440"/>
+        </function>
+        <function id="000001EE530D6980" token="0000000000000000" tokenDef="000001EE531E12A0" name="gfxcCanvasUpdate" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531E4E40"/>
+        </function>
+        <function id="000001EE530D72E0" token="0000000000000000" tokenDef="000001EE531E32E0" name="gfxcStartEffectFade" type="Function" access="Public">
+          <arg nr="1" variable="000001EE527A2800"/>
+          <arg nr="2" variable="000001EE527A2858"/>
+          <arg nr="3" variable="000001EE527A28B0"/>
+          <arg nr="4" variable="000001EE527A2908"/>
+        </function>
+        <function id="000001EE530D7420" token="0000000000000000" tokenDef="000001EE531E3160" name="gfxcStartEffectMove" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5340E320"/>
+          <arg nr="2" variable="000001EE5340E378"/>
+          <arg nr="3" variable="000001EE5340E3D0"/>
+          <arg nr="4" variable="000001EE5340E428"/>
+          <arg nr="5" variable="000001EE5340E480"/>
+          <arg nr="6" variable="000001EE5340E4D8"/>
+          <arg nr="7" variable="000001EE5340E530"/>
+        </function>
+        <function id="000001EE530D7560" token="0000000000000000" tokenDef="000001EE531E34C0" name="gfxcStopEffect" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53462840"/>
+          <arg nr="2" variable="000001EE53462898"/>
+        </function>
+        <function id="000001EE530D74C0" token="0000000000000000" tokenDef="000001EE531E2BC0" name="gfxcGetStatus" type="Function" access="Public"/>
+        <function id="000001EE530D76A0" token="0000000000000000" tokenDef="000001EE531E3A60" name="GFX_CANVAS_Initialize" type="Function" access="Public"/>
+        <function id="000001EE530D9400" token="0000000000000000" tokenDef="000001EE531E4B40" name="GFX_CANVAS_Task" type="Function" access="Public"/>
+      </functionList>
+      <varlist>
+        <var id="000001EE52D4C200"/>
+      </varlist>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273AD70" nameToken="000001EE531DFDA0" typeStartToken="000001EE531DF920" typeEndToken="000001EE531DF920" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273ADC8" nameToken="000001EE531E0940" typeStartToken="000001EE531E0880" typeEndToken="000001EE531E0880" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AE20" nameToken="000001EE531E2380" typeStartToken="000001EE531E2080" typeEndToken="000001EE531E2080" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AF90" nameToken="000001EE531E05E0" typeStartToken="000001EE531E0E20" typeEndToken="000001EE531E0E20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AFE8" nameToken="000001EE531E0A00" typeStartToken="000001EE531E0B80" typeEndToken="000001EE531E0B80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B040" nameToken="000001EE531E0220" typeStartToken="000001EE531E01C0" typeEndToken="000001EE531E01C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B0A0" nameToken="000001EE531E0640" typeStartToken="000001EE531E0AC0" typeEndToken="000001EE531E0AC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B0F8" nameToken="000001EE531E06A0" typeStartToken="000001EE531E02E0" typeEndToken="000001EE531DF9E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B150" nameToken="000001EE531DFD40" typeStartToken="000001EE531E1060" typeEndToken="000001EE531E10C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B3D0" nameToken="000001EE531E1360" typeStartToken="000001EE531E2440" typeEndToken="000001EE531E2440" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B428" nameToken="000001EE531E2560" typeStartToken="000001EE531E1960" typeEndToken="000001EE531E21A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B480" nameToken="000001EE531E1C00" typeStartToken="000001EE531E13C0" typeEndToken="000001EE531E23E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273C090" nameToken="000001EE531E27A0" typeStartToken="000001EE531E14E0" typeEndToken="000001EE531E14E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273C0E8" nameToken="000001EE531E18A0" typeStartToken="000001EE531E1840" typeEndToken="000001EE531E4D20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273C140" nameToken="000001EE531E1F00" typeStartToken="000001EE531E1D20" typeEndToken="000001EE531E2800" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE527A2240" nameToken="000001EE531DF3E0" typeStartToken="000001EE531DE3C0" typeEndToken="000001EE531DE3C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE527A2298" nameToken="000001EE531DEC60" typeStartToken="000001EE531DF200" typeEndToken="000001EE531DF200" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE527A22F0" nameToken="000001EE531DED20" typeStartToken="000001EE531DEEA0" typeEndToken="000001EE531DE4E0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE527A2348" nameToken="000001EE531DE480" typeStartToken="000001EE531DE840" typeEndToken="000001EE531DE8A0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE527A2800" nameToken="000001EE531E2E60" typeStartToken="000001EE531E2EC0" typeEndToken="000001EE531E2EC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE527A2858" nameToken="000001EE531E3D00" typeStartToken="000001EE531E39A0" typeEndToken="000001EE531E39A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE527A28B0" nameToken="000001EE531E2A40" typeStartToken="000001EE531E30A0" typeEndToken="000001EE531E30A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE527A2908" nameToken="000001EE531E3100" typeStartToken="000001EE531E3B80" typeEndToken="000001EE531E3B80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D4C200" nameToken="000001EE531DCDA0" typeStartToken="000001EE531DD2E0" typeEndToken="000001EE531DD2E0" access="Global" scope="000001EE52FFDEF0" constness="1" isArray="false" isClass="true" isConst="true" isExtern="true" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E965C0" nameToken="000001EE531DEAE0" typeStartToken="000001EE531DCB60" typeEndToken="000001EE531DCB60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E96618" nameToken="000001EE531DF080" typeStartToken="000001EE531DE540" typeEndToken="000001EE531DE540" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E96670" nameToken="000001EE531DEA80" typeStartToken="000001EE531DF380" typeEndToken="000001EE531DF380" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E966C8" nameToken="000001EE531DE300" typeStartToken="000001EE531DF860" typeEndToken="000001EE531DF860" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="true" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52E96720" nameToken="000001EE531DF6E0" typeStartToken="000001EE531DF140" typeEndToken="000001EE531DE360" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531E4120" nameToken="000001EE531E19C0" typeStartToken="000001EE531E1DE0" typeEndToken="000001EE531E1DE0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531E46C0" nameToken="000001EE531DEF60" typeStartToken="000001EE531DE720" typeEndToken="000001EE531DE720" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531E4BA0" nameToken="000001EE531DD7C0" typeStartToken="000001EE531DD700" typeEndToken="000001EE531DD700" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531E4E40" nameToken="000001EE531E2020" typeStartToken="000001EE531E1660" typeEndToken="000001EE531E1660" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531E4F00" nameToken="000001EE531DFC20" typeStartToken="000001EE531E00A0" typeEndToken="000001EE531E00A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531E5320" nameToken="000001EE531DFC80" typeStartToken="000001EE531DFF80" typeEndToken="000001EE531DFF80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531E5440" nameToken="000001EE531E1120" typeStartToken="000001EE531E28C0" typeEndToken="000001EE531E28C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5340E320" nameToken="000001EE531E36A0" typeStartToken="000001EE531E31C0" typeEndToken="000001EE531E31C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5340E378" nameToken="000001EE531E2D40" typeStartToken="000001EE531E3CA0" typeEndToken="000001EE531E3CA0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5340E3D0" nameToken="000001EE531E3220" typeStartToken="000001EE531E3700" typeEndToken="000001EE531E3700" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5340E428" nameToken="000001EE531E2AA0" typeStartToken="000001EE531E3760" typeEndToken="000001EE531E3760" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5340E480" nameToken="000001EE531E4000" typeStartToken="000001EE531E3E80" typeEndToken="000001EE531E3E80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5340E4D8" nameToken="000001EE531E40C0" typeStartToken="000001EE531E3400" typeEndToken="000001EE531E3400" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5340E530" nameToken="000001EE531E3640" typeStartToken="000001EE531E2F20" typeEndToken="000001EE531E2F20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53460680" nameToken="000001EE531DE2A0" typeStartToken="000001EE531DF680" typeEndToken="000001EE531DF680" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE534606D8" nameToken="000001EE531DE180" typeStartToken="000001EE531DE600" typeEndToken="000001EE531DE600" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53460F80" nameToken="000001EE531E0100" typeStartToken="000001EE531E0D60" typeEndToken="000001EE531E0D60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53460FD8" nameToken="000001EE531E0BE0" typeStartToken="000001EE531E0E80" typeEndToken="000001EE531E0E80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53462840" nameToken="000001EE531E3FA0" typeStartToken="000001EE531E4060" typeEndToken="000001EE531E4060" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53462898" nameToken="000001EE531E2920" typeStartToken="000001EE531E2B60" typeEndToken="000001EE531E2B60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE5306CED0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306CC30">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE53069890">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069130">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530696B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069630">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530691D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069150">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530696F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530692B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069650">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069710">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530694D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069730">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069410">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069430">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530694F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069870">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069370">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069790">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069750">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069170">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069530">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069470">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530691F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530695D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530690D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069450">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069490">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069770">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069510">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE53069250">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="gfxcCallback" file="../src/config/default/gfx/canvas/gfx_canvas_api.h" line="120" column="2" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

@@ -104,7 +104,7 @@ The following table lists configuration properties:
 
 Prebuilt binaries 
 -------------------------
-Latest release prebuilt binaries are available for a [SAMA7G54-EK](https://www.microchip.com/en-us/development-tool/ev21h18a) board is [here](https://microchiptechnology-my.sharepoint.com/:u:/g/personal/sandeepsheriker_mallikarjun_microchip_com/EYRjJw8jZupKsH-kOllW970BG2Iumjyd3R9Cvo7Y3TiSmw?e=urzYs7)
+Latest release prebuilt binaries are available for a [SAMA7G54-EK](https://www.microchip.com/en-us/development-tool/ev21h18a) board is [here](https://github.com/mchpgfx/Vision-binaries/blob/main/Vision_Release_v3.2.0/libcamera_sama7g5_ek_usb_msd.zip)
 
 Configuring the Hardware
 ------------------------

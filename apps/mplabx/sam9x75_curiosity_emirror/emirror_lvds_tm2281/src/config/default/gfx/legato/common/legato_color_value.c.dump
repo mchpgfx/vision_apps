@@ -1,0 +1,311 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/common/legato_color_value.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="2" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="27" column="1" str="#"/>
+    <tok fileIndex="0" linenr="27" column="2" str="include"/>
+    <tok fileIndex="0" linenr="27" column="10" str="&quot;gfx/legato/common/legato_color.h&quot;"/>
+    <tok fileIndex="0" linenr="29" column="1" str="static"/>
+    <tok fileIndex="0" linenr="29" column="8" str="leColor"/>
+    <tok fileIndex="0" linenr="29" column="16" str="values"/>
+    <tok fileIndex="0" linenr="29" column="22" str="["/>
+    <tok fileIndex="0" linenr="29" column="23" str="LE_COLOR_LAST"/>
+    <tok fileIndex="0" linenr="29" column="36" str="]"/>
+    <tok fileIndex="0" linenr="29" column="38" str="="/>
+    <tok fileIndex="0" linenr="30" column="1" str="{"/>
+    <tok fileIndex="0" linenr="31" column="5" str="0x000000"/>
+    <tok fileIndex="0" linenr="31" column="13" str=","/>
+    <tok fileIndex="0" linenr="31" column="16" str="// LE_COLOR_BLACK"/>
+    <tok fileIndex="0" linenr="32" column="5" str="0xFFFFFF"/>
+    <tok fileIndex="0" linenr="32" column="13" str=","/>
+    <tok fileIndex="0" linenr="32" column="16" str="// LE_COLOR_WHITE"/>
+    <tok fileIndex="0" linenr="33" column="5" str="0xFF0000"/>
+    <tok fileIndex="0" linenr="33" column="13" str=","/>
+    <tok fileIndex="0" linenr="33" column="16" str="// LE_COLOR_RED"/>
+    <tok fileIndex="0" linenr="34" column="5" str="0x00FF00"/>
+    <tok fileIndex="0" linenr="34" column="13" str=","/>
+    <tok fileIndex="0" linenr="34" column="16" str="// LE_COLOR_LIME"/>
+    <tok fileIndex="0" linenr="35" column="5" str="0x0000FF"/>
+    <tok fileIndex="0" linenr="35" column="13" str=","/>
+    <tok fileIndex="0" linenr="35" column="16" str="// LE_COLOR_BLUE"/>
+    <tok fileIndex="0" linenr="36" column="5" str="0xFFFF00"/>
+    <tok fileIndex="0" linenr="36" column="13" str=","/>
+    <tok fileIndex="0" linenr="36" column="16" str="// LE_COLOR_YELLOW"/>
+    <tok fileIndex="0" linenr="37" column="5" str="0x00FFFF"/>
+    <tok fileIndex="0" linenr="37" column="13" str=","/>
+    <tok fileIndex="0" linenr="37" column="16" str="// LE_COLOR_CYAN"/>
+    <tok fileIndex="0" linenr="38" column="5" str="0xFF00FF"/>
+    <tok fileIndex="0" linenr="38" column="13" str=","/>
+    <tok fileIndex="0" linenr="38" column="16" str="// LE_COLOR_MAGENTA"/>
+    <tok fileIndex="0" linenr="39" column="5" str="0xC0C0C0"/>
+    <tok fileIndex="0" linenr="39" column="13" str=","/>
+    <tok fileIndex="0" linenr="39" column="16" str="// LE_COLOR_SILVER"/>
+    <tok fileIndex="0" linenr="40" column="5" str="0x404040"/>
+    <tok fileIndex="0" linenr="40" column="13" str=","/>
+    <tok fileIndex="0" linenr="40" column="16" str="// LE_COLOR_DARKGRAY"/>
+    <tok fileIndex="0" linenr="41" column="5" str="0x808080"/>
+    <tok fileIndex="0" linenr="41" column="13" str=","/>
+    <tok fileIndex="0" linenr="41" column="16" str="// LE_COLOR_GRAY"/>
+    <tok fileIndex="0" linenr="42" column="5" str="0xD4D0C8"/>
+    <tok fileIndex="0" linenr="42" column="13" str=","/>
+    <tok fileIndex="0" linenr="42" column="16" str="// LE_COLOR_LIGHTGRAY"/>
+    <tok fileIndex="0" linenr="43" column="5" str="0x800000"/>
+    <tok fileIndex="0" linenr="43" column="13" str=","/>
+    <tok fileIndex="0" linenr="43" column="16" str="// LE_COLOR_MAROON"/>
+    <tok fileIndex="0" linenr="44" column="5" str="0x808000"/>
+    <tok fileIndex="0" linenr="44" column="13" str=","/>
+    <tok fileIndex="0" linenr="44" column="16" str="// LE_COLOR_OLIVE"/>
+    <tok fileIndex="0" linenr="45" column="5" str="0x008000"/>
+    <tok fileIndex="0" linenr="45" column="13" str=","/>
+    <tok fileIndex="0" linenr="45" column="16" str="// LE_COLOR_GREEN"/>
+    <tok fileIndex="0" linenr="46" column="5" str="0x800080"/>
+    <tok fileIndex="0" linenr="46" column="13" str=","/>
+    <tok fileIndex="0" linenr="46" column="16" str="// LE_COLOR_PURPLE"/>
+    <tok fileIndex="0" linenr="47" column="5" str="0x008080"/>
+    <tok fileIndex="0" linenr="47" column="13" str=","/>
+    <tok fileIndex="0" linenr="47" column="16" str="// LE_COLOR_TEAL"/>
+    <tok fileIndex="0" linenr="48" column="5" str="0x000080"/>
+    <tok fileIndex="0" linenr="48" column="16" str="// LE_COLOR_NAVY"/>
+    <tok fileIndex="0" linenr="49" column="1" str="}"/>
+    <tok fileIndex="0" linenr="49" column="2" str=";"/>
+    <tok fileIndex="0" linenr="51" column="1" str="leColor"/>
+    <tok fileIndex="0" linenr="51" column="9" str="leColorValue"/>
+    <tok fileIndex="0" linenr="51" column="21" str="("/>
+    <tok fileIndex="0" linenr="51" column="22" str="leColorMode"/>
+    <tok fileIndex="0" linenr="51" column="34" str="mode"/>
+    <tok fileIndex="0" linenr="51" column="38" str=","/>
+    <tok fileIndex="0" linenr="51" column="40" str="leColorName"/>
+    <tok fileIndex="0" linenr="51" column="52" str="name"/>
+    <tok fileIndex="0" linenr="51" column="56" str=")"/>
+    <tok fileIndex="0" linenr="52" column="1" str="{"/>
+    <tok fileIndex="0" linenr="53" column="5" str="if"/>
+    <tok fileIndex="0" linenr="53" column="7" str="("/>
+    <tok fileIndex="0" linenr="53" column="8" str="name"/>
+    <tok fileIndex="0" linenr="53" column="13" str="&lt;"/>
+    <tok fileIndex="0" linenr="53" column="15" str="0"/>
+    <tok fileIndex="0" linenr="53" column="17" str="||"/>
+    <tok fileIndex="0" linenr="53" column="20" str="name"/>
+    <tok fileIndex="0" linenr="53" column="25" str="&gt;="/>
+    <tok fileIndex="0" linenr="53" column="28" str="LE_COLOR_LAST"/>
+    <tok fileIndex="0" linenr="53" column="41" str=")"/>
+    <tok fileIndex="0" linenr="54" column="9" str="return"/>
+    <tok fileIndex="0" linenr="54" column="16" str="0"/>
+    <tok fileIndex="0" linenr="54" column="17" str=";"/>
+    <tok fileIndex="0" linenr="56" column="5" str="return"/>
+    <tok fileIndex="0" linenr="56" column="12" str="leColorConvert"/>
+    <tok fileIndex="0" linenr="56" column="26" str="("/>
+    <tok fileIndex="0" linenr="56" column="27" str="LE_COLOR_MODE_RGB_888"/>
+    <tok fileIndex="0" linenr="56" column="48" str=","/>
+    <tok fileIndex="0" linenr="56" column="50" str="mode"/>
+    <tok fileIndex="0" linenr="56" column="54" str=","/>
+    <tok fileIndex="0" linenr="56" column="56" str="values"/>
+    <tok fileIndex="0" linenr="56" column="62" str="["/>
+    <tok fileIndex="0" linenr="56" column="63" str="name"/>
+    <tok fileIndex="0" linenr="56" column="67" str="]"/>
+    <tok fileIndex="0" linenr="56" column="68" str=")"/>
+    <tok fileIndex="0" linenr="56" column="69" str=";"/>
+    <tok fileIndex="0" linenr="57" column="1" str="}"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="27" str="#include &quot;gfx/legato/common/legato_color.h&quot;"/>
+  </directivelist>
+  <tokenlist>
+    <token id="000001EE531E1720" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="29" column="1" str="static" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531E1D20" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="29" column="8" str="leColor" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531E21A0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="29" column="16" str="values" scope="000001EE527C35F0" type="name" varId="1" exprId="1" variable="000001EE52D4C5F0" astParent="000001EE531E2200"/>
+    <token id="000001EE531E2200" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="29" column="22" str="[" scope="000001EE527C35F0" link="000001EE531E1A20" astParent="000001EE531E28C0" astOperand1="000001EE531E21A0" astOperand2="000001EE531E1660"/>
+    <token id="000001EE531E1660" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="29" column="23" str="LE_COLOR_LAST" scope="000001EE527C35F0" type="name" astParent="000001EE531E2200"/>
+    <token id="000001EE531E1A20" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="29" column="36" str="]" scope="000001EE527C35F0" link="000001EE531E2200"/>
+    <token id="000001EE531E28C0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="29" column="38" str="=" scope="000001EE527C35F0" type="op" isAssignmentOp="true" astOperand1="000001EE531E2200" astOperand2="000001EE531E2020"/>
+    <token id="000001EE531E2020" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="30" column="1" str="{" scope="000001EE527C35F0" link="000001EE531E20E0" astParent="000001EE531E28C0" astOperand1="000001EE531E1FC0"/>
+    <token id="000001EE531E1AE0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="31" column="5" str="0x000000" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E143B0" astParent="000001EE531E1900" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1900" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="31" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1960" astOperand1="000001EE531E1AE0" astOperand2="000001EE531E1360"/>
+    <token id="000001EE531E1360" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="32" column="5" str="0xFFFFFF" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14510" astParent="000001EE531E1900" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1960" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="32" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1D80" astOperand1="000001EE531E1900" astOperand2="000001EE531E19C0"/>
+    <token id="000001EE531E19C0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="33" column="5" str="0xFF0000" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14610" astParent="000001EE531E1960" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1D80" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="33" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E25C0" astOperand1="000001EE531E1960" astOperand2="000001EE531E2260"/>
+    <token id="000001EE531E2260" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="34" column="5" str="0x00FF00" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14410" astParent="000001EE531E1D80" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E25C0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="34" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E2500" astOperand1="000001EE531E1D80" astOperand2="000001EE531E1A80"/>
+    <token id="000001EE531E1A80" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="35" column="5" str="0x0000FF" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E144F0" astParent="000001EE531E25C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E2500" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="35" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E13C0" astOperand1="000001EE531E25C0" astOperand2="000001EE531E1420"/>
+    <token id="000001EE531E1420" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="36" column="5" str="0xFFFF00" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14290" astParent="000001EE531E2500" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E13C0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="36" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1B40" astOperand1="000001EE531E2500" astOperand2="000001EE531E15A0"/>
+    <token id="000001EE531E15A0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="37" column="5" str="0x00FFFF" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E140F0" astParent="000001EE531E13C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1B40" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="37" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1BA0" astOperand1="000001EE531E13C0" astOperand2="000001EE531E22C0"/>
+    <token id="000001EE531E22C0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="38" column="5" str="0xFF00FF" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14050" astParent="000001EE531E1B40" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1BA0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="38" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1C00" astOperand1="000001EE531E1B40" astOperand2="000001EE531E1780"/>
+    <token id="000001EE531E1780" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="39" column="5" str="0xC0C0C0" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14590" astParent="000001EE531E1BA0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1C00" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="39" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1E40" astOperand1="000001EE531E1BA0" astOperand2="000001EE531E2320"/>
+    <token id="000001EE531E2320" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="40" column="5" str="0x404040" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14570" astParent="000001EE531E1C00" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1E40" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="40" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1480" astOperand1="000001EE531E1C00" astOperand2="000001EE531E2380"/>
+    <token id="000001EE531E2380" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="41" column="5" str="0x808080" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E145F0" astParent="000001EE531E1E40" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1480" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="41" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E27A0" astOperand1="000001EE531E1E40" astOperand2="000001EE531E23E0"/>
+    <token id="000001EE531E23E0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="42" column="5" str="0xD4D0C8" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E13F30" astParent="000001EE531E1480" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E27A0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="42" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1120" astOperand1="000001EE531E1480" astOperand2="000001EE531E1C60"/>
+    <token id="000001EE531E1C60" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="43" column="5" str="0x800000" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14630" astParent="000001EE531E27A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1120" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="43" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1F00" astOperand1="000001EE531E27A0" astOperand2="000001EE531E1600"/>
+    <token id="000001EE531E1600" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="44" column="5" str="0x808000" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E142B0" astParent="000001EE531E1120" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1F00" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="44" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1F60" astOperand1="000001EE531E1120" astOperand2="000001EE531E1CC0"/>
+    <token id="000001EE531E1CC0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="45" column="5" str="0x008000" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14670" astParent="000001EE531E1F00" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1F60" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="45" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E17E0" astOperand1="000001EE531E1F00" astOperand2="000001EE531E2080"/>
+    <token id="000001EE531E2080" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="46" column="5" str="0x800080" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14110" astParent="000001EE531E1F60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E17E0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="46" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E1FC0" astOperand1="000001EE531E1F60" astOperand2="000001EE531E14E0"/>
+    <token id="000001EE531E14E0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="47" column="5" str="0x008080" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E14690" astParent="000001EE531E17E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1FC0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="47" column="13" str="," scope="000001EE527C35F0" astParent="000001EE531E2020" astOperand1="000001EE531E17E0" astOperand2="000001EE531E1540"/>
+    <token id="000001EE531E1540" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="48" column="5" str="0x000080" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E146B0" astParent="000001EE531E1FC0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E20E0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="49" column="1" str="}" scope="000001EE527C35F0" link="000001EE531E2020"/>
+    <token id="000001EE531E1240" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="49" column="2" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531E2800" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="1" str="leColor" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531E1840" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="9" str="leColorValue" scope="000001EE527C35F0" type="name" function="000001EE52CD5C30"/>
+    <token id="000001EE531E2140" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="21" str="(" scope="000001EE527C35F0" link="000001EE531E2680"/>
+    <token id="000001EE531E2560" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="22" str="leColorMode" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531E2440" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="34" str="mode" scope="000001EE527C35F0" type="name" varId="2" exprId="2" variable="000001EE533AE510"/>
+    <token id="000001EE531E2620" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="38" str="," scope="000001EE527C35F0"/>
+    <token id="000001EE531E24A0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="40" str="leColorName" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531E1180" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="52" str="name" scope="000001EE527C35F0" type="name" varId="3" exprId="3" variable="000001EE533AE568"/>
+    <token id="000001EE531E2680" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="51" column="56" str=")" scope="000001EE527C35F0" link="000001EE531E2140"/>
+    <token id="000001EE531E26E0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="52" column="1" str="{" scope="000001EE527C34B0" link="000001EE531E34C0"/>
+    <token id="000001EE531E2860" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="5" str="if" scope="000001EE527C34B0" type="name" astParent="000001EE531E11E0"/>
+    <token id="000001EE531E11E0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="7" str="(" scope="000001EE527C34B0" link="000001EE531E3BE0" exprId="1073741829" astOperand1="000001EE531E2860" astOperand2="000001EE531E3400"/>
+    <token id="000001EE531E12A0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="8" str="name" scope="000001EE527C34B0" type="name" varId="3" exprId="3" variable="000001EE533AE568" astParent="000001EE531E3520"/>
+    <token id="000001EE531E3520" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="13" str="&lt;" scope="000001EE527C34B0" type="op" isComparisonOp="true" exprId="1073741830" values="000001EE52E14A90" astParent="000001EE531E3400" astOperand1="000001EE531E12A0" astOperand2="000001EE531E3A00" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531E3A00" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="15" str="0" scope="000001EE527C34B0" type="number" isInt="true" values="000001EE52E146D0" astParent="000001EE531E3520" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E3400" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="17" str="||" scope="000001EE527C34B0" type="op" isLogicalOp="true" exprId="1073741831" values="000001EE52E14BB0" astParent="000001EE531E11E0" astOperand1="000001EE531E3520" astOperand2="000001EE531E3A60" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531E30A0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="20" str="name" scope="000001EE527C34B0" type="name" varId="3" exprId="3" variable="000001EE533AE568" values="000001EE52E14AB0" astParent="000001EE531E3A60"/>
+    <token id="000001EE531E3A60" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="25" str="&gt;=" scope="000001EE527C34B0" type="op" isComparisonOp="true" exprId="1073741832" values="000001EE52E14E50" astParent="000001EE531E3400" astOperand1="000001EE531E30A0" astOperand2="000001EE531E3B80" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531E3B80" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="28" str="LE_COLOR_LAST" scope="000001EE527C34B0" type="name" exprId="1073741828" astParent="000001EE531E3A60"/>
+    <token id="000001EE531E3BE0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="41" str=")" scope="000001EE527C34B0" link="000001EE531E11E0"/>
+    <token id="000001EE531E3280" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="53" column="0" str="{" scope="000001EE527C39B0" link="000001EE531E3880"/>
+    <token id="000001EE531E4000" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="54" column="9" str="return" scope="000001EE527C39B0" type="name" astOperand1="000001EE531E2C80"/>
+    <token id="000001EE531E2C80" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="54" column="16" str="0" scope="000001EE527C39B0" type="number" isInt="true" values="000001EE52E13F50" astParent="000001EE531E4000" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E2CE0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="54" column="17" str=";" scope="000001EE527C39B0"/>
+    <token id="000001EE531E3880" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="54" column="0" str="}" scope="000001EE527C39B0" link="000001EE531E3280"/>
+    <token id="000001EE531E3220" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="5" str="return" scope="000001EE527C34B0" type="name" astOperand1="000001EE531E3100"/>
+    <token id="000001EE531E3F40" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="12" str="leColorConvert" scope="000001EE527C34B0" type="name" astParent="000001EE531E3100"/>
+    <token id="000001EE531E3100" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="26" str="(" scope="000001EE527C34B0" link="000001EE531E29E0" exprId="1073741833" astParent="000001EE531E3220" astOperand1="000001EE531E3F40" astOperand2="000001EE531E3AC0"/>
+    <token id="000001EE531E3160" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="27" str="LE_COLOR_MODE_RGB_888" scope="000001EE527C34B0" type="name" astParent="000001EE531E37C0"/>
+    <token id="000001EE531E37C0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="48" str="," scope="000001EE527C34B0" astParent="000001EE531E3AC0" astOperand1="000001EE531E3160" astOperand2="000001EE531E35E0"/>
+    <token id="000001EE531E35E0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="50" str="mode" scope="000001EE527C34B0" type="name" varId="2" exprId="2" variable="000001EE533AE510" astParent="000001EE531E37C0"/>
+    <token id="000001EE531E3AC0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="54" str="," scope="000001EE527C34B0" astParent="000001EE531E3100" astOperand1="000001EE531E37C0" astOperand2="000001EE531E3C40"/>
+    <token id="000001EE531E36A0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="56" str="values" scope="000001EE527C34B0" type="name" varId="1" exprId="1" variable="000001EE52D4C5F0" astParent="000001EE531E3C40"/>
+    <token id="000001EE531E3C40" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="62" str="[" scope="000001EE527C34B0" link="000001EE531E2A40" exprId="1073741834" astParent="000001EE531E3AC0" astOperand1="000001EE531E36A0" astOperand2="000001EE531E31C0"/>
+    <token id="000001EE531E31C0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="63" str="name" scope="000001EE527C34B0" type="name" varId="3" exprId="3" variable="000001EE533AE568" values="000001EE52E14DB0" astParent="000001EE531E3C40"/>
+    <token id="000001EE531E2A40" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="67" str="]" scope="000001EE527C34B0" link="000001EE531E3C40"/>
+    <token id="000001EE531E29E0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="68" str=")" scope="000001EE527C34B0" link="000001EE531E3100"/>
+    <token id="000001EE531E4060" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="56" column="69" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE531E34C0" file="../src/config/default/gfx/legato/common/legato_color_value.c" linenr="57" column="1" str="}" scope="000001EE527C34B0" link="000001EE531E26E0"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C35F0" type="Global">
+      <functionList>
+        <function id="000001EE52CD5C30" token="000001EE531E1840" tokenDef="000001EE531E1840" name="leColorValue" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533AE510"/>
+          <arg nr="2" variable="000001EE533AE568"/>
+        </function>
+      </functionList>
+      <varlist>
+        <var id="000001EE52D4C5F0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C34B0" type="Function" className="leColorValue" bodyStart="000001EE531E26E0" bodyEnd="000001EE531E34C0" nestedIn="000001EE527C35F0" function="000001EE52CD5C30"/>
+    <scope id="000001EE527C39B0" type="If" bodyStart="000001EE531E3280" bodyEnd="000001EE531E3880" nestedIn="000001EE527C34B0"/>
+  </scopes>
+  <variables>
+    <var id="000001EE52D4C5F0" nameToken="000001EE531E21A0" typeStartToken="000001EE531E1D20" typeEndToken="000001EE531E1D20" access="Global" scope="000001EE527C35F0" constness="0" isArray="true" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="true" isVolatile="false"/>
+    <var id="000001EE533AE510" nameToken="000001EE531E2440" typeStartToken="000001EE531E2560" typeEndToken="000001EE531E2560" access="Argument" scope="000001EE527C34B0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533AE568" nameToken="000001EE531E1180" typeStartToken="000001EE531E24A0" typeEndToken="000001EE531E24A0" access="Argument" scope="000001EE527C34B0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE52E143B0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14510">
+      <value intvalue="16777215" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14610">
+      <value intvalue="16711680" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14410">
+      <value intvalue="65280" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E144F0">
+      <value intvalue="255" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14290">
+      <value intvalue="16776960" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E140F0">
+      <value intvalue="65535" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14050">
+      <value intvalue="16711935" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14590">
+      <value intvalue="12632256" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14570">
+      <value intvalue="4210752" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E145F0">
+      <value intvalue="8421504" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E13F30">
+      <value intvalue="13947080" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14630">
+      <value intvalue="8388608" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E142B0">
+      <value intvalue="8421376" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14670">
+      <value intvalue="32768" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14110">
+      <value intvalue="8388736" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14690">
+      <value intvalue="32896" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E146B0">
+      <value intvalue="128" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14A90">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E146D0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14BB0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14AB0">
+      <value intvalue="0" bound="Lower" condition-line="53" possible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14E50">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13F50">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14DB0">
+      <value intvalue="-1" bound="Upper" condition-line="53" impossible="true" path="0"/>
+      <value intvalue="0" bound="Lower" condition-line="53" possible="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

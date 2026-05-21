@@ -1,0 +1,441 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="2" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="27" column="1" str="#"/>
+    <tok fileIndex="0" linenr="27" column="2" str="include"/>
+    <tok fileIndex="0" linenr="27" column="10" str="&quot;gfx/legato/image/mono/legato_imagedecoder_mono.h&quot;"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="if"/>
+    <tok fileIndex="0" linenr="29" column="5" str="LE_ENABLE_MONO_DECODER"/>
+    <tok fileIndex="0" linenr="29" column="28" str="=="/>
+    <tok fileIndex="0" linenr="29" column="31" str="1"/>
+    <tok fileIndex="0" linenr="31" column="1" str="void"/>
+    <tok fileIndex="0" linenr="31" column="6" str="_leMonoImageDecoder_InjectStage"/>
+    <tok fileIndex="0" linenr="31" column="37" str="("/>
+    <tok fileIndex="0" linenr="31" column="38" str="leMonoDecodeState"/>
+    <tok fileIndex="0" linenr="31" column="55" str="*"/>
+    <tok fileIndex="0" linenr="31" column="57" str="state"/>
+    <tok fileIndex="0" linenr="31" column="62" str=","/>
+    <tok fileIndex="0" linenr="32" column="38" str="leMonoDecodeStage"/>
+    <tok fileIndex="0" linenr="32" column="55" str="*"/>
+    <tok fileIndex="0" linenr="32" column="57" str="stage"/>
+    <tok fileIndex="0" linenr="32" column="62" str=")"/>
+    <tok fileIndex="0" linenr="32" column="63" str=";"/>
+    <tok fileIndex="0" linenr="34" column="1" str="struct"/>
+    <tok fileIndex="0" linenr="34" column="8" str="InternalReadStage"/>
+    <tok fileIndex="0" linenr="35" column="1" str="{"/>
+    <tok fileIndex="0" linenr="36" column="5" str="leMonoDecodeStage"/>
+    <tok fileIndex="0" linenr="36" column="23" str="base"/>
+    <tok fileIndex="0" linenr="36" column="27" str=";"/>
+    <tok fileIndex="0" linenr="37" column="1" str="}"/>
+    <tok fileIndex="0" linenr="37" column="2" str=";"/>
+    <tok fileIndex="0" linenr="39" column="1" str="static"/>
+    <tok fileIndex="0" linenr="39" column="8" str="struct"/>
+    <tok fileIndex="0" linenr="39" column="15" str="InternalReadStage"/>
+    <tok fileIndex="0" linenr="39" column="33" str="LE_COHERENT_ATTR"/>
+    <tok fileIndex="0" linenr="39" column="50" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="39" column="67" str=";"/>
+    <tok fileIndex="0" linenr="41" column="1" str="static"/>
+    <tok fileIndex="0" linenr="41" column="8" str="leResult"/>
+    <tok fileIndex="0" linenr="41" column="17" str="stage_decode"/>
+    <tok fileIndex="0" linenr="41" column="29" str="("/>
+    <tok fileIndex="0" linenr="41" column="30" str="struct"/>
+    <tok fileIndex="0" linenr="41" column="37" str="InternalReadStage"/>
+    <tok fileIndex="0" linenr="41" column="54" str="*"/>
+    <tok fileIndex="0" linenr="41" column="56" str="stage"/>
+    <tok fileIndex="0" linenr="41" column="61" str=")"/>
+    <tok fileIndex="0" linenr="42" column="1" str="{"/>
+    <tok fileIndex="0" linenr="43" column="5" str="("/>
+    <tok fileIndex="0" linenr="43" column="6" str="void"/>
+    <tok fileIndex="0" linenr="43" column="10" str=")"/>
+    <tok fileIndex="0" linenr="43" column="11" str="stage"/>
+    <tok fileIndex="0" linenr="43" column="16" str=";"/>
+    <tok fileIndex="0" linenr="43" column="18" str="// unused"/>
+    <tok fileIndex="0" linenr="45" column="5" str="leMonoSourceReadOperation"/>
+    <tok fileIndex="0" linenr="45" column="30" str="*"/>
+    <tok fileIndex="0" linenr="45" column="32" str="op"/>
+    <tok fileIndex="0" linenr="45" column="35" str="="/>
+    <tok fileIndex="0" linenr="45" column="37" str="&amp;"/>
+    <tok fileIndex="0" linenr="45" column="38" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="45" column="55" str="."/>
+    <tok fileIndex="0" linenr="45" column="56" str="base"/>
+    <tok fileIndex="0" linenr="45" column="60" str="."/>
+    <tok fileIndex="0" linenr="45" column="61" str="state"/>
+    <tok fileIndex="0" linenr="45" column="66" str="-&gt;"/>
+    <tok fileIndex="0" linenr="45" column="68" str="readOperation"/>
+    <tok fileIndex="0" linenr="45" column="81" str="["/>
+    <tok fileIndex="0" linenr="45" column="82" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="45" column="99" str="."/>
+    <tok fileIndex="0" linenr="45" column="100" str="base"/>
+    <tok fileIndex="0" linenr="45" column="104" str="."/>
+    <tok fileIndex="0" linenr="45" column="105" str="state"/>
+    <tok fileIndex="0" linenr="45" column="110" str="-&gt;"/>
+    <tok fileIndex="0" linenr="45" column="112" str="readIndex"/>
+    <tok fileIndex="0" linenr="45" column="121" str="]"/>
+    <tok fileIndex="0" linenr="45" column="122" str=";"/>
+    <tok fileIndex="0" linenr="47" column="5" str="// get a pixel from the sourced image"/>
+    <tok fileIndex="0" linenr="48" column="5" str="stage"/>
+    <tok fileIndex="0" linenr="48" column="10" str="-&gt;"/>
+    <tok fileIndex="0" linenr="48" column="12" str="base"/>
+    <tok fileIndex="0" linenr="48" column="16" str="."/>
+    <tok fileIndex="0" linenr="48" column="17" str="state"/>
+    <tok fileIndex="0" linenr="48" column="22" str="-&gt;"/>
+    <tok fileIndex="0" linenr="48" column="24" str="writeColor"/>
+    <tok fileIndex="0" linenr="48" column="35" str="="/>
+    <tok fileIndex="0" linenr="48" column="37" str="lePixelBufferGet_Unsafe"/>
+    <tok fileIndex="0" linenr="48" column="60" str="("/>
+    <tok fileIndex="0" linenr="48" column="61" str="&amp;"/>
+    <tok fileIndex="0" linenr="48" column="62" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="48" column="79" str="."/>
+    <tok fileIndex="0" linenr="48" column="80" str="base"/>
+    <tok fileIndex="0" linenr="48" column="84" str="."/>
+    <tok fileIndex="0" linenr="48" column="85" str="state"/>
+    <tok fileIndex="0" linenr="48" column="90" str="-&gt;"/>
+    <tok fileIndex="0" linenr="48" column="92" str="source"/>
+    <tok fileIndex="0" linenr="48" column="98" str="-&gt;"/>
+    <tok fileIndex="0" linenr="48" column="100" str="buffer"/>
+    <tok fileIndex="0" linenr="48" column="106" str=","/>
+    <tok fileIndex="0" linenr="49" column="61" str="op"/>
+    <tok fileIndex="0" linenr="49" column="63" str="-&gt;"/>
+    <tok fileIndex="0" linenr="49" column="65" str="x"/>
+    <tok fileIndex="0" linenr="49" column="66" str=","/>
+    <tok fileIndex="0" linenr="50" column="61" str="op"/>
+    <tok fileIndex="0" linenr="50" column="63" str="-&gt;"/>
+    <tok fileIndex="0" linenr="50" column="65" str="y"/>
+    <tok fileIndex="0" linenr="50" column="66" str=")"/>
+    <tok fileIndex="0" linenr="50" column="67" str=";"/>
+    <tok fileIndex="0" linenr="52" column="5" str="return"/>
+    <tok fileIndex="0" linenr="52" column="12" str="LE_SUCCESS"/>
+    <tok fileIndex="0" linenr="52" column="22" str=";"/>
+    <tok fileIndex="0" linenr="53" column="1" str="}"/>
+    <tok fileIndex="0" linenr="55" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="55" column="10" str="_leMonoImageDecoder_ReadStage_Internal"/>
+    <tok fileIndex="0" linenr="55" column="48" str="("/>
+    <tok fileIndex="0" linenr="55" column="49" str="leMonoDecodeState"/>
+    <tok fileIndex="0" linenr="55" column="66" str="*"/>
+    <tok fileIndex="0" linenr="55" column="68" str="state"/>
+    <tok fileIndex="0" linenr="55" column="73" str=")"/>
+    <tok fileIndex="0" linenr="56" column="1" str="{"/>
+    <tok fileIndex="0" linenr="57" column="5" str="memset"/>
+    <tok fileIndex="0" linenr="57" column="11" str="("/>
+    <tok fileIndex="0" linenr="57" column="12" str="&amp;"/>
+    <tok fileIndex="0" linenr="57" column="13" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="57" column="30" str=","/>
+    <tok fileIndex="0" linenr="57" column="32" str="0"/>
+    <tok fileIndex="0" linenr="57" column="33" str=","/>
+    <tok fileIndex="0" linenr="57" column="35" str="sizeof"/>
+    <tok fileIndex="0" linenr="57" column="41" str="("/>
+    <tok fileIndex="0" linenr="57" column="42" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="57" column="59" str=")"/>
+    <tok fileIndex="0" linenr="57" column="60" str=")"/>
+    <tok fileIndex="0" linenr="57" column="61" str=";"/>
+    <tok fileIndex="0" linenr="59" column="5" str="//internalReadStage.dataSize = leColorInfoTable[state-&gt;source-&gt;buffer.mode].size;"/>
+    <tok fileIndex="0" linenr="60" column="5" str="//internalReadStage.imgBPP = leColorInfoTable[state-&gt;source-&gt;buffer.mode].bppOrdinal;"/>
+    <tok fileIndex="0" linenr="62" column="5" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="62" column="22" str="."/>
+    <tok fileIndex="0" linenr="62" column="23" str="base"/>
+    <tok fileIndex="0" linenr="62" column="27" str="."/>
+    <tok fileIndex="0" linenr="62" column="28" str="state"/>
+    <tok fileIndex="0" linenr="62" column="34" str="="/>
+    <tok fileIndex="0" linenr="62" column="36" str="state"/>
+    <tok fileIndex="0" linenr="62" column="41" str=";"/>
+    <tok fileIndex="0" linenr="63" column="5" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="63" column="22" str="."/>
+    <tok fileIndex="0" linenr="63" column="23" str="base"/>
+    <tok fileIndex="0" linenr="63" column="27" str="."/>
+    <tok fileIndex="0" linenr="63" column="28" str="exec"/>
+    <tok fileIndex="0" linenr="63" column="33" str="="/>
+    <tok fileIndex="0" linenr="63" column="35" str="("/>
+    <tok fileIndex="0" linenr="63" column="36" str="leResult"/>
+    <tok fileIndex="0" linenr="63" column="44" str="("/>
+    <tok fileIndex="0" linenr="63" column="45" str="*"/>
+    <tok fileIndex="0" linenr="63" column="46" str=")"/>
+    <tok fileIndex="0" linenr="63" column="47" str="("/>
+    <tok fileIndex="0" linenr="63" column="48" str="struct"/>
+    <tok fileIndex="0" linenr="63" column="55" str="leMonoDecodeStage"/>
+    <tok fileIndex="0" linenr="63" column="72" str="*"/>
+    <tok fileIndex="0" linenr="63" column="73" str=")"/>
+    <tok fileIndex="0" linenr="63" column="74" str=")"/>
+    <tok fileIndex="0" linenr="63" column="76" str="stage_decode"/>
+    <tok fileIndex="0" linenr="63" column="88" str=";"/>
+    <tok fileIndex="0" linenr="65" column="5" str="_leMonoImageDecoder_InjectStage"/>
+    <tok fileIndex="0" linenr="65" column="36" str="("/>
+    <tok fileIndex="0" linenr="65" column="37" str="state"/>
+    <tok fileIndex="0" linenr="65" column="42" str=","/>
+    <tok fileIndex="0" linenr="65" column="44" str="("/>
+    <tok fileIndex="0" linenr="65" column="45" str="void"/>
+    <tok fileIndex="0" linenr="65" column="49" str="*"/>
+    <tok fileIndex="0" linenr="65" column="50" str=")"/>
+    <tok fileIndex="0" linenr="65" column="51" str="&amp;"/>
+    <tok fileIndex="0" linenr="65" column="52" str="internalReadStage"/>
+    <tok fileIndex="0" linenr="65" column="69" str=")"/>
+    <tok fileIndex="0" linenr="65" column="70" str=";"/>
+    <tok fileIndex="0" linenr="67" column="5" str="return"/>
+    <tok fileIndex="0" linenr="67" column="12" str="LE_SUCCESS"/>
+    <tok fileIndex="0" linenr="67" column="22" str=";"/>
+    <tok fileIndex="0" linenr="68" column="1" str="}"/>
+    <tok fileIndex="0" linenr="70" column="1" str="#"/>
+    <tok fileIndex="0" linenr="70" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="70" column="8" str="/* LE_ENABLE_MONO_DECODER */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="LE_ENABLE_MONO_DECODER=1">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="27" str="#include &quot;gfx/legato/image/mono/legato_imagedecoder_mono.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="29" str="#if LE_ENABLE_MONO_DECODER == 1"/>
+    <directive file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="70" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_ENABLE_MONO_DECODER" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" useline="29" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_ENABLE_MONO_DECODER" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" useline="29" usecolumn="5" is-known-value="false"/>
+  </macro-usage>
+  <simplecpp-if-cond>
+    <if-cond file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" line="29" column="2" E="1 == 1" result="1"/>
+  </simplecpp-if-cond>
+  <tokenlist>
+    <token id="000001EE531B68A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="31" column="1" str="void" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531B5D60" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="31" column="6" str="_leMonoImageDecoder_InjectStage" scope="000001EE52D33E90" type="name" function="000001EE557DB960"/>
+    <token id="000001EE531B56A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="31" column="37" str="(" scope="000001EE52D33E90" link="000001EE531B5EE0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531B5580" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="31" column="38" str="leMonoDecodeState" scope="000001EE52D33E90" type="name" astParent="000001EE531B5B80"/>
+    <token id="000001EE531B5B80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="31" column="55" str="*" scope="000001EE52D33E90" type="op" isArithmeticalOp="true" astParent="000001EE531B5E80" astOperand1="000001EE531B5580" astOperand2="000001EE531B5BE0"/>
+    <token id="000001EE531B5BE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="31" column="57" str="state" scope="000001EE52D33E90" type="name" varId="1" exprId="1" variable="000001EE5558BDE0" astParent="000001EE531B5B80"/>
+    <token id="000001EE531B5E80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="31" column="62" str="," scope="000001EE52D33E90" astOperand1="000001EE531B5B80" astOperand2="000001EE531B51C0"/>
+    <token id="000001EE531B58E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="32" column="38" str="leMonoDecodeStage" scope="000001EE52D33E90" type="name" astParent="000001EE531B51C0"/>
+    <token id="000001EE531B51C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="32" column="55" str="*" scope="000001EE52D33E90" type="op" isArithmeticalOp="true" astParent="000001EE531B5E80" astOperand1="000001EE531B58E0" astOperand2="000001EE531B5C40"/>
+    <token id="000001EE531B5C40" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="32" column="57" str="stage" scope="000001EE52D33E90" type="name" varId="2" exprId="2" variable="000001EE5558BE38" astParent="000001EE531B51C0"/>
+    <token id="000001EE531B5EE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="32" column="62" str=")" scope="000001EE52D33E90" link="000001EE531B56A0"/>
+    <token id="000001EE531B5280" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="32" column="63" str=";" scope="000001EE52D33E90"/>
+    <token id="000001EE531B6000" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="34" column="1" str="struct" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531B52E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="34" column="8" str="InternalReadStage" scope="000001EE52D33E90" type="name" type-scope="000001EE52D34C50"/>
+    <token id="000001EE531B60C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="35" column="1" str="{" scope="000001EE52D34C50" link="000001EE531B6120" valueType-type="record" valueType-reference="None" valueType-typeScope="000001EE52D34C50"/>
+    <token id="000001EE531B5340" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="36" column="5" str="leMonoDecodeStage" scope="000001EE52D34C50" type="name"/>
+    <token id="000001EE531B5CA0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="36" column="23" str="base" scope="000001EE52D34C50" type="name" varId="3" exprId="3" variable="000001EE52D35DE0"/>
+    <token id="000001EE531B5D00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="36" column="27" str=";" scope="000001EE52D34C50"/>
+    <token id="000001EE531B6120" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="37" column="1" str="}" scope="000001EE52D34C50" link="000001EE531B60C0"/>
+    <token id="000001EE531B61E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="37" column="2" str=";" scope="000001EE52D33E90"/>
+    <token id="000001EE531B6240" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="39" column="1" str="static" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531B62A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="39" column="8" str="struct" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531B63C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="39" column="15" str="InternalReadStage" scope="000001EE52D33E90" type="name" type-scope="000001EE52D34C50"/>
+    <token id="000001EE531B6900" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="39" column="33" str="LE_COHERENT_ATTR" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531B6C60" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="39" column="50" str="internalReadStage" scope="000001EE52D33E90" type="name" varId="4" exprId="4"/>
+    <token id="000001EE531B7E60" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="39" column="67" str=";" scope="000001EE52D33E90"/>
+    <token id="000001EE531B7F80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="1" str="static" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531B8040" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="8" str="leResult" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531B7680" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="17" str="stage_decode" scope="000001EE52D33E90" type="name" function="000001EE557DC040"/>
+    <token id="000001EE531B7860" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="29" str="(" scope="000001EE52D33E90" link="000001EE531B7C80"/>
+    <token id="000001EE531B72C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="30" str="struct" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531B6F00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="37" str="InternalReadStage" scope="000001EE52D33E90" type="name" type-scope="000001EE52D34C50" astParent="000001EE531B6A20"/>
+    <token id="000001EE531B6A20" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="54" str="*" scope="000001EE52D33E90" type="op" isArithmeticalOp="true" astOperand1="000001EE531B6F00" astOperand2="000001EE531B6AE0"/>
+    <token id="000001EE531B6AE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="56" str="stage" scope="000001EE52D33E90" type="name" varId="5" exprId="5" variable="000001EE531BED00" astParent="000001EE531B6A20" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE52D34C50"/>
+    <token id="000001EE531B7C80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="41" column="61" str=")" scope="000001EE52D33E90" link="000001EE531B7860"/>
+    <token id="000001EE531B6BA0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="42" column="1" str="{" scope="000001EE52D34610" link="000001EE531BB4C0"/>
+    <token id="000001EE531B6C00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="43" column="5" str="(" scope="000001EE52D34610" isCast="true" link="000001EE531B80A0" exprId="1073741843" astOperand1="000001EE531B6F60" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531B79E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="43" column="6" str="void" scope="000001EE52D34610" type="name"/>
+    <token id="000001EE531B80A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="43" column="10" str=")" scope="000001EE52D34610" link="000001EE531B6C00"/>
+    <token id="000001EE531B6F60" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="43" column="11" str="stage" scope="000001EE52D34610" type="name" varId="5" exprId="5" variable="000001EE531BED00" astParent="000001EE531B6C00" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE52D34C50"/>
+    <token id="000001EE531B7020" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="43" column="16" str=";" scope="000001EE52D34610"/>
+    <token id="000001EE531B7080" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="5" str="leMonoSourceReadOperation" scope="000001EE52D34610" type="name" astParent="000001EE531B6CC0"/>
+    <token id="000001EE531B6CC0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="30" str="*" scope="000001EE52D34610" type="op" isArithmeticalOp="true" astOperand1="000001EE531B7080" astOperand2="000001EE531B6D20"/>
+    <token id="000001EE531B6D20" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="32" str="op" scope="000001EE52D34610" type="name" varId="6" exprId="6" variable="000001EE52D36080" astParent="000001EE531B6CC0"/>
+    <token id="000001EE531B70E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="35" str=";" scope="000001EE52D34610" isSplittedVarDeclEq="true"/>
+    <token id="000001EE531BEEE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="32" str="op" scope="000001EE52D34610" type="name" varId="6" exprId="6" variable="000001EE52D36080" astParent="000001EE531BF720"/>
+    <token id="000001EE531BF720" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="35" str="=" scope="000001EE52D34610" type="op" isAssignmentOp="true" exprId="1073741844" values="000001EE5534F2E0" astOperand1="000001EE531BEEE0" astOperand2="000001EE531B7140"/>
+    <token id="000001EE531B7140" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="37" str="&amp;" scope="000001EE52D34610" type="op" exprId="1073741845" values="000001EE5534F860" astParent="000001EE531BF720" astOperand1="000001EE531B74A0"/>
+    <token id="000001EE531B71A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="38" str="internalReadStage" scope="000001EE52D34610" type="name" varId="4" exprId="4" astParent="000001EE531B75C0"/>
+    <token id="000001EE531B75C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="55" str="." scope="000001EE52D34610" exprId="22" astParent="000001EE531B7AA0" astOperand1="000001EE531B71A0" astOperand2="000001EE531B7260"/>
+    <token id="000001EE531B7260" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="56" str="base" scope="000001EE52D34610" type="name" varId="7" exprId="7" astParent="000001EE531B75C0"/>
+    <token id="000001EE531B7AA0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="60" str="." scope="000001EE52D34610" exprId="23" astParent="000001EE531B7380" astOperand1="000001EE531B75C0" astOperand2="000001EE531B7320"/>
+    <token id="000001EE531B7320" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="61" str="state" scope="000001EE52D34610" type="name" varId="8" exprId="8" astParent="000001EE531B7AA0"/>
+    <token id="000001EE531B7380" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="66" str="." scope="000001EE52D34610" exprId="1073741848" astParent="000001EE531B74A0" astOperand1="000001EE531B7AA0" astOperand2="000001EE531B73E0" originalName="->"/>
+    <token id="000001EE531B73E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="68" str="readOperation" scope="000001EE52D34610" type="name" varId="9" exprId="1073741833" astParent="000001EE531B7380"/>
+    <token id="000001EE531B74A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="81" str="[" scope="000001EE52D34610" link="000001EE531B7980" exprId="1073741849" astParent="000001EE531B7140" astOperand1="000001EE531B7380" astOperand2="000001EE531B78C0"/>
+    <token id="000001EE531B7500" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="82" str="internalReadStage" scope="000001EE52D34610" type="name" varId="4" exprId="4" astParent="000001EE531B7560"/>
+    <token id="000001EE531B7560" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="99" str="." scope="000001EE52D34610" exprId="22" astParent="000001EE531B76E0" astOperand1="000001EE531B7500" astOperand2="000001EE531B7620"/>
+    <token id="000001EE531B7620" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="100" str="base" scope="000001EE52D34610" type="name" varId="7" exprId="7" astParent="000001EE531B7560"/>
+    <token id="000001EE531B76E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="104" str="." scope="000001EE52D34610" exprId="23" astParent="000001EE531B78C0" astOperand1="000001EE531B7560" astOperand2="000001EE531B7740"/>
+    <token id="000001EE531B7740" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="105" str="state" scope="000001EE52D34610" type="name" varId="8" exprId="8" astParent="000001EE531B76E0"/>
+    <token id="000001EE531B78C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="110" str="." scope="000001EE52D34610" exprId="1073741852" astParent="000001EE531B74A0" astOperand1="000001EE531B76E0" astOperand2="000001EE531B7920" originalName="->"/>
+    <token id="000001EE531B7920" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="112" str="readIndex" scope="000001EE52D34610" type="name" varId="10" exprId="1073741834" astParent="000001EE531B78C0"/>
+    <token id="000001EE531B7980" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="121" str="]" scope="000001EE52D34610" link="000001EE531B74A0"/>
+    <token id="000001EE531B9960" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="45" column="122" str=";" scope="000001EE52D34610"/>
+    <token id="000001EE531BAF80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="5" str="stage" scope="000001EE52D34610" type="name" varId="5" exprId="5" variable="000001EE531BED00" astParent="000001EE531B9D80" valueType-type="record" valueType-pointer="1" valueType-reference="None" valueType-typeScope="000001EE52D34C50"/>
+    <token id="000001EE531B9D80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="10" str="." scope="000001EE52D34610" exprId="1073741853" astParent="000001EE531B9D20" astOperand1="000001EE531BAF80" astOperand2="000001EE531BADA0" originalName="->"/>
+    <token id="000001EE531BADA0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="12" str="base" scope="000001EE52D34610" type="name" varId="11" exprId="11" variable="000001EE52D35DE0" astParent="000001EE531B9D80"/>
+    <token id="000001EE531B9D20" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="16" str="." scope="000001EE52D34610" exprId="1073741854" astParent="000001EE531B9F60" astOperand1="000001EE531B9D80" astOperand2="000001EE531B9E40"/>
+    <token id="000001EE531B9E40" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="17" str="state" scope="000001EE52D34610" type="name" varId="12" exprId="1073741836" astParent="000001EE531B9D20"/>
+    <token id="000001EE531B9F60" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="22" str="." scope="000001EE52D34610" exprId="1073741855" astParent="000001EE531BB0A0" astOperand1="000001EE531B9D20" astOperand2="000001EE531BA6E0" originalName="->"/>
+    <token id="000001EE531BA6E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="24" str="writeColor" scope="000001EE52D34610" type="name" varId="13" exprId="1073741837" astParent="000001EE531B9F60"/>
+    <token id="000001EE531BB0A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="35" str="=" scope="000001EE52D34610" type="op" isAssignmentOp="true" exprId="1073741856" astOperand1="000001EE531B9F60" astOperand2="000001EE531BA9E0"/>
+    <token id="000001EE531BA800" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="37" str="lePixelBufferGet_Unsafe" scope="000001EE52D34610" type="name" astParent="000001EE531BA9E0"/>
+    <token id="000001EE531BA9E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="60" str="(" scope="000001EE52D34610" link="000001EE531BB100" exprId="1073741857" astParent="000001EE531BB0A0" astOperand1="000001EE531BA800" astOperand2="000001EE531BC840"/>
+    <token id="000001EE531BAE00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="61" str="&amp;" scope="000001EE52D34610" type="op" exprId="1073741858" values="000001EE5534F840" astParent="000001EE531BC4E0" astOperand1="000001EE531BB820"/>
+    <token id="000001EE531BA1A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="62" str="internalReadStage" scope="000001EE52D34610" type="name" varId="4" exprId="4" astParent="000001EE531BAE60"/>
+    <token id="000001EE531BAE60" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="79" str="." scope="000001EE52D34610" exprId="22" astParent="000001EE531BAF20" astOperand1="000001EE531BA1A0" astOperand2="000001EE531BA4A0"/>
+    <token id="000001EE531BA4A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="80" str="base" scope="000001EE52D34610" type="name" varId="7" exprId="7" astParent="000001EE531BAE60"/>
+    <token id="000001EE531BAF20" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="84" str="." scope="000001EE52D34610" exprId="23" astParent="000001EE531B9B40" astOperand1="000001EE531BAE60" astOperand2="000001EE531B9AE0"/>
+    <token id="000001EE531B9AE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="85" str="state" scope="000001EE52D34610" type="name" varId="8" exprId="8" astParent="000001EE531BAF20"/>
+    <token id="000001EE531B9B40" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="90" str="." scope="000001EE52D34610" exprId="1073741861" astParent="000001EE531BB820" astOperand1="000001EE531BAF20" astOperand2="000001EE531BBA00" originalName="->"/>
+    <token id="000001EE531BBA00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="92" str="source" scope="000001EE52D34610" type="name" varId="14" exprId="1073741838" astParent="000001EE531B9B40"/>
+    <token id="000001EE531BB820" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="98" str="." scope="000001EE52D34610" exprId="1073741862" astParent="000001EE531BAE00" astOperand1="000001EE531B9B40" astOperand2="000001EE531BBBE0" originalName="->"/>
+    <token id="000001EE531BBBE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="100" str="buffer" scope="000001EE52D34610" type="name" varId="15" exprId="1073741839" astParent="000001EE531BB820"/>
+    <token id="000001EE531BC4E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="48" column="106" str="," scope="000001EE52D34610" astParent="000001EE531BC840" astOperand1="000001EE531BAE00" astOperand2="000001EE531BBD00"/>
+    <token id="000001EE531BBC40" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="49" column="61" str="op" scope="000001EE52D34610" type="name" varId="6" exprId="6" variable="000001EE52D36080" values="000001EE5534F420" astParent="000001EE531BBD00"/>
+    <token id="000001EE531BBD00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="49" column="63" str="." scope="000001EE52D34610" exprId="1073741863" astParent="000001EE531BC4E0" astOperand1="000001EE531BBC40" astOperand2="000001EE531BB280" originalName="->"/>
+    <token id="000001EE531BB280" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="49" column="65" str="x" scope="000001EE52D34610" type="name" varId="16" exprId="1073741840" astParent="000001EE531BBD00"/>
+    <token id="000001EE531BC840" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="49" column="66" str="," scope="000001EE52D34610" astParent="000001EE531BA9E0" astOperand1="000001EE531BC4E0" astOperand2="000001EE531BC8A0"/>
+    <token id="000001EE531BC5A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="50" column="61" str="op" scope="000001EE52D34610" type="name" varId="6" exprId="6" variable="000001EE52D36080" values="000001EE5534F700" astParent="000001EE531BC8A0"/>
+    <token id="000001EE531BC8A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="50" column="63" str="." scope="000001EE52D34610" exprId="1073741864" astParent="000001EE531BC840" astOperand1="000001EE531BC5A0" astOperand2="000001EE531BC7E0" originalName="->"/>
+    <token id="000001EE531BC7E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="50" column="65" str="y" scope="000001EE52D34610" type="name" varId="17" exprId="1073741841" astParent="000001EE531BC8A0"/>
+    <token id="000001EE531BB100" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="50" column="66" str=")" scope="000001EE52D34610" link="000001EE531BA9E0"/>
+    <token id="000001EE531BBE20" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="50" column="67" str=";" scope="000001EE52D34610"/>
+    <token id="000001EE531BB2E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="52" column="5" str="return" scope="000001EE52D34610" type="name" astOperand1="000001EE531BBE80"/>
+    <token id="000001EE531BBE80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="52" column="12" str="LE_SUCCESS" scope="000001EE52D34610" type="name" astParent="000001EE531BB2E0"/>
+    <token id="000001EE531BBF40" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="52" column="22" str=";" scope="000001EE52D34610"/>
+    <token id="000001EE531BB4C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="53" column="1" str="}" scope="000001EE52D34610" link="000001EE531B6BA0"/>
+    <token id="000001EE531BB520" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="55" column="1" str="leResult" scope="000001EE52D33E90" type="name"/>
+    <token id="000001EE531BC000" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="55" column="10" str="_leMonoImageDecoder_ReadStage_Internal" scope="000001EE52D33E90" type="name" function="000001EE557DB280"/>
+    <token id="000001EE531BCD80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="55" column="48" str="(" scope="000001EE52D33E90" link="000001EE531BDC80"/>
+    <token id="000001EE531BDC20" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="55" column="49" str="leMonoDecodeState" scope="000001EE52D33E90" type="name" astParent="000001EE531BD860"/>
+    <token id="000001EE531BD860" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="55" column="66" str="*" scope="000001EE52D33E90" type="op" isArithmeticalOp="true" astOperand1="000001EE531BDC20" astOperand2="000001EE531BD080"/>
+    <token id="000001EE531BD080" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="55" column="68" str="state" scope="000001EE52D33E90" type="name" varId="18" exprId="18" variable="000001EE531BE7C0" astParent="000001EE531BD860"/>
+    <token id="000001EE531BDC80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="55" column="73" str=")" scope="000001EE52D33E90" link="000001EE531BCD80"/>
+    <token id="000001EE531BCA20" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="56" column="1" str="{" scope="000001EE52D349D0" link="000001EE531BE1C0"/>
+    <token id="000001EE531BD7A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="5" str="memset" scope="000001EE52D349D0" type="name" astParent="000001EE531BD200"/>
+    <token id="000001EE531BD200" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="11" str="(" scope="000001EE52D349D0" link="000001EE531BCC00" exprId="1073741865" astOperand1="000001EE531BD7A0" astOperand2="000001EE531BCBA0" valueType-type="void" valueType-pointer="1" valueType-reference="None" valueType-originalTypeName="void *"/>
+    <token id="000001EE531BCF00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="12" str="&amp;" scope="000001EE52D349D0" type="op" exprId="42" values="000001EE5534F580" astParent="000001EE531BC960" astOperand1="000001EE531BCAE0"/>
+    <token id="000001EE531BCAE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="13" str="internalReadStage" scope="000001EE52D349D0" type="name" varId="4" exprId="4" astParent="000001EE531BCF00"/>
+    <token id="000001EE531BC960" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="30" str="," scope="000001EE52D349D0" astParent="000001EE531BCBA0" astOperand1="000001EE531BCF00" astOperand2="000001EE531BCB40"/>
+    <token id="000001EE531BCB40" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="32" str="0" scope="000001EE52D349D0" type="number" isInt="true" values="000001EE5534F340" astParent="000001EE531BC960" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531BCBA0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="33" str="," scope="000001EE52D349D0" astParent="000001EE531BD200" astOperand1="000001EE531BC960" astOperand2="000001EE531BDEC0"/>
+    <token id="000001EE531BDE60" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="35" str="sizeof" scope="000001EE52D349D0" type="name" astParent="000001EE531BDEC0"/>
+    <token id="000001EE531BDEC0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="41" str="(" scope="000001EE52D349D0" link="000001EE531BD3E0" exprId="1073741867" values="000001EE5534F760" astParent="000001EE531BCBA0" astOperand1="000001EE531BDE60" astOperand2="000001EE531BCFC0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE531BCFC0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="42" str="internalReadStage" scope="000001EE52D349D0" type="name" varId="4" exprId="4" astParent="000001EE531BDEC0"/>
+    <token id="000001EE531BD3E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="59" str=")" scope="000001EE52D349D0" link="000001EE531BDEC0"/>
+    <token id="000001EE531BCC00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="60" str=")" scope="000001EE52D349D0" link="000001EE531BD200"/>
+    <token id="000001EE531BD0E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="57" column="61" str=";" scope="000001EE52D349D0"/>
+    <token id="000001EE531BD4A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="62" column="5" str="internalReadStage" scope="000001EE52D349D0" type="name" varId="4" exprId="4" astParent="000001EE531BCDE0"/>
+    <token id="000001EE531BCDE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="62" column="22" str="." scope="000001EE52D349D0" exprId="44" astParent="000001EE531BDCE0" astOperand1="000001EE531BD4A0" astOperand2="000001EE531BD620"/>
+    <token id="000001EE531BD620" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="62" column="23" str="base" scope="000001EE52D349D0" type="name" varId="7" exprId="7" astParent="000001EE531BCDE0"/>
+    <token id="000001EE531BDCE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="62" column="27" str="." scope="000001EE52D349D0" exprId="1073741869" astParent="000001EE531BD140" astOperand1="000001EE531BCDE0" astOperand2="000001EE531BCEA0"/>
+    <token id="000001EE531BCEA0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="62" column="28" str="state" scope="000001EE52D349D0" type="name" varId="8" exprId="1073741832" astParent="000001EE531BDCE0"/>
+    <token id="000001EE531BD140" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="62" column="34" str="=" scope="000001EE52D349D0" type="op" isAssignmentOp="true" exprId="1073741870" astOperand1="000001EE531BDCE0" astOperand2="000001EE531BDE00"/>
+    <token id="000001EE531BDE00" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="62" column="36" str="state" scope="000001EE52D349D0" type="name" varId="18" exprId="18" variable="000001EE531BE7C0" astParent="000001EE531BD140"/>
+    <token id="000001EE531BDF20" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="62" column="41" str=";" scope="000001EE52D349D0"/>
+    <token id="000001EE531BDF80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="5" str="internalReadStage" scope="000001EE52D349D0" type="name" varId="4" exprId="4" astParent="000001EE531BD1A0"/>
+    <token id="000001EE531BD1A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="22" str="." scope="000001EE52D349D0" exprId="44" astParent="000001EE531BD740" astOperand1="000001EE531BDF80" astOperand2="000001EE531BD6E0"/>
+    <token id="000001EE531BD6E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="23" str="base" scope="000001EE52D349D0" type="name" varId="7" exprId="7" astParent="000001EE531BD1A0"/>
+    <token id="000001EE531BD740" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="27" str="." scope="000001EE52D349D0" exprId="1073741872" astParent="000001EE531BD8C0" astOperand1="000001EE531BD1A0" astOperand2="000001EE531BD800"/>
+    <token id="000001EE531BD800" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="28" str="exec" scope="000001EE52D349D0" type="name" varId="19" exprId="1073741843" astParent="000001EE531BD740"/>
+    <token id="000001EE531BD8C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="33" str="=" scope="000001EE52D349D0" type="op" isAssignmentOp="true" exprId="1073741873" astOperand1="000001EE531BD740" astOperand2="000001EE531BDDA0"/>
+    <token id="000001EE531BDDA0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="35" str="(" scope="000001EE52D349D0" isCast="true" link="000001EE531BE4C0" exprId="1073741874" astParent="000001EE531BD8C0" astOperand1="000001EE531BF4E0"/>
+    <token id="000001EE531BEFA0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="36" str="leResult" scope="000001EE52D349D0" type="name"/>
+    <token id="000001EE531BEDC0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="45" str="*" scope="000001EE52D349D0" type="op" isArithmeticalOp="true" exprId="51"/>
+    <token id="000001EE531BE4C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="74" str=")" scope="000001EE52D349D0" link="000001EE531BDDA0"/>
+    <token id="000001EE531BF4E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="76" str="stage_decode" scope="000001EE52D349D0" type="name" function="000001EE557DC040" astParent="000001EE531BDDA0"/>
+    <token id="000001EE531BE8E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="63" column="88" str=";" scope="000001EE52D349D0"/>
+    <token id="000001EE531BEE80" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="5" str="_leMonoImageDecoder_InjectStage" scope="000001EE52D349D0" type="name" function="000001EE557DB960" astParent="000001EE531BF660"/>
+    <token id="000001EE531BF660" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="36" str="(" scope="000001EE52D349D0" link="000001EE531BF300" exprId="1073741876" astOperand1="000001EE531BEE80" astOperand2="000001EE531BF420" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531BE6A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="37" str="state" scope="000001EE52D349D0" type="name" varId="18" exprId="18" variable="000001EE531BE7C0" astParent="000001EE531BF420"/>
+    <token id="000001EE531BF420" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="42" str="," scope="000001EE52D349D0" astParent="000001EE531BF660" astOperand1="000001EE531BE6A0" astOperand2="000001EE531BF7E0"/>
+    <token id="000001EE531BF7E0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="44" str="(" scope="000001EE52D349D0" isCast="true" link="000001EE531BF8A0" exprId="1073741877" values="000001EE5534F6C0" astParent="000001EE531BF420" astOperand1="000001EE531BF6C0" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531BF5A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="45" str="void" scope="000001EE52D349D0" type="name"/>
+    <token id="000001EE531BE160" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="49" str="*" scope="000001EE52D349D0" type="op" isArithmeticalOp="true" exprId="51"/>
+    <token id="000001EE531BF8A0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="50" str=")" scope="000001EE52D349D0" link="000001EE531BF7E0"/>
+    <token id="000001EE531BF6C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="51" str="&amp;" scope="000001EE52D349D0" type="op" exprId="42" values="000001EE5534F5C0" astParent="000001EE531BF7E0" astOperand1="000001EE531BF540"/>
+    <token id="000001EE531BF540" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="52" str="internalReadStage" scope="000001EE52D349D0" type="name" varId="4" exprId="4" astParent="000001EE531BF6C0"/>
+    <token id="000001EE531BF300" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="69" str=")" scope="000001EE52D349D0" link="000001EE531BF660"/>
+    <token id="000001EE531BE760" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="65" column="70" str=";" scope="000001EE52D349D0"/>
+    <token id="000001EE531BE640" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="67" column="5" str="return" scope="000001EE52D349D0" type="name" astOperand1="000001EE531BF600"/>
+    <token id="000001EE531BF600" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="67" column="12" str="LE_SUCCESS" scope="000001EE52D349D0" type="name" astParent="000001EE531BE640"/>
+    <token id="000001EE531BEBE0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="67" column="22" str=";" scope="000001EE52D349D0"/>
+    <token id="000001EE531BE1C0" file="../src/config/default/gfx/legato/image/mono/legato_imagedecoder_mono_read_internal.c" linenr="68" column="1" str="}" scope="000001EE52D349D0" link="000001EE531BCA20"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52D33E90" type="Global">
+      <functionList>
+        <function id="000001EE557DB960" token="0000000000000000" tokenDef="000001EE531B5D60" name="_leMonoImageDecoder_InjectStage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5558BDE0"/>
+          <arg nr="2" variable="000001EE5558BE38"/>
+        </function>
+        <function id="000001EE557DC040" token="000001EE531B7680" tokenDef="000001EE531B7680" name="stage_decode" type="Function" access="Public" isStatic="true">
+          <arg nr="1" variable="000001EE531BED00"/>
+        </function>
+        <function id="000001EE557DB280" token="000001EE531BC000" tokenDef="000001EE531BC000" name="_leMonoImageDecoder_ReadStage_Internal" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531BE7C0"/>
+        </function>
+      </functionList>
+    </scope>
+    <scope id="000001EE52D34C50" type="Struct" className="InternalReadStage" bodyStart="000001EE531B60C0" bodyEnd="000001EE531B6120" nestedIn="000001EE52D33E90" definedType="000001EE52E58FA0">
+      <varlist>
+        <var id="000001EE52D35DE0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE52D34610" type="Function" className="stage_decode" bodyStart="000001EE531B6BA0" bodyEnd="000001EE531BB4C0" nestedIn="000001EE52D33E90" function="000001EE557DC040">
+      <varlist>
+        <var id="000001EE52D36080"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE52D349D0" type="Function" className="_leMonoImageDecoder_ReadStage_Internal" bodyStart="000001EE531BCA20" bodyEnd="000001EE531BE1C0" nestedIn="000001EE52D33E90" function="000001EE557DB280"/>
+  </scopes>
+  <types>
+    <type id="000001EE52E58FA0" classScope="000001EE52D34C50"/>
+  </types>
+  <variables>
+    <var id="000001EE52D35DE0" nameToken="000001EE531B5CA0" typeStartToken="000001EE531B5340" typeEndToken="000001EE531B5340" access="Public" scope="000001EE52D34C50" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D36080" nameToken="000001EE531B6D20" typeStartToken="000001EE531B7080" typeEndToken="000001EE531B6CC0" access="Local" scope="000001EE52D34610" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531BE7C0" nameToken="000001EE531BD080" typeStartToken="000001EE531BDC20" typeEndToken="000001EE531BD860" access="Argument" scope="000001EE52D349D0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531BED00" nameToken="000001EE531B6AE0" typeStartToken="000001EE531B6F00" typeEndToken="000001EE531B6A20" access="Argument" scope="000001EE52D34610" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5558BDE0" nameToken="000001EE531B5BE0" typeStartToken="000001EE531B5580" typeEndToken="000001EE531B5B80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5558BE38" nameToken="000001EE531B5C40" typeStartToken="000001EE531B58E0" typeEndToken="000001EE531B51C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE5534F2E0">
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F860">
+      <value lifetime="000001EE531B7320" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F840">
+      <value lifetime="000001EE531B9AE0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F420">
+      <value lifetime="000001EE531B7320" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F700">
+      <value lifetime="000001EE531B7320" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F580">
+      <value lifetime="000001EE531BCAE0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F340">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5534F760">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F6C0">
+      <value lifetime="000001EE531BF540" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F5C0">
+      <value lifetime="000001EE531BF540" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

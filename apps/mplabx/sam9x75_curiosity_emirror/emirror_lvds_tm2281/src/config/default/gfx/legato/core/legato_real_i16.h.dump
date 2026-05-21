@@ -1,0 +1,980 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/core/legato_real_i16.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="#"/>
+    <tok fileIndex="0" linenr="1" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="1" column="9" str="LE_REALI16_H"/>
+    <tok fileIndex="0" linenr="2" column="1" str="#"/>
+    <tok fileIndex="0" linenr="2" column="2" str="define"/>
+    <tok fileIndex="0" linenr="2" column="9" str="LE_REALI16_H"/>
+    <tok fileIndex="0" linenr="4" column="1" str="#"/>
+    <tok fileIndex="0" linenr="4" column="2" str="include"/>
+    <tok fileIndex="0" linenr="4" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="6" column="1" str="#"/>
+    <tok fileIndex="0" linenr="6" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="6" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="7" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="7" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="7" column="12" str="{"/>
+    <tok fileIndex="0" linenr="8" column="1" str="#"/>
+    <tok fileIndex="0" linenr="8" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="10" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="10" column="9" str="int32_t"/>
+    <tok fileIndex="0" linenr="10" column="17" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="10" column="27" str=";"/>
+    <tok fileIndex="0" linenr="11" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="11" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="11" column="18" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="11" column="27" str=";"/>
+    <tok fileIndex="0" linenr="13" column="1" str="#"/>
+    <tok fileIndex="0" linenr="13" column="2" str="define"/>
+    <tok fileIndex="0" linenr="13" column="9" str="LE_REAL_I16_ONE"/>
+    <tok fileIndex="0" linenr="13" column="40" str="("/>
+    <tok fileIndex="0" linenr="13" column="41" str="("/>
+    <tok fileIndex="0" linenr="13" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="13" column="52" str=")"/>
+    <tok fileIndex="0" linenr="13" column="53" str="0x10000"/>
+    <tok fileIndex="0" linenr="13" column="60" str=")"/>
+    <tok fileIndex="0" linenr="14" column="1" str="#"/>
+    <tok fileIndex="0" linenr="14" column="2" str="define"/>
+    <tok fileIndex="0" linenr="14" column="9" str="LE_REAL_I16_TWO"/>
+    <tok fileIndex="0" linenr="14" column="40" str="("/>
+    <tok fileIndex="0" linenr="14" column="41" str="("/>
+    <tok fileIndex="0" linenr="14" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="14" column="52" str=")"/>
+    <tok fileIndex="0" linenr="14" column="53" str="0x20000"/>
+    <tok fileIndex="0" linenr="14" column="60" str=")"/>
+    <tok fileIndex="0" linenr="15" column="1" str="#"/>
+    <tok fileIndex="0" linenr="15" column="2" str="define"/>
+    <tok fileIndex="0" linenr="15" column="9" str="LE_REAL_I16_ONE_OVER_TWO"/>
+    <tok fileIndex="0" linenr="15" column="40" str="("/>
+    <tok fileIndex="0" linenr="15" column="41" str="("/>
+    <tok fileIndex="0" linenr="15" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="15" column="52" str=")"/>
+    <tok fileIndex="0" linenr="15" column="53" str="0x8000"/>
+    <tok fileIndex="0" linenr="15" column="59" str=")"/>
+    <tok fileIndex="0" linenr="16" column="1" str="#"/>
+    <tok fileIndex="0" linenr="16" column="2" str="define"/>
+    <tok fileIndex="0" linenr="16" column="9" str="LE_REAL_I16_ONE_OVER_FOUR"/>
+    <tok fileIndex="0" linenr="16" column="40" str="("/>
+    <tok fileIndex="0" linenr="16" column="41" str="("/>
+    <tok fileIndex="0" linenr="16" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="16" column="52" str=")"/>
+    <tok fileIndex="0" linenr="16" column="53" str="0x4000"/>
+    <tok fileIndex="0" linenr="16" column="59" str=")"/>
+    <tok fileIndex="0" linenr="17" column="1" str="#"/>
+    <tok fileIndex="0" linenr="17" column="2" str="define"/>
+    <tok fileIndex="0" linenr="17" column="9" str="LE_REAL_I16_ONE_OVER_THREE"/>
+    <tok fileIndex="0" linenr="17" column="40" str="("/>
+    <tok fileIndex="0" linenr="17" column="41" str="("/>
+    <tok fileIndex="0" linenr="17" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="17" column="52" str=")"/>
+    <tok fileIndex="0" linenr="17" column="53" str="0x5555"/>
+    <tok fileIndex="0" linenr="17" column="59" str=")"/>
+    <tok fileIndex="0" linenr="18" column="1" str="#"/>
+    <tok fileIndex="0" linenr="18" column="2" str="define"/>
+    <tok fileIndex="0" linenr="18" column="9" str="LE_REAL_I16_ONE_OVER_FIVE"/>
+    <tok fileIndex="0" linenr="18" column="40" str="("/>
+    <tok fileIndex="0" linenr="18" column="41" str="("/>
+    <tok fileIndex="0" linenr="18" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="18" column="52" str=")"/>
+    <tok fileIndex="0" linenr="18" column="53" str="0x3333"/>
+    <tok fileIndex="0" linenr="18" column="59" str=")"/>
+    <tok fileIndex="0" linenr="19" column="1" str="#"/>
+    <tok fileIndex="0" linenr="19" column="2" str="define"/>
+    <tok fileIndex="0" linenr="19" column="9" str="LE_REAL_I16_ONE_OVER_SIX"/>
+    <tok fileIndex="0" linenr="19" column="40" str="("/>
+    <tok fileIndex="0" linenr="19" column="41" str="("/>
+    <tok fileIndex="0" linenr="19" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="19" column="52" str=")"/>
+    <tok fileIndex="0" linenr="19" column="53" str="0x2AAA"/>
+    <tok fileIndex="0" linenr="19" column="59" str=")"/>
+    <tok fileIndex="0" linenr="20" column="1" str="#"/>
+    <tok fileIndex="0" linenr="20" column="2" str="define"/>
+    <tok fileIndex="0" linenr="20" column="9" str="LE_REAL_I16_ONE_OVER_NINE"/>
+    <tok fileIndex="0" linenr="20" column="40" str="("/>
+    <tok fileIndex="0" linenr="20" column="41" str="("/>
+    <tok fileIndex="0" linenr="20" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="20" column="52" str=")"/>
+    <tok fileIndex="0" linenr="20" column="53" str="0x1C71"/>
+    <tok fileIndex="0" linenr="20" column="59" str=")"/>
+    <tok fileIndex="0" linenr="21" column="1" str="#"/>
+    <tok fileIndex="0" linenr="21" column="2" str="define"/>
+    <tok fileIndex="0" linenr="21" column="9" str="LE_REAL_I16_ONE_OVER_16"/>
+    <tok fileIndex="0" linenr="21" column="40" str="("/>
+    <tok fileIndex="0" linenr="21" column="41" str="("/>
+    <tok fileIndex="0" linenr="21" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="21" column="52" str=")"/>
+    <tok fileIndex="0" linenr="21" column="53" str="0x1000"/>
+    <tok fileIndex="0" linenr="21" column="59" str=")"/>
+    <tok fileIndex="0" linenr="22" column="1" str="#"/>
+    <tok fileIndex="0" linenr="22" column="2" str="define"/>
+    <tok fileIndex="0" linenr="22" column="9" str="LE_REAL_I16_ONE_OVER_25"/>
+    <tok fileIndex="0" linenr="22" column="40" str="("/>
+    <tok fileIndex="0" linenr="22" column="41" str="("/>
+    <tok fileIndex="0" linenr="22" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="22" column="52" str=")"/>
+    <tok fileIndex="0" linenr="22" column="53" str="0xA3D"/>
+    <tok fileIndex="0" linenr="22" column="58" str=")"/>
+    <tok fileIndex="0" linenr="23" column="1" str="#"/>
+    <tok fileIndex="0" linenr="23" column="2" str="define"/>
+    <tok fileIndex="0" linenr="23" column="9" str="LE_REAL_I16_MINUS_ONE"/>
+    <tok fileIndex="0" linenr="23" column="40" str="("/>
+    <tok fileIndex="0" linenr="23" column="41" str="("/>
+    <tok fileIndex="0" linenr="23" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="23" column="52" str=")"/>
+    <tok fileIndex="0" linenr="23" column="53" str="0xFFFF0000"/>
+    <tok fileIndex="0" linenr="23" column="63" str=")"/>
+    <tok fileIndex="0" linenr="24" column="1" str="#"/>
+    <tok fileIndex="0" linenr="24" column="2" str="define"/>
+    <tok fileIndex="0" linenr="24" column="9" str="LE_REAL_I16_PI"/>
+    <tok fileIndex="0" linenr="24" column="40" str="("/>
+    <tok fileIndex="0" linenr="24" column="41" str="("/>
+    <tok fileIndex="0" linenr="24" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="24" column="52" str=")"/>
+    <tok fileIndex="0" linenr="24" column="53" str="0x3243F"/>
+    <tok fileIndex="0" linenr="24" column="60" str=")"/>
+    <tok fileIndex="0" linenr="25" column="1" str="#"/>
+    <tok fileIndex="0" linenr="25" column="2" str="define"/>
+    <tok fileIndex="0" linenr="25" column="9" str="LE_REAL_I16_PI_OVER_TWO"/>
+    <tok fileIndex="0" linenr="25" column="40" str="("/>
+    <tok fileIndex="0" linenr="25" column="41" str="("/>
+    <tok fileIndex="0" linenr="25" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="25" column="52" str=")"/>
+    <tok fileIndex="0" linenr="25" column="53" str="0x1921F"/>
+    <tok fileIndex="0" linenr="25" column="60" str=")"/>
+    <tok fileIndex="0" linenr="26" column="1" str="#"/>
+    <tok fileIndex="0" linenr="26" column="2" str="define"/>
+    <tok fileIndex="0" linenr="26" column="9" str="LE_REAL_I16_PI_OVER_FOUR"/>
+    <tok fileIndex="0" linenr="26" column="40" str="("/>
+    <tok fileIndex="0" linenr="26" column="41" str="("/>
+    <tok fileIndex="0" linenr="26" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="26" column="52" str=")"/>
+    <tok fileIndex="0" linenr="26" column="53" str="0xC90F"/>
+    <tok fileIndex="0" linenr="26" column="59" str=")"/>
+    <tok fileIndex="0" linenr="27" column="1" str="#"/>
+    <tok fileIndex="0" linenr="27" column="2" str="define"/>
+    <tok fileIndex="0" linenr="27" column="9" str="LE_REAL_I16_TWO_PI"/>
+    <tok fileIndex="0" linenr="27" column="40" str="("/>
+    <tok fileIndex="0" linenr="27" column="41" str="("/>
+    <tok fileIndex="0" linenr="27" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="27" column="52" str=")"/>
+    <tok fileIndex="0" linenr="27" column="53" str="0x6487E"/>
+    <tok fileIndex="0" linenr="27" column="60" str=")"/>
+    <tok fileIndex="0" linenr="28" column="1" str="#"/>
+    <tok fileIndex="0" linenr="28" column="2" str="define"/>
+    <tok fileIndex="0" linenr="28" column="9" str="LE_REAL_I16_THREE_PI_OVER_TWO"/>
+    <tok fileIndex="0" linenr="28" column="40" str="("/>
+    <tok fileIndex="0" linenr="28" column="41" str="("/>
+    <tok fileIndex="0" linenr="28" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="28" column="52" str=")"/>
+    <tok fileIndex="0" linenr="28" column="53" str="0x4B65F"/>
+    <tok fileIndex="0" linenr="28" column="60" str=")"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="define"/>
+    <tok fileIndex="0" linenr="29" column="9" str="LE_REAL_I16_FOUR_PI"/>
+    <tok fileIndex="0" linenr="29" column="40" str="("/>
+    <tok fileIndex="0" linenr="29" column="41" str="("/>
+    <tok fileIndex="0" linenr="29" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="29" column="52" str=")"/>
+    <tok fileIndex="0" linenr="29" column="53" str="0xC90FD"/>
+    <tok fileIndex="0" linenr="29" column="60" str=")"/>
+    <tok fileIndex="0" linenr="30" column="1" str="#"/>
+    <tok fileIndex="0" linenr="30" column="2" str="define"/>
+    <tok fileIndex="0" linenr="30" column="9" str="LE_REAL_I16_MINUS_PI"/>
+    <tok fileIndex="0" linenr="30" column="40" str="("/>
+    <tok fileIndex="0" linenr="30" column="41" str="("/>
+    <tok fileIndex="0" linenr="30" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="30" column="52" str=")"/>
+    <tok fileIndex="0" linenr="30" column="53" str="0xFFFCDBC1"/>
+    <tok fileIndex="0" linenr="30" column="63" str=")"/>
+    <tok fileIndex="0" linenr="31" column="1" str="#"/>
+    <tok fileIndex="0" linenr="31" column="2" str="define"/>
+    <tok fileIndex="0" linenr="31" column="9" str="LE_REAL_I16_MINUS_TWO_PI"/>
+    <tok fileIndex="0" linenr="31" column="40" str="("/>
+    <tok fileIndex="0" linenr="31" column="41" str="("/>
+    <tok fileIndex="0" linenr="31" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="31" column="52" str=")"/>
+    <tok fileIndex="0" linenr="31" column="53" str="0xFFF9B782"/>
+    <tok fileIndex="0" linenr="31" column="63" str=")"/>
+    <tok fileIndex="0" linenr="32" column="1" str="#"/>
+    <tok fileIndex="0" linenr="32" column="2" str="define"/>
+    <tok fileIndex="0" linenr="32" column="9" str="LE_REAL_I16_ONE_OVER_PI"/>
+    <tok fileIndex="0" linenr="32" column="40" str="("/>
+    <tok fileIndex="0" linenr="32" column="41" str="("/>
+    <tok fileIndex="0" linenr="32" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="32" column="52" str=")"/>
+    <tok fileIndex="0" linenr="32" column="53" str="0x517C"/>
+    <tok fileIndex="0" linenr="32" column="59" str=")"/>
+    <tok fileIndex="0" linenr="33" column="1" str="#"/>
+    <tok fileIndex="0" linenr="33" column="2" str="define"/>
+    <tok fileIndex="0" linenr="33" column="9" str="LE_REAL_I16_RADIANS"/>
+    <tok fileIndex="0" linenr="33" column="40" str="("/>
+    <tok fileIndex="0" linenr="33" column="41" str="("/>
+    <tok fileIndex="0" linenr="33" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="33" column="52" str=")"/>
+    <tok fileIndex="0" linenr="33" column="53" str="0x477"/>
+    <tok fileIndex="0" linenr="33" column="58" str=")"/>
+    <tok fileIndex="0" linenr="34" column="1" str="#"/>
+    <tok fileIndex="0" linenr="34" column="2" str="define"/>
+    <tok fileIndex="0" linenr="34" column="9" str="LE_REAL_I16_DEGREES"/>
+    <tok fileIndex="0" linenr="34" column="40" str="("/>
+    <tok fileIndex="0" linenr="34" column="41" str="("/>
+    <tok fileIndex="0" linenr="34" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="34" column="52" str=")"/>
+    <tok fileIndex="0" linenr="34" column="53" str="0x394BB8"/>
+    <tok fileIndex="0" linenr="34" column="61" str=")"/>
+    <tok fileIndex="0" linenr="35" column="1" str="#"/>
+    <tok fileIndex="0" linenr="35" column="2" str="define"/>
+    <tok fileIndex="0" linenr="35" column="9" str="LE_REAL_I16_360DEGREES"/>
+    <tok fileIndex="0" linenr="35" column="40" str="("/>
+    <tok fileIndex="0" linenr="35" column="41" str="("/>
+    <tok fileIndex="0" linenr="35" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="35" column="52" str=")"/>
+    <tok fileIndex="0" linenr="35" column="53" str="0x1680000"/>
+    <tok fileIndex="0" linenr="35" column="62" str=")"/>
+    <tok fileIndex="0" linenr="36" column="1" str="#"/>
+    <tok fileIndex="0" linenr="36" column="2" str="define"/>
+    <tok fileIndex="0" linenr="36" column="9" str="LE_REAL_I16_180DEGREES"/>
+    <tok fileIndex="0" linenr="36" column="40" str="("/>
+    <tok fileIndex="0" linenr="36" column="41" str="("/>
+    <tok fileIndex="0" linenr="36" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="36" column="52" str=")"/>
+    <tok fileIndex="0" linenr="36" column="53" str="0xB40000"/>
+    <tok fileIndex="0" linenr="36" column="61" str=")"/>
+    <tok fileIndex="0" linenr="37" column="1" str="#"/>
+    <tok fileIndex="0" linenr="37" column="2" str="define"/>
+    <tok fileIndex="0" linenr="37" column="9" str="LE_REAL_I16_90DEGREES"/>
+    <tok fileIndex="0" linenr="37" column="40" str="("/>
+    <tok fileIndex="0" linenr="37" column="41" str="("/>
+    <tok fileIndex="0" linenr="37" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="37" column="52" str=")"/>
+    <tok fileIndex="0" linenr="37" column="53" str="0x5A0000"/>
+    <tok fileIndex="0" linenr="37" column="61" str=")"/>
+    <tok fileIndex="0" linenr="38" column="1" str="#"/>
+    <tok fileIndex="0" linenr="38" column="2" str="define"/>
+    <tok fileIndex="0" linenr="38" column="9" str="LE_REAL_I16_EPSILON"/>
+    <tok fileIndex="0" linenr="38" column="40" str="("/>
+    <tok fileIndex="0" linenr="38" column="41" str="("/>
+    <tok fileIndex="0" linenr="38" column="42" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="38" column="52" str=")"/>
+    <tok fileIndex="0" linenr="38" column="53" str="0x8"/>
+    <tok fileIndex="0" linenr="38" column="56" str=")"/>
+    <tok fileIndex="0" linenr="39" column="1" str="#"/>
+    <tok fileIndex="0" linenr="39" column="2" str="define"/>
+    <tok fileIndex="0" linenr="39" column="9" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="39" column="40" str="16"/>
+    <tok fileIndex="0" linenr="40" column="1" str="#"/>
+    <tok fileIndex="0" linenr="40" column="2" str="define"/>
+    <tok fileIndex="0" linenr="40" column="9" str="LE_REAL_I16_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="40" column="40" str="("/>
+    <tok fileIndex="0" linenr="40" column="41" str="1"/>
+    <tok fileIndex="0" linenr="40" column="43" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="40" column="46" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="40" column="71" str=")"/>
+    <tok fileIndex="0" linenr="41" column="1" str="#"/>
+    <tok fileIndex="0" linenr="41" column="2" str="define"/>
+    <tok fileIndex="0" linenr="41" column="9" str="LE_REAL_I16_255"/>
+    <tok fileIndex="0" linenr="41" column="40" str="("/>
+    <tok fileIndex="0" linenr="41" column="41" str="255"/>
+    <tok fileIndex="0" linenr="41" column="45" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="41" column="48" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="41" column="73" str=")"/>
+    <tok fileIndex="0" linenr="42" column="1" str="#"/>
+    <tok fileIndex="0" linenr="42" column="2" str="define"/>
+    <tok fileIndex="0" linenr="42" column="9" str="LE_REAL_I16_MAX"/>
+    <tok fileIndex="0" linenr="42" column="40" str="("/>
+    <tok fileIndex="0" linenr="42" column="41" str="0x7FFFFFFF"/>
+    <tok fileIndex="0" linenr="42" column="51" str=")"/>
+    <tok fileIndex="0" linenr="43" column="1" str="#"/>
+    <tok fileIndex="0" linenr="43" column="2" str="define"/>
+    <tok fileIndex="0" linenr="43" column="9" str="LE_REAL_I16_MIN"/>
+    <tok fileIndex="0" linenr="43" column="40" str="("/>
+    <tok fileIndex="0" linenr="43" column="41" str="0x1"/>
+    <tok fileIndex="0" linenr="43" column="44" str=")"/>
+    <tok fileIndex="0" linenr="45" column="1" str="#"/>
+    <tok fileIndex="0" linenr="45" column="2" str="define"/>
+    <tok fileIndex="0" linenr="45" column="9" str="LE_REAL_I16_FROM_INT"/>
+    <tok fileIndex="0" linenr="45" column="29" str="("/>
+    <tok fileIndex="0" linenr="45" column="30" str="i"/>
+    <tok fileIndex="0" linenr="45" column="31" str=")"/>
+    <tok fileIndex="0" linenr="45" column="36" str="("/>
+    <tok fileIndex="0" linenr="45" column="37" str="("/>
+    <tok fileIndex="0" linenr="45" column="38" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="45" column="48" str=")"/>
+    <tok fileIndex="0" linenr="45" column="49" str="("/>
+    <tok fileIndex="0" linenr="45" column="50" str="("/>
+    <tok fileIndex="0" linenr="45" column="51" str="i"/>
+    <tok fileIndex="0" linenr="45" column="52" str=")"/>
+    <tok fileIndex="0" linenr="45" column="54" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="45" column="57" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="45" column="82" str=")"/>
+    <tok fileIndex="0" linenr="45" column="83" str=")"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="define"/>
+    <tok fileIndex="0" linenr="46" column="9" str="LE_REAL_I16_FROM_NEGINT"/>
+    <tok fileIndex="0" linenr="46" column="32" str="("/>
+    <tok fileIndex="0" linenr="46" column="33" str="i"/>
+    <tok fileIndex="0" linenr="46" column="34" str=")"/>
+    <tok fileIndex="0" linenr="46" column="36" str="("/>
+    <tok fileIndex="0" linenr="46" column="37" str="~"/>
+    <tok fileIndex="0" linenr="46" column="38" str="("/>
+    <tok fileIndex="0" linenr="46" column="39" str="("/>
+    <tok fileIndex="0" linenr="46" column="40" str="("/>
+    <tok fileIndex="0" linenr="46" column="41" str="("/>
+    <tok fileIndex="0" linenr="46" column="42" str="~"/>
+    <tok fileIndex="0" linenr="46" column="43" str="i"/>
+    <tok fileIndex="0" linenr="46" column="44" str=")"/>
+    <tok fileIndex="0" linenr="46" column="46" str="+"/>
+    <tok fileIndex="0" linenr="46" column="48" str="1"/>
+    <tok fileIndex="0" linenr="46" column="49" str=")"/>
+    <tok fileIndex="0" linenr="46" column="51" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="46" column="54" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="46" column="79" str=")"/>
+    <tok fileIndex="0" linenr="46" column="81" str="+"/>
+    <tok fileIndex="0" linenr="46" column="83" str="1"/>
+    <tok fileIndex="0" linenr="46" column="84" str=")"/>
+    <tok fileIndex="0" linenr="46" column="85" str=")"/>
+    <tok fileIndex="0" linenr="47" column="1" str="#"/>
+    <tok fileIndex="0" linenr="47" column="2" str="define"/>
+    <tok fileIndex="0" linenr="47" column="9" str="LE_REAL_I16_TO_INT"/>
+    <tok fileIndex="0" linenr="47" column="27" str="("/>
+    <tok fileIndex="0" linenr="47" column="28" str="r"/>
+    <tok fileIndex="0" linenr="47" column="29" str=")"/>
+    <tok fileIndex="0" linenr="47" column="36" str="("/>
+    <tok fileIndex="0" linenr="47" column="37" str="("/>
+    <tok fileIndex="0" linenr="47" column="38" str="r"/>
+    <tok fileIndex="0" linenr="47" column="39" str=")"/>
+    <tok fileIndex="0" linenr="47" column="41" str="&gt;&gt;"/>
+    <tok fileIndex="0" linenr="47" column="44" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="47" column="69" str=")"/>
+    <tok fileIndex="0" linenr="48" column="1" str="#"/>
+    <tok fileIndex="0" linenr="48" column="2" str="define"/>
+    <tok fileIndex="0" linenr="48" column="9" str="LE_REAL_I16_TO_NEGINT"/>
+    <tok fileIndex="0" linenr="48" column="30" str="("/>
+    <tok fileIndex="0" linenr="48" column="31" str="r"/>
+    <tok fileIndex="0" linenr="48" column="32" str=")"/>
+    <tok fileIndex="0" linenr="48" column="36" str="("/>
+    <tok fileIndex="0" linenr="48" column="37" str="~"/>
+    <tok fileIndex="0" linenr="48" column="38" str="("/>
+    <tok fileIndex="0" linenr="48" column="39" str="("/>
+    <tok fileIndex="0" linenr="48" column="40" str="("/>
+    <tok fileIndex="0" linenr="48" column="41" str="("/>
+    <tok fileIndex="0" linenr="48" column="42" str="~"/>
+    <tok fileIndex="0" linenr="48" column="43" str="i"/>
+    <tok fileIndex="0" linenr="48" column="44" str=")"/>
+    <tok fileIndex="0" linenr="48" column="46" str="+"/>
+    <tok fileIndex="0" linenr="48" column="48" str="1"/>
+    <tok fileIndex="0" linenr="48" column="49" str=")"/>
+    <tok fileIndex="0" linenr="48" column="51" str="&gt;&gt;"/>
+    <tok fileIndex="0" linenr="48" column="54" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="48" column="79" str=")"/>
+    <tok fileIndex="0" linenr="48" column="81" str="+"/>
+    <tok fileIndex="0" linenr="48" column="83" str="1"/>
+    <tok fileIndex="0" linenr="48" column="84" str=")"/>
+    <tok fileIndex="0" linenr="48" column="85" str=")"/>
+    <tok fileIndex="0" linenr="49" column="1" str="#"/>
+    <tok fileIndex="0" linenr="49" column="2" str="define"/>
+    <tok fileIndex="0" linenr="49" column="9" str="LE_REAL_I16_FROM_FLOAT"/>
+    <tok fileIndex="0" linenr="49" column="31" str="("/>
+    <tok fileIndex="0" linenr="49" column="32" str="f"/>
+    <tok fileIndex="0" linenr="49" column="33" str=")"/>
+    <tok fileIndex="0" linenr="49" column="36" str="("/>
+    <tok fileIndex="0" linenr="49" column="37" str="("/>
+    <tok fileIndex="0" linenr="49" column="38" str="int32_t"/>
+    <tok fileIndex="0" linenr="49" column="45" str=")"/>
+    <tok fileIndex="0" linenr="49" column="46" str="("/>
+    <tok fileIndex="0" linenr="49" column="47" str="f"/>
+    <tok fileIndex="0" linenr="49" column="49" str="*"/>
+    <tok fileIndex="0" linenr="49" column="51" str="LE_REAL_I16_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="49" column="75" str=")"/>
+    <tok fileIndex="0" linenr="49" column="76" str=")"/>
+    <tok fileIndex="0" linenr="50" column="1" str="#"/>
+    <tok fileIndex="0" linenr="50" column="2" str="define"/>
+    <tok fileIndex="0" linenr="50" column="9" str="LE_REAL_I16_TO_FLOAT"/>
+    <tok fileIndex="0" linenr="50" column="29" str="("/>
+    <tok fileIndex="0" linenr="50" column="30" str="r"/>
+    <tok fileIndex="0" linenr="50" column="31" str=")"/>
+    <tok fileIndex="0" linenr="50" column="36" str="("/>
+    <tok fileIndex="0" linenr="50" column="37" str="("/>
+    <tok fileIndex="0" linenr="50" column="38" str="float"/>
+    <tok fileIndex="0" linenr="50" column="43" str=")"/>
+    <tok fileIndex="0" linenr="50" column="44" str="r"/>
+    <tok fileIndex="0" linenr="50" column="46" str="/"/>
+    <tok fileIndex="0" linenr="50" column="48" str="LE_REAL_I16_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="50" column="72" str=")"/>
+    <tok fileIndex="0" linenr="51" column="1" str="//#define LE_REAL_I16_FROM_U8(u)     ((u) &lt;&lt; (LE_REAL_I16_FRACTION_BITS - LE_REAL_U8_FRACTION_BITS))"/>
+    <tok fileIndex="0" linenr="52" column="1" str="#"/>
+    <tok fileIndex="0" linenr="52" column="2" str="define"/>
+    <tok fileIndex="0" linenr="52" column="9" str="LE_REAL_I16_TO_U8"/>
+    <tok fileIndex="0" linenr="52" column="26" str="("/>
+    <tok fileIndex="0" linenr="52" column="27" str="u"/>
+    <tok fileIndex="0" linenr="52" column="28" str=")"/>
+    <tok fileIndex="0" linenr="52" column="36" str="("/>
+    <tok fileIndex="0" linenr="52" column="37" str="("/>
+    <tok fileIndex="0" linenr="52" column="38" str="u"/>
+    <tok fileIndex="0" linenr="52" column="39" str=")"/>
+    <tok fileIndex="0" linenr="52" column="41" str="&gt;&gt;"/>
+    <tok fileIndex="0" linenr="52" column="44" str="("/>
+    <tok fileIndex="0" linenr="52" column="45" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="52" column="71" str="-"/>
+    <tok fileIndex="0" linenr="52" column="73" str="LE_REAL_U8_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="52" column="97" str=")"/>
+    <tok fileIndex="0" linenr="52" column="98" str=")"/>
+    <tok fileIndex="0" linenr="53" column="1" str="#"/>
+    <tok fileIndex="0" linenr="53" column="2" str="define"/>
+    <tok fileIndex="0" linenr="53" column="9" str="LE_REAL_I16_EQUALS"/>
+    <tok fileIndex="0" linenr="53" column="27" str="("/>
+    <tok fileIndex="0" linenr="53" column="28" str="l"/>
+    <tok fileIndex="0" linenr="53" column="29" str=","/>
+    <tok fileIndex="0" linenr="53" column="31" str="r"/>
+    <tok fileIndex="0" linenr="53" column="32" str=")"/>
+    <tok fileIndex="0" linenr="53" column="36" str="("/>
+    <tok fileIndex="0" linenr="53" column="37" str="("/>
+    <tok fileIndex="0" linenr="53" column="38" str="("/>
+    <tok fileIndex="0" linenr="53" column="39" str="l"/>
+    <tok fileIndex="0" linenr="53" column="40" str=")"/>
+    <tok fileIndex="0" linenr="53" column="42" str="&gt;="/>
+    <tok fileIndex="0" linenr="53" column="45" str="("/>
+    <tok fileIndex="0" linenr="53" column="46" str="r"/>
+    <tok fileIndex="0" linenr="53" column="47" str=")"/>
+    <tok fileIndex="0" linenr="53" column="49" str="-"/>
+    <tok fileIndex="0" linenr="53" column="51" str="LE_REAL_I16_EPSILON"/>
+    <tok fileIndex="0" linenr="53" column="70" str=")"/>
+    <tok fileIndex="0" linenr="53" column="72" str="&amp;&amp;"/>
+    <tok fileIndex="0" linenr="53" column="75" str="("/>
+    <tok fileIndex="0" linenr="53" column="76" str="("/>
+    <tok fileIndex="0" linenr="53" column="77" str="l"/>
+    <tok fileIndex="0" linenr="53" column="78" str=")"/>
+    <tok fileIndex="0" linenr="53" column="80" str="&lt;="/>
+    <tok fileIndex="0" linenr="53" column="83" str="("/>
+    <tok fileIndex="0" linenr="53" column="84" str="r"/>
+    <tok fileIndex="0" linenr="53" column="85" str=")"/>
+    <tok fileIndex="0" linenr="53" column="87" str="+"/>
+    <tok fileIndex="0" linenr="53" column="89" str="LE_REAL_I16_EPSILON"/>
+    <tok fileIndex="0" linenr="53" column="108" str=")"/>
+    <tok fileIndex="0" linenr="53" column="109" str=")"/>
+    <tok fileIndex="0" linenr="54" column="1" str="#"/>
+    <tok fileIndex="0" linenr="54" column="2" str="define"/>
+    <tok fileIndex="0" linenr="54" column="9" str="LE_REAL_I16_MULTIPLY"/>
+    <tok fileIndex="0" linenr="54" column="29" str="("/>
+    <tok fileIndex="0" linenr="54" column="30" str="l"/>
+    <tok fileIndex="0" linenr="54" column="31" str=","/>
+    <tok fileIndex="0" linenr="54" column="33" str="r"/>
+    <tok fileIndex="0" linenr="54" column="34" str=")"/>
+    <tok fileIndex="0" linenr="54" column="36" str="("/>
+    <tok fileIndex="0" linenr="54" column="37" str="("/>
+    <tok fileIndex="0" linenr="54" column="38" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="54" column="48" str=")"/>
+    <tok fileIndex="0" linenr="54" column="49" str="("/>
+    <tok fileIndex="0" linenr="54" column="50" str="("/>
+    <tok fileIndex="0" linenr="54" column="51" str="("/>
+    <tok fileIndex="0" linenr="54" column="52" str="("/>
+    <tok fileIndex="0" linenr="54" column="53" str="int64_t"/>
+    <tok fileIndex="0" linenr="54" column="60" str=")"/>
+    <tok fileIndex="0" linenr="54" column="61" str="("/>
+    <tok fileIndex="0" linenr="54" column="62" str="l"/>
+    <tok fileIndex="0" linenr="54" column="63" str=")"/>
+    <tok fileIndex="0" linenr="54" column="65" str="*"/>
+    <tok fileIndex="0" linenr="54" column="67" str="("/>
+    <tok fileIndex="0" linenr="54" column="68" str="int64_t"/>
+    <tok fileIndex="0" linenr="54" column="75" str=")"/>
+    <tok fileIndex="0" linenr="54" column="76" str="("/>
+    <tok fileIndex="0" linenr="54" column="77" str="r"/>
+    <tok fileIndex="0" linenr="54" column="78" str=")"/>
+    <tok fileIndex="0" linenr="54" column="79" str=")"/>
+    <tok fileIndex="0" linenr="54" column="81" str="/"/>
+    <tok fileIndex="0" linenr="54" column="83" str="LE_REAL_I16_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="54" column="107" str=")"/>
+    <tok fileIndex="0" linenr="54" column="108" str=")"/>
+    <tok fileIndex="0" linenr="54" column="109" str=")"/>
+    <tok fileIndex="0" linenr="55" column="1" str="#"/>
+    <tok fileIndex="0" linenr="55" column="2" str="define"/>
+    <tok fileIndex="0" linenr="55" column="9" str="LE_REAL_I16_DIVIDE"/>
+    <tok fileIndex="0" linenr="55" column="27" str="("/>
+    <tok fileIndex="0" linenr="55" column="28" str="l"/>
+    <tok fileIndex="0" linenr="55" column="29" str=","/>
+    <tok fileIndex="0" linenr="55" column="31" str="r"/>
+    <tok fileIndex="0" linenr="55" column="32" str=")"/>
+    <tok fileIndex="0" linenr="55" column="36" str="("/>
+    <tok fileIndex="0" linenr="55" column="37" str="("/>
+    <tok fileIndex="0" linenr="55" column="38" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="55" column="48" str=")"/>
+    <tok fileIndex="0" linenr="55" column="49" str="("/>
+    <tok fileIndex="0" linenr="55" column="50" str="("/>
+    <tok fileIndex="0" linenr="55" column="51" str="("/>
+    <tok fileIndex="0" linenr="55" column="52" str="int64_t"/>
+    <tok fileIndex="0" linenr="55" column="59" str=")"/>
+    <tok fileIndex="0" linenr="55" column="60" str="("/>
+    <tok fileIndex="0" linenr="55" column="61" str="l"/>
+    <tok fileIndex="0" linenr="55" column="62" str=")"/>
+    <tok fileIndex="0" linenr="55" column="64" str="*"/>
+    <tok fileIndex="0" linenr="55" column="66" str="LE_REAL_I16_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="55" column="90" str=")"/>
+    <tok fileIndex="0" linenr="55" column="92" str="/"/>
+    <tok fileIndex="0" linenr="55" column="94" str="("/>
+    <tok fileIndex="0" linenr="55" column="95" str="r"/>
+    <tok fileIndex="0" linenr="55" column="96" str=")"/>
+    <tok fileIndex="0" linenr="55" column="97" str=")"/>
+    <tok fileIndex="0" linenr="55" column="98" str=")"/>
+    <tok fileIndex="0" linenr="56" column="1" str="#"/>
+    <tok fileIndex="0" linenr="56" column="2" str="define"/>
+    <tok fileIndex="0" linenr="56" column="9" str="LE_REAL_I16_NEGATE"/>
+    <tok fileIndex="0" linenr="56" column="27" str="("/>
+    <tok fileIndex="0" linenr="56" column="28" str="r"/>
+    <tok fileIndex="0" linenr="56" column="29" str=")"/>
+    <tok fileIndex="0" linenr="56" column="36" str="("/>
+    <tok fileIndex="0" linenr="56" column="37" str="~"/>
+    <tok fileIndex="0" linenr="56" column="38" str="("/>
+    <tok fileIndex="0" linenr="56" column="39" str="r"/>
+    <tok fileIndex="0" linenr="56" column="40" str=")"/>
+    <tok fileIndex="0" linenr="56" column="42" str="+"/>
+    <tok fileIndex="0" linenr="56" column="44" str="1"/>
+    <tok fileIndex="0" linenr="56" column="45" str=")"/>
+    <tok fileIndex="0" linenr="58" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="58" column="12" str="leReal_i16_Min"/>
+    <tok fileIndex="0" linenr="58" column="26" str="("/>
+    <tok fileIndex="0" linenr="58" column="27" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="58" column="38" str="l"/>
+    <tok fileIndex="0" linenr="58" column="39" str=","/>
+    <tok fileIndex="0" linenr="58" column="41" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="58" column="52" str="r"/>
+    <tok fileIndex="0" linenr="58" column="53" str=")"/>
+    <tok fileIndex="0" linenr="58" column="54" str=";"/>
+    <tok fileIndex="0" linenr="60" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="60" column="12" str="leReal_i16_Max"/>
+    <tok fileIndex="0" linenr="60" column="26" str="("/>
+    <tok fileIndex="0" linenr="60" column="27" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="60" column="38" str="l"/>
+    <tok fileIndex="0" linenr="60" column="39" str=","/>
+    <tok fileIndex="0" linenr="60" column="41" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="60" column="52" str="r"/>
+    <tok fileIndex="0" linenr="60" column="53" str=")"/>
+    <tok fileIndex="0" linenr="60" column="54" str=";"/>
+    <tok fileIndex="0" linenr="62" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="62" column="12" str="leReal_i16_FromInt"/>
+    <tok fileIndex="0" linenr="62" column="30" str="("/>
+    <tok fileIndex="0" linenr="62" column="31" str="int32_t"/>
+    <tok fileIndex="0" linenr="62" column="39" str="i"/>
+    <tok fileIndex="0" linenr="62" column="40" str=")"/>
+    <tok fileIndex="0" linenr="62" column="41" str=";"/>
+    <tok fileIndex="0" linenr="64" column="1" str="int32_t"/>
+    <tok fileIndex="0" linenr="64" column="9" str="leReal_i16_ToInt"/>
+    <tok fileIndex="0" linenr="64" column="25" str="("/>
+    <tok fileIndex="0" linenr="64" column="26" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="64" column="37" str="rl"/>
+    <tok fileIndex="0" linenr="64" column="39" str=")"/>
+    <tok fileIndex="0" linenr="64" column="40" str=";"/>
+    <tok fileIndex="0" linenr="66" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="66" column="12" str="leReal_i16_Round"/>
+    <tok fileIndex="0" linenr="66" column="28" str="("/>
+    <tok fileIndex="0" linenr="66" column="29" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="66" column="40" str="rl"/>
+    <tok fileIndex="0" linenr="66" column="42" str=")"/>
+    <tok fileIndex="0" linenr="66" column="43" str=";"/>
+    <tok fileIndex="0" linenr="68" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="68" column="12" str="leReal_i16_Floor"/>
+    <tok fileIndex="0" linenr="68" column="28" str="("/>
+    <tok fileIndex="0" linenr="68" column="29" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="68" column="40" str="rl"/>
+    <tok fileIndex="0" linenr="68" column="42" str=")"/>
+    <tok fileIndex="0" linenr="68" column="43" str=";"/>
+    <tok fileIndex="0" linenr="70" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="70" column="12" str="leReal_i16_Ceiling"/>
+    <tok fileIndex="0" linenr="70" column="30" str="("/>
+    <tok fileIndex="0" linenr="70" column="31" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="70" column="42" str="rl"/>
+    <tok fileIndex="0" linenr="70" column="44" str=")"/>
+    <tok fileIndex="0" linenr="70" column="45" str=";"/>
+    <tok fileIndex="0" linenr="72" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="72" column="12" str="leReal_i16_Middle"/>
+    <tok fileIndex="0" linenr="72" column="29" str="("/>
+    <tok fileIndex="0" linenr="72" column="30" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="72" column="41" str="rl"/>
+    <tok fileIndex="0" linenr="72" column="43" str=")"/>
+    <tok fileIndex="0" linenr="72" column="44" str=";"/>
+    <tok fileIndex="0" linenr="74" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="74" column="12" str="leReal_i16_AbsoluteValue"/>
+    <tok fileIndex="0" linenr="74" column="36" str="("/>
+    <tok fileIndex="0" linenr="74" column="37" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="74" column="48" str="rl"/>
+    <tok fileIndex="0" linenr="74" column="50" str=")"/>
+    <tok fileIndex="0" linenr="74" column="51" str=";"/>
+    <tok fileIndex="0" linenr="76" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="76" column="12" str="leReal_i16_Square"/>
+    <tok fileIndex="0" linenr="76" column="29" str="("/>
+    <tok fileIndex="0" linenr="76" column="30" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="76" column="41" str="rl"/>
+    <tok fileIndex="0" linenr="76" column="43" str=")"/>
+    <tok fileIndex="0" linenr="76" column="44" str=";"/>
+    <tok fileIndex="0" linenr="78" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="78" column="12" str="leReal_i16_SquareRoot"/>
+    <tok fileIndex="0" linenr="78" column="33" str="("/>
+    <tok fileIndex="0" linenr="78" column="34" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="78" column="45" str="rl"/>
+    <tok fileIndex="0" linenr="78" column="47" str=")"/>
+    <tok fileIndex="0" linenr="78" column="48" str=";"/>
+    <tok fileIndex="0" linenr="80" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="80" column="12" str="leReal_i16_InverseSquareRoot"/>
+    <tok fileIndex="0" linenr="80" column="40" str="("/>
+    <tok fileIndex="0" linenr="80" column="41" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="80" column="52" str="rl"/>
+    <tok fileIndex="0" linenr="80" column="54" str=")"/>
+    <tok fileIndex="0" linenr="80" column="55" str=";"/>
+    <tok fileIndex="0" linenr="82" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="82" column="12" str="leReal_i16_Sin"/>
+    <tok fileIndex="0" linenr="82" column="26" str="("/>
+    <tok fileIndex="0" linenr="82" column="27" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="82" column="38" str="rad"/>
+    <tok fileIndex="0" linenr="82" column="41" str=")"/>
+    <tok fileIndex="0" linenr="82" column="42" str=";"/>
+    <tok fileIndex="0" linenr="84" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="84" column="12" str="leReal_i16_Cos"/>
+    <tok fileIndex="0" linenr="84" column="26" str="("/>
+    <tok fileIndex="0" linenr="84" column="27" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="84" column="38" str="rad"/>
+    <tok fileIndex="0" linenr="84" column="41" str=")"/>
+    <tok fileIndex="0" linenr="84" column="42" str=";"/>
+    <tok fileIndex="0" linenr="86" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="86" column="12" str="leReal_i16_Acos"/>
+    <tok fileIndex="0" linenr="86" column="27" str="("/>
+    <tok fileIndex="0" linenr="86" column="28" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="86" column="39" str="val"/>
+    <tok fileIndex="0" linenr="86" column="42" str=")"/>
+    <tok fileIndex="0" linenr="86" column="43" str=";"/>
+    <tok fileIndex="0" linenr="88" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="88" column="12" str="leReal_i16_Atan"/>
+    <tok fileIndex="0" linenr="88" column="27" str="("/>
+    <tok fileIndex="0" linenr="88" column="28" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="88" column="39" str="val"/>
+    <tok fileIndex="0" linenr="88" column="42" str=")"/>
+    <tok fileIndex="0" linenr="88" column="43" str=";"/>
+    <tok fileIndex="0" linenr="90" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="90" column="12" str="leReal_i16_Atan2"/>
+    <tok fileIndex="0" linenr="90" column="28" str="("/>
+    <tok fileIndex="0" linenr="90" column="29" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="90" column="40" str="y"/>
+    <tok fileIndex="0" linenr="90" column="41" str=","/>
+    <tok fileIndex="0" linenr="90" column="43" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="90" column="54" str="x"/>
+    <tok fileIndex="0" linenr="90" column="55" str=")"/>
+    <tok fileIndex="0" linenr="90" column="56" str=";"/>
+    <tok fileIndex="0" linenr="92" column="1" str="leReal_i16"/>
+    <tok fileIndex="0" linenr="92" column="12" str="leReal_i16_FromU8"/>
+    <tok fileIndex="0" linenr="92" column="29" str="("/>
+    <tok fileIndex="0" linenr="92" column="30" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="92" column="40" str="u"/>
+    <tok fileIndex="0" linenr="92" column="41" str=")"/>
+    <tok fileIndex="0" linenr="92" column="42" str=";"/>
+    <tok fileIndex="0" linenr="94" column="1" str="#"/>
+    <tok fileIndex="0" linenr="94" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="94" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="95" column="1" str="}"/>
+    <tok fileIndex="0" linenr="95" column="3" str="/* extern &quot;C&quot; */"/>
+    <tok fileIndex="0" linenr="96" column="1" str="#"/>
+    <tok fileIndex="0" linenr="96" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="98" column="1" str="#"/>
+    <tok fileIndex="0" linenr="98" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="98" column="8" str="/* LE_REALI16_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="1" str="#ifndef LE_REALI16_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="2" str="#define LE_REALI16_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="4" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="6" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="8" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="13" str="#define LE_REAL_I16_ONE ((leReal_i16)0x10000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="14" str="#define LE_REAL_I16_TWO ((leReal_i16)0x20000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="15" str="#define LE_REAL_I16_ONE_OVER_TWO ((leReal_i16)0x8000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="16" str="#define LE_REAL_I16_ONE_OVER_FOUR ((leReal_i16)0x4000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="17" str="#define LE_REAL_I16_ONE_OVER_THREE ((leReal_i16)0x5555)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="18" str="#define LE_REAL_I16_ONE_OVER_FIVE ((leReal_i16)0x3333)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="19" str="#define LE_REAL_I16_ONE_OVER_SIX ((leReal_i16)0x2AAA)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="20" str="#define LE_REAL_I16_ONE_OVER_NINE ((leReal_i16)0x1C71)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="21" str="#define LE_REAL_I16_ONE_OVER_16 ((leReal_i16)0x1000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="22" str="#define LE_REAL_I16_ONE_OVER_25 ((leReal_i16)0xA3D)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="23" str="#define LE_REAL_I16_MINUS_ONE ((leReal_i16)0xFFFF0000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="24" str="#define LE_REAL_I16_PI ((leReal_i16)0x3243F)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="25" str="#define LE_REAL_I16_PI_OVER_TWO ((leReal_i16)0x1921F)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="26" str="#define LE_REAL_I16_PI_OVER_FOUR ((leReal_i16)0xC90F)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="27" str="#define LE_REAL_I16_TWO_PI ((leReal_i16)0x6487E)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="28" str="#define LE_REAL_I16_THREE_PI_OVER_TWO ((leReal_i16)0x4B65F)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="29" str="#define LE_REAL_I16_FOUR_PI ((leReal_i16)0xC90FD)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="30" str="#define LE_REAL_I16_MINUS_PI ((leReal_i16)0xFFFCDBC1)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="31" str="#define LE_REAL_I16_MINUS_TWO_PI ((leReal_i16)0xFFF9B782)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="32" str="#define LE_REAL_I16_ONE_OVER_PI ((leReal_i16)0x517C)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="33" str="#define LE_REAL_I16_RADIANS ((leReal_i16)0x477)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="34" str="#define LE_REAL_I16_DEGREES ((leReal_i16)0x394BB8)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="35" str="#define LE_REAL_I16_360DEGREES ((leReal_i16)0x1680000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="36" str="#define LE_REAL_I16_180DEGREES ((leReal_i16)0xB40000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="37" str="#define LE_REAL_I16_90DEGREES ((leReal_i16)0x5A0000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="38" str="#define LE_REAL_I16_EPSILON ((leReal_i16)0x8)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="39" str="#define LE_REAL_I16_FRACTION_BITS 16"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="40" str="#define LE_REAL_I16_FRACTION_SCL (1 &lt;&lt; LE_REAL_I16_FRACTION_BITS)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="41" str="#define LE_REAL_I16_255 (255 &lt;&lt; LE_REAL_I16_FRACTION_BITS)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="42" str="#define LE_REAL_I16_MAX (0x7FFFFFFF)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="43" str="#define LE_REAL_I16_MIN (0x1)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="45" str="#define LE_REAL_I16_FROM_INT(i) ((leReal_i16)((i) &lt;&lt; LE_REAL_I16_FRACTION_BITS))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="46" str="#define LE_REAL_I16_FROM_NEGINT(i) (~((((~i) + 1) &lt;&lt; LE_REAL_I16_FRACTION_BITS) + 1))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="47" str="#define LE_REAL_I16_TO_INT(r) ((r) &gt;&gt; LE_REAL_I16_FRACTION_BITS)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="48" str="#define LE_REAL_I16_TO_NEGINT(r) (~((((~i) + 1) &gt;&gt; LE_REAL_I16_FRACTION_BITS) + 1))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="49" str="#define LE_REAL_I16_FROM_FLOAT(f) ((int32_t)(f * LE_REAL_I16_FRACTION_SCL))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="50" str="#define LE_REAL_I16_TO_FLOAT(r) ((float)r / LE_REAL_I16_FRACTION_SCL)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="52" str="#define LE_REAL_I16_TO_U8(u) ((u) &gt;&gt; (LE_REAL_I16_FRACTION_BITS - LE_REAL_U8_FRACTION_BITS))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="53" str="#define LE_REAL_I16_EQUALS(l, r) (((l) &gt;= (r) - LE_REAL_I16_EPSILON) &amp;&amp; ((l) &lt;= (r) + LE_REAL_I16_EPSILON))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="54" str="#define LE_REAL_I16_MULTIPLY(l, r) ((leReal_i16)((((int64_t)(l) * (int64_t)(r)) / LE_REAL_I16_FRACTION_SCL)))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="55" str="#define LE_REAL_I16_DIVIDE(l, r) ((leReal_i16)(((int64_t)(l) * LE_REAL_I16_FRACTION_SCL) / (r)))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="56" str="#define LE_REAL_I16_NEGATE(r) (~(r) + 1)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="94" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="96" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="98" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_REALI16_H" file="../src/config/default/gfx/legato/core/legato_real_i16.h" line="2" column="9" usefile="../src/config/default/gfx/legato/core/legato_real_i16.h" useline="1" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531CCD80" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CE8E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="12" str="leReal_i16_Min" scope="000001EE527C3AF0" type="name" function="000001EE52DA0DF0"/>
+    <token id="000001EE531CEE80" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="26" str="(" scope="000001EE527C3AF0" link="000001EE531CDA40" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CE040" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="27" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CE2E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="38" str="l" scope="000001EE527C3AF0" type="name" varId="1" exprId="1" variable="000001EE533E2050" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CD9E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="39" str="," scope="000001EE527C3AF0"/>
+    <token id="000001EE531CE160" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="41" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CED60" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="52" str="r" scope="000001EE527C3AF0" type="name" varId="2" exprId="2" variable="000001EE533E20A8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CDA40" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="53" str=")" scope="000001EE527C3AF0" link="000001EE531CEE80"/>
+    <token id="000001EE531CE340" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="58" column="54" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531CDB00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CE9A0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="12" str="leReal_i16_Max" scope="000001EE527C3AF0" type="name" function="000001EE52DA0F30"/>
+    <token id="000001EE531CE1C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="26" str="(" scope="000001EE527C3AF0" link="000001EE531CE220" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CE400" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="27" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CEFA0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="38" str="l" scope="000001EE527C3AF0" type="name" varId="3" exprId="3" variable="000001EE533E1390" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CDBC0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="39" str="," scope="000001EE527C3AF0"/>
+    <token id="000001EE531CDC20" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="41" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CE4C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="52" str="r" scope="000001EE527C3AF0" type="name" varId="4" exprId="4" variable="000001EE533E13E8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CE220" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="53" str=")" scope="000001EE527C3AF0" link="000001EE531CE1C0"/>
+    <token id="000001EE531CE940" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="60" column="54" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531CDFE0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="62" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CEB20" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="62" column="12" str="leReal_i16_FromInt" scope="000001EE527C3AF0" type="name" function="000001EE52DA0FD0"/>
+    <token id="000001EE531CE520" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="62" column="30" str="(" scope="000001EE527C3AF0" link="000001EE531CEAC0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CEA00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="62" column="31" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CE580" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="62" column="39" str="i" scope="000001EE527C3AF0" type="name" varId="5" exprId="5" variable="000001EE531CDF20" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CEAC0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="62" column="40" str=")" scope="000001EE527C3AF0" link="000001EE531CE520"/>
+    <token id="000001EE531CEB80" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="62" column="41" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531CEBE0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="64" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CEC40" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="64" column="9" str="leReal_i16_ToInt" scope="000001EE527C3AF0" type="name" function="000001EE52DA1250"/>
+    <token id="000001EE531CDE00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="64" column="25" str="(" scope="000001EE527C3AF0" link="000001EE531D06E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CECA0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="64" column="26" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CDE60" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="64" column="37" str="rl" scope="000001EE527C3AF0" type="name" varId="6" exprId="6" variable="000001EE531CE460" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D06E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="64" column="39" str=")" scope="000001EE527C3AF0" link="000001EE531CDE00"/>
+    <token id="000001EE531CF120" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="64" column="40" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531CF540" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="66" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CF4E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="66" column="12" str="leReal_i16_Round" scope="000001EE527C3AF0" type="name" function="000001EE52D9F630"/>
+    <token id="000001EE531CFE40" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="66" column="28" str="(" scope="000001EE527C3AF0" link="000001EE531CF240" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CFA80" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="66" column="29" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D0500" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="66" column="40" str="rl" scope="000001EE527C3AF0" type="name" varId="7" exprId="7" variable="000001EE531CE880" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CF240" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="66" column="42" str=")" scope="000001EE527C3AF0" link="000001EE531CFE40"/>
+    <token id="000001EE531CF600" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="66" column="43" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D03E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="68" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CFBA0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="68" column="12" str="leReal_i16_Floor" scope="000001EE527C3AF0" type="name" function="000001EE52D9F8B0"/>
+    <token id="000001EE531D00E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="68" column="28" str="(" scope="000001EE527C3AF0" link="000001EE531D08C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CF900" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="68" column="29" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CF180" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="68" column="40" str="rl" scope="000001EE527C3AF0" type="name" varId="8" exprId="8" variable="000001EE531D20C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D08C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="68" column="42" str=")" scope="000001EE527C3AF0" link="000001EE531D00E0"/>
+    <token id="000001EE531CFD80" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="68" column="43" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D0140" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="70" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CF1E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="70" column="12" str="leReal_i16_Ceiling" scope="000001EE527C3AF0" type="name" function="000001EE52DA12F0"/>
+    <token id="000001EE531D02C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="70" column="30" str="(" scope="000001EE527C3AF0" link="000001EE531D0320" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CFC00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="70" column="31" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D05C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="70" column="42" str="rl" scope="000001EE527C3AF0" type="name" varId="9" exprId="9" variable="000001EE531D1220" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D0320" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="70" column="44" str=")" scope="000001EE527C3AF0" link="000001EE531D02C0"/>
+    <token id="000001EE531CFFC0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="70" column="45" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D0860" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="72" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D0440" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="72" column="12" str="leReal_i16_Middle" scope="000001EE527C3AF0" type="name" function="000001EE52DA1390"/>
+    <token id="000001EE531D0020" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="72" column="29" str="(" scope="000001EE527C3AF0" link="000001EE531CFA20" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D01A0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="72" column="30" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D04A0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="72" column="41" str="rl" scope="000001EE527C3AF0" type="name" varId="10" exprId="10" variable="000001EE531D0C80" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CFA20" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="72" column="43" str=")" scope="000001EE527C3AF0" link="000001EE531D0020"/>
+    <token id="000001EE531CF9C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="72" column="44" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531CF480" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="74" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CF3C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="74" column="12" str="leReal_i16_AbsoluteValue" scope="000001EE527C3AF0" type="name" function="000001EE52D9FF90"/>
+    <token id="000001EE531CF6C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="74" column="36" str="(" scope="000001EE527C3AF0" link="000001EE531D0200" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CF300" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="74" column="37" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CFF00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="74" column="48" str="rl" scope="000001EE527C3AF0" type="name" varId="11" exprId="11" variable="000001EE531D13A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D0200" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="74" column="50" str=")" scope="000001EE527C3AF0" link="000001EE531CF6C0"/>
+    <token id="000001EE531D0620" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="74" column="51" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D0680" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="76" column="1" str="uint32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CF780" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="76" column="12" str="leReal_i16_Square" scope="000001EE527C3AF0" type="name" function="000001EE52DA1E30"/>
+    <token id="000001EE531CFC60" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="76" column="29" str="(" scope="000001EE527C3AF0" link="000001EE531CF360" values="000001EE530DA190" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D0740" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="76" column="30" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D07A0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="76" column="41" str="rl" scope="000001EE527C3AF0" type="name" varId="12" exprId="12" variable="000001EE531D1040" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CF360" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="76" column="43" str=")" scope="000001EE527C3AF0" link="000001EE531CFC60"/>
+    <token id="000001EE531CFCC0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="76" column="44" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D0800" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="78" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CF7E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="78" column="12" str="leReal_i16_SquareRoot" scope="000001EE527C3AF0" type="name" function="000001EE52DA19D0"/>
+    <token id="000001EE531CF840" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="78" column="33" str="(" scope="000001EE527C3AF0" link="000001EE531CFAE0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CFD20" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="78" column="34" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531CF8A0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="78" column="45" str="rl" scope="000001EE527C3AF0" type="name" varId="13" exprId="13" variable="000001EE531D0920" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CFAE0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="78" column="47" str=")" scope="000001EE527C3AF0" link="000001EE531CF840"/>
+    <token id="000001EE531CFB40" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="78" column="48" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D1D60" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="80" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D0E60" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="80" column="12" str="leReal_i16_InverseSquareRoot" scope="000001EE527C3AF0" type="name" function="000001EE52DA1ED0"/>
+    <token id="000001EE531D1340" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="80" column="40" str="(" scope="000001EE527C3AF0" link="000001EE531D0D40" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D0BC0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="80" column="41" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1CA0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="80" column="52" str="rl" scope="000001EE527C3AF0" type="name" varId="14" exprId="14" variable="000001EE531D0980" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D0D40" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="80" column="54" str=")" scope="000001EE527C3AF0" link="000001EE531D1340"/>
+    <token id="000001EE531D1820" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="80" column="55" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D0C20" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="82" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1DC0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="82" column="12" str="leReal_i16_Sin" scope="000001EE527C3AF0" type="name" function="000001EE52DA1890"/>
+    <token id="000001EE531D0AA0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="82" column="26" str="(" scope="000001EE527C3AF0" link="000001EE531D09E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D1940" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="82" column="27" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1E20" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="82" column="38" str="rad" scope="000001EE527C3AF0" type="name" varId="15" exprId="15" variable="000001EE531D10A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D09E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="82" column="41" str=")" scope="000001EE527C3AF0" link="000001EE531D0AA0"/>
+    <token id="000001EE531D0B00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="82" column="42" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D19A0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="84" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1160" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="84" column="12" str="leReal_i16_Cos" scope="000001EE527C3AF0" type="name" function="000001EE52DA1A70"/>
+    <token id="000001EE531D1700" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="84" column="26" str="(" scope="000001EE527C3AF0" link="000001EE531D18E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D14C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="84" column="27" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1E80" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="84" column="38" str="rad" scope="000001EE527C3AF0" type="name" varId="16" exprId="16" variable="000001EE531D1100" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D18E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="84" column="41" str=")" scope="000001EE527C3AF0" link="000001EE531D1700"/>
+    <token id="000001EE531D0DA0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="84" column="42" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D0E00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="86" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1A00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="86" column="12" str="leReal_i16_Acos" scope="000001EE527C3AF0" type="name" function="000001EE52DA1C50"/>
+    <token id="000001EE531D1640" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="86" column="27" str="(" scope="000001EE527C3AF0" link="000001EE531D1460" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D1EE0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="86" column="28" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1D00" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="86" column="39" str="val" scope="000001EE527C3AF0" type="name" varId="17" exprId="17" variable="000001EE531D11C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D1460" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="86" column="42" str=")" scope="000001EE527C3AF0" link="000001EE531D1640"/>
+    <token id="000001EE531D1A60" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="86" column="43" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D1AC0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="88" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D0B60" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="88" column="12" str="leReal_i16_Atan" scope="000001EE527C3AF0" type="name" function="000001EE52D9C070"/>
+    <token id="000001EE531D1880" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="88" column="27" str="(" scope="000001EE527C3AF0" link="000001EE531D12E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D1280" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="88" column="28" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1F40" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="88" column="39" str="val" scope="000001EE527C3AF0" type="name" varId="18" exprId="18" variable="000001EE531D1400" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D12E0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="88" column="42" str=")" scope="000001EE527C3AF0" link="000001EE531D1880"/>
+    <token id="000001EE531D1B20" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="88" column="43" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D2060" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1520" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="12" str="leReal_i16_Atan2" scope="000001EE527C3AF0" type="name" function="000001EE52D9A130"/>
+    <token id="000001EE531D0EC0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="28" str="(" scope="000001EE527C3AF0" link="000001EE531D0F80" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D1580" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="29" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1FA0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="40" str="y" scope="000001EE527C3AF0" type="name" varId="19" exprId="19" variable="000001EE533E0790" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D1C40" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="41" str="," scope="000001EE527C3AF0"/>
+    <token id="000001EE531D0F20" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="43" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D0CE0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="54" str="x" scope="000001EE527C3AF0" type="name" varId="20" exprId="20" variable="000001EE533E07E8" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D0F80" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="55" str=")" scope="000001EE527C3AF0" link="000001EE531D0EC0"/>
+    <token id="000001EE531D0A40" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="90" column="56" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531D16A0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="92" column="1" str="int32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D1B80" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="92" column="12" str="leReal_i16_FromU8" scope="000001EE527C3AF0" type="name" function="000001EE52D9BE90"/>
+    <token id="000001EE531D0FE0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="92" column="29" str="(" scope="000001EE527C3AF0" link="000001EE531D1760" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D1BE0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="92" column="30" str="uint32_t" scope="000001EE527C3AF0" type="name"/>
+    <token id="000001EE531D17C0" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="92" column="40" str="u" scope="000001EE527C3AF0" type="name" varId="21" exprId="21" variable="000001EE531D2D80" values="000001EE530DA210" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1760" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="92" column="41" str=")" scope="000001EE527C3AF0" link="000001EE531D0FE0"/>
+    <token id="000001EE531D2000" file="../src/config/default/gfx/legato/core/legato_real_i16.h" linenr="92" column="42" str=";" scope="000001EE527C3AF0"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C3AF0" type="Global">
+      <functionList>
+        <function id="000001EE52DA0DF0" token="0000000000000000" tokenDef="000001EE531CE8E0" name="leReal_i16_Min" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533E2050"/>
+          <arg nr="2" variable="000001EE533E20A8"/>
+        </function>
+        <function id="000001EE52DA0F30" token="0000000000000000" tokenDef="000001EE531CE9A0" name="leReal_i16_Max" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533E1390"/>
+          <arg nr="2" variable="000001EE533E13E8"/>
+        </function>
+        <function id="000001EE52DA0FD0" token="0000000000000000" tokenDef="000001EE531CEB20" name="leReal_i16_FromInt" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CDF20"/>
+        </function>
+        <function id="000001EE52DA1250" token="0000000000000000" tokenDef="000001EE531CEC40" name="leReal_i16_ToInt" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CE460"/>
+        </function>
+        <function id="000001EE52D9F630" token="0000000000000000" tokenDef="000001EE531CF4E0" name="leReal_i16_Round" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CE880"/>
+        </function>
+        <function id="000001EE52D9F8B0" token="0000000000000000" tokenDef="000001EE531CFBA0" name="leReal_i16_Floor" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D20C0"/>
+        </function>
+        <function id="000001EE52DA12F0" token="0000000000000000" tokenDef="000001EE531CF1E0" name="leReal_i16_Ceiling" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D1220"/>
+        </function>
+        <function id="000001EE52DA1390" token="0000000000000000" tokenDef="000001EE531D0440" name="leReal_i16_Middle" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D0C80"/>
+        </function>
+        <function id="000001EE52D9FF90" token="0000000000000000" tokenDef="000001EE531CF3C0" name="leReal_i16_AbsoluteValue" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D13A0"/>
+        </function>
+        <function id="000001EE52DA1E30" token="0000000000000000" tokenDef="000001EE531CF780" name="leReal_i16_Square" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D1040"/>
+        </function>
+        <function id="000001EE52DA19D0" token="0000000000000000" tokenDef="000001EE531CF7E0" name="leReal_i16_SquareRoot" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D0920"/>
+        </function>
+        <function id="000001EE52DA1ED0" token="0000000000000000" tokenDef="000001EE531D0E60" name="leReal_i16_InverseSquareRoot" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D0980"/>
+        </function>
+        <function id="000001EE52DA1890" token="0000000000000000" tokenDef="000001EE531D1DC0" name="leReal_i16_Sin" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D10A0"/>
+        </function>
+        <function id="000001EE52DA1A70" token="0000000000000000" tokenDef="000001EE531D1160" name="leReal_i16_Cos" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D1100"/>
+        </function>
+        <function id="000001EE52DA1C50" token="0000000000000000" tokenDef="000001EE531D1A00" name="leReal_i16_Acos" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D11C0"/>
+        </function>
+        <function id="000001EE52D9C070" token="0000000000000000" tokenDef="000001EE531D0B60" name="leReal_i16_Atan" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D1400"/>
+        </function>
+        <function id="000001EE52D9A130" token="0000000000000000" tokenDef="000001EE531D1520" name="leReal_i16_Atan2" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533E0790"/>
+          <arg nr="2" variable="000001EE533E07E8"/>
+        </function>
+        <function id="000001EE52D9BE90" token="0000000000000000" tokenDef="000001EE531D1B80" name="leReal_i16_FromU8" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D2D80"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE531CDF20" nameToken="000001EE531CE580" typeStartToken="000001EE531CEA00" typeEndToken="000001EE531CEA00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531CE460" nameToken="000001EE531CDE60" typeStartToken="000001EE531CECA0" typeEndToken="000001EE531CECA0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531CE880" nameToken="000001EE531D0500" typeStartToken="000001EE531CFA80" typeEndToken="000001EE531CFA80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D0920" nameToken="000001EE531CF8A0" typeStartToken="000001EE531CFD20" typeEndToken="000001EE531CFD20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D0980" nameToken="000001EE531D1CA0" typeStartToken="000001EE531D0BC0" typeEndToken="000001EE531D0BC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D0C80" nameToken="000001EE531D04A0" typeStartToken="000001EE531D01A0" typeEndToken="000001EE531D01A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D1040" nameToken="000001EE531D07A0" typeStartToken="000001EE531D0740" typeEndToken="000001EE531D0740" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D10A0" nameToken="000001EE531D1E20" typeStartToken="000001EE531D1940" typeEndToken="000001EE531D1940" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D1100" nameToken="000001EE531D1E80" typeStartToken="000001EE531D14C0" typeEndToken="000001EE531D14C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D11C0" nameToken="000001EE531D1D00" typeStartToken="000001EE531D1EE0" typeEndToken="000001EE531D1EE0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D1220" nameToken="000001EE531D05C0" typeStartToken="000001EE531CFC00" typeEndToken="000001EE531CFC00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D13A0" nameToken="000001EE531CFF00" typeStartToken="000001EE531CF300" typeEndToken="000001EE531CF300" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D1400" nameToken="000001EE531D1F40" typeStartToken="000001EE531D1280" typeEndToken="000001EE531D1280" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D20C0" nameToken="000001EE531CF180" typeStartToken="000001EE531CF900" typeEndToken="000001EE531CF900" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D2D80" nameToken="000001EE531D17C0" typeStartToken="000001EE531D1BE0" typeEndToken="000001EE531D1BE0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E0790" nameToken="000001EE531D1FA0" typeStartToken="000001EE531D1580" typeEndToken="000001EE531D1580" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E07E8" nameToken="000001EE531D0CE0" typeStartToken="000001EE531D0F20" typeEndToken="000001EE531D0F20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E1390" nameToken="000001EE531CEFA0" typeStartToken="000001EE531CE400" typeEndToken="000001EE531CE400" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E13E8" nameToken="000001EE531CE4C0" typeStartToken="000001EE531CDC20" typeEndToken="000001EE531CDC20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E2050" nameToken="000001EE531CE2E0" typeStartToken="000001EE531CE040" typeEndToken="000001EE531CE040" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E20A8" nameToken="000001EE531CED60" typeStartToken="000001EE531CE160" typeEndToken="000001EE531CE160" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE530DA190">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA210">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leReal_i16" file="../src/config/default/gfx/legato/core/legato_real_i16.h" line="10" column="1" used="1"/>
+    <info name="leReal_u8" file="../src/config/default/gfx/legato/core/legato_real_i16.h" line="11" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

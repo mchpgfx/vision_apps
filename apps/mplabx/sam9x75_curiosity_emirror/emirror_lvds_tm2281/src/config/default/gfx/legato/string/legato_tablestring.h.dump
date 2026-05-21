@@ -1,0 +1,207 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/string/legato_tablestring.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/** \file legato_tablestring.hx* @brief Definition for the table string feature.x*x* @details .x*/"/>
+    <tok fileIndex="0" linenr="30" column="1" str="#"/>
+    <tok fileIndex="0" linenr="30" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="30" column="9" str="LEGATO_TABLESTRING_H"/>
+    <tok fileIndex="0" linenr="31" column="1" str="#"/>
+    <tok fileIndex="0" linenr="31" column="2" str="define"/>
+    <tok fileIndex="0" linenr="31" column="9" str="LEGATO_TABLESTRING_H"/>
+    <tok fileIndex="0" linenr="33" column="1" str="#"/>
+    <tok fileIndex="0" linenr="33" column="2" str="include"/>
+    <tok fileIndex="0" linenr="33" column="10" str="&quot;gfx/legato/string/legato_string.h&quot;"/>
+    <tok fileIndex="0" linenr="35" column="1" str="#"/>
+    <tok fileIndex="0" linenr="35" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="35" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="36" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="36" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="36" column="12" str="{"/>
+    <tok fileIndex="0" linenr="37" column="1" str="#"/>
+    <tok fileIndex="0" linenr="37" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="39" column="1" str="#"/>
+    <tok fileIndex="0" linenr="39" column="2" str="define"/>
+    <tok fileIndex="0" linenr="39" column="9" str="LE_STRING_NULLIDX"/>
+    <tok fileIndex="0" linenr="39" column="27" str="-"/>
+    <tok fileIndex="0" linenr="39" column="28" str="1"/>
+    <tok fileIndex="0" linenr="41" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="42" column="1" str="/**x  * @cond INTERNALx  *x  */"/>
+    <tok fileIndex="0" linenr="46" column="1" str="struct"/>
+    <tok fileIndex="0" linenr="46" column="8" str="leTableString"/>
+    <tok fileIndex="0" linenr="46" column="21" str=";"/>
+    <tok fileIndex="0" linenr="48" column="1" str="#"/>
+    <tok fileIndex="0" linenr="48" column="2" str="define"/>
+    <tok fileIndex="0" linenr="48" column="9" str="LE_TABLESTRING_VTABLE"/>
+    <tok fileIndex="0" linenr="48" column="30" str="("/>
+    <tok fileIndex="0" linenr="48" column="31" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="48" column="40" str=")"/>
+    <tok fileIndex="0" linenr="48" column="47" str="LE_STRING_VTABLE"/>
+    <tok fileIndex="0" linenr="48" column="63" str="("/>
+    <tok fileIndex="0" linenr="48" column="64" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="48" column="73" str=")"/>
+    <tok fileIndex="0" linenr="48" column="85" str="uint32_t"/>
+    <tok fileIndex="0" linenr="48" column="94" str="("/>
+    <tok fileIndex="0" linenr="48" column="95" str="*"/>
+    <tok fileIndex="0" linenr="48" column="96" str="getID"/>
+    <tok fileIndex="0" linenr="48" column="101" str=")"/>
+    <tok fileIndex="0" linenr="48" column="102" str="("/>
+    <tok fileIndex="0" linenr="48" column="103" str="const"/>
+    <tok fileIndex="0" linenr="48" column="109" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="48" column="118" str="*"/>
+    <tok fileIndex="0" linenr="48" column="120" str="_this"/>
+    <tok fileIndex="0" linenr="48" column="125" str=")"/>
+    <tok fileIndex="0" linenr="48" column="126" str=";"/>
+    <tok fileIndex="0" linenr="48" column="133" str="leResult"/>
+    <tok fileIndex="0" linenr="48" column="142" str="("/>
+    <tok fileIndex="0" linenr="48" column="143" str="*"/>
+    <tok fileIndex="0" linenr="48" column="144" str="setID"/>
+    <tok fileIndex="0" linenr="48" column="149" str=")"/>
+    <tok fileIndex="0" linenr="48" column="150" str="("/>
+    <tok fileIndex="0" linenr="48" column="151" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="48" column="160" str="*"/>
+    <tok fileIndex="0" linenr="48" column="162" str="_this"/>
+    <tok fileIndex="0" linenr="48" column="167" str=","/>
+    <tok fileIndex="0" linenr="48" column="169" str="uint32_t"/>
+    <tok fileIndex="0" linenr="48" column="178" str="id"/>
+    <tok fileIndex="0" linenr="48" column="180" str=")"/>
+    <tok fileIndex="0" linenr="48" column="181" str=";"/>
+    <tok fileIndex="0" linenr="48" column="188" str="uint32_t"/>
+    <tok fileIndex="0" linenr="48" column="197" str="("/>
+    <tok fileIndex="0" linenr="48" column="198" str="*"/>
+    <tok fileIndex="0" linenr="48" column="199" str="sizeInBytes"/>
+    <tok fileIndex="0" linenr="48" column="210" str=")"/>
+    <tok fileIndex="0" linenr="48" column="211" str="("/>
+    <tok fileIndex="0" linenr="48" column="212" str="const"/>
+    <tok fileIndex="0" linenr="48" column="218" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="48" column="227" str="*"/>
+    <tok fileIndex="0" linenr="48" column="229" str="_this"/>
+    <tok fileIndex="0" linenr="48" column="234" str=")"/>
+    <tok fileIndex="0" linenr="48" column="235" str=";"/>
+    <tok fileIndex="0" linenr="55" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="55" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="55" column="16" str="leTableStringVTable"/>
+    <tok fileIndex="0" linenr="56" column="1" str="{"/>
+    <tok fileIndex="0" linenr="57" column="2" str="LE_TABLESTRING_VTABLE"/>
+    <tok fileIndex="0" linenr="57" column="23" str="("/>
+    <tok fileIndex="0" linenr="57" column="24" str="struct"/>
+    <tok fileIndex="0" linenr="57" column="31" str="leTableString"/>
+    <tok fileIndex="0" linenr="57" column="44" str=")"/>
+    <tok fileIndex="0" linenr="58" column="1" str="}"/>
+    <tok fileIndex="0" linenr="58" column="3" str="leTableStringVTable"/>
+    <tok fileIndex="0" linenr="58" column="22" str=";"/>
+    <tok fileIndex="0" linenr="60" column="1" str="/**x  * @endcondx  *x  */"/>
+    <tok fileIndex="0" linenr="64" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="65" column="1" str="/* Structure:x    leTableStringxx  Summary:x    String type that references an entry in a string table.  Read only.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="74" column="1" str="/**x * @brief This struct represents a table string.x * @details Color mode information keeps track of size, bpp,x * color channel mask and color.x */"/>
+    <tok fileIndex="0" linenr="79" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="79" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="79" column="16" str="leTableString"/>
+    <tok fileIndex="0" linenr="80" column="1" str="{"/>
+    <tok fileIndex="0" linenr="81" column="5" str="leString"/>
+    <tok fileIndex="0" linenr="81" column="14" str="base"/>
+    <tok fileIndex="0" linenr="81" column="18" str=";"/>
+    <tok fileIndex="0" linenr="83" column="5" str="const"/>
+    <tok fileIndex="0" linenr="83" column="11" str="leTableStringVTable"/>
+    <tok fileIndex="0" linenr="83" column="30" str="*"/>
+    <tok fileIndex="0" linenr="83" column="32" str="fn"/>
+    <tok fileIndex="0" linenr="83" column="34" str=";"/>
+    <tok fileIndex="0" linenr="85" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="85" column="13" str="index"/>
+    <tok fileIndex="0" linenr="85" column="18" str=";"/>
+    <tok fileIndex="0" linenr="85" column="20" str="// an index into a string table or LE_STRING_NULLIDX"/>
+    <tok fileIndex="0" linenr="86" column="1" str="}"/>
+    <tok fileIndex="0" linenr="86" column="3" str="leTableString"/>
+    <tok fileIndex="0" linenr="86" column="16" str=";"/>
+    <tok fileIndex="0" linenr="88" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="89" column="1" str="/* Function:x    leTableString* leTableString_New(uint32_t idx)xx   Summary:x    Allocates memory and constructs a new table stringxx   Parameters:x    idx - the table index to referencexx  Returns:x    leTableString* - pointer to the newly allocated stringxx  Remarks:x    Caller is responsible for freeing the memory allocated by this functionx    using leString_Delete()x*/"/>
+    <tok fileIndex="0" linenr="105" column="1" str="/**x * @brief Constructs a new table string.x * @details Creates a new table in table  &lt;span class=&quot;param&quot;&gt;idx&lt;/span&gt;.x * @see leString_New().x * @codex * uint32_t idx;x * leTableString* tstr = leTableString_New(idx);x * @endcodex * @param  idx is the table from which to createx * @return returns a new table string.x */"/>
+    <tok fileIndex="0" linenr="116" column="1" str="leTableString"/>
+    <tok fileIndex="0" linenr="116" column="14" str="*"/>
+    <tok fileIndex="0" linenr="116" column="16" str="leTableString_New"/>
+    <tok fileIndex="0" linenr="116" column="33" str="("/>
+    <tok fileIndex="0" linenr="116" column="34" str="uint32_t"/>
+    <tok fileIndex="0" linenr="116" column="43" str="idx"/>
+    <tok fileIndex="0" linenr="116" column="46" str=")"/>
+    <tok fileIndex="0" linenr="116" column="47" str=";"/>
+    <tok fileIndex="0" linenr="118" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="119" column="1" str="/* Function:x    void leTableString_New(leTableString* str, uint32_t idx)xx   Summary:x    Constructs a new table string at the given pointerxx   Parameters:x    idx - the table index to referencexx  Returns:x    x  Remarks:x    It is assumed that the pointer provided is being managed by the caller.  Usex    leString_PDelete() to properly destruct this pointer.x*/"/>
+    <tok fileIndex="0" linenr="134" column="1" str="/**x * @brief Constructs a new table string.x * @details Creates a new table in table  &lt;span class=&quot;param&quot;&gt;idx&lt;/span&gt;.x * @see leString_New().x * @codex * uint32_t idx;x * leTableString* tstr = leTableString_New(idx);x * @endcodex * @param  idx is the table from which to createx * @return returns a new table string.x */"/>
+    <tok fileIndex="0" linenr="145" column="1" str="/**x * @brief Initialize table string.x * @details Initializes the leTableString &lt;span class=&quot;param&quot;&gt;str&lt;/span&gt;x * at &lt;span class=&quot;param&quot;&gt;idx&lt;/span&gt;.x * @codex * leTableString* str;x * leTableString_Constructor(str, idx);x * @endcodex * @param str is the string to initializex * @param idx is the index locationx * @return void.x */"/>
+    <tok fileIndex="0" linenr="157" column="1" str="void"/>
+    <tok fileIndex="0" linenr="157" column="6" str="leTableString_Constructor"/>
+    <tok fileIndex="0" linenr="157" column="31" str="("/>
+    <tok fileIndex="0" linenr="157" column="32" str="leTableString"/>
+    <tok fileIndex="0" linenr="157" column="45" str="*"/>
+    <tok fileIndex="0" linenr="157" column="47" str="str"/>
+    <tok fileIndex="0" linenr="157" column="50" str=","/>
+    <tok fileIndex="0" linenr="158" column="32" str="uint32_t"/>
+    <tok fileIndex="0" linenr="158" column="41" str="idx"/>
+    <tok fileIndex="0" linenr="158" column="44" str=")"/>
+    <tok fileIndex="0" linenr="158" column="45" str=";"/>
+    <tok fileIndex="0" linenr="161" column="1" str="#"/>
+    <tok fileIndex="0" linenr="161" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="161" column="8" str="_DOXYGEN_"/>
+    <tok fileIndex="0" linenr="162" column="1" str="#"/>
+    <tok fileIndex="0" linenr="162" column="2" str="define"/>
+    <tok fileIndex="0" linenr="162" column="9" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="162" column="19" str="struct"/>
+    <tok fileIndex="0" linenr="162" column="26" str="leWidget"/>
+    <tok fileIndex="0" linenr="164" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="165" column="1" str="/**x * @brief Get id.x * @details Gets the ID from &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leTableString* _this;x * uint32_t id = _this-&gt;fn-&gt;getID(str);x * @endcodex * @param  _this is the string to examine.x * @return returns the id of the string.x */"/>
+    <tok fileIndex="0" linenr="175" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="175" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="175" column="18" str="getID"/>
+    <tok fileIndex="0" linenr="175" column="23" str="("/>
+    <tok fileIndex="0" linenr="175" column="24" str="const"/>
+    <tok fileIndex="0" linenr="175" column="30" str="leTableString"/>
+    <tok fileIndex="0" linenr="175" column="43" str="*"/>
+    <tok fileIndex="0" linenr="175" column="45" str="_this"/>
+    <tok fileIndex="0" linenr="175" column="50" str=")"/>
+    <tok fileIndex="0" linenr="175" column="51" str=";"/>
+    <tok fileIndex="0" linenr="178" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="179" column="1" str="/**x * @brief Set string table ID.x * @details Sets the ID to &lt;span class=&quot;param&quot;&gt;id&lt;/span&gt;.x * @codex * leTableString* str;x * leResult res = _this-&gt;fn-&gt;setID(_this, id);x * @endcodex * @param  _this is the string to examine.x * @param id is the string table ID to use.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="190" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="190" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="190" column="18" str="setID"/>
+    <tok fileIndex="0" linenr="190" column="23" str="("/>
+    <tok fileIndex="0" linenr="190" column="24" str="leTableString"/>
+    <tok fileIndex="0" linenr="190" column="37" str="*"/>
+    <tok fileIndex="0" linenr="190" column="39" str="this"/>
+    <tok fileIndex="0" linenr="190" column="43" str=","/>
+    <tok fileIndex="0" linenr="191" column="24" str="uint32_t"/>
+    <tok fileIndex="0" linenr="191" column="33" str="id"/>
+    <tok fileIndex="0" linenr="191" column="35" str=")"/>
+    <tok fileIndex="0" linenr="191" column="36" str=";"/>
+    <tok fileIndex="0" linenr="194" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="195" column="1" str="/**x * @brief Get size of this string in bytes.x * @details Gets the size of this string in bytes.x * @codex * leTableString* str;x * uint32_t size = str-&gt;fn-&gt;sizeInBytes(str);x * @endcodex * @param  str is the string to examine.x * @return returns the size of the string table.x */"/>
+    <tok fileIndex="0" linenr="205" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="205" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="205" column="18" str="sizeInBytes"/>
+    <tok fileIndex="0" linenr="205" column="29" str="("/>
+    <tok fileIndex="0" linenr="205" column="30" str="const"/>
+    <tok fileIndex="0" linenr="205" column="36" str="leTableString"/>
+    <tok fileIndex="0" linenr="205" column="49" str="*"/>
+    <tok fileIndex="0" linenr="205" column="51" str="this"/>
+    <tok fileIndex="0" linenr="205" column="55" str=")"/>
+    <tok fileIndex="0" linenr="205" column="56" str=";"/>
+    <tok fileIndex="0" linenr="208" column="1" str="#"/>
+    <tok fileIndex="0" linenr="208" column="2" str="undef"/>
+    <tok fileIndex="0" linenr="208" column="8" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="209" column="1" str="#"/>
+    <tok fileIndex="0" linenr="209" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="211" column="1" str="#"/>
+    <tok fileIndex="0" linenr="211" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="211" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="212" column="1" str="}"/>
+    <tok fileIndex="0" linenr="213" column="1" str="#"/>
+    <tok fileIndex="0" linenr="213" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="215" column="1" str="#"/>
+    <tok fileIndex="0" linenr="215" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="215" column="8" str="/* LEGATO_TABLESTRING_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+</dumps>
