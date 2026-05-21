@@ -1,0 +1,640 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/widget/checkbox/legato_widget_checkbox.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/*******************************************************************************x Module for Microchip Graphics Library - Legato User Interface Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    legato_widget_button.hxx  Summary:xxx  Description:x    This module implements button widget functions.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="40" column="1" str="/** \file legato_widget_checkbox.hx * @brief Checkbox widget functions and definitions.x *x * @details This module implements checkbox widget functions.x */"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="46" column="9" str="LEGATO_CHECKBOX_H"/>
+    <tok fileIndex="0" linenr="47" column="1" str="#"/>
+    <tok fileIndex="0" linenr="47" column="2" str="define"/>
+    <tok fileIndex="0" linenr="47" column="9" str="LEGATO_CHECKBOX_H"/>
+    <tok fileIndex="0" linenr="49" column="1" str="#"/>
+    <tok fileIndex="0" linenr="49" column="2" str="include"/>
+    <tok fileIndex="0" linenr="49" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="51" column="1" str="#"/>
+    <tok fileIndex="0" linenr="51" column="2" str="if"/>
+    <tok fileIndex="0" linenr="51" column="5" str="LE_CHECKBOX_WIDGET_ENABLED"/>
+    <tok fileIndex="0" linenr="51" column="32" str="=="/>
+    <tok fileIndex="0" linenr="51" column="35" str="1"/>
+    <tok fileIndex="0" linenr="53" column="1" str="#"/>
+    <tok fileIndex="0" linenr="53" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="53" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="54" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="54" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="54" column="12" str="{"/>
+    <tok fileIndex="0" linenr="55" column="1" str="#"/>
+    <tok fileIndex="0" linenr="55" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="57" column="1" str="#"/>
+    <tok fileIndex="0" linenr="57" column="2" str="include"/>
+    <tok fileIndex="0" linenr="57" column="10" str="&quot;gfx/legato/image/legato_image.h&quot;"/>
+    <tok fileIndex="0" linenr="58" column="1" str="#"/>
+    <tok fileIndex="0" linenr="58" column="2" str="include"/>
+    <tok fileIndex="0" linenr="58" column="10" str="&quot;gfx/legato/widget/legato_widget.h&quot;"/>
+    <tok fileIndex="0" linenr="59" column="1" str="#"/>
+    <tok fileIndex="0" linenr="59" column="2" str="include"/>
+    <tok fileIndex="0" linenr="59" column="10" str="&quot;gfx/legato/string/legato_string.h&quot;"/>
+    <tok fileIndex="0" linenr="61" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="61" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="61" column="16" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="61" column="33" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="61" column="49" str=";"/>
+    <tok fileIndex="0" linenr="63" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="64" column="1" str="/* Function Pointer:x    leCheckBoxWidget_CheckedEventxx  Summary:x    Checkbox checked event function callback typex*/"/>
+    <tok fileIndex="0" linenr="70" column="1" str="/**x * @brief This function represents a checked event callback.x * @details Checked event callback is used indicate a check box checked.x * @details .x */"/>
+    <tok fileIndex="0" linenr="75" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="75" column="9" str="void"/>
+    <tok fileIndex="0" linenr="75" column="14" str="("/>
+    <tok fileIndex="0" linenr="75" column="15" str="*"/>
+    <tok fileIndex="0" linenr="75" column="16" str="leCheckBoxWidget_CheckedEvent"/>
+    <tok fileIndex="0" linenr="75" column="45" str=")"/>
+    <tok fileIndex="0" linenr="75" column="46" str="("/>
+    <tok fileIndex="0" linenr="75" column="47" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="75" column="63" str="*"/>
+    <tok fileIndex="0" linenr="75" column="64" str=")"/>
+    <tok fileIndex="0" linenr="75" column="65" str=";"/>
+    <tok fileIndex="0" linenr="77" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="78" column="1" str="/* Function Pointer:x    leCheckBoxWidget_UncheckedEventxx  Summary:x    Checkbox unchecked event function callback typex*/"/>
+    <tok fileIndex="0" linenr="84" column="1" str="/**x * @brief This function represents a unchecked event callback.x * @details Checked event callback is used indicate a check box unchecked.x * @details .x */"/>
+    <tok fileIndex="0" linenr="89" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="89" column="9" str="void"/>
+    <tok fileIndex="0" linenr="89" column="14" str="("/>
+    <tok fileIndex="0" linenr="89" column="15" str="*"/>
+    <tok fileIndex="0" linenr="89" column="16" str="leCheckBoxWidget_UncheckedEvent"/>
+    <tok fileIndex="0" linenr="89" column="47" str=")"/>
+    <tok fileIndex="0" linenr="89" column="48" str="("/>
+    <tok fileIndex="0" linenr="89" column="49" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="89" column="65" str="*"/>
+    <tok fileIndex="0" linenr="89" column="66" str=")"/>
+    <tok fileIndex="0" linenr="89" column="67" str=";"/>
+    <tok fileIndex="0" linenr="91" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="92" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="93" column="1" str="// Section: Data Types and Constants"/>
+    <tok fileIndex="0" linenr="94" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="95" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="97" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="98" column="1" str="/**x  * @cond INTERNALx  *x  */"/>
+    <tok fileIndex="0" linenr="102" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="102" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="102" column="16" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="102" column="33" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="102" column="49" str=";"/>
+    <tok fileIndex="0" linenr="104" column="1" str="#"/>
+    <tok fileIndex="0" linenr="104" column="2" str="define"/>
+    <tok fileIndex="0" linenr="104" column="9" str="LE_CHECKBOXWIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="104" column="33" str="("/>
+    <tok fileIndex="0" linenr="104" column="34" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="43" str=")"/>
+    <tok fileIndex="0" linenr="104" column="50" str="LE_WIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="104" column="66" str="("/>
+    <tok fileIndex="0" linenr="104" column="67" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="76" str=")"/>
+    <tok fileIndex="0" linenr="104" column="88" str="leBool"/>
+    <tok fileIndex="0" linenr="104" column="105" str="("/>
+    <tok fileIndex="0" linenr="104" column="106" str="*"/>
+    <tok fileIndex="0" linenr="104" column="107" str="getChecked"/>
+    <tok fileIndex="0" linenr="104" column="117" str=")"/>
+    <tok fileIndex="0" linenr="104" column="118" str="("/>
+    <tok fileIndex="0" linenr="104" column="119" str="const"/>
+    <tok fileIndex="0" linenr="104" column="125" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="134" str="*"/>
+    <tok fileIndex="0" linenr="104" column="136" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="141" str=")"/>
+    <tok fileIndex="0" linenr="104" column="142" str=";"/>
+    <tok fileIndex="0" linenr="104" column="149" str="leResult"/>
+    <tok fileIndex="0" linenr="104" column="166" str="("/>
+    <tok fileIndex="0" linenr="104" column="167" str="*"/>
+    <tok fileIndex="0" linenr="104" column="168" str="setChecked"/>
+    <tok fileIndex="0" linenr="104" column="178" str=")"/>
+    <tok fileIndex="0" linenr="104" column="179" str="("/>
+    <tok fileIndex="0" linenr="104" column="180" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="189" str="*"/>
+    <tok fileIndex="0" linenr="104" column="191" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="196" str=","/>
+    <tok fileIndex="0" linenr="104" column="198" str="leBool"/>
+    <tok fileIndex="0" linenr="104" column="205" str="toggleable"/>
+    <tok fileIndex="0" linenr="104" column="215" str=")"/>
+    <tok fileIndex="0" linenr="104" column="216" str=";"/>
+    <tok fileIndex="0" linenr="104" column="223" str="leImage"/>
+    <tok fileIndex="0" linenr="104" column="230" str="*"/>
+    <tok fileIndex="0" linenr="104" column="240" str="("/>
+    <tok fileIndex="0" linenr="104" column="241" str="*"/>
+    <tok fileIndex="0" linenr="104" column="242" str="getCheckedImage"/>
+    <tok fileIndex="0" linenr="104" column="257" str=")"/>
+    <tok fileIndex="0" linenr="104" column="258" str="("/>
+    <tok fileIndex="0" linenr="104" column="259" str="const"/>
+    <tok fileIndex="0" linenr="104" column="265" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="274" str="*"/>
+    <tok fileIndex="0" linenr="104" column="276" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="281" str=")"/>
+    <tok fileIndex="0" linenr="104" column="282" str=";"/>
+    <tok fileIndex="0" linenr="104" column="289" str="leResult"/>
+    <tok fileIndex="0" linenr="104" column="306" str="("/>
+    <tok fileIndex="0" linenr="104" column="307" str="*"/>
+    <tok fileIndex="0" linenr="104" column="308" str="setCheckedImage"/>
+    <tok fileIndex="0" linenr="104" column="323" str=")"/>
+    <tok fileIndex="0" linenr="104" column="324" str="("/>
+    <tok fileIndex="0" linenr="104" column="325" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="334" str="*"/>
+    <tok fileIndex="0" linenr="104" column="336" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="341" str=","/>
+    <tok fileIndex="0" linenr="104" column="343" str="leImage"/>
+    <tok fileIndex="0" linenr="104" column="350" str="*"/>
+    <tok fileIndex="0" linenr="104" column="352" str="img"/>
+    <tok fileIndex="0" linenr="104" column="355" str=")"/>
+    <tok fileIndex="0" linenr="104" column="356" str=";"/>
+    <tok fileIndex="0" linenr="104" column="363" str="leImage"/>
+    <tok fileIndex="0" linenr="104" column="370" str="*"/>
+    <tok fileIndex="0" linenr="104" column="380" str="("/>
+    <tok fileIndex="0" linenr="104" column="381" str="*"/>
+    <tok fileIndex="0" linenr="104" column="382" str="getUncheckedImage"/>
+    <tok fileIndex="0" linenr="104" column="399" str=")"/>
+    <tok fileIndex="0" linenr="104" column="400" str="("/>
+    <tok fileIndex="0" linenr="104" column="401" str="const"/>
+    <tok fileIndex="0" linenr="104" column="407" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="416" str="*"/>
+    <tok fileIndex="0" linenr="104" column="418" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="423" str=")"/>
+    <tok fileIndex="0" linenr="104" column="424" str=";"/>
+    <tok fileIndex="0" linenr="104" column="431" str="leResult"/>
+    <tok fileIndex="0" linenr="104" column="448" str="("/>
+    <tok fileIndex="0" linenr="104" column="449" str="*"/>
+    <tok fileIndex="0" linenr="104" column="450" str="setUncheckedImage"/>
+    <tok fileIndex="0" linenr="104" column="467" str=")"/>
+    <tok fileIndex="0" linenr="104" column="468" str="("/>
+    <tok fileIndex="0" linenr="104" column="469" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="478" str="*"/>
+    <tok fileIndex="0" linenr="104" column="480" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="485" str=","/>
+    <tok fileIndex="0" linenr="104" column="487" str="leImage"/>
+    <tok fileIndex="0" linenr="104" column="494" str="*"/>
+    <tok fileIndex="0" linenr="104" column="496" str="img"/>
+    <tok fileIndex="0" linenr="104" column="499" str=")"/>
+    <tok fileIndex="0" linenr="104" column="500" str=";"/>
+    <tok fileIndex="0" linenr="104" column="507" str="leRelativePosition"/>
+    <tok fileIndex="0" linenr="104" column="527" str="("/>
+    <tok fileIndex="0" linenr="104" column="528" str="*"/>
+    <tok fileIndex="0" linenr="104" column="529" str="getImagePosition"/>
+    <tok fileIndex="0" linenr="104" column="545" str=")"/>
+    <tok fileIndex="0" linenr="104" column="546" str="("/>
+    <tok fileIndex="0" linenr="104" column="547" str="const"/>
+    <tok fileIndex="0" linenr="104" column="553" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="562" str="*"/>
+    <tok fileIndex="0" linenr="104" column="564" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="569" str=")"/>
+    <tok fileIndex="0" linenr="104" column="570" str=";"/>
+    <tok fileIndex="0" linenr="104" column="577" str="leResult"/>
+    <tok fileIndex="0" linenr="104" column="594" str="("/>
+    <tok fileIndex="0" linenr="104" column="595" str="*"/>
+    <tok fileIndex="0" linenr="104" column="596" str="setImagePosition"/>
+    <tok fileIndex="0" linenr="104" column="612" str=")"/>
+    <tok fileIndex="0" linenr="104" column="613" str="("/>
+    <tok fileIndex="0" linenr="104" column="614" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="623" str="*"/>
+    <tok fileIndex="0" linenr="104" column="625" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="630" str=","/>
+    <tok fileIndex="0" linenr="104" column="632" str="leRelativePosition"/>
+    <tok fileIndex="0" linenr="104" column="651" str="pos"/>
+    <tok fileIndex="0" linenr="104" column="654" str=")"/>
+    <tok fileIndex="0" linenr="104" column="655" str=";"/>
+    <tok fileIndex="0" linenr="104" column="662" str="uint32_t"/>
+    <tok fileIndex="0" linenr="104" column="679" str="("/>
+    <tok fileIndex="0" linenr="104" column="680" str="*"/>
+    <tok fileIndex="0" linenr="104" column="681" str="getImageMargin"/>
+    <tok fileIndex="0" linenr="104" column="695" str=")"/>
+    <tok fileIndex="0" linenr="104" column="696" str="("/>
+    <tok fileIndex="0" linenr="104" column="697" str="const"/>
+    <tok fileIndex="0" linenr="104" column="703" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="712" str="*"/>
+    <tok fileIndex="0" linenr="104" column="714" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="719" str=")"/>
+    <tok fileIndex="0" linenr="104" column="720" str=";"/>
+    <tok fileIndex="0" linenr="104" column="727" str="leResult"/>
+    <tok fileIndex="0" linenr="104" column="744" str="("/>
+    <tok fileIndex="0" linenr="104" column="745" str="*"/>
+    <tok fileIndex="0" linenr="104" column="746" str="setImageMargin"/>
+    <tok fileIndex="0" linenr="104" column="760" str=")"/>
+    <tok fileIndex="0" linenr="104" column="761" str="("/>
+    <tok fileIndex="0" linenr="104" column="762" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="771" str="*"/>
+    <tok fileIndex="0" linenr="104" column="773" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="778" str=","/>
+    <tok fileIndex="0" linenr="104" column="780" str="uint32_t"/>
+    <tok fileIndex="0" linenr="104" column="789" str="mg"/>
+    <tok fileIndex="0" linenr="104" column="791" str=")"/>
+    <tok fileIndex="0" linenr="104" column="792" str=";"/>
+    <tok fileIndex="0" linenr="104" column="799" str="leString"/>
+    <tok fileIndex="0" linenr="104" column="807" str="*"/>
+    <tok fileIndex="0" linenr="104" column="816" str="("/>
+    <tok fileIndex="0" linenr="104" column="817" str="*"/>
+    <tok fileIndex="0" linenr="104" column="818" str="getString"/>
+    <tok fileIndex="0" linenr="104" column="827" str=")"/>
+    <tok fileIndex="0" linenr="104" column="828" str="("/>
+    <tok fileIndex="0" linenr="104" column="829" str="const"/>
+    <tok fileIndex="0" linenr="104" column="835" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="844" str="*"/>
+    <tok fileIndex="0" linenr="104" column="846" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="851" str=")"/>
+    <tok fileIndex="0" linenr="104" column="852" str=";"/>
+    <tok fileIndex="0" linenr="104" column="859" str="leResult"/>
+    <tok fileIndex="0" linenr="104" column="876" str="("/>
+    <tok fileIndex="0" linenr="104" column="877" str="*"/>
+    <tok fileIndex="0" linenr="104" column="878" str="setString"/>
+    <tok fileIndex="0" linenr="104" column="887" str=")"/>
+    <tok fileIndex="0" linenr="104" column="888" str="("/>
+    <tok fileIndex="0" linenr="104" column="889" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="898" str="*"/>
+    <tok fileIndex="0" linenr="104" column="900" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="905" str=","/>
+    <tok fileIndex="0" linenr="104" column="907" str="const"/>
+    <tok fileIndex="0" linenr="104" column="913" str="leString"/>
+    <tok fileIndex="0" linenr="104" column="921" str="*"/>
+    <tok fileIndex="0" linenr="104" column="923" str="str"/>
+    <tok fileIndex="0" linenr="104" column="926" str=")"/>
+    <tok fileIndex="0" linenr="104" column="927" str=";"/>
+    <tok fileIndex="0" linenr="104" column="934" str="leCheckBoxWidget_CheckedEvent"/>
+    <tok fileIndex="0" linenr="104" column="966" str="("/>
+    <tok fileIndex="0" linenr="104" column="967" str="*"/>
+    <tok fileIndex="0" linenr="104" column="968" str="getCheckedEventCallback"/>
+    <tok fileIndex="0" linenr="104" column="991" str=")"/>
+    <tok fileIndex="0" linenr="104" column="992" str="("/>
+    <tok fileIndex="0" linenr="104" column="993" str="const"/>
+    <tok fileIndex="0" linenr="104" column="999" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="1008" str="*"/>
+    <tok fileIndex="0" linenr="104" column="1010" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="1015" str=")"/>
+    <tok fileIndex="0" linenr="104" column="1016" str=";"/>
+    <tok fileIndex="0" linenr="104" column="1023" str="leResult"/>
+    <tok fileIndex="0" linenr="104" column="1040" str="("/>
+    <tok fileIndex="0" linenr="104" column="1041" str="*"/>
+    <tok fileIndex="0" linenr="104" column="1042" str="setCheckedEventCallback"/>
+    <tok fileIndex="0" linenr="104" column="1065" str=")"/>
+    <tok fileIndex="0" linenr="104" column="1066" str="("/>
+    <tok fileIndex="0" linenr="104" column="1067" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="1076" str="*"/>
+    <tok fileIndex="0" linenr="104" column="1078" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="1083" str=","/>
+    <tok fileIndex="0" linenr="104" column="1085" str="leCheckBoxWidget_CheckedEvent"/>
+    <tok fileIndex="0" linenr="104" column="1115" str="cb"/>
+    <tok fileIndex="0" linenr="104" column="1117" str=")"/>
+    <tok fileIndex="0" linenr="104" column="1118" str=";"/>
+    <tok fileIndex="0" linenr="104" column="1125" str="leCheckBoxWidget_UncheckedEvent"/>
+    <tok fileIndex="0" linenr="104" column="1157" str="("/>
+    <tok fileIndex="0" linenr="104" column="1158" str="*"/>
+    <tok fileIndex="0" linenr="104" column="1159" str="getUncheckedEventCallback"/>
+    <tok fileIndex="0" linenr="104" column="1184" str=")"/>
+    <tok fileIndex="0" linenr="104" column="1185" str="("/>
+    <tok fileIndex="0" linenr="104" column="1186" str="const"/>
+    <tok fileIndex="0" linenr="104" column="1192" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="1201" str="*"/>
+    <tok fileIndex="0" linenr="104" column="1203" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="1208" str=")"/>
+    <tok fileIndex="0" linenr="104" column="1209" str=";"/>
+    <tok fileIndex="0" linenr="104" column="1216" str="leResult"/>
+    <tok fileIndex="0" linenr="104" column="1233" str="("/>
+    <tok fileIndex="0" linenr="104" column="1234" str="*"/>
+    <tok fileIndex="0" linenr="104" column="1235" str="setUncheckedEventCallback"/>
+    <tok fileIndex="0" linenr="104" column="1260" str=")"/>
+    <tok fileIndex="0" linenr="104" column="1261" str="("/>
+    <tok fileIndex="0" linenr="104" column="1262" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="104" column="1271" str="*"/>
+    <tok fileIndex="0" linenr="104" column="1273" str="_this"/>
+    <tok fileIndex="0" linenr="104" column="1278" str=","/>
+    <tok fileIndex="0" linenr="104" column="1280" str="leCheckBoxWidget_UncheckedEvent"/>
+    <tok fileIndex="0" linenr="104" column="1312" str="cb"/>
+    <tok fileIndex="0" linenr="104" column="1314" str=")"/>
+    <tok fileIndex="0" linenr="104" column="1315" str=";"/>
+    <tok fileIndex="0" linenr="125" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="125" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="125" column="16" str="leCheckBoxWidgetVTable"/>
+    <tok fileIndex="0" linenr="126" column="1" str="{"/>
+    <tok fileIndex="0" linenr="127" column="2" str="LE_CHECKBOXWIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="127" column="26" str="("/>
+    <tok fileIndex="0" linenr="127" column="27" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="127" column="43" str=")"/>
+    <tok fileIndex="0" linenr="128" column="1" str="}"/>
+    <tok fileIndex="0" linenr="128" column="3" str="leCheckBoxWidgetVTable"/>
+    <tok fileIndex="0" linenr="128" column="25" str=";"/>
+    <tok fileIndex="0" linenr="130" column="1" str="/**x  * @endcondx  *x  */"/>
+    <tok fileIndex="0" linenr="136" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="137" column="1" str="/* Structure:x    leCheckBoxWidgetxx  Summary:x    Implementation of a checkbox widget.xx  Description:x    A check box widget contains an interactive two-state box indicating on orx    off.  The check box may also contain descriptive text.  Custom images forx    the check box may be used in place of the default box graphic.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="151" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="151" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="151" column="16" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="152" column="1" str="{"/>
+    <tok fileIndex="0" linenr="153" column="5" str="leWidget"/>
+    <tok fileIndex="0" linenr="153" column="14" str="widget"/>
+    <tok fileIndex="0" linenr="153" column="20" str=";"/>
+    <tok fileIndex="0" linenr="153" column="22" str="// base class properties"/>
+    <tok fileIndex="0" linenr="155" column="5" str="const"/>
+    <tok fileIndex="0" linenr="155" column="11" str="leCheckBoxWidgetVTable"/>
+    <tok fileIndex="0" linenr="155" column="33" str="*"/>
+    <tok fileIndex="0" linenr="155" column="35" str="fn"/>
+    <tok fileIndex="0" linenr="155" column="37" str=";"/>
+    <tok fileIndex="0" linenr="157" column="5" str="leBool"/>
+    <tok fileIndex="0" linenr="157" column="12" str="checked"/>
+    <tok fileIndex="0" linenr="157" column="19" str=";"/>
+    <tok fileIndex="0" linenr="157" column="21" str="// the state of the box"/>
+    <tok fileIndex="0" linenr="159" column="5" str="const"/>
+    <tok fileIndex="0" linenr="159" column="11" str="leString"/>
+    <tok fileIndex="0" linenr="159" column="19" str="*"/>
+    <tok fileIndex="0" linenr="159" column="21" str="string"/>
+    <tok fileIndex="0" linenr="159" column="27" str=";"/>
+    <tok fileIndex="0" linenr="159" column="29" str="// the text of the box"/>
+    <tok fileIndex="0" linenr="161" column="5" str="const"/>
+    <tok fileIndex="0" linenr="161" column="11" str="leImage"/>
+    <tok fileIndex="0" linenr="161" column="18" str="*"/>
+    <tok fileIndex="0" linenr="161" column="20" str="checkedImage"/>
+    <tok fileIndex="0" linenr="161" column="32" str=";"/>
+    <tok fileIndex="0" linenr="161" column="34" str="// pointer to a custom image to use for the"/>
+    <tok fileIndex="0" linenr="162" column="34" str="// checked image"/>
+    <tok fileIndex="0" linenr="163" column="5" str="const"/>
+    <tok fileIndex="0" linenr="163" column="11" str="leImage"/>
+    <tok fileIndex="0" linenr="163" column="18" str="*"/>
+    <tok fileIndex="0" linenr="163" column="20" str="uncheckedImage"/>
+    <tok fileIndex="0" linenr="163" column="34" str=";"/>
+    <tok fileIndex="0" linenr="163" column="36" str="// pointer to a custom image to use for the"/>
+    <tok fileIndex="0" linenr="164" column="36" str="// unchecked image"/>
+    <tok fileIndex="0" linenr="166" column="5" str="leRelativePosition"/>
+    <tok fileIndex="0" linenr="166" column="24" str="imagePosition"/>
+    <tok fileIndex="0" linenr="166" column="37" str=";"/>
+    <tok fileIndex="0" linenr="166" column="39" str="// postition of the image relative to the text"/>
+    <tok fileIndex="0" linenr="167" column="39" str="// of the box"/>
+    <tok fileIndex="0" linenr="168" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="168" column="14" str="imageMargin"/>
+    <tok fileIndex="0" linenr="168" column="25" str=";"/>
+    <tok fileIndex="0" linenr="168" column="27" str="// the distance between the image and the text"/>
+    <tok fileIndex="0" linenr="170" column="5" str="leCheckBoxWidget_CheckedEvent"/>
+    <tok fileIndex="0" linenr="170" column="35" str="checkedEvent"/>
+    <tok fileIndex="0" linenr="170" column="47" str=";"/>
+    <tok fileIndex="0" linenr="170" column="49" str="// callback for checked events"/>
+    <tok fileIndex="0" linenr="171" column="5" str="leCheckBoxWidget_CheckedEvent"/>
+    <tok fileIndex="0" linenr="171" column="35" str="uncheckedEvent"/>
+    <tok fileIndex="0" linenr="171" column="49" str=";"/>
+    <tok fileIndex="0" linenr="171" column="51" str="// callback for unchecked events"/>
+    <tok fileIndex="0" linenr="172" column="1" str="}"/>
+    <tok fileIndex="0" linenr="172" column="3" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="172" column="19" str=";"/>
+    <tok fileIndex="0" linenr="174" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="175" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="176" column="1" str="// Section: Routines"/>
+    <tok fileIndex="0" linenr="177" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="178" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="180" column="1" str="/**x * @brief Create widget.x * @details Creates a new leCheckBoxWidget and allocates memory for the widget through thex * current active context.  Application is responsible for managing the widgetx * pointer until the widget is added to a widget tree.x * @remark use leWidget_Delete() to free this pointer.x * @codex * leCheckBoxWidget* _this = leCheckBoxWidget_New();x * @endcodex * @return a widget object pointer.x */"/>
+    <tok fileIndex="0" linenr="191" column="1" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="191" column="17" str="*"/>
+    <tok fileIndex="0" linenr="191" column="19" str="leCheckBoxWidget_New"/>
+    <tok fileIndex="0" linenr="191" column="39" str="("/>
+    <tok fileIndex="0" linenr="191" column="40" str="void"/>
+    <tok fileIndex="0" linenr="191" column="44" str=")"/>
+    <tok fileIndex="0" linenr="191" column="45" str=";"/>
+    <tok fileIndex="0" linenr="193" column="1" str="/**x * @brief Initialize widget.x * @details Initializes the leCheckBoxWidget &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leCheckBoxWidget_Constructor(_this);x * @endcodex * @param _this is the widget to initializex * @return void.x */"/>
+    <tok fileIndex="0" linenr="203" column="1" str="void"/>
+    <tok fileIndex="0" linenr="203" column="6" str="leCheckBoxWidget_Constructor"/>
+    <tok fileIndex="0" linenr="203" column="34" str="("/>
+    <tok fileIndex="0" linenr="203" column="35" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="203" column="51" str="*"/>
+    <tok fileIndex="0" linenr="203" column="53" str="_this"/>
+    <tok fileIndex="0" linenr="203" column="58" str=")"/>
+    <tok fileIndex="0" linenr="203" column="59" str=";"/>
+    <tok fileIndex="0" linenr="205" column="1" str="#"/>
+    <tok fileIndex="0" linenr="205" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="205" column="8" str="_DOXYGEN_"/>
+    <tok fileIndex="0" linenr="206" column="1" str="#"/>
+    <tok fileIndex="0" linenr="206" column="2" str="define"/>
+    <tok fileIndex="0" linenr="206" column="9" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="206" column="19" str="struct"/>
+    <tok fileIndex="0" linenr="206" column="26" str="leWidget"/>
+    <tok fileIndex="0" linenr="208" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="209" column="1" str="/**x * @brief Get checked state.x * @details Gets the checked state using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCheckBoxWidget* _this;x * leBool checked = _this-&gt;fn-&gt;getChecked(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns LE_TRUE if set, otherwise LE_FALSE;x */"/>
+    <tok fileIndex="0" linenr="219" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="219" column="9" str="leBool"/>
+    <tok fileIndex="0" linenr="219" column="16" str="getChecked"/>
+    <tok fileIndex="0" linenr="219" column="26" str="("/>
+    <tok fileIndex="0" linenr="219" column="27" str="const"/>
+    <tok fileIndex="0" linenr="219" column="33" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="219" column="49" str="*"/>
+    <tok fileIndex="0" linenr="219" column="51" str="_this"/>
+    <tok fileIndex="0" linenr="219" column="56" str=")"/>
+    <tok fileIndex="0" linenr="219" column="57" str=";"/>
+    <tok fileIndex="0" linenr="222" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="223" column="1" str="/**x * @brief Set checked state.x * @details Sets the checked state to &lt;span class=&quot;param&quot;&gt;toggleable&lt;/span&gt;x * using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leBool toggleable;x * leResult res = _this-&gt;fn-&gt;setToggleable(_this, toggleable);x * @endcodex * @param _this is the widget pointer to modify.x * @param toggleable is the toggleable state.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="236" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="236" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="236" column="18" str="setChecked"/>
+    <tok fileIndex="0" linenr="236" column="28" str="("/>
+    <tok fileIndex="0" linenr="236" column="29" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="236" column="45" str="*"/>
+    <tok fileIndex="0" linenr="236" column="47" str="_this"/>
+    <tok fileIndex="0" linenr="236" column="52" str=","/>
+    <tok fileIndex="0" linenr="237" column="29" str="leBool"/>
+    <tok fileIndex="0" linenr="237" column="36" str="toggleable"/>
+    <tok fileIndex="0" linenr="237" column="46" str=")"/>
+    <tok fileIndex="0" linenr="237" column="47" str=";"/>
+    <tok fileIndex="0" linenr="240" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="241" column="1" str="/**x * @brief Get checked image pointer.x * @details Gets the checked image pointer using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCheckBoxWidget* _this;x * leImage* img = _this-&gt;fn-&gt;getCheckedImage(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the checked image pointer.x */"/>
+    <tok fileIndex="0" linenr="251" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="251" column="9" str="leImage"/>
+    <tok fileIndex="0" linenr="251" column="16" str="*"/>
+    <tok fileIndex="0" linenr="251" column="18" str="getCheckedImage"/>
+    <tok fileIndex="0" linenr="251" column="33" str="("/>
+    <tok fileIndex="0" linenr="251" column="34" str="const"/>
+    <tok fileIndex="0" linenr="251" column="40" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="251" column="56" str="*"/>
+    <tok fileIndex="0" linenr="251" column="58" str="_this"/>
+    <tok fileIndex="0" linenr="251" column="63" str=")"/>
+    <tok fileIndex="0" linenr="251" column="64" str=";"/>
+    <tok fileIndex="0" linenr="253" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="254" column="1" str="/**x * @brief Set checked image pointer.x * @details Sets the checked image pointer tox * &lt;span class=&quot;param&quot;&gt;img&lt;/span&gt; using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leImage* img;x * leResult res = _this-&gt;fn-&gt;setCheckedImage(_this, img);x * @endcodex * @param _this is the widget pointer to modify.x * @param img is the image pointer.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="267" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="267" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="267" column="18" str="setCheckedImage"/>
+    <tok fileIndex="0" linenr="267" column="33" str="("/>
+    <tok fileIndex="0" linenr="267" column="34" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="267" column="50" str="*"/>
+    <tok fileIndex="0" linenr="267" column="52" str="_this"/>
+    <tok fileIndex="0" linenr="267" column="57" str=","/>
+    <tok fileIndex="0" linenr="268" column="34" str="leImage"/>
+    <tok fileIndex="0" linenr="268" column="41" str="*"/>
+    <tok fileIndex="0" linenr="268" column="43" str="img"/>
+    <tok fileIndex="0" linenr="268" column="46" str=")"/>
+    <tok fileIndex="0" linenr="268" column="47" str=";"/>
+    <tok fileIndex="0" linenr="271" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="272" column="1" str="/**x * @brief Get unchecked image pointer.x * @details Gets the unchecked image pointer using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCheckBoxWidget* _this;x * leImage* img = _this-&gt;fn-&gt;getUncheckedImage(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the unchecked image pointer.x */"/>
+    <tok fileIndex="0" linenr="282" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="282" column="9" str="leImage"/>
+    <tok fileIndex="0" linenr="282" column="16" str="*"/>
+    <tok fileIndex="0" linenr="282" column="18" str="getUncheckedImage"/>
+    <tok fileIndex="0" linenr="282" column="35" str="("/>
+    <tok fileIndex="0" linenr="282" column="36" str="const"/>
+    <tok fileIndex="0" linenr="282" column="42" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="282" column="58" str="*"/>
+    <tok fileIndex="0" linenr="282" column="60" str="_this"/>
+    <tok fileIndex="0" linenr="282" column="65" str=")"/>
+    <tok fileIndex="0" linenr="282" column="66" str=";"/>
+    <tok fileIndex="0" linenr="285" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="286" column="1" str="/**x * @brief Set unchecked image pointer.x * @details Sets the unchecked image pointer tox * &lt;span class=&quot;param&quot;&gt;img&lt;/span&gt; using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leImage* img;x * leResult res = _this-&gt;fn-&gt;setUncheckedImage(_this, img);x * @endcodex * @param _this is the widget pointer to modify.x * @param img is the image pointer.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="299" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="299" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="299" column="18" str="setUncheckedImage"/>
+    <tok fileIndex="0" linenr="299" column="35" str="("/>
+    <tok fileIndex="0" linenr="299" column="36" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="299" column="52" str="*"/>
+    <tok fileIndex="0" linenr="299" column="54" str="_this"/>
+    <tok fileIndex="0" linenr="299" column="59" str=","/>
+    <tok fileIndex="0" linenr="300" column="34" str="leImage"/>
+    <tok fileIndex="0" linenr="300" column="41" str="*"/>
+    <tok fileIndex="0" linenr="300" column="43" str="img"/>
+    <tok fileIndex="0" linenr="300" column="46" str=")"/>
+    <tok fileIndex="0" linenr="300" column="47" str=";"/>
+    <tok fileIndex="0" linenr="303" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="304" column="1" str="/**x * @brief Get relative position of the image to the text.x * @details Gets the relative position of the image to the text usingx *  &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCheckBoxWidget* _this;x * leRelativePosition pos = _this-&gt;fn-&gt;getImagePosition(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the relative position.x */"/>
+    <tok fileIndex="0" linenr="315" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="315" column="9" str="leRelativePosition"/>
+    <tok fileIndex="0" linenr="315" column="28" str="getImagePosition"/>
+    <tok fileIndex="0" linenr="315" column="44" str="("/>
+    <tok fileIndex="0" linenr="315" column="45" str="const"/>
+    <tok fileIndex="0" linenr="315" column="51" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="315" column="67" str="*"/>
+    <tok fileIndex="0" linenr="315" column="69" str="_this"/>
+    <tok fileIndex="0" linenr="315" column="74" str=")"/>
+    <tok fileIndex="0" linenr="315" column="75" str=";"/>
+    <tok fileIndex="0" linenr="318" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="319" column="1" str="/**x * @brief Set relative position of the image to the text.x * @details Sets the relative position of the image to the text usingx *  &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; tox * &lt;span class=&quot;param&quot;&gt;pos&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leRelativePosition pos;x * leResult res = _this-&gt;fn-&gt;setImagePosition(_this, pos);x * @endcodex * @param _this is the widget pointer to modify.x * @param pos the relative position.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="333" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="333" column="9" str="setImagePosition"/>
+    <tok fileIndex="0" linenr="333" column="25" str="("/>
+    <tok fileIndex="0" linenr="333" column="26" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="333" column="42" str="*"/>
+    <tok fileIndex="0" linenr="333" column="44" str="_this"/>
+    <tok fileIndex="0" linenr="333" column="49" str=","/>
+    <tok fileIndex="0" linenr="334" column="26" str="leRelativePosition"/>
+    <tok fileIndex="0" linenr="334" column="45" str="pos"/>
+    <tok fileIndex="0" linenr="334" column="48" str=")"/>
+    <tok fileIndex="0" linenr="334" column="49" str=";"/>
+    <tok fileIndex="0" linenr="337" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="338" column="1" str="/**x * @brief Get image margin.x * @details Gets the image margin using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCheckBoxWidget* _this;x * uint32_t margin = _this-&gt;fn-&gt;getString(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the image margin.x */"/>
+    <tok fileIndex="0" linenr="348" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="348" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="348" column="18" str="getImageMargin"/>
+    <tok fileIndex="0" linenr="348" column="32" str="("/>
+    <tok fileIndex="0" linenr="348" column="33" str="const"/>
+    <tok fileIndex="0" linenr="348" column="39" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="348" column="55" str="*"/>
+    <tok fileIndex="0" linenr="348" column="57" str="_this"/>
+    <tok fileIndex="0" linenr="348" column="62" str=")"/>
+    <tok fileIndex="0" linenr="348" column="63" str=";"/>
+    <tok fileIndex="0" linenr="351" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="352" column="1" str="/**x * @brief Set image margin.x * @details Sets the image margin using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; tox * &lt;span class=&quot;param&quot;&gt;mg&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * uint32_t mg;x * leResult res = _this-&gt;fn-&gt;setImageMargin(_this, mg);x * @endcodex * @param _this is the widget pointer to modify.x * @param mg the offset value.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="365" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="365" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="365" column="18" str="setImageMargin"/>
+    <tok fileIndex="0" linenr="365" column="32" str="("/>
+    <tok fileIndex="0" linenr="365" column="33" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="365" column="49" str="*"/>
+    <tok fileIndex="0" linenr="365" column="51" str="_this"/>
+    <tok fileIndex="0" linenr="365" column="56" str=","/>
+    <tok fileIndex="0" linenr="366" column="33" str="uint32_t"/>
+    <tok fileIndex="0" linenr="366" column="42" str="mg"/>
+    <tok fileIndex="0" linenr="366" column="44" str=")"/>
+    <tok fileIndex="0" linenr="366" column="45" str=")"/>
+    <tok fileIndex="0" linenr="366" column="46" str=";"/>
+    <tok fileIndex="0" linenr="369" column="1" str="/**x * @brief Get current string pointer.x * @details Gets the current string pointer using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * const leCheckBoxWidget* _this;x * leString* str = _this-&gt;fn-&gt;getString(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the current string pointer.x */"/>
+    <tok fileIndex="0" linenr="379" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="379" column="9" str="leString"/>
+    <tok fileIndex="0" linenr="379" column="17" str="*"/>
+    <tok fileIndex="0" linenr="379" column="19" str="getString"/>
+    <tok fileIndex="0" linenr="379" column="28" str="("/>
+    <tok fileIndex="0" linenr="379" column="29" str="const"/>
+    <tok fileIndex="0" linenr="379" column="35" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="379" column="51" str="*"/>
+    <tok fileIndex="0" linenr="379" column="53" str="_this"/>
+    <tok fileIndex="0" linenr="379" column="58" str=")"/>
+    <tok fileIndex="0" linenr="379" column="59" str=";"/>
+    <tok fileIndex="0" linenr="382" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="383" column="1" str="/**x * @brief Set string.x * @details Sets the string  to &lt;span class=&quot;param&quot;&gt;str&lt;/span&gt; usingx *  &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * const leString* str;x * leResult res = _this-&gt;fn-&gt;setString(_this, str);x * @endcodex * @param _this is the widget pointer to modify.x * @param str is the string pointer.x * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="396" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="396" column="9" str="setString"/>
+    <tok fileIndex="0" linenr="396" column="18" str="("/>
+    <tok fileIndex="0" linenr="396" column="19" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="396" column="35" str="*"/>
+    <tok fileIndex="0" linenr="396" column="37" str="_this"/>
+    <tok fileIndex="0" linenr="396" column="42" str=","/>
+    <tok fileIndex="0" linenr="397" column="19" str="const"/>
+    <tok fileIndex="0" linenr="397" column="25" str="leString"/>
+    <tok fileIndex="0" linenr="397" column="33" str="*"/>
+    <tok fileIndex="0" linenr="397" column="35" str="str"/>
+    <tok fileIndex="0" linenr="397" column="38" str=")"/>
+    <tok fileIndex="0" linenr="397" column="39" str=";"/>
+    <tok fileIndex="0" linenr="400" column="1" str="/**x * @brief Get checked event callback.x * @details Gets the checked event callback pointer pointerx * using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leCheckBoxWidget_CheckedEvent cb = _this-&gt;fn-&gt;getCheckedEventCallback(_this);x * @endcodex * @param _this is the widget to modifyx * @returns the event callback.x */"/>
+    <tok fileIndex="0" linenr="411" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="411" column="9" str="leCheckBoxWidget_CheckedEvent"/>
+    <tok fileIndex="0" linenr="411" column="39" str="getCheckedEventCallback"/>
+    <tok fileIndex="0" linenr="411" column="62" str="("/>
+    <tok fileIndex="0" linenr="411" column="63" str="const"/>
+    <tok fileIndex="0" linenr="411" column="69" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="411" column="85" str="*"/>
+    <tok fileIndex="0" linenr="411" column="87" str="_this"/>
+    <tok fileIndex="0" linenr="411" column="92" str=")"/>
+    <tok fileIndex="0" linenr="411" column="93" str=";"/>
+    <tok fileIndex="0" linenr="414" column="1" str="/**x * @brief Set checked event callback.x * @details Sets the checked event callback pointer tox * &lt;span class=&quot;param&quot;&gt;cb&lt;/span&gt; using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leCheckBoxWidget_CheckedEvent cb;x * leResult res = _this-&gt;fn-&gt;setCheckedEventCallback(_this, cb);x * @endcodex * @param _this is the widget to modifyx * @param cb is the callback funcx * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="427" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="427" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="427" column="18" str="setCheckedEventCallback"/>
+    <tok fileIndex="0" linenr="427" column="41" str="("/>
+    <tok fileIndex="0" linenr="427" column="42" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="427" column="58" str="*"/>
+    <tok fileIndex="0" linenr="427" column="60" str="_this"/>
+    <tok fileIndex="0" linenr="427" column="65" str=","/>
+    <tok fileIndex="0" linenr="428" column="42" str="leCheckBoxWidget_CheckedEvent"/>
+    <tok fileIndex="0" linenr="428" column="72" str="cb"/>
+    <tok fileIndex="0" linenr="428" column="74" str=")"/>
+    <tok fileIndex="0" linenr="428" column="75" str=";"/>
+    <tok fileIndex="0" linenr="431" column="1" str="/**x * @brief Get unchecked event callback pointer.x * @details Gets the unchecked event callback pointer pointer usingx * &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leCheckBoxWidget_UncheckedEvent cb = _this-&gt;fn-&gt;getUncheckedEventCallback(_this);x * @endcodex * @param _this is the widget to modifyx * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="442" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="442" column="9" str="leCheckBoxWidget_UncheckedEvent"/>
+    <tok fileIndex="0" linenr="442" column="41" str="getUncheckedEventCallback"/>
+    <tok fileIndex="0" linenr="443" column="49" str="("/>
+    <tok fileIndex="0" linenr="443" column="50" str="const"/>
+    <tok fileIndex="0" linenr="443" column="56" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="443" column="72" str="*"/>
+    <tok fileIndex="0" linenr="443" column="74" str="_this"/>
+    <tok fileIndex="0" linenr="443" column="79" str=")"/>
+    <tok fileIndex="0" linenr="443" column="80" str=";"/>
+    <tok fileIndex="0" linenr="445" column="1" str="/**x * @brief Set unchecked event callback pointer.x * @details Sets the unchecked event callback pointer tox * &lt;span class=&quot;param&quot;&gt;cb&lt;/span&gt;  using &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leCheckBoxWidget* _this;x * leCheckBoxWidget_UncheckedEvent cb;x * leResult res = _this-&gt;fn-&gt;setUncheckedEventCallback(_this, cb);x * @endcodex * @param _this is the widget to modifyx * @param cb is the callback funcx * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="458" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="458" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="458" column="18" str="setUncheckedEventCallback"/>
+    <tok fileIndex="0" linenr="458" column="43" str="("/>
+    <tok fileIndex="0" linenr="458" column="44" str="leCheckBoxWidget"/>
+    <tok fileIndex="0" linenr="458" column="60" str="*"/>
+    <tok fileIndex="0" linenr="458" column="62" str="_this"/>
+    <tok fileIndex="0" linenr="458" column="67" str=","/>
+    <tok fileIndex="0" linenr="459" column="44" str="leCheckBoxWidget_UncheckedEvent"/>
+    <tok fileIndex="0" linenr="459" column="76" str="cb"/>
+    <tok fileIndex="0" linenr="459" column="78" str=")"/>
+    <tok fileIndex="0" linenr="459" column="79" str=";"/>
+    <tok fileIndex="0" linenr="461" column="1" str="#"/>
+    <tok fileIndex="0" linenr="461" column="2" str="undef"/>
+    <tok fileIndex="0" linenr="461" column="8" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="462" column="1" str="#"/>
+    <tok fileIndex="0" linenr="462" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="464" column="1" str="#"/>
+    <tok fileIndex="0" linenr="464" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="464" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="465" column="1" str="}"/>
+    <tok fileIndex="0" linenr="466" column="1" str="#"/>
+    <tok fileIndex="0" linenr="466" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="468" column="1" str="#"/>
+    <tok fileIndex="0" linenr="468" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="468" column="8" str="// LE_CHECKBOX_WIDGET_ENABLED"/>
+    <tok fileIndex="0" linenr="469" column="1" str="#"/>
+    <tok fileIndex="0" linenr="469" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="469" column="8" str="/* LEGATO_BUTTON_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+</dumps>

@@ -1,0 +1,992 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/core/legato_real_u8.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="#"/>
+    <tok fileIndex="0" linenr="1" column="2" str="include"/>
+    <tok fileIndex="0" linenr="1" column="10" str="&quot;gfx/legato/core/legato_real_u8.h&quot;"/>
+    <tok fileIndex="0" linenr="3" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="3" column="11" str="leReal_u8_Min"/>
+    <tok fileIndex="0" linenr="3" column="24" str="("/>
+    <tok fileIndex="0" linenr="3" column="25" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="3" column="35" str="l"/>
+    <tok fileIndex="0" linenr="3" column="36" str=","/>
+    <tok fileIndex="0" linenr="3" column="38" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="3" column="48" str="r"/>
+    <tok fileIndex="0" linenr="3" column="49" str=")"/>
+    <tok fileIndex="0" linenr="4" column="1" str="{"/>
+    <tok fileIndex="0" linenr="5" column="5" str="if"/>
+    <tok fileIndex="0" linenr="5" column="7" str="("/>
+    <tok fileIndex="0" linenr="5" column="8" str="l"/>
+    <tok fileIndex="0" linenr="5" column="10" str="&lt;"/>
+    <tok fileIndex="0" linenr="5" column="12" str="r"/>
+    <tok fileIndex="0" linenr="5" column="13" str=")"/>
+    <tok fileIndex="0" linenr="6" column="5" str="{"/>
+    <tok fileIndex="0" linenr="7" column="9" str="return"/>
+    <tok fileIndex="0" linenr="7" column="16" str="l"/>
+    <tok fileIndex="0" linenr="7" column="17" str=";"/>
+    <tok fileIndex="0" linenr="8" column="5" str="}"/>
+    <tok fileIndex="0" linenr="10" column="5" str="return"/>
+    <tok fileIndex="0" linenr="10" column="12" str="r"/>
+    <tok fileIndex="0" linenr="10" column="13" str=";"/>
+    <tok fileIndex="0" linenr="11" column="1" str="}"/>
+    <tok fileIndex="0" linenr="13" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="13" column="11" str="leReal_u8_Max"/>
+    <tok fileIndex="0" linenr="13" column="24" str="("/>
+    <tok fileIndex="0" linenr="13" column="25" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="13" column="35" str="l"/>
+    <tok fileIndex="0" linenr="13" column="36" str=","/>
+    <tok fileIndex="0" linenr="13" column="38" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="13" column="48" str="r"/>
+    <tok fileIndex="0" linenr="13" column="49" str=")"/>
+    <tok fileIndex="0" linenr="14" column="1" str="{"/>
+    <tok fileIndex="0" linenr="15" column="5" str="if"/>
+    <tok fileIndex="0" linenr="15" column="7" str="("/>
+    <tok fileIndex="0" linenr="15" column="8" str="l"/>
+    <tok fileIndex="0" linenr="15" column="10" str="&gt;"/>
+    <tok fileIndex="0" linenr="15" column="12" str="r"/>
+    <tok fileIndex="0" linenr="15" column="13" str=")"/>
+    <tok fileIndex="0" linenr="16" column="5" str="{"/>
+    <tok fileIndex="0" linenr="17" column="9" str="return"/>
+    <tok fileIndex="0" linenr="17" column="16" str="l"/>
+    <tok fileIndex="0" linenr="17" column="17" str=";"/>
+    <tok fileIndex="0" linenr="18" column="5" str="}"/>
+    <tok fileIndex="0" linenr="20" column="5" str="return"/>
+    <tok fileIndex="0" linenr="20" column="12" str="r"/>
+    <tok fileIndex="0" linenr="20" column="13" str=";"/>
+    <tok fileIndex="0" linenr="21" column="1" str="}"/>
+    <tok fileIndex="0" linenr="23" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="23" column="11" str="leReal_u8_Round"/>
+    <tok fileIndex="0" linenr="23" column="26" str="("/>
+    <tok fileIndex="0" linenr="23" column="27" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="23" column="37" str="rl"/>
+    <tok fileIndex="0" linenr="23" column="39" str=")"/>
+    <tok fileIndex="0" linenr="24" column="1" str="{"/>
+    <tok fileIndex="0" linenr="25" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="25" column="14" str="t"/>
+    <tok fileIndex="0" linenr="25" column="15" str=";"/>
+    <tok fileIndex="0" linenr="27" column="5" str="t"/>
+    <tok fileIndex="0" linenr="27" column="7" str="="/>
+    <tok fileIndex="0" linenr="27" column="9" str="("/>
+    <tok fileIndex="0" linenr="27" column="10" str="uint32_t"/>
+    <tok fileIndex="0" linenr="27" column="18" str=")"/>
+    <tok fileIndex="0" linenr="27" column="19" str="rl"/>
+    <tok fileIndex="0" linenr="27" column="21" str=";"/>
+    <tok fileIndex="0" linenr="29" column="5" str="if"/>
+    <tok fileIndex="0" linenr="29" column="7" str="("/>
+    <tok fileIndex="0" linenr="29" column="8" str="("/>
+    <tok fileIndex="0" linenr="29" column="9" str="rl"/>
+    <tok fileIndex="0" linenr="29" column="12" str="&amp;"/>
+    <tok fileIndex="0" linenr="29" column="14" str="LE_REAL_U8_ONE_OVER_TWO"/>
+    <tok fileIndex="0" linenr="29" column="37" str=")"/>
+    <tok fileIndex="0" linenr="29" column="39" str="&gt;"/>
+    <tok fileIndex="0" linenr="29" column="41" str="0"/>
+    <tok fileIndex="0" linenr="29" column="42" str=")"/>
+    <tok fileIndex="0" linenr="30" column="5" str="{"/>
+    <tok fileIndex="0" linenr="31" column="9" str="t"/>
+    <tok fileIndex="0" linenr="31" column="11" str="&amp;="/>
+    <tok fileIndex="0" linenr="31" column="14" str="0xFFFFFF00"/>
+    <tok fileIndex="0" linenr="31" column="24" str=";"/>
+    <tok fileIndex="0" linenr="32" column="9" str="t"/>
+    <tok fileIndex="0" linenr="32" column="11" str="+="/>
+    <tok fileIndex="0" linenr="32" column="14" str="LE_REAL_U8_ONE"/>
+    <tok fileIndex="0" linenr="32" column="28" str=";"/>
+    <tok fileIndex="0" linenr="33" column="5" str="}"/>
+    <tok fileIndex="0" linenr="34" column="5" str="else"/>
+    <tok fileIndex="0" linenr="35" column="5" str="{"/>
+    <tok fileIndex="0" linenr="36" column="9" str="t"/>
+    <tok fileIndex="0" linenr="36" column="11" str="&amp;="/>
+    <tok fileIndex="0" linenr="36" column="14" str="0xFFFFFF00"/>
+    <tok fileIndex="0" linenr="36" column="24" str=";"/>
+    <tok fileIndex="0" linenr="37" column="5" str="}"/>
+    <tok fileIndex="0" linenr="39" column="5" str="return"/>
+    <tok fileIndex="0" linenr="39" column="12" str="("/>
+    <tok fileIndex="0" linenr="39" column="13" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="39" column="22" str=")"/>
+    <tok fileIndex="0" linenr="39" column="23" str="("/>
+    <tok fileIndex="0" linenr="39" column="24" str="t"/>
+    <tok fileIndex="0" linenr="39" column="25" str=")"/>
+    <tok fileIndex="0" linenr="39" column="26" str=";"/>
+    <tok fileIndex="0" linenr="40" column="1" str="}"/>
+    <tok fileIndex="0" linenr="42" column="1" str="uint32_t"/>
+    <tok fileIndex="0" linenr="42" column="10" str="leReal_u8_Ceiling"/>
+    <tok fileIndex="0" linenr="42" column="27" str="("/>
+    <tok fileIndex="0" linenr="42" column="28" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="42" column="38" str="rl"/>
+    <tok fileIndex="0" linenr="42" column="40" str=")"/>
+    <tok fileIndex="0" linenr="43" column="1" str="{"/>
+    <tok fileIndex="0" linenr="44" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="44" column="14" str="t"/>
+    <tok fileIndex="0" linenr="44" column="15" str=";"/>
+    <tok fileIndex="0" linenr="46" column="5" str="t"/>
+    <tok fileIndex="0" linenr="46" column="7" str="="/>
+    <tok fileIndex="0" linenr="46" column="9" str="("/>
+    <tok fileIndex="0" linenr="46" column="10" str="uint32_t"/>
+    <tok fileIndex="0" linenr="46" column="18" str=")"/>
+    <tok fileIndex="0" linenr="46" column="19" str="rl"/>
+    <tok fileIndex="0" linenr="46" column="21" str=";"/>
+    <tok fileIndex="0" linenr="48" column="5" str="if"/>
+    <tok fileIndex="0" linenr="48" column="7" str="("/>
+    <tok fileIndex="0" linenr="48" column="8" str="("/>
+    <tok fileIndex="0" linenr="48" column="9" str="t"/>
+    <tok fileIndex="0" linenr="48" column="11" str="&amp;"/>
+    <tok fileIndex="0" linenr="48" column="13" str="0xFFFF"/>
+    <tok fileIndex="0" linenr="48" column="19" str=")"/>
+    <tok fileIndex="0" linenr="48" column="21" str="&gt;"/>
+    <tok fileIndex="0" linenr="48" column="23" str="0"/>
+    <tok fileIndex="0" linenr="48" column="24" str=")"/>
+    <tok fileIndex="0" linenr="49" column="5" str="{"/>
+    <tok fileIndex="0" linenr="50" column="9" str="t"/>
+    <tok fileIndex="0" linenr="50" column="11" str="&amp;="/>
+    <tok fileIndex="0" linenr="50" column="14" str="0xFFFFFF00"/>
+    <tok fileIndex="0" linenr="50" column="24" str=";"/>
+    <tok fileIndex="0" linenr="51" column="9" str="t"/>
+    <tok fileIndex="0" linenr="51" column="11" str="+="/>
+    <tok fileIndex="0" linenr="51" column="14" str="LE_REAL_U8_ONE"/>
+    <tok fileIndex="0" linenr="51" column="28" str=";"/>
+    <tok fileIndex="0" linenr="52" column="5" str="}"/>
+    <tok fileIndex="0" linenr="54" column="5" str="return"/>
+    <tok fileIndex="0" linenr="54" column="12" str="("/>
+    <tok fileIndex="0" linenr="54" column="13" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="54" column="22" str=")"/>
+    <tok fileIndex="0" linenr="54" column="23" str="("/>
+    <tok fileIndex="0" linenr="54" column="24" str="t"/>
+    <tok fileIndex="0" linenr="54" column="25" str=")"/>
+    <tok fileIndex="0" linenr="54" column="26" str=";"/>
+    <tok fileIndex="0" linenr="55" column="1" str="}"/>
+    <tok fileIndex="0" linenr="57" column="1" str="uint32_t"/>
+    <tok fileIndex="0" linenr="57" column="10" str="leReal_u8_Middle"/>
+    <tok fileIndex="0" linenr="57" column="26" str="("/>
+    <tok fileIndex="0" linenr="57" column="27" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="57" column="37" str="rl"/>
+    <tok fileIndex="0" linenr="57" column="39" str=")"/>
+    <tok fileIndex="0" linenr="58" column="1" str="{"/>
+    <tok fileIndex="0" linenr="59" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="59" column="14" str="t"/>
+    <tok fileIndex="0" linenr="59" column="15" str=";"/>
+    <tok fileIndex="0" linenr="61" column="5" str="t"/>
+    <tok fileIndex="0" linenr="61" column="7" str="="/>
+    <tok fileIndex="0" linenr="61" column="9" str="("/>
+    <tok fileIndex="0" linenr="61" column="10" str="uint32_t"/>
+    <tok fileIndex="0" linenr="61" column="18" str=")"/>
+    <tok fileIndex="0" linenr="61" column="19" str="rl"/>
+    <tok fileIndex="0" linenr="61" column="21" str=";"/>
+    <tok fileIndex="0" linenr="62" column="5" str="t"/>
+    <tok fileIndex="0" linenr="62" column="7" str="&amp;="/>
+    <tok fileIndex="0" linenr="62" column="10" str="0xFFFFFF00"/>
+    <tok fileIndex="0" linenr="62" column="20" str=";"/>
+    <tok fileIndex="0" linenr="63" column="5" str="t"/>
+    <tok fileIndex="0" linenr="63" column="7" str="|="/>
+    <tok fileIndex="0" linenr="63" column="10" str="LE_REAL_U8_ONE_OVER_TWO"/>
+    <tok fileIndex="0" linenr="63" column="33" str=";"/>
+    <tok fileIndex="0" linenr="65" column="5" str="return"/>
+    <tok fileIndex="0" linenr="65" column="12" str="("/>
+    <tok fileIndex="0" linenr="65" column="13" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="65" column="22" str=")"/>
+    <tok fileIndex="0" linenr="65" column="23" str="("/>
+    <tok fileIndex="0" linenr="65" column="24" str="t"/>
+    <tok fileIndex="0" linenr="65" column="25" str=")"/>
+    <tok fileIndex="0" linenr="65" column="26" str=";"/>
+    <tok fileIndex="0" linenr="66" column="1" str="}"/>
+    <tok fileIndex="0" linenr="68" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="68" column="11" str="leReal_u8_Square"/>
+    <tok fileIndex="0" linenr="68" column="27" str="("/>
+    <tok fileIndex="0" linenr="68" column="28" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="68" column="38" str="r"/>
+    <tok fileIndex="0" linenr="68" column="39" str=")"/>
+    <tok fileIndex="0" linenr="69" column="1" str="{"/>
+    <tok fileIndex="0" linenr="70" column="5" str="return"/>
+    <tok fileIndex="0" linenr="70" column="12" str="LE_REAL_U8_MULTIPLY"/>
+    <tok fileIndex="0" linenr="70" column="31" str="("/>
+    <tok fileIndex="0" linenr="70" column="32" str="r"/>
+    <tok fileIndex="0" linenr="70" column="33" str=","/>
+    <tok fileIndex="0" linenr="70" column="35" str="r"/>
+    <tok fileIndex="0" linenr="70" column="36" str=")"/>
+    <tok fileIndex="0" linenr="70" column="37" str=";"/>
+    <tok fileIndex="0" linenr="71" column="1" str="}"/>
+    <tok fileIndex="0" linenr="73" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="73" column="11" str="leReal_u8_SquareRoot"/>
+    <tok fileIndex="0" linenr="73" column="31" str="("/>
+    <tok fileIndex="0" linenr="73" column="32" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="73" column="42" str="rl"/>
+    <tok fileIndex="0" linenr="73" column="44" str=")"/>
+    <tok fileIndex="0" linenr="74" column="1" str="{"/>
+    <tok fileIndex="0" linenr="75" column="5" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="75" column="15" str="root"/>
+    <tok fileIndex="0" linenr="75" column="19" str=";"/>
+    <tok fileIndex="0" linenr="76" column="5" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="76" column="15" str="x"/>
+    <tok fileIndex="0" linenr="76" column="16" str=";"/>
+    <tok fileIndex="0" linenr="77" column="5" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="77" column="15" str="val"/>
+    <tok fileIndex="0" linenr="77" column="18" str=";"/>
+    <tok fileIndex="0" linenr="79" column="5" str="x"/>
+    <tok fileIndex="0" linenr="79" column="7" str="="/>
+    <tok fileIndex="0" linenr="79" column="9" str="rl"/>
+    <tok fileIndex="0" linenr="79" column="11" str=";"/>
+    <tok fileIndex="0" linenr="81" column="5" str="if"/>
+    <tok fileIndex="0" linenr="81" column="7" str="("/>
+    <tok fileIndex="0" linenr="81" column="8" str="x"/>
+    <tok fileIndex="0" linenr="81" column="10" str="=="/>
+    <tok fileIndex="0" linenr="81" column="13" str="0"/>
+    <tok fileIndex="0" linenr="81" column="14" str=")"/>
+    <tok fileIndex="0" linenr="82" column="9" str="return"/>
+    <tok fileIndex="0" linenr="82" column="16" str="0"/>
+    <tok fileIndex="0" linenr="82" column="17" str=";"/>
+    <tok fileIndex="0" linenr="84" column="5" str="while"/>
+    <tok fileIndex="0" linenr="84" column="10" str="("/>
+    <tok fileIndex="0" linenr="84" column="11" str="1"/>
+    <tok fileIndex="0" linenr="84" column="12" str=")"/>
+    <tok fileIndex="0" linenr="85" column="5" str="{"/>
+    <tok fileIndex="0" linenr="86" column="9" str="root"/>
+    <tok fileIndex="0" linenr="86" column="14" str="="/>
+    <tok fileIndex="0" linenr="86" column="16" str="("/>
+    <tok fileIndex="0" linenr="86" column="17" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="86" column="26" str=")"/>
+    <tok fileIndex="0" linenr="86" column="27" str="("/>
+    <tok fileIndex="0" linenr="86" column="28" str="("/>
+    <tok fileIndex="0" linenr="86" column="29" str="("/>
+    <tok fileIndex="0" linenr="86" column="30" str="uint64_t"/>
+    <tok fileIndex="0" linenr="86" column="38" str=")"/>
+    <tok fileIndex="0" linenr="86" column="39" str="rl"/>
+    <tok fileIndex="0" linenr="86" column="42" str="*"/>
+    <tok fileIndex="0" linenr="86" column="44" str="LE_REAL_U8_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="86" column="67" str=")"/>
+    <tok fileIndex="0" linenr="86" column="69" str="/"/>
+    <tok fileIndex="0" linenr="86" column="71" str="x"/>
+    <tok fileIndex="0" linenr="86" column="72" str=")"/>
+    <tok fileIndex="0" linenr="86" column="73" str=";"/>
+    <tok fileIndex="0" linenr="87" column="9" str="root"/>
+    <tok fileIndex="0" linenr="87" column="14" str="+="/>
+    <tok fileIndex="0" linenr="87" column="17" str="x"/>
+    <tok fileIndex="0" linenr="87" column="18" str=";"/>
+    <tok fileIndex="0" linenr="88" column="9" str="root"/>
+    <tok fileIndex="0" linenr="88" column="14" str="="/>
+    <tok fileIndex="0" linenr="88" column="16" str="("/>
+    <tok fileIndex="0" linenr="88" column="17" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="88" column="26" str=")"/>
+    <tok fileIndex="0" linenr="88" column="27" str="("/>
+    <tok fileIndex="0" linenr="88" column="28" str="("/>
+    <tok fileIndex="0" linenr="88" column="29" str="("/>
+    <tok fileIndex="0" linenr="88" column="30" str="uint64_t"/>
+    <tok fileIndex="0" linenr="88" column="38" str=")"/>
+    <tok fileIndex="0" linenr="88" column="39" str="root"/>
+    <tok fileIndex="0" linenr="88" column="44" str="*"/>
+    <tok fileIndex="0" linenr="88" column="46" str="LE_REAL_U8_ONE_OVER_TWO"/>
+    <tok fileIndex="0" linenr="88" column="69" str=")"/>
+    <tok fileIndex="0" linenr="88" column="71" str="/"/>
+    <tok fileIndex="0" linenr="88" column="73" str="LE_REAL_U8_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="88" column="96" str=")"/>
+    <tok fileIndex="0" linenr="88" column="97" str=";"/>
+    <tok fileIndex="0" linenr="90" column="9" str="//printf(&quot;%f\n&quot;, LE_REAL_U8_TO_FLOAT(root));"/>
+    <tok fileIndex="0" linenr="92" column="9" str="if"/>
+    <tok fileIndex="0" linenr="92" column="11" str="("/>
+    <tok fileIndex="0" linenr="92" column="12" str="root"/>
+    <tok fileIndex="0" linenr="92" column="17" str="&lt;"/>
+    <tok fileIndex="0" linenr="92" column="19" str="x"/>
+    <tok fileIndex="0" linenr="92" column="20" str=")"/>
+    <tok fileIndex="0" linenr="93" column="9" str="{"/>
+    <tok fileIndex="0" linenr="94" column="13" str="val"/>
+    <tok fileIndex="0" linenr="94" column="17" str="="/>
+    <tok fileIndex="0" linenr="94" column="19" str="x"/>
+    <tok fileIndex="0" linenr="94" column="21" str="-"/>
+    <tok fileIndex="0" linenr="94" column="23" str="root"/>
+    <tok fileIndex="0" linenr="94" column="27" str=";"/>
+    <tok fileIndex="0" linenr="95" column="9" str="}"/>
+    <tok fileIndex="0" linenr="96" column="9" str="else"/>
+    <tok fileIndex="0" linenr="97" column="9" str="{"/>
+    <tok fileIndex="0" linenr="98" column="13" str="val"/>
+    <tok fileIndex="0" linenr="98" column="17" str="="/>
+    <tok fileIndex="0" linenr="98" column="19" str="root"/>
+    <tok fileIndex="0" linenr="98" column="24" str="-"/>
+    <tok fileIndex="0" linenr="98" column="26" str="x"/>
+    <tok fileIndex="0" linenr="98" column="27" str=";"/>
+    <tok fileIndex="0" linenr="99" column="9" str="}"/>
+    <tok fileIndex="0" linenr="101" column="9" str="/*val = (int32_t)root - (int32_t)x;xx        if(val &amp; 0x80000000)x        {x            val = ~(val) + 1;x        }*/"/>
+    <tok fileIndex="0" linenr="108" column="9" str="if"/>
+    <tok fileIndex="0" linenr="108" column="11" str="("/>
+    <tok fileIndex="0" linenr="108" column="12" str="val"/>
+    <tok fileIndex="0" linenr="108" column="16" str="&lt;"/>
+    <tok fileIndex="0" linenr="108" column="18" str="0x4"/>
+    <tok fileIndex="0" linenr="108" column="21" str=")"/>
+    <tok fileIndex="0" linenr="108" column="23" str="// if value is less than 2^(-5) or 0.03125"/>
+    <tok fileIndex="0" linenr="109" column="13" str="break"/>
+    <tok fileIndex="0" linenr="109" column="18" str=";"/>
+    <tok fileIndex="0" linenr="111" column="9" str="//printf(&quot;%f, %f, %f, %u\n&quot;, LE_REAL_U8_TO_FLOAT(rl), LE_REAL_U8_TO_FLOAT(root), LE_REAL_U8_TO_FLOAT(x), val);"/>
+    <tok fileIndex="0" linenr="113" column="9" str="x"/>
+    <tok fileIndex="0" linenr="113" column="11" str="="/>
+    <tok fileIndex="0" linenr="113" column="13" str="root"/>
+    <tok fileIndex="0" linenr="113" column="17" str=";"/>
+    <tok fileIndex="0" linenr="114" column="5" str="}"/>
+    <tok fileIndex="0" linenr="116" column="5" str="return"/>
+    <tok fileIndex="0" linenr="116" column="12" str="root"/>
+    <tok fileIndex="0" linenr="116" column="16" str=";"/>
+    <tok fileIndex="0" linenr="117" column="1" str="}"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="1" str="#include &quot;gfx/legato/core/legato_real_u8.h&quot;"/>
+  </directivelist>
+  <tokenlist>
+    <token id="000001EE531CC1E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="1" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CD4A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="11" str="leReal_u8_Min" scope="000001EE527C3C30" type="name" function="000001EE52DA1250"/>
+    <token id="000001EE531CC9C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="24" str="(" scope="000001EE527C3C30" link="000001EE531CD500"/>
+    <token id="000001EE531CCBA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="25" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CD320" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="35" str="l" scope="000001EE527C3C30" type="name" varId="1" exprId="1" variable="000001EE533DF650"/>
+    <token id="000001EE531CD680" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="36" str="," scope="000001EE527C3C30"/>
+    <token id="000001EE531CCD80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="38" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CC360" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="48" str="r" scope="000001EE527C3C30" type="name" varId="2" exprId="2" variable="000001EE533DF6A8"/>
+    <token id="000001EE531CD500" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="3" column="49" str=")" scope="000001EE527C3C30" link="000001EE531CC9C0"/>
+    <token id="000001EE531CC5A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="4" column="1" str="{" scope="000001EE527C3D70" link="000001EE531CD200"/>
+    <token id="000001EE531CC300" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="5" column="5" str="if" scope="000001EE527C3D70" type="name" astParent="000001EE531CC120"/>
+    <token id="000001EE531CC120" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="5" column="7" str="(" scope="000001EE527C3D70" link="000001EE531CCA20" exprId="1073741840" astOperand1="000001EE531CC300" astOperand2="000001EE531CCA80"/>
+    <token id="000001EE531CD560" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="5" column="8" str="l" scope="000001EE527C3D70" type="name" varId="1" exprId="1" variable="000001EE533DF650" astParent="000001EE531CCA80"/>
+    <token id="000001EE531CCA80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="5" column="10" str="&lt;" scope="000001EE527C3D70" type="op" isComparisonOp="true" exprId="1073741841" values="000001EE530DA310" astParent="000001EE531CC120" astOperand1="000001EE531CD560" astOperand2="000001EE531CC480" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531CC480" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="5" column="12" str="r" scope="000001EE527C3D70" type="name" varId="2" exprId="2" variable="000001EE533DF6A8" astParent="000001EE531CCA80"/>
+    <token id="000001EE531CCA20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="5" column="13" str=")" scope="000001EE527C3D70" link="000001EE531CC120"/>
+    <token id="000001EE531CD6E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="6" column="5" str="{" scope="000001EE527C2FB0" link="000001EE531CD740"/>
+    <token id="000001EE531CC6C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="7" column="9" str="return" scope="000001EE527C2FB0" type="name" astOperand1="000001EE531CD020"/>
+    <token id="000001EE531CD020" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="7" column="16" str="l" scope="000001EE527C2FB0" type="name" varId="1" exprId="1" variable="000001EE533DF650" values="000001EE530DAF30" astParent="000001EE531CC6C0"/>
+    <token id="000001EE531CD3E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="7" column="17" str=";" scope="000001EE527C2FB0"/>
+    <token id="000001EE531CD740" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="8" column="5" str="}" scope="000001EE527C2FB0" link="000001EE531CD6E0"/>
+    <token id="000001EE531CC180" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="10" column="5" str="return" scope="000001EE527C3D70" type="name" astOperand1="000001EE531CC3C0"/>
+    <token id="000001EE531CC3C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="10" column="12" str="r" scope="000001EE527C3D70" type="name" varId="2" exprId="2" variable="000001EE533DF6A8" values="000001EE530DACB0" astParent="000001EE531CC180"/>
+    <token id="000001EE531CC240" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="10" column="13" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE531CD200" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="11" column="1" str="}" scope="000001EE527C3D70" link="000001EE531CC5A0"/>
+    <token id="000001EE531CCD20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="1" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CCB40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="11" str="leReal_u8_Max" scope="000001EE527C3C30" type="name" function="000001EE52D9F770"/>
+    <token id="000001EE531CC4E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="24" str="(" scope="000001EE527C3C30" link="000001EE531CC540"/>
+    <token id="000001EE531CCF60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="25" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CCC60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="35" str="l" scope="000001EE527C3C30" type="name" varId="3" exprId="3" variable="000001EE533E0550"/>
+    <token id="000001EE531CD7A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="36" str="," scope="000001EE527C3C30"/>
+    <token id="000001EE531CCCC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="38" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CD080" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="48" str="r" scope="000001EE527C3C30" type="name" varId="4" exprId="4" variable="000001EE533E05A8"/>
+    <token id="000001EE531CC540" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="13" column="49" str=")" scope="000001EE527C3C30" link="000001EE531CC4E0"/>
+    <token id="000001EE531CD260" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="14" column="1" str="{" scope="000001EE527C30F0" link="000001EE531CD860"/>
+    <token id="000001EE531CD800" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="15" column="5" str="if" scope="000001EE527C30F0" type="name" astParent="000001EE531CC600"/>
+    <token id="000001EE531CC600" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="15" column="7" str="(" scope="000001EE527C30F0" link="000001EE531CD140" exprId="1073741842" astOperand1="000001EE531CD800" astOperand2="000001EE531CCFC0"/>
+    <token id="000001EE531CCDE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="15" column="8" str="l" scope="000001EE527C30F0" type="name" varId="3" exprId="3" variable="000001EE533E0550" astParent="000001EE531CCFC0"/>
+    <token id="000001EE531CCFC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="15" column="10" str="&gt;" scope="000001EE527C30F0" type="op" isComparisonOp="true" exprId="1073741843" values="000001EE530DA6B0" astParent="000001EE531CC600" astOperand1="000001EE531CCDE0" astOperand2="000001EE531CD0E0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531CD0E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="15" column="12" str="r" scope="000001EE527C30F0" type="name" varId="4" exprId="4" variable="000001EE533E05A8" astParent="000001EE531CCFC0"/>
+    <token id="000001EE531CD140" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="15" column="13" str=")" scope="000001EE527C30F0" link="000001EE531CC600"/>
+    <token id="000001EE531CD2C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="16" column="5" str="{" scope="000001EE527C3730" link="000001EE531CCAE0"/>
+    <token id="000001EE531CD440" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="17" column="9" str="return" scope="000001EE527C3730" type="name" astOperand1="000001EE531CC720"/>
+    <token id="000001EE531CC720" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="17" column="16" str="l" scope="000001EE527C3730" type="name" varId="3" exprId="3" variable="000001EE533E0550" values="000001EE530DAA30" astParent="000001EE531CD440"/>
+    <token id="000001EE531CD1A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="17" column="17" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE531CCAE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="18" column="5" str="}" scope="000001EE527C3730" link="000001EE531CD2C0"/>
+    <token id="000001EE531CCEA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="20" column="5" str="return" scope="000001EE527C30F0" type="name" astOperand1="000001EE531CCE40"/>
+    <token id="000001EE531CCE40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="20" column="12" str="r" scope="000001EE527C30F0" type="name" varId="4" exprId="4" variable="000001EE533E05A8" values="000001EE530DABD0" astParent="000001EE531CCEA0"/>
+    <token id="000001EE531CCF00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="20" column="13" str=";" scope="000001EE527C30F0"/>
+    <token id="000001EE531CD860" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="21" column="1" str="}" scope="000001EE527C30F0" link="000001EE531CD260"/>
+    <token id="000001EE531CD8C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="23" column="1" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CC660" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="23" column="11" str="leReal_u8_Round" scope="000001EE527C3C30" type="name" function="000001EE52DA1ED0"/>
+    <token id="000001EE531CC780" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="23" column="26" str="(" scope="000001EE527C3C30" link="000001EE531CC8A0"/>
+    <token id="000001EE531CC7E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="23" column="27" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CC840" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="23" column="37" str="rl" scope="000001EE527C3C30" type="name" varId="5" exprId="5" variable="000001EE531D4D00"/>
+    <token id="000001EE531CC8A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="23" column="39" str=")" scope="000001EE527C3C30" link="000001EE531CC780"/>
+    <token id="000001EE531CC900" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="24" column="1" str="{" scope="000001EE527C35F0" link="000001EE531CF600"/>
+    <token id="000001EE531CEB20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="25" column="5" str="uint32_t" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531CDE00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="25" column="14" str="t" scope="000001EE527C35F0" type="name" varId="6" exprId="6" variable="000001EE52D4F760" values="000001EE530DA130" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CDBC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="25" column="15" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531CE940" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="27" column="5" str="t" scope="000001EE527C35F0" type="name" varId="6" exprId="6" variable="000001EE52D4F760" values="000001EE530DA450" astParent="000001EE531CEBE0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CEBE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="27" column="7" str="=" scope="000001EE527C35F0" type="op" isAssignmentOp="true" exprId="1073741846" values="000001EE530DA2F0" astOperand1="000001EE531CE940" astOperand2="000001EE531CDE60" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CDE60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="27" column="9" str="(" scope="000001EE527C35F0" isCast="true" link="000001EE531CECA0" exprId="1073741847" values="000001EE530DA650" astParent="000001EE531CEBE0" astOperand1="000001EE531CE160" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CD9E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="27" column="10" str="uint32_t" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531CECA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="27" column="18" str=")" scope="000001EE527C35F0" link="000001EE531CDE60"/>
+    <token id="000001EE531CE160" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="27" column="19" str="rl" scope="000001EE527C35F0" type="name" varId="5" exprId="5" variable="000001EE531D4D00" astParent="000001EE531CDE60"/>
+    <token id="000001EE531CE400" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="27" column="21" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531CEB80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="5" str="if" scope="000001EE527C35F0" type="name" astParent="000001EE531CEE80"/>
+    <token id="000001EE531CEE80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="7" str="(" scope="000001EE527C35F0" link="000001EE531CDF20" exprId="1073741848" astOperand1="000001EE531CEB80" astOperand2="000001EE531CEFA0"/>
+    <token id="000001EE531CE580" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="8" str="(" scope="000001EE527C35F0" link="000001EE531CDA40" exprId="1073741849"/>
+    <token id="000001EE531CDC20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="9" str="rl" scope="000001EE527C35F0" type="name" varId="5" exprId="5" variable="000001EE531D4D00" astParent="000001EE531CED60"/>
+    <token id="000001EE531CED60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="12" str="&amp;" scope="000001EE527C35F0" type="op" exprId="1073741850" astParent="000001EE531CEFA0" astOperand1="000001EE531CDC20" astOperand2="000001EE531CE8E0"/>
+    <token id="000001EE531CE8E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="14" str="LE_REAL_U8_ONE_OVER_TWO" scope="000001EE527C35F0" type="name" exprId="1073741844" astParent="000001EE531CED60"/>
+    <token id="000001EE531CDA40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="37" str=")" scope="000001EE527C35F0" link="000001EE531CE580"/>
+    <token id="000001EE531CEFA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="39" str="&gt;" scope="000001EE527C35F0" type="op" isComparisonOp="true" exprId="1073741851" values="000001EE530DA370" astParent="000001EE531CEE80" astOperand1="000001EE531CED60" astOperand2="000001EE531CE2E0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531CE2E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="41" str="0" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE530DBED0" astParent="000001EE531CEFA0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CDF20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="29" column="42" str=")" scope="000001EE527C35F0" link="000001EE531CEE80"/>
+    <token id="000001EE531CE220" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="30" column="5" str="{" scope="000001EE527C3AF0" link="000001EE531CEA00"/>
+    <token id="000001EE531CDB00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="31" column="9" str="t" scope="000001EE527C3AF0" type="name" varId="6" exprId="6" variable="000001EE52D4F760" values="000001EE530DA250" astParent="000001EE531CDFE0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CDFE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="31" column="11" str="&amp;=" scope="000001EE527C3AF0" type="op" isAssignmentOp="true" exprId="1073741852" values="000001EE530DA390" astOperand1="000001EE531CDB00" astOperand2="000001EE531CE880" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CE880" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="31" column="14" str="0xFFFFFF00" scope="000001EE527C3AF0" type="number" isInt="true" values="000001EE530DBA10" astParent="000001EE531CDFE0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CEC40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="31" column="24" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531CE040" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="32" column="9" str="t" scope="000001EE527C3AF0" type="name" varId="6" exprId="6" variable="000001EE52D4F760" values="000001EE530DA3B0" astParent="000001EE531CE1C0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CE1C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="32" column="11" str="+=" scope="000001EE527C3AF0" type="op" isAssignmentOp="true" exprId="1073741853" values="000001EE530DA3D0" astOperand1="000001EE531CE040" astOperand2="000001EE531CE340" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CE340" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="32" column="14" str="LE_REAL_U8_ONE" scope="000001EE527C3AF0" type="name" exprId="1073741845" astParent="000001EE531CE1C0"/>
+    <token id="000001EE531CE460" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="32" column="28" str=";" scope="000001EE527C3AF0"/>
+    <token id="000001EE531CEA00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="33" column="5" str="}" scope="000001EE527C3AF0" link="000001EE531CE220"/>
+    <token id="000001EE531CE520" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="34" column="5" str="else" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531CE4C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="35" column="5" str="{" scope="000001EE527C3230" link="000001EE531CFB40"/>
+    <token id="000001EE531CE9A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="36" column="9" str="t" scope="000001EE527C3230" type="name" varId="6" exprId="6" variable="000001EE52D4F760" values="000001EE530DA590" astParent="000001EE531CEAC0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CEAC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="36" column="11" str="&amp;=" scope="000001EE527C3230" type="op" isAssignmentOp="true" exprId="1073741854" values="000001EE530DA7D0" astOperand1="000001EE531CE9A0" astOperand2="000001EE531CFBA0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CFBA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="36" column="14" str="0xFFFFFF00" scope="000001EE527C3230" type="number" isInt="true" values="000001EE530DBB50" astParent="000001EE531CEAC0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D05C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="36" column="24" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE531CFB40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="37" column="5" str="}" scope="000001EE527C3230" link="000001EE531CE4C0"/>
+    <token id="000001EE531D00E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="39" column="5" str="return" scope="000001EE527C35F0" type="name" astOperand1="000001EE531CF360"/>
+    <token id="000001EE531CF360" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="39" column="12" str="(" scope="000001EE527C35F0" isCast="true" link="000001EE531CF780" exprId="1073741855" values="000001EE530DA750" astParent="000001EE531D00E0" astOperand1="000001EE531CF4E0"/>
+    <token id="000001EE531D0200" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="39" column="13" str="leReal_u8" scope="000001EE527C35F0" type="name"/>
+    <token id="000001EE531CF780" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="39" column="22" str=")" scope="000001EE527C35F0" link="000001EE531CF360"/>
+    <token id="000001EE531D0500" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="39" column="23" str="(" scope="000001EE527C35F0" link="000001EE531CFD20" exprId="1073741856"/>
+    <token id="000001EE531CF4E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="39" column="24" str="t" scope="000001EE527C35F0" type="name" varId="6" exprId="6" variable="000001EE52D4F760" values="000001EE530DA470" astParent="000001EE531CF360" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CFD20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="39" column="25" str=")" scope="000001EE527C35F0" link="000001EE531D0500"/>
+    <token id="000001EE531CFCC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="39" column="26" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531CF600" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="40" column="1" str="}" scope="000001EE527C35F0" link="000001EE531CC900"/>
+    <token id="000001EE531CFFC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="42" column="1" str="uint32_t" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531CFE40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="42" column="10" str="leReal_u8_Ceiling" scope="000001EE527C3C30" type="name" function="000001EE52DA1A70"/>
+    <token id="000001EE531D0620" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="42" column="27" str="(" scope="000001EE527C3C30" link="000001EE531D07A0" values="000001EE530DA4B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CF480" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="42" column="28" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531D0440" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="42" column="38" str="rl" scope="000001EE527C3C30" type="name" varId="7" exprId="7" variable="000001EE531D4BE0"/>
+    <token id="000001EE531D07A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="42" column="40" str=")" scope="000001EE527C3C30" link="000001EE531D0620"/>
+    <token id="000001EE531CF8A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="43" column="1" str="{" scope="000001EE527C3870" link="000001EE531D0E60"/>
+    <token id="000001EE531CF3C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="44" column="5" str="uint32_t" scope="000001EE527C3870" type="name"/>
+    <token id="000001EE531CF9C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="44" column="14" str="t" scope="000001EE527C3870" type="name" varId="8" exprId="8" variable="000001EE52D4F450" values="000001EE530DA6F0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CF6C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="44" column="15" str=";" scope="000001EE527C3870"/>
+    <token id="000001EE531D03E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="46" column="5" str="t" scope="000001EE527C3870" type="name" varId="8" exprId="8" variable="000001EE52D4F450" values="000001EE530DA730" astParent="000001EE531CFF00" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CFF00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="46" column="7" str="=" scope="000001EE527C3870" type="op" isAssignmentOp="true" exprId="1073741858" values="000001EE530DA7B0" astOperand1="000001EE531D03E0" astOperand2="000001EE531D02C0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D02C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="46" column="9" str="(" scope="000001EE527C3870" isCast="true" link="000001EE531CF7E0" exprId="1073741859" values="000001EE530DA7F0" astParent="000001EE531CFF00" astOperand1="000001EE531CF900" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D0020" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="46" column="10" str="uint32_t" scope="000001EE527C3870" type="name"/>
+    <token id="000001EE531CF7E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="46" column="18" str=")" scope="000001EE527C3870" link="000001EE531D02C0"/>
+    <token id="000001EE531CF900" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="46" column="19" str="rl" scope="000001EE527C3870" type="name" varId="7" exprId="7" variable="000001EE531D4BE0" astParent="000001EE531D02C0"/>
+    <token id="000001EE531D0140" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="46" column="21" str=";" scope="000001EE527C3870"/>
+    <token id="000001EE531CF840" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="5" str="if" scope="000001EE527C3870" type="name" astParent="000001EE531CFA80"/>
+    <token id="000001EE531CFA80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="7" str="(" scope="000001EE527C3870" link="000001EE531D0320" exprId="1073741860" astOperand1="000001EE531CF840" astOperand2="000001EE531D01A0"/>
+    <token id="000001EE531CFC00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="8" str="(" scope="000001EE527C3870" link="000001EE531CFC60" exprId="1073741861"/>
+    <token id="000001EE531CFA20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="9" str="t" scope="000001EE527C3870" type="name" varId="8" exprId="8" variable="000001EE52D4F450" values="000001EE530DA170" astParent="000001EE531CF540" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CF540" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="11" str="&amp;" scope="000001EE527C3870" type="op" exprId="1073741862" values="000001EE530DA0F0" astParent="000001EE531D01A0" astOperand1="000001EE531CFA20" astOperand2="000001EE531CFD80" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CFD80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="13" str="0xFFFF" scope="000001EE527C3870" type="number" isInt="true" values="000001EE530DBA50" astParent="000001EE531CF540" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531CFC60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="19" str=")" scope="000001EE527C3870" link="000001EE531CFC00"/>
+    <token id="000001EE531D01A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="21" str="&gt;" scope="000001EE527C3870" type="op" isComparisonOp="true" exprId="1073741863" values="000001EE530DA830" astParent="000001EE531CFA80" astOperand1="000001EE531CF540" astOperand2="000001EE531D0680" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531D0680" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="23" str="0" scope="000001EE527C3870" type="number" isInt="true" values="000001EE530DBA70" astParent="000001EE531D01A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D0320" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="48" column="24" str=")" scope="000001EE527C3870" link="000001EE531CFA80"/>
+    <token id="000001EE531CFAE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="49" column="5" str="{" scope="000001EE527C39B0" link="000001EE531CF180"/>
+    <token id="000001EE531D04A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="50" column="9" str="t" scope="000001EE527C39B0" type="name" varId="8" exprId="8" variable="000001EE52D4F450" values="000001EE530DA5D0" astParent="000001EE531D06E0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D06E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="50" column="11" str="&amp;=" scope="000001EE527C39B0" type="op" isAssignmentOp="true" exprId="1073741864" values="000001EE530DA850" astOperand1="000001EE531D04A0" astOperand2="000001EE531CF300" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CF300" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="50" column="14" str="0xFFFFFF00" scope="000001EE527C39B0" type="number" isInt="true" values="000001EE530DBA90" astParent="000001EE531D06E0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D0740" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="50" column="24" str=";" scope="000001EE527C39B0"/>
+    <token id="000001EE531D0800" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="51" column="9" str="t" scope="000001EE527C39B0" type="name" varId="8" exprId="8" variable="000001EE52D4F450" values="000001EE530DA490" astParent="000001EE531D0860" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D0860" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="51" column="11" str="+=" scope="000001EE527C39B0" type="op" isAssignmentOp="true" exprId="1073741865" values="000001EE530DA870" astOperand1="000001EE531D0800" astOperand2="000001EE531D08C0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D08C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="51" column="14" str="LE_REAL_U8_ONE" scope="000001EE527C39B0" type="name" exprId="1073741857" astParent="000001EE531D0860"/>
+    <token id="000001EE531CF120" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="51" column="28" str=";" scope="000001EE527C39B0"/>
+    <token id="000001EE531CF180" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="52" column="5" str="}" scope="000001EE527C39B0" link="000001EE531CFAE0"/>
+    <token id="000001EE531CF1E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="54" column="5" str="return" scope="000001EE527C3870" type="name" values="000001EE530DA4D0" astOperand1="000001EE531CF240" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CF240" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="54" column="12" str="(" scope="000001EE527C3870" isCast="true" link="000001EE531D1280" exprId="1073741866" values="000001EE530DA4F0" astParent="000001EE531CF1E0" astOperand1="000001EE531D2060"/>
+    <token id="000001EE531D1DC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="54" column="13" str="leReal_u8" scope="000001EE527C3870" type="name"/>
+    <token id="000001EE531D1280" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="54" column="22" str=")" scope="000001EE527C3870" link="000001EE531CF240"/>
+    <token id="000001EE531D18E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="54" column="23" str="(" scope="000001EE527C3870" link="000001EE531D1CA0" exprId="1073741867"/>
+    <token id="000001EE531D2060" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="54" column="24" str="t" scope="000001EE527C3870" type="name" varId="8" exprId="8" variable="000001EE52D4F450" values="000001EE530DA770" astParent="000001EE531CF240" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1CA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="54" column="25" str=")" scope="000001EE527C3870" link="000001EE531D18E0"/>
+    <token id="000001EE531D1100" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="54" column="26" str=";" scope="000001EE527C3870"/>
+    <token id="000001EE531D0E60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="55" column="1" str="}" scope="000001EE527C3870" link="000001EE531CF8A0"/>
+    <token id="000001EE531D1520" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="57" column="1" str="uint32_t" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531D12E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="57" column="10" str="leReal_u8_Middle" scope="000001EE527C3C30" type="name" function="000001EE52D9A3B0"/>
+    <token id="000001EE531D14C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="57" column="26" str="(" scope="000001EE527C3C30" link="000001EE531D1640" values="000001EE530DA890" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D20C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="57" column="27" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531D1E80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="57" column="37" str="rl" scope="000001EE527C3C30" type="name" varId="9" exprId="9" variable="000001EE531D3AA0"/>
+    <token id="000001EE531D1640" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="57" column="39" str=")" scope="000001EE527C3C30" link="000001EE531D14C0"/>
+    <token id="000001EE531D16A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="58" column="1" str="{" scope="000001EE5306E210" link="000001EE531D1A60"/>
+    <token id="000001EE531D11C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="59" column="5" str="uint32_t" scope="000001EE5306E210" type="name"/>
+    <token id="000001EE531D1760" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="59" column="14" str="t" scope="000001EE5306E210" type="name" varId="10" exprId="10" variable="000001EE52D50640" values="000001EE530DA150" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D0FE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="59" column="15" str=";" scope="000001EE5306E210"/>
+    <token id="000001EE531D1220" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="61" column="5" str="t" scope="000001EE5306E210" type="name" varId="10" exprId="10" variable="000001EE52D50640" values="000001EE530DACD0" astParent="000001EE531D0AA0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D0AA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="61" column="7" str="=" scope="000001EE5306E210" type="op" isAssignmentOp="true" exprId="1073741869" values="000001EE530DAC30" astOperand1="000001EE531D1220" astOperand2="000001EE531D1400" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1400" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="61" column="9" str="(" scope="000001EE5306E210" isCast="true" link="000001EE531D1820" exprId="1073741870" values="000001EE530DAA10" astParent="000001EE531D0AA0" astOperand1="000001EE531D1160" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1E20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="61" column="10" str="uint32_t" scope="000001EE5306E210" type="name"/>
+    <token id="000001EE531D1820" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="61" column="18" str=")" scope="000001EE5306E210" link="000001EE531D1400"/>
+    <token id="000001EE531D1160" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="61" column="19" str="rl" scope="000001EE5306E210" type="name" varId="9" exprId="9" variable="000001EE531D3AA0" astParent="000001EE531D1400"/>
+    <token id="000001EE531D1940" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="61" column="21" str=";" scope="000001EE5306E210"/>
+    <token id="000001EE531D1880" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="62" column="5" str="t" scope="000001EE5306E210" type="name" varId="10" exprId="10" variable="000001EE52D50640" values="000001EE530DA510" astParent="000001EE531D19A0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D19A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="62" column="7" str="&amp;=" scope="000001EE5306E210" type="op" isAssignmentOp="true" exprId="1073741871" values="000001EE530DA9B0" astOperand1="000001EE531D1880" astOperand2="000001EE531D1340" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1340" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="62" column="10" str="0xFFFFFF00" scope="000001EE5306E210" type="number" isInt="true" values="000001EE530DBC70" astParent="000001EE531D19A0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1EE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="62" column="20" str=";" scope="000001EE5306E210"/>
+    <token id="000001EE531D13A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="63" column="5" str="t" scope="000001EE5306E210" type="name" varId="10" exprId="10" variable="000001EE52D50640" values="000001EE530DAD90" astParent="000001EE531D1A00" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1A00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="63" column="7" str="|=" scope="000001EE5306E210" type="op" isAssignmentOp="true" exprId="1073741872" values="000001EE530DAC70" astOperand1="000001EE531D13A0" astOperand2="000001EE531D0F20" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D0F20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="63" column="10" str="LE_REAL_U8_ONE_OVER_TWO" scope="000001EE5306E210" type="name" exprId="1073741868" astParent="000001EE531D1A00"/>
+    <token id="000001EE531D1460" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="63" column="33" str=";" scope="000001EE5306E210"/>
+    <token id="000001EE531D0EC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="65" column="5" str="return" scope="000001EE5306E210" type="name" values="000001EE530DAFB0" astOperand1="000001EE531D1580" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1580" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="65" column="12" str="(" scope="000001EE5306E210" isCast="true" link="000001EE531D1C40" exprId="1073741873" values="000001EE530DADD0" astParent="000001EE531D0EC0" astOperand1="000001EE531D0920"/>
+    <token id="000001EE531D1F40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="65" column="13" str="leReal_u8" scope="000001EE5306E210" type="name"/>
+    <token id="000001EE531D1C40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="65" column="22" str=")" scope="000001EE5306E210" link="000001EE531D1580"/>
+    <token id="000001EE531D1700" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="65" column="23" str="(" scope="000001EE5306E210" link="000001EE531D1FA0" exprId="1073741874"/>
+    <token id="000001EE531D0920" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="65" column="24" str="t" scope="000001EE5306E210" type="name" varId="10" exprId="10" variable="000001EE52D50640" values="000001EE530DAC90" astParent="000001EE531D1580" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1FA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="65" column="25" str=")" scope="000001EE5306E210" link="000001EE531D1700"/>
+    <token id="000001EE531D17C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="65" column="26" str=";" scope="000001EE5306E210"/>
+    <token id="000001EE531D1A60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="66" column="1" str="}" scope="000001EE5306E210" link="000001EE531D16A0"/>
+    <token id="000001EE531D1AC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="68" column="1" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531D10A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="68" column="11" str="leReal_u8_Square" scope="000001EE527C3C30" type="name" function="000001EE52D9ADB0"/>
+    <token id="000001EE531D1B20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="68" column="27" str="(" scope="000001EE527C3C30" link="000001EE531D1B80"/>
+    <token id="000001EE531D2000" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="68" column="28" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531D09E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="68" column="38" str="r" scope="000001EE527C3C30" type="name" varId="11" exprId="11" variable="000001EE531D4E20"/>
+    <token id="000001EE531D1B80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="68" column="39" str=")" scope="000001EE527C3C30" link="000001EE531D1B20"/>
+    <token id="000001EE531D1BE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="69" column="1" str="{" scope="000001EE5306D310" link="000001EE531D0BC0"/>
+    <token id="000001EE531D1D00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="70" column="5" str="return" scope="000001EE5306D310" type="name" astOperand1="000001EE531D1D60"/>
+    <token id="000001EE531D0F80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="70" column="12" str="LE_REAL_U8_MULTIPLY" scope="000001EE5306D310" type="name" astParent="000001EE531D1D60"/>
+    <token id="000001EE531D1D60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="70" column="31" str="(" scope="000001EE5306D310" link="000001EE531D0B00" exprId="1073741875" astParent="000001EE531D1D00" astOperand1="000001EE531D0F80" astOperand2="000001EE531D0980"/>
+    <token id="000001EE531D1040" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="70" column="32" str="r" scope="000001EE5306D310" type="name" varId="11" exprId="11" variable="000001EE531D4E20" astParent="000001EE531D0980"/>
+    <token id="000001EE531D0980" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="70" column="33" str="," scope="000001EE5306D310" astParent="000001EE531D1D60" astOperand1="000001EE531D1040" astOperand2="000001EE531D0A40"/>
+    <token id="000001EE531D0A40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="70" column="35" str="r" scope="000001EE5306D310" type="name" varId="11" exprId="11" variable="000001EE531D4E20" astParent="000001EE531D0980"/>
+    <token id="000001EE531D0B00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="70" column="36" str=")" scope="000001EE5306D310" link="000001EE531D1D60"/>
+    <token id="000001EE531D0B60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="70" column="37" str=";" scope="000001EE5306D310"/>
+    <token id="000001EE531D0BC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="71" column="1" str="}" scope="000001EE5306D310" link="000001EE531D1BE0"/>
+    <token id="000001EE531D0C20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="73" column="1" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531D0C80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="73" column="11" str="leReal_u8_SquareRoot" scope="000001EE527C3C30" type="name" function="000001EE52D9C070"/>
+    <token id="000001EE531D0CE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="73" column="31" str="(" scope="000001EE527C3C30" link="000001EE531D0E00"/>
+    <token id="000001EE531D0D40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="73" column="32" str="leReal_u8" scope="000001EE527C3C30" type="name"/>
+    <token id="000001EE531D0DA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="73" column="42" str="rl" scope="000001EE527C3C30" type="name" varId="12" exprId="12" variable="000001EE531D3B00"/>
+    <token id="000001EE531D0E00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="73" column="44" str=")" scope="000001EE527C3C30" link="000001EE531D0CE0"/>
+    <token id="000001EE531D2360" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="74" column="1" str="{" scope="000001EE5306E990" link="000001EE531D4C40"/>
+    <token id="000001EE531D3320" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="75" column="5" str="leReal_u8" scope="000001EE5306E990" type="name"/>
+    <token id="000001EE531D24E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="75" column="15" str="root" scope="000001EE5306E990" type="name" varId="13" exprId="13" variable="000001EE52D4F610"/>
+    <token id="000001EE531D23C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="75" column="19" str=";" scope="000001EE5306E990"/>
+    <token id="000001EE531D3140" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="76" column="5" str="leReal_u8" scope="000001EE5306E990" type="name"/>
+    <token id="000001EE531D33E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="76" column="15" str="x" scope="000001EE5306E990" type="name" varId="14" exprId="14" variable="000001EE52D509C0"/>
+    <token id="000001EE531D25A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="76" column="16" str=";" scope="000001EE5306E990"/>
+    <token id="000001EE531D21E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="77" column="5" str="leReal_u8" scope="000001EE5306E990" type="name"/>
+    <token id="000001EE531D34A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="77" column="15" str="val" scope="000001EE5306E990" type="name" varId="15" exprId="15" variable="000001EE52D4FAE0"/>
+    <token id="000001EE531D2960" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="77" column="18" str=";" scope="000001EE5306E990"/>
+    <token id="000001EE531D2BA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="79" column="5" str="x" scope="000001EE5306E990" type="name" varId="14" exprId="14" variable="000001EE52D509C0" astParent="000001EE531D3380"/>
+    <token id="000001EE531D3380" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="79" column="7" str="=" scope="000001EE5306E990" type="op" isAssignmentOp="true" exprId="1073741878" astOperand1="000001EE531D2BA0" astOperand2="000001EE531D3680"/>
+    <token id="000001EE531D3680" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="79" column="9" str="rl" scope="000001EE5306E990" type="name" varId="12" exprId="12" variable="000001EE531D3B00" astParent="000001EE531D3380"/>
+    <token id="000001EE531D2D80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="79" column="11" str=";" scope="000001EE5306E990"/>
+    <token id="000001EE531D2420" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="81" column="5" str="if" scope="000001EE5306E990" type="name" astParent="000001EE531D3500"/>
+    <token id="000001EE531D3500" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="81" column="7" str="(" scope="000001EE5306E990" link="000001EE531D3560" exprId="1073741879" astOperand1="000001EE531D2420" astOperand2="000001EE531D22A0"/>
+    <token id="000001EE531D2600" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="81" column="8" str="x" scope="000001EE5306E990" type="name" varId="14" exprId="14" variable="000001EE52D509C0" values="000001EE530DA110" astParent="000001EE531D22A0"/>
+    <token id="000001EE531D22A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="81" column="10" str="==" scope="000001EE5306E990" type="op" isComparisonOp="true" exprId="1073741880" values="000001EE530DADF0" astParent="000001EE531D3500" astOperand1="000001EE531D2600" astOperand2="000001EE531D2120" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531D2120" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="81" column="13" str="0" scope="000001EE5306E990" type="number" isInt="true" values="000001EE530DBC30" astParent="000001EE531D22A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D3560" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="81" column="14" str=")" scope="000001EE5306E990" link="000001EE531D3500"/>
+    <token id="000001EE531D3EC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="81" column="0" str="{" scope="000001EE5306EAD0" link="000001EE531D3BC0"/>
+    <token id="000001EE531D2A80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="82" column="9" str="return" scope="000001EE5306EAD0" type="name" astOperand1="000001EE531D2480"/>
+    <token id="000001EE531D2480" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="82" column="16" str="0" scope="000001EE5306EAD0" type="number" isInt="true" values="000001EE530DBC90" astParent="000001EE531D2A80" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D2A20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="82" column="17" str=";" scope="000001EE5306EAD0"/>
+    <token id="000001EE531D3BC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="82" column="0" str="}" scope="000001EE5306EAD0" link="000001EE531D3EC0"/>
+    <token id="000001EE531D35C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="84" column="5" str="while" scope="000001EE5306E990" type="name" astParent="000001EE531D26C0"/>
+    <token id="000001EE531D26C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="84" column="10" str="(" scope="000001EE5306E990" link="000001EE531D3440" exprId="1073741881" astOperand1="000001EE531D35C0" astOperand2="000001EE531D3020"/>
+    <token id="000001EE531D3020" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="84" column="11" str="1" scope="000001EE5306E990" type="number" isInt="true" values="000001EE530DA3F0" astParent="000001EE531D26C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D3440" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="84" column="12" str=")" scope="000001EE5306E990" link="000001EE531D26C0"/>
+    <token id="000001EE531D3620" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="85" column="5" str="{" scope="000001EE5306E350" link="000001EE531D4400"/>
+    <token id="000001EE531D2180" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="9" str="root" scope="000001EE5306E350" type="name" varId="13" exprId="13" variable="000001EE52D4F610" astParent="000001EE531D2540"/>
+    <token id="000001EE531D2540" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="14" str="=" scope="000001EE5306E350" type="op" isAssignmentOp="true" exprId="1073741882" astOperand1="000001EE531D2180" astOperand2="000001EE531D2240"/>
+    <token id="000001EE531D2240" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="16" str="(" scope="000001EE5306E350" isCast="true" link="000001EE531D2D20" exprId="1073741883" astParent="000001EE531D2540" astOperand1="000001EE531D3740"/>
+    <token id="000001EE531D3200" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="17" str="leReal_u8" scope="000001EE5306E350" type="name"/>
+    <token id="000001EE531D2D20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="26" str=")" scope="000001EE5306E350" link="000001EE531D2240"/>
+    <token id="000001EE531D2B40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="27" str="(" scope="000001EE5306E350" link="000001EE531D2DE0" exprId="1073741884"/>
+    <token id="000001EE531D2660" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="28" str="(" scope="000001EE5306E350" link="000001EE531D2780" exprId="1073741885"/>
+    <token id="000001EE531D2F60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="29" str="(" scope="000001EE5306E350" isCast="true" link="000001EE531D36E0" exprId="1073741886" values="000001EE530DA410" astParent="000001EE531D3080" astOperand1="000001EE531D2C60" valueType-type="long long" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D2C00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="30" str="uint64_t" scope="000001EE5306E350" type="name"/>
+    <token id="000001EE531D36E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="38" str=")" scope="000001EE5306E350" link="000001EE531D2F60"/>
+    <token id="000001EE531D2C60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="39" str="rl" scope="000001EE5306E350" type="name" varId="12" exprId="12" variable="000001EE531D3B00" values="000001EE530DA350" astParent="000001EE531D2F60"/>
+    <token id="000001EE531D3080" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="42" str="*" scope="000001EE5306E350" type="op" isArithmeticalOp="true" exprId="1073741887" astParent="000001EE531D3740" astOperand1="000001EE531D2F60" astOperand2="000001EE531D2720"/>
+    <token id="000001EE531D2720" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="44" str="LE_REAL_U8_FRACTION_SCL" scope="000001EE5306E350" type="name" exprId="52" astParent="000001EE531D3080"/>
+    <token id="000001EE531D2780" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="67" str=")" scope="000001EE5306E350" link="000001EE531D2660"/>
+    <token id="000001EE531D3740" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="69" str="/" scope="000001EE5306E350" type="op" isArithmeticalOp="true" exprId="1073741888" astParent="000001EE531D2240" astOperand1="000001EE531D3080" astOperand2="000001EE531D27E0"/>
+    <token id="000001EE531D27E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="71" str="x" scope="000001EE5306E350" type="name" varId="14" exprId="14" variable="000001EE52D509C0" values="000001EE530DA270" astParent="000001EE531D3740"/>
+    <token id="000001EE531D2DE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="72" str=")" scope="000001EE5306E350" link="000001EE531D2B40"/>
+    <token id="000001EE531D2CC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="86" column="73" str=";" scope="000001EE5306E350"/>
+    <token id="000001EE531D2840" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="87" column="9" str="root" scope="000001EE5306E350" type="name" varId="13" exprId="13" variable="000001EE52D4F610" astParent="000001EE531D2FC0"/>
+    <token id="000001EE531D2FC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="87" column="14" str="+=" scope="000001EE5306E350" type="op" isAssignmentOp="true" exprId="1073741889" astOperand1="000001EE531D2840" astOperand2="000001EE531D2300"/>
+    <token id="000001EE531D2300" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="87" column="17" str="x" scope="000001EE5306E350" type="name" varId="14" exprId="14" variable="000001EE52D509C0" values="000001EE530DA550" astParent="000001EE531D2FC0"/>
+    <token id="000001EE531D30E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="87" column="18" str=";" scope="000001EE5306E350"/>
+    <token id="000001EE531D37A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="9" str="root" scope="000001EE5306E350" type="name" varId="13" exprId="13" variable="000001EE52D4F610" astParent="000001EE531D28A0"/>
+    <token id="000001EE531D28A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="14" str="=" scope="000001EE5306E350" type="op" isAssignmentOp="true" exprId="1073741890" astOperand1="000001EE531D37A0" astOperand2="000001EE531D3800"/>
+    <token id="000001EE531D3800" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="16" str="(" scope="000001EE5306E350" isCast="true" link="000001EE531D2900" exprId="1073741891" astParent="000001EE531D28A0" astOperand1="000001EE531D3F20"/>
+    <token id="000001EE531D3860" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="17" str="leReal_u8" scope="000001EE5306E350" type="name"/>
+    <token id="000001EE531D2900" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="26" str=")" scope="000001EE5306E350" link="000001EE531D3800"/>
+    <token id="000001EE531D29C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="27" str="(" scope="000001EE5306E350" link="000001EE531D4160" exprId="1073741892"/>
+    <token id="000001EE531D2AE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="28" str="(" scope="000001EE5306E350" link="000001EE531D32C0" exprId="1073741893"/>
+    <token id="000001EE531D2E40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="29" str="(" scope="000001EE5306E350" isCast="true" link="000001EE531D2EA0" exprId="1073741894" values="000001EE530DABB0" astParent="000001EE531D31A0" astOperand1="000001EE531D3260" valueType-type="long long" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D38C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="30" str="uint64_t" scope="000001EE5306E350" type="name"/>
+    <token id="000001EE531D2EA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="38" str=")" scope="000001EE5306E350" link="000001EE531D2E40"/>
+    <token id="000001EE531D3260" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="39" str="root" scope="000001EE5306E350" type="name" varId="13" exprId="13" variable="000001EE52D4F610" astParent="000001EE531D2E40"/>
+    <token id="000001EE531D31A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="44" str="*" scope="000001EE5306E350" type="op" isArithmeticalOp="true" exprId="1073741895" astParent="000001EE531D3F20" astOperand1="000001EE531D2E40" astOperand2="000001EE531D2F00"/>
+    <token id="000001EE531D2F00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="46" str="LE_REAL_U8_ONE_OVER_TWO" scope="000001EE5306E350" type="name" exprId="1073741877" astParent="000001EE531D31A0"/>
+    <token id="000001EE531D32C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="69" str=")" scope="000001EE5306E350" link="000001EE531D2AE0"/>
+    <token id="000001EE531D3F20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="71" str="/" scope="000001EE5306E350" type="op" isArithmeticalOp="true" exprId="1073741896" astParent="000001EE531D3800" astOperand1="000001EE531D31A0" astOperand2="000001EE531D4940"/>
+    <token id="000001EE531D4940" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="73" str="LE_REAL_U8_FRACTION_SCL" scope="000001EE5306E350" type="name" exprId="52" astParent="000001EE531D3F20"/>
+    <token id="000001EE531D4160" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="96" str=")" scope="000001EE5306E350" link="000001EE531D29C0"/>
+    <token id="000001EE531D3D40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="88" column="97" str=";" scope="000001EE5306E350"/>
+    <token id="000001EE531D4580" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="92" column="9" str="if" scope="000001EE5306E350" type="name" astParent="000001EE531D43A0"/>
+    <token id="000001EE531D43A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="92" column="11" str="(" scope="000001EE5306E350" link="000001EE531D3DA0" exprId="1073741897" astOperand1="000001EE531D4580" astOperand2="000001EE531D4DC0"/>
+    <token id="000001EE531D44C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="92" column="12" str="root" scope="000001EE5306E350" type="name" varId="13" exprId="13" variable="000001EE52D4F610" astParent="000001EE531D4DC0"/>
+    <token id="000001EE531D4DC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="92" column="17" str="&lt;" scope="000001EE5306E350" type="op" isComparisonOp="true" exprId="1073741898" values="000001EE530DAD30" astParent="000001EE531D43A0" astOperand1="000001EE531D44C0" astOperand2="000001EE531D48E0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531D48E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="92" column="19" str="x" scope="000001EE5306E350" type="name" varId="14" exprId="14" variable="000001EE52D509C0" values="000001EE530DA5B0" astParent="000001EE531D4DC0"/>
+    <token id="000001EE531D3DA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="92" column="20" str=")" scope="000001EE5306E350" link="000001EE531D43A0"/>
+    <token id="000001EE531D3E00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="93" column="9" str="{" scope="000001EE5306D1D0" link="000001EE531D47C0"/>
+    <token id="000001EE531D4AC0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="94" column="13" str="val" scope="000001EE5306D1D0" type="name" varId="15" exprId="15" variable="000001EE52D4FAE0" astParent="000001EE531D3B60"/>
+    <token id="000001EE531D3B60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="94" column="17" str="=" scope="000001EE5306D1D0" type="op" isAssignmentOp="true" exprId="1073741899" values="000001EE530DAE70" astOperand1="000001EE531D4AC0" astOperand2="000001EE531D4700"/>
+    <token id="000001EE531D4A60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="94" column="19" str="x" scope="000001EE5306D1D0" type="name" varId="14" exprId="14" variable="000001EE52D509C0" values="000001EE530DAD50" astParent="000001EE531D4700"/>
+    <token id="000001EE531D4700" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="94" column="21" str="-" scope="000001EE5306D1D0" type="op" isArithmeticalOp="true" exprId="1073741900" values="000001EE530DAB50" astParent="000001EE531D3B60" astOperand1="000001EE531D4A60" astOperand2="000001EE531D4FA0"/>
+    <token id="000001EE531D4FA0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="94" column="23" str="root" scope="000001EE5306D1D0" type="name" varId="13" exprId="13" variable="000001EE52D4F610" values="000001EE530DAE30" astParent="000001EE531D4700"/>
+    <token id="000001EE531D4220" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="94" column="27" str=";" scope="000001EE5306D1D0"/>
+    <token id="000001EE531D47C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="95" column="9" str="}" scope="000001EE5306D1D0" link="000001EE531D3E00"/>
+    <token id="000001EE531D4B20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="96" column="9" str="else" scope="000001EE5306E350" type="name"/>
+    <token id="000001EE531D46A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="97" column="9" str="{" scope="000001EE5306D810" link="000001EE531D4460"/>
+    <token id="000001EE531D4820" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="98" column="13" str="val" scope="000001EE5306D810" type="name" varId="15" exprId="15" variable="000001EE52D4FAE0" astParent="000001EE531D4040"/>
+    <token id="000001EE531D4040" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="98" column="17" str="=" scope="000001EE5306D810" type="op" isAssignmentOp="true" exprId="1073741901" values="000001EE530DAF50" astOperand1="000001EE531D4820" astOperand2="000001EE531D4280"/>
+    <token id="000001EE531D3C20" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="98" column="19" str="root" scope="000001EE5306D810" type="name" varId="13" exprId="13" variable="000001EE52D4F610" values="000001EE530DAAB0" astParent="000001EE531D4280"/>
+    <token id="000001EE531D4280" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="98" column="24" str="-" scope="000001EE5306D810" type="op" isArithmeticalOp="true" exprId="1073741902" values="000001EE530DA9D0" astParent="000001EE531D4040" astOperand1="000001EE531D3C20" astOperand2="000001EE531D4880"/>
+    <token id="000001EE531D4880" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="98" column="26" str="x" scope="000001EE5306D810" type="name" varId="14" exprId="14" variable="000001EE52D509C0" values="000001EE530DAB90" astParent="000001EE531D4280"/>
+    <token id="000001EE531D3F80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="98" column="27" str=";" scope="000001EE5306D810"/>
+    <token id="000001EE531D4460" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="99" column="9" str="}" scope="000001EE5306D810" link="000001EE531D46A0"/>
+    <token id="000001EE531D4760" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="108" column="9" str="if" scope="000001EE5306E350" type="name" astParent="000001EE531D4E80"/>
+    <token id="000001EE531D4E80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="108" column="11" str="(" scope="000001EE5306E350" link="000001EE531D4100" exprId="1073741903" astOperand1="000001EE531D4760" astOperand2="000001EE531D42E0"/>
+    <token id="000001EE531D40A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="108" column="12" str="val" scope="000001EE5306E350" type="name" varId="15" exprId="15" variable="000001EE52D4FAE0" values="000001EE530DA530" astParent="000001EE531D42E0"/>
+    <token id="000001EE531D42E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="108" column="16" str="&lt;" scope="000001EE5306E350" type="op" isComparisonOp="true" exprId="1073741904" values="000001EE530DB050" astParent="000001EE531D4E80" astOperand1="000001EE531D40A0" astOperand2="000001EE531D3920" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531D3920" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="108" column="18" str="0x4" scope="000001EE5306E350" type="number" isInt="true" values="000001EE530DA330" astParent="000001EE531D42E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D4100" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="108" column="21" str=")" scope="000001EE5306E350" link="000001EE531D4E80"/>
+    <token id="000001EE531D4B80" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="108" column="0" str="{" scope="000001EE5306EC10" link="000001EE531D3CE0"/>
+    <token id="000001EE531D41C0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="109" column="13" str="break" scope="000001EE5306EC10" type="name"/>
+    <token id="000001EE531D3E60" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="109" column="18" str=";" scope="000001EE5306EC10"/>
+    <token id="000001EE531D3CE0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="109" column="0" str="}" scope="000001EE5306EC10" link="000001EE531D4B80"/>
+    <token id="000001EE531D4640" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="113" column="9" str="x" scope="000001EE5306E350" type="name" varId="14" exprId="14" variable="000001EE52D509C0" astParent="000001EE531D3980"/>
+    <token id="000001EE531D3980" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="113" column="11" str="=" scope="000001EE5306E350" type="op" isAssignmentOp="true" exprId="1073741905" astOperand1="000001EE531D4640" astOperand2="000001EE531D49A0"/>
+    <token id="000001EE531D49A0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="113" column="13" str="root" scope="000001EE5306E350" type="name" varId="13" exprId="13" variable="000001EE52D4F610" astParent="000001EE531D3980"/>
+    <token id="000001EE531D4340" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="113" column="17" str=";" scope="000001EE5306E350"/>
+    <token id="000001EE531D4400" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="114" column="5" str="}" scope="000001EE5306E350" link="000001EE531D3620"/>
+    <token id="000001EE531D4520" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="116" column="5" str="return" scope="000001EE5306E990" type="name" astOperand1="000001EE531D39E0"/>
+    <token id="000001EE531D39E0" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="116" column="12" str="root" scope="000001EE5306E990" type="name" varId="13" exprId="13" variable="000001EE52D4F610" astParent="000001EE531D4520"/>
+    <token id="000001EE531D4A00" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="116" column="16" str=";" scope="000001EE5306E990"/>
+    <token id="000001EE531D4C40" file="../src/config/default/gfx/legato/core/legato_real_u8.c" linenr="117" column="1" str="}" scope="000001EE5306E990" link="000001EE531D2360"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C3C30" type="Global">
+      <functionList>
+        <function id="000001EE52DA1250" token="000001EE531CD4A0" tokenDef="000001EE531CD4A0" name="leReal_u8_Min" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533DF650"/>
+          <arg nr="2" variable="000001EE533DF6A8"/>
+        </function>
+        <function id="000001EE52D9F770" token="000001EE531CCB40" tokenDef="000001EE531CCB40" name="leReal_u8_Max" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533E0550"/>
+          <arg nr="2" variable="000001EE533E05A8"/>
+        </function>
+        <function id="000001EE52DA1ED0" token="000001EE531CC660" tokenDef="000001EE531CC660" name="leReal_u8_Round" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D4D00"/>
+        </function>
+        <function id="000001EE52DA1A70" token="000001EE531CFE40" tokenDef="000001EE531CFE40" name="leReal_u8_Ceiling" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D4BE0"/>
+        </function>
+        <function id="000001EE52D9A3B0" token="000001EE531D12E0" tokenDef="000001EE531D12E0" name="leReal_u8_Middle" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D3AA0"/>
+        </function>
+        <function id="000001EE52D9ADB0" token="000001EE531D10A0" tokenDef="000001EE531D10A0" name="leReal_u8_Square" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D4E20"/>
+        </function>
+        <function id="000001EE52D9C070" token="000001EE531D0C80" tokenDef="000001EE531D0C80" name="leReal_u8_SquareRoot" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D3B00"/>
+        </function>
+      </functionList>
+    </scope>
+    <scope id="000001EE527C3D70" type="Function" className="leReal_u8_Min" bodyStart="000001EE531CC5A0" bodyEnd="000001EE531CD200" nestedIn="000001EE527C3C30" function="000001EE52DA1250"/>
+    <scope id="000001EE527C2FB0" type="If" bodyStart="000001EE531CD6E0" bodyEnd="000001EE531CD740" nestedIn="000001EE527C3D70"/>
+    <scope id="000001EE527C30F0" type="Function" className="leReal_u8_Max" bodyStart="000001EE531CD260" bodyEnd="000001EE531CD860" nestedIn="000001EE527C3C30" function="000001EE52D9F770"/>
+    <scope id="000001EE527C3730" type="If" bodyStart="000001EE531CD2C0" bodyEnd="000001EE531CCAE0" nestedIn="000001EE527C30F0"/>
+    <scope id="000001EE527C35F0" type="Function" className="leReal_u8_Round" bodyStart="000001EE531CC900" bodyEnd="000001EE531CF600" nestedIn="000001EE527C3C30" function="000001EE52DA1ED0">
+      <varlist>
+        <var id="000001EE52D4F760"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C3AF0" type="If" bodyStart="000001EE531CE220" bodyEnd="000001EE531CEA00" nestedIn="000001EE527C35F0"/>
+    <scope id="000001EE527C3230" type="Else" bodyStart="000001EE531CE4C0" bodyEnd="000001EE531CFB40" nestedIn="000001EE527C35F0"/>
+    <scope id="000001EE527C3870" type="Function" className="leReal_u8_Ceiling" bodyStart="000001EE531CF8A0" bodyEnd="000001EE531D0E60" nestedIn="000001EE527C3C30" function="000001EE52DA1A70">
+      <varlist>
+        <var id="000001EE52D4F450"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C39B0" type="If" bodyStart="000001EE531CFAE0" bodyEnd="000001EE531CF180" nestedIn="000001EE527C3870"/>
+    <scope id="000001EE5306E210" type="Function" className="leReal_u8_Middle" bodyStart="000001EE531D16A0" bodyEnd="000001EE531D1A60" nestedIn="000001EE527C3C30" function="000001EE52D9A3B0">
+      <varlist>
+        <var id="000001EE52D50640"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE5306D310" type="Function" className="leReal_u8_Square" bodyStart="000001EE531D1BE0" bodyEnd="000001EE531D0BC0" nestedIn="000001EE527C3C30" function="000001EE52D9ADB0"/>
+    <scope id="000001EE5306E990" type="Function" className="leReal_u8_SquareRoot" bodyStart="000001EE531D2360" bodyEnd="000001EE531D4C40" nestedIn="000001EE527C3C30" function="000001EE52D9C070">
+      <varlist>
+        <var id="000001EE52D4F610"/>
+        <var id="000001EE52D509C0"/>
+        <var id="000001EE52D4FAE0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE5306EAD0" type="If" bodyStart="000001EE531D3EC0" bodyEnd="000001EE531D3BC0" nestedIn="000001EE5306E990"/>
+    <scope id="000001EE5306E350" type="While" bodyStart="000001EE531D3620" bodyEnd="000001EE531D4400" nestedIn="000001EE5306E990"/>
+    <scope id="000001EE5306D1D0" type="If" bodyStart="000001EE531D3E00" bodyEnd="000001EE531D47C0" nestedIn="000001EE5306E350"/>
+    <scope id="000001EE5306D810" type="Else" bodyStart="000001EE531D46A0" bodyEnd="000001EE531D4460" nestedIn="000001EE5306E350"/>
+    <scope id="000001EE5306EC10" type="If" bodyStart="000001EE531D4B80" bodyEnd="000001EE531D3CE0" nestedIn="000001EE5306E350"/>
+  </scopes>
+  <variables>
+    <var id="000001EE52D4F450" nameToken="000001EE531CF9C0" typeStartToken="000001EE531CF3C0" typeEndToken="000001EE531CF3C0" access="Local" scope="000001EE527C3870" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D4F610" nameToken="000001EE531D24E0" typeStartToken="000001EE531D3320" typeEndToken="000001EE531D3320" access="Local" scope="000001EE5306E990" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D4F760" nameToken="000001EE531CDE00" typeStartToken="000001EE531CEB20" typeEndToken="000001EE531CEB20" access="Local" scope="000001EE527C35F0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D4FAE0" nameToken="000001EE531D34A0" typeStartToken="000001EE531D21E0" typeEndToken="000001EE531D21E0" access="Local" scope="000001EE5306E990" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D50640" nameToken="000001EE531D1760" typeStartToken="000001EE531D11C0" typeEndToken="000001EE531D11C0" access="Local" scope="000001EE5306E210" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D509C0" nameToken="000001EE531D33E0" typeStartToken="000001EE531D3140" typeEndToken="000001EE531D3140" access="Local" scope="000001EE5306E990" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D3AA0" nameToken="000001EE531D1E80" typeStartToken="000001EE531D20C0" typeEndToken="000001EE531D20C0" access="Argument" scope="000001EE5306E210" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D3B00" nameToken="000001EE531D0DA0" typeStartToken="000001EE531D0D40" typeEndToken="000001EE531D0D40" access="Argument" scope="000001EE5306E990" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D4BE0" nameToken="000001EE531D0440" typeStartToken="000001EE531CF480" typeEndToken="000001EE531CF480" access="Argument" scope="000001EE527C3870" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D4D00" nameToken="000001EE531CC840" typeStartToken="000001EE531CC7E0" typeEndToken="000001EE531CC7E0" access="Argument" scope="000001EE527C35F0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D4E20" nameToken="000001EE531D09E0" typeStartToken="000001EE531D2000" typeEndToken="000001EE531D2000" access="Argument" scope="000001EE5306D310" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533DF650" nameToken="000001EE531CD320" typeStartToken="000001EE531CCBA0" typeEndToken="000001EE531CCBA0" access="Argument" scope="000001EE527C3D70" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533DF6A8" nameToken="000001EE531CC360" typeStartToken="000001EE531CCD80" typeEndToken="000001EE531CCD80" access="Argument" scope="000001EE527C3D70" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E0550" nameToken="000001EE531CCC60" typeStartToken="000001EE531CCF60" typeEndToken="000001EE531CCF60" access="Argument" scope="000001EE527C30F0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E05A8" nameToken="000001EE531CD080" typeStartToken="000001EE531CCCC0" typeEndToken="000001EE531CCCC0" access="Argument" scope="000001EE527C30F0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE530DA310">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAF30">
+      <value symbolic="000001EE531CC480" symbolic-delta="-1" bound="Upper" condition-line="5" possible="true" path="0"/>
+      <value symbolic="000001EE531CC480" symbolic-delta="0" bound="Lower" condition-line="5" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DACB0">
+      <value symbolic="000001EE531CD560" symbolic-delta="1" bound="Lower" condition-line="5" impossible="true" path="0"/>
+      <value symbolic="000001EE531CD560" symbolic-delta="0" bound="Upper" condition-line="5" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA6B0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAA30">
+      <value symbolic="000001EE531CD0E0" symbolic-delta="1" bound="Lower" condition-line="15" possible="true" path="0"/>
+      <value symbolic="000001EE531CD0E0" symbolic-delta="0" bound="Upper" condition-line="15" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DABD0">
+      <value symbolic="000001EE531CCDE0" symbolic-delta="-1" bound="Upper" condition-line="15" impossible="true" path="0"/>
+      <value symbolic="000001EE531CCDE0" symbolic-delta="0" bound="Lower" condition-line="15" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA130">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA450">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA2F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA650">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA370">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DBED0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DA250">
+      <value symbolic="000001EE531CDE60" symbolic-delta="0" bound="Point" known="true" path="0"/>
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA390">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DBA10">
+      <value intvalue="4294967040" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DA3B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA3D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA590">
+      <value symbolic="000001EE531CDE60" symbolic-delta="0" bound="Point" known="true" path="0"/>
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA7D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DBB50">
+      <value intvalue="4294967040" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DA750">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA470">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA4B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA6F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA730">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA7B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA7F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA170">
+      <value symbolic="000001EE531D02C0" symbolic-delta="0" bound="Point" known="true" path="0"/>
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA0F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DBA50">
+      <value intvalue="65535" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DA830">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DBA70">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DA5D0">
+      <value symbolic="000001EE531D02C0" symbolic-delta="0" bound="Point" known="true" path="0"/>
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA850">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DBA90">
+      <value intvalue="4294967040" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DA490">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA870">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA4D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA4F0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA770">
+      <value symbolic="000001EE531D02C0" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA890">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA150">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DACD0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAC30">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAA10">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA510">
+      <value symbolic="000001EE531D1400" symbolic-delta="0" bound="Point" known="true" path="0"/>
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA9B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DBC70">
+      <value intvalue="4294967040" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DAD90">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAC70">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAFB0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DADD0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAC90">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA110">
+      <value symbolic="000001EE531D3680" symbolic-delta="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DADF0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DBC30">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DBC90">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DA3F0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530DA410">
+      <value symbolic="000001EE531D2BA0" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA350">
+      <value symbolic="000001EE531D2BA0" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA270">
+      <value symbolic="000001EE531D3680" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+      <value symbolic="000001EE531D49A0" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA550">
+      <value symbolic="000001EE531D3680" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DABB0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAD30">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA5B0">
+      <value symbolic="000001EE531D3680" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAE70">
+      <value intvalue="0" bound="Upper" condition-line="92" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAD50">
+      <value symbolic="000001EE531D44C0" symbolic-delta="1" bound="Lower" condition-line="92" possible="true" path="0"/>
+      <value symbolic="000001EE531D44C0" symbolic-delta="0" bound="Upper" condition-line="92" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAB50">
+      <value intvalue="0" bound="Upper" condition-line="92" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAE30">
+      <value symbolic="000001EE531D48E0" symbolic-delta="-1" bound="Upper" condition-line="92" possible="true" path="0"/>
+      <value symbolic="000001EE531D48E0" symbolic-delta="0" bound="Lower" condition-line="92" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAF50">
+      <value intvalue="-1" bound="Upper" condition-line="92" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAAB0">
+      <value symbolic="000001EE531D48E0" symbolic-delta="-1" bound="Upper" condition-line="92" impossible="true" path="0"/>
+      <value symbolic="000001EE531D48E0" symbolic-delta="0" bound="Lower" condition-line="92" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA9D0">
+      <value intvalue="-1" bound="Upper" condition-line="92" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DAB90">
+      <value symbolic="000001EE531D44C0" symbolic-delta="1" bound="Lower" condition-line="92" impossible="true" path="0"/>
+      <value symbolic="000001EE531D44C0" symbolic-delta="0" bound="Upper" condition-line="92" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA530">
+      <value symbolic="000001EE531D4700" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+      <value symbolic="000001EE531D4280" symbolic-delta="0" bound="Point" possible="true" path="0"/>
+    </values>
+    <values id="000001EE530DB050">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA330">
+      <value intvalue="4" bound="Point" known="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

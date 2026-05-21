@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/image/png/legato_imagedecoder_png.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="2" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="26" column="1" str="/*******************************************************************************x Module for Microchip Graphics Library - Legato User Interface Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    legato_imagedecoder_png.hxx  Summary:x    Image decoderxx  Description:x    Internal library use onlyx*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="42" column="1" str="/** \file legato_imagedeocder_png.hx* @brief PNG Image decoderx*x* @details Internal library use onlyx*x*/"/>
+    <tok fileIndex="0" linenr="49" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="51" column="1" str="#"/>
+    <tok fileIndex="0" linenr="51" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="51" column="9" str="LE_IMAGEDECODER_PNG_H"/>
+    <tok fileIndex="0" linenr="52" column="1" str="#"/>
+    <tok fileIndex="0" linenr="52" column="2" str="define"/>
+    <tok fileIndex="0" linenr="52" column="9" str="LE_IMAGEDECODER_PNG_H"/>
+    <tok fileIndex="0" linenr="54" column="1" str="#"/>
+    <tok fileIndex="0" linenr="54" column="2" str="include"/>
+    <tok fileIndex="0" linenr="54" column="10" str="&quot;gfx/legato/image/legato_image.h&quot;"/>
+    <tok fileIndex="0" linenr="56" column="1" str="#"/>
+    <tok fileIndex="0" linenr="56" column="2" str="if"/>
+    <tok fileIndex="0" linenr="56" column="5" str="LE_ENABLE_PNG_DECODER"/>
+    <tok fileIndex="0" linenr="56" column="27" str="=="/>
+    <tok fileIndex="0" linenr="56" column="30" str="1"/>
+    <tok fileIndex="0" linenr="58" column="1" str="#"/>
+    <tok fileIndex="0" linenr="58" column="2" str="include"/>
+    <tok fileIndex="0" linenr="58" column="10" str="&quot;gfx/legato/common/legato_pixelbuffer.h&quot;"/>
+    <tok fileIndex="0" linenr="60" column="1" str="#"/>
+    <tok fileIndex="0" linenr="60" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="60" column="8" str="/* LE_ENABLE_PNG_DECODER */"/>
+    <tok fileIndex="0" linenr="62" column="1" str="#"/>
+    <tok fileIndex="0" linenr="62" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="62" column="8" str="/* LE_IMAGEDECODER_PNG_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+</dumps>

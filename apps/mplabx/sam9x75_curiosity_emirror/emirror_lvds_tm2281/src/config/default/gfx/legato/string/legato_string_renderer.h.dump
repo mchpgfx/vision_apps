@@ -1,0 +1,349 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/string/legato_string_renderer.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/** \file legato_string_renderer.hx * @brief String Renderer.x *x * @details String Renderer functions and definitionsx *x */"/>
+    <tok fileIndex="0" linenr="31" column="1" str="#"/>
+    <tok fileIndex="0" linenr="31" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="31" column="9" str="LE_STRING_RENDERER_H"/>
+    <tok fileIndex="0" linenr="32" column="1" str="#"/>
+    <tok fileIndex="0" linenr="32" column="2" str="define"/>
+    <tok fileIndex="0" linenr="32" column="9" str="LE_STRING_RENDERER_H"/>
+    <tok fileIndex="0" linenr="34" column="1" str="#"/>
+    <tok fileIndex="0" linenr="34" column="2" str="include"/>
+    <tok fileIndex="0" linenr="34" column="10" str="&quot;gfx/legato/string/legato_string.h&quot;"/>
+    <tok fileIndex="0" linenr="35" column="1" str="#"/>
+    <tok fileIndex="0" linenr="35" column="2" str="include"/>
+    <tok fileIndex="0" linenr="35" column="10" str="&quot;gfx/legato/common/legato_rect.h&quot;"/>
+    <tok fileIndex="0" linenr="37" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="38" column="1" str="/* Structure:x    struct leStringRenderRequestxx  Summary:x    Defines the arguments necessary to perform an leString draw operationxx   Description:x    const leString* str - the string to drawx    int32_t x - the x position in screen spacex    int32_t y - the y position in screen spacex    leHAlignment align - the alignment of the stringx    leColor color - the color to writex    uint32_t alpha - global alpha value to applyxx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="55" column="1" str="/**x * @brief This struct represents a string render request.x * @details Defines the arguments necessary to perform an leString draw operationx */"/>
+    <tok fileIndex="0" linenr="59" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="59" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="59" column="16" str="leStringRenderRequest"/>
+    <tok fileIndex="0" linenr="60" column="1" str="{"/>
+    <tok fileIndex="0" linenr="61" column="5" str="const"/>
+    <tok fileIndex="0" linenr="61" column="11" str="leString"/>
+    <tok fileIndex="0" linenr="61" column="19" str="*"/>
+    <tok fileIndex="0" linenr="61" column="21" str="str"/>
+    <tok fileIndex="0" linenr="61" column="24" str=";"/>
+    <tok fileIndex="0" linenr="62" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="62" column="13" str="x"/>
+    <tok fileIndex="0" linenr="62" column="14" str=";"/>
+    <tok fileIndex="0" linenr="63" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="63" column="13" str="y"/>
+    <tok fileIndex="0" linenr="63" column="14" str=";"/>
+    <tok fileIndex="0" linenr="64" column="5" str="leHAlignment"/>
+    <tok fileIndex="0" linenr="64" column="18" str="align"/>
+    <tok fileIndex="0" linenr="64" column="23" str=";"/>
+    <tok fileIndex="0" linenr="65" column="5" str="leColor"/>
+    <tok fileIndex="0" linenr="65" column="13" str="color"/>
+    <tok fileIndex="0" linenr="65" column="18" str=";"/>
+    <tok fileIndex="0" linenr="66" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="66" column="14" str="alpha"/>
+    <tok fileIndex="0" linenr="66" column="19" str=";"/>
+    <tok fileIndex="0" linenr="67" column="5" str="const"/>
+    <tok fileIndex="0" linenr="67" column="11" str="leBlendLookupTable"/>
+    <tok fileIndex="0" linenr="67" column="29" str="*"/>
+    <tok fileIndex="0" linenr="67" column="31" str="lookupTable"/>
+    <tok fileIndex="0" linenr="67" column="42" str=";"/>
+    <tok fileIndex="0" linenr="68" column="1" str="}"/>
+    <tok fileIndex="0" linenr="68" column="3" str="leStringRenderRequest"/>
+    <tok fileIndex="0" linenr="68" column="24" str=";"/>
+    <tok fileIndex="0" linenr="70" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="71" column="1" str="/* Structure:x    struct leUStringRenderRequestxx  Summary:x    Defines the arguments necessary to perform an leChar string draw operationxx   Description:x    const leChar* str - the string buffer to drawx    uint32_t length - the length of the string in leCharx    const leFont* font - the font to reference for renderingx    int32_t x - the x position in screen spacex    int32_t y - the y position in screen spacex    leHAlignment align - the alignment of the stringx    leColor color - the color to writex    uint32_t alpha - global alpha value to applyxx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="90" column="1" str="/**x * @brief This struct represents a lechar string render request.x * @details Defines the arguments necessary to perform an leChar string draw operationx */"/>
+    <tok fileIndex="0" linenr="94" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="94" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="94" column="16" str="leUStringRenderRequest"/>
+    <tok fileIndex="0" linenr="95" column="1" str="{"/>
+    <tok fileIndex="0" linenr="96" column="5" str="const"/>
+    <tok fileIndex="0" linenr="96" column="11" str="leChar"/>
+    <tok fileIndex="0" linenr="96" column="17" str="*"/>
+    <tok fileIndex="0" linenr="96" column="19" str="str"/>
+    <tok fileIndex="0" linenr="96" column="22" str=";"/>
+    <tok fileIndex="0" linenr="97" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="97" column="14" str="length"/>
+    <tok fileIndex="0" linenr="97" column="20" str=";"/>
+    <tok fileIndex="0" linenr="98" column="5" str="const"/>
+    <tok fileIndex="0" linenr="98" column="11" str="leFont"/>
+    <tok fileIndex="0" linenr="98" column="17" str="*"/>
+    <tok fileIndex="0" linenr="98" column="19" str="font"/>
+    <tok fileIndex="0" linenr="98" column="23" str=";"/>
+    <tok fileIndex="0" linenr="99" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="99" column="13" str="x"/>
+    <tok fileIndex="0" linenr="99" column="14" str=";"/>
+    <tok fileIndex="0" linenr="100" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="100" column="13" str="y"/>
+    <tok fileIndex="0" linenr="100" column="14" str=";"/>
+    <tok fileIndex="0" linenr="101" column="5" str="leHAlignment"/>
+    <tok fileIndex="0" linenr="101" column="18" str="align"/>
+    <tok fileIndex="0" linenr="101" column="23" str=";"/>
+    <tok fileIndex="0" linenr="102" column="5" str="leColor"/>
+    <tok fileIndex="0" linenr="102" column="13" str="color"/>
+    <tok fileIndex="0" linenr="102" column="18" str=";"/>
+    <tok fileIndex="0" linenr="103" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="103" column="14" str="alpha"/>
+    <tok fileIndex="0" linenr="103" column="19" str=";"/>
+    <tok fileIndex="0" linenr="104" column="5" str="const"/>
+    <tok fileIndex="0" linenr="104" column="11" str="leBlendLookupTable"/>
+    <tok fileIndex="0" linenr="104" column="29" str="*"/>
+    <tok fileIndex="0" linenr="104" column="31" str="lookupTable"/>
+    <tok fileIndex="0" linenr="104" column="42" str=";"/>
+    <tok fileIndex="0" linenr="105" column="1" str="}"/>
+    <tok fileIndex="0" linenr="105" column="3" str="leUStringRenderRequest"/>
+    <tok fileIndex="0" linenr="105" column="25" str=";"/>
+    <tok fileIndex="0" linenr="107" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="108" column="1" str="/* Structure:x    struct leCStringRenderRequestxx  Summary:x    Defines the arguments necessary to perform a C-style string draw operationxx   Description:x    const char* str - the c string buffer to drawx    const leFont* font - the font to reference for renderingx    int32_t x - the x position in screen spacex    int32_t y - the y position in screen spacex    leHAlignment align - the alignment of the stringx    leColor color - the color to writex    uint32_t alpha - global alpha value to applyxx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="126" column="1" str="/**x * @brief This struct represents a c-style string render request.x * @details Defines the arguments necessary to perform a C-style string draw operation.x */"/>
+    <tok fileIndex="0" linenr="130" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="130" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="130" column="16" str="leCStringRenderRequest"/>
+    <tok fileIndex="0" linenr="131" column="1" str="{"/>
+    <tok fileIndex="0" linenr="132" column="5" str="const"/>
+    <tok fileIndex="0" linenr="132" column="11" str="char"/>
+    <tok fileIndex="0" linenr="132" column="15" str="*"/>
+    <tok fileIndex="0" linenr="132" column="17" str="str"/>
+    <tok fileIndex="0" linenr="132" column="20" str=";"/>
+    <tok fileIndex="0" linenr="133" column="5" str="const"/>
+    <tok fileIndex="0" linenr="133" column="11" str="leFont"/>
+    <tok fileIndex="0" linenr="133" column="17" str="*"/>
+    <tok fileIndex="0" linenr="133" column="19" str="font"/>
+    <tok fileIndex="0" linenr="133" column="23" str=";"/>
+    <tok fileIndex="0" linenr="134" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="134" column="13" str="x"/>
+    <tok fileIndex="0" linenr="134" column="14" str=";"/>
+    <tok fileIndex="0" linenr="135" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="135" column="13" str="y"/>
+    <tok fileIndex="0" linenr="135" column="14" str=";"/>
+    <tok fileIndex="0" linenr="136" column="5" str="leHAlignment"/>
+    <tok fileIndex="0" linenr="136" column="18" str="align"/>
+    <tok fileIndex="0" linenr="136" column="23" str=";"/>
+    <tok fileIndex="0" linenr="137" column="5" str="leColor"/>
+    <tok fileIndex="0" linenr="137" column="13" str="color"/>
+    <tok fileIndex="0" linenr="137" column="18" str=";"/>
+    <tok fileIndex="0" linenr="138" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="138" column="14" str="alpha"/>
+    <tok fileIndex="0" linenr="138" column="19" str=";"/>
+    <tok fileIndex="0" linenr="139" column="5" str="const"/>
+    <tok fileIndex="0" linenr="139" column="11" str="leBlendLookupTable"/>
+    <tok fileIndex="0" linenr="139" column="29" str="*"/>
+    <tok fileIndex="0" linenr="139" column="31" str="lookupTable"/>
+    <tok fileIndex="0" linenr="139" column="42" str=";"/>
+    <tok fileIndex="0" linenr="140" column="1" str="}"/>
+    <tok fileIndex="0" linenr="140" column="3" str="leCStringRenderRequest"/>
+    <tok fileIndex="0" linenr="140" column="25" str=";"/>
+    <tok fileIndex="0" linenr="142" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="143" column="1" str="/**x * @brief Draw an leString.x * @details Draws an leString using &lt;span class=&quot;param&quot;&gt;req&lt;/span&gt;.x * @codex * leStringRenderRequest* req;x * leResult res = leStringRenderer_DrawString(req);x * @endcodex * @param req the render request details.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="153" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="153" column="10" str="leStringRenderer_DrawString"/>
+    <tok fileIndex="0" linenr="153" column="37" str="("/>
+    <tok fileIndex="0" linenr="153" column="38" str="leStringRenderRequest"/>
+    <tok fileIndex="0" linenr="153" column="59" str="*"/>
+    <tok fileIndex="0" linenr="153" column="61" str="req"/>
+    <tok fileIndex="0" linenr="153" column="64" str=")"/>
+    <tok fileIndex="0" linenr="153" column="65" str=";"/>
+    <tok fileIndex="0" linenr="155" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="156" column="1" str="/**x * @brief Draw leChar string.x * @details Draws a leChar string using &lt;span class=&quot;param&quot;&gt;req&lt;/span&gt;.x * @codex * leStringRenderRequest* req;x * leResult res = leStringRenderer_DrawCString(req);x * @endcodex * @param req the result of the operation.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="166" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="166" column="10" str="leStringRenderer_DrawCString"/>
+    <tok fileIndex="0" linenr="166" column="38" str="("/>
+    <tok fileIndex="0" linenr="166" column="39" str="leCStringRenderRequest"/>
+    <tok fileIndex="0" linenr="166" column="61" str="*"/>
+    <tok fileIndex="0" linenr="166" column="63" str="req"/>
+    <tok fileIndex="0" linenr="166" column="66" str=")"/>
+    <tok fileIndex="0" linenr="166" column="67" str=";"/>
+    <tok fileIndex="0" linenr="168" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="169" column="1" str="/**x * @brief Draw C-Style string.x * @details Draws a C-Style string using &lt;span class=&quot;param&quot;&gt;req&lt;/span&gt;.x * @codex * leStringRenderRequest* req;x * leResult res = leStringRenderer_DrawCString(req);x * @endcodex * @param req is an integer.x * @return the result of the operation.x */"/>
+    <tok fileIndex="0" linenr="179" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="179" column="10" str="leStringRenderer_DrawUString"/>
+    <tok fileIndex="0" linenr="179" column="38" str="("/>
+    <tok fileIndex="0" linenr="179" column="39" str="leUStringRenderRequest"/>
+    <tok fileIndex="0" linenr="179" column="61" str="*"/>
+    <tok fileIndex="0" linenr="179" column="63" str="req"/>
+    <tok fileIndex="0" linenr="179" column="66" str=")"/>
+    <tok fileIndex="0" linenr="179" column="67" str=";"/>
+    <tok fileIndex="0" linenr="181" column="1" str="#"/>
+    <tok fileIndex="0" linenr="181" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="181" column="8" str="/* LE_STRING_RENDERER_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="31" str="#ifndef LE_STRING_RENDERER_H"/>
+    <directive file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="32" str="#define LE_STRING_RENDERER_H"/>
+    <directive file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="34" str="#include &quot;gfx/legato/string/legato_string.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="35" str="#include &quot;gfx/legato/common/legato_rect.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="181" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_STRING_RENDERER_H" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" line="32" column="9" usefile="../src/config/default/gfx/legato/string/legato_string_renderer.h" useline="31" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE53B30710" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="59" column="9" str="struct" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B30A70" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="59" column="16" str="leStringRenderRequest" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B315B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="60" column="1" str="{" scope="000001EE537AC070" link="000001EE53B32E10"/>
+    <token id="000001EE53B30AD0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="61" column="5" str="const" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B316D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="61" column="11" str="leString" scope="000001EE537AC070" type="name" astParent="000001EE53B31730"/>
+    <token id="000001EE53B31730" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="61" column="19" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B316D0" astOperand2="000001EE53B30230"/>
+    <token id="000001EE53B30230" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="61" column="21" str="str" scope="000001EE537AC070" type="name" varId="1" exprId="1" astParent="000001EE53B31730"/>
+    <token id="000001EE53B307D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="61" column="24" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B31790" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="62" column="5" str="int32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B318B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="62" column="13" str="x" scope="000001EE537AC070" type="name" varId="2" exprId="2"/>
+    <token id="000001EE53B30110" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="62" column="14" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B30170" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="63" column="5" str="int32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B30290" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="63" column="13" str="y" scope="000001EE537AC070" type="name" varId="3" exprId="3"/>
+    <token id="000001EE53B302F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="63" column="14" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B30B30" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="64" column="5" str="leHAlignment" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B303B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="64" column="18" str="align" scope="000001EE537AC070" type="name" varId="4" exprId="4"/>
+    <token id="000001EE53B30470" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="64" column="23" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B30B90" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="65" column="5" str="leColor" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B30530" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="65" column="13" str="color" scope="000001EE537AC070" type="name" varId="5" exprId="5"/>
+    <token id="000001EE53B30BF0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="65" column="18" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B30650" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="66" column="5" str="uint32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B32E70" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="66" column="14" str="alpha" scope="000001EE537AC070" type="name" varId="6" exprId="6"/>
+    <token id="000001EE53B31B50" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="66" column="19" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33050" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="67" column="5" str="const" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B32A50" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="67" column="11" str="leBlendLookupTable" scope="000001EE537AC070" type="name" astParent="000001EE53B322D0"/>
+    <token id="000001EE53B322D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="67" column="29" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B32A50" astOperand2="000001EE53B31E50"/>
+    <token id="000001EE53B31E50" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="67" column="31" str="lookupTable" scope="000001EE537AC070" type="name" varId="7" exprId="7" astParent="000001EE53B322D0"/>
+    <token id="000001EE53B31EB0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="67" column="42" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B32E10" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="68" column="1" str="}" scope="000001EE537AC070" link="000001EE53B315B0"/>
+    <token id="000001EE53B323F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="68" column="24" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B32570" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="94" column="9" str="struct" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B32B10" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="94" column="16" str="leUStringRenderRequest" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B32450" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="95" column="1" str="{" scope="000001EE537AC070" link="000001EE53B33A10"/>
+    <token id="000001EE53B31F70" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="96" column="5" str="const" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B32C30" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="96" column="11" str="leChar" scope="000001EE537AC070" type="name" astParent="000001EE53B31A90"/>
+    <token id="000001EE53B31A90" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="96" column="17" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B32C30" astOperand2="000001EE53B32F90"/>
+    <token id="000001EE53B32F90" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="96" column="19" str="str" scope="000001EE537AC070" type="name" varId="8" exprId="8" astParent="000001EE53B31A90"/>
+    <token id="000001EE53B31BB0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="96" column="22" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B32810" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="97" column="5" str="uint32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B31C70" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="97" column="14" str="length" scope="000001EE537AC070" type="name" varId="9" exprId="9"/>
+    <token id="000001EE53B32DB0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="97" column="20" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B32C90" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="98" column="5" str="const" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B31CD0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="98" column="11" str="leFont" scope="000001EE537AC070" type="name" astParent="000001EE53B31D30"/>
+    <token id="000001EE53B31D30" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="98" column="17" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B31CD0" astOperand2="000001EE53B32870"/>
+    <token id="000001EE53B32870" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="98" column="19" str="font" scope="000001EE537AC070" type="name" varId="10" exprId="10" astParent="000001EE53B31D30"/>
+    <token id="000001EE53B328D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="98" column="23" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B32930" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="99" column="5" str="int32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B31D90" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="99" column="13" str="x" scope="000001EE537AC070" type="name" varId="11" exprId="11"/>
+    <token id="000001EE53B31FD0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="99" column="14" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B32030" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="100" column="5" str="int32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B32090" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="100" column="13" str="y" scope="000001EE537AC070" type="name" varId="12" exprId="12"/>
+    <token id="000001EE53B320F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="100" column="14" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B34070" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="101" column="5" str="leHAlignment" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B34130" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="101" column="18" str="align" scope="000001EE537AC070" type="name" varId="13" exprId="13"/>
+    <token id="000001EE53B33770" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="101" column="23" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B34430" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="102" column="5" str="leColor" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B335F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="102" column="13" str="color" scope="000001EE537AC070" type="name" varId="14" exprId="14"/>
+    <token id="000001EE53B33230" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="102" column="18" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33AD0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="103" column="5" str="uint32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B33D70" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="103" column="14" str="alpha" scope="000001EE537AC070" type="name" varId="15" exprId="15"/>
+    <token id="000001EE53B33830" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="103" column="19" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33290" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="104" column="5" str="const" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B33E30" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="104" column="11" str="leBlendLookupTable" scope="000001EE537AC070" type="name" astParent="000001EE53B341F0"/>
+    <token id="000001EE53B341F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="104" column="29" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B33E30" astOperand2="000001EE53B334D0"/>
+    <token id="000001EE53B334D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="104" column="31" str="lookupTable" scope="000001EE537AC070" type="name" varId="16" exprId="16" astParent="000001EE53B341F0"/>
+    <token id="000001EE53B33470" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="104" column="42" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33A10" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="105" column="1" str="}" scope="000001EE537AC070" link="000001EE53B32450"/>
+    <token id="000001EE53B33EF0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="105" column="25" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33A70" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="130" column="9" str="struct" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B33BF0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="130" column="16" str="leCStringRenderRequest" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B33C50" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="131" column="1" str="{" scope="000001EE537AC070" link="000001EE53B34190"/>
+    <token id="000001EE53B333B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="132" column="5" str="const" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B34250" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="132" column="11" str="char" scope="000001EE537AC070" type="name" astParent="000001EE53B34550"/>
+    <token id="000001EE53B34550" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="132" column="15" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B34250" astOperand2="000001EE53B34850"/>
+    <token id="000001EE53B34850" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="132" column="17" str="str" scope="000001EE537AC070" type="name" varId="17" exprId="17" astParent="000001EE53B34550"/>
+    <token id="000001EE53B33350" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="132" column="20" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B34370" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="133" column="5" str="const" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B346D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="133" column="11" str="leFont" scope="000001EE537AC070" type="name" astParent="000001EE53B33530"/>
+    <token id="000001EE53B33530" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="133" column="17" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B346D0" astOperand2="000001EE53B336B0"/>
+    <token id="000001EE53B336B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="133" column="19" str="font" scope="000001EE537AC070" type="name" varId="18" exprId="18" astParent="000001EE53B33530"/>
+    <token id="000001EE53B33590" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="133" column="23" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B345B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="134" column="5" str="int32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B340D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="134" column="13" str="x" scope="000001EE537AC070" type="name" varId="19" exprId="19"/>
+    <token id="000001EE53B34310" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="134" column="14" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33890" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="135" column="5" str="int32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B34730" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="135" column="13" str="y" scope="000001EE537AC070" type="name" varId="20" exprId="20"/>
+    <token id="000001EE53B34610" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="135" column="14" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33650" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="136" column="5" str="leHAlignment" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B338F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="136" column="18" str="align" scope="000001EE537AC070" type="name" varId="21" exprId="21"/>
+    <token id="000001EE53B33170" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="136" column="23" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33B30" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="137" column="5" str="leColor" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B33410" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="137" column="13" str="color" scope="000001EE537AC070" type="name" varId="22" exprId="22"/>
+    <token id="000001EE53B33950" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="137" column="18" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B34670" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="138" column="5" str="uint32_t" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B332F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="138" column="14" str="alpha" scope="000001EE537AC070" type="name" varId="23" exprId="23"/>
+    <token id="000001EE53B33DD0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="138" column="19" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33710" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="139" column="5" str="const" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B339B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="139" column="11" str="leBlendLookupTable" scope="000001EE537AC070" type="name" astParent="000001EE53B33CB0"/>
+    <token id="000001EE53B33CB0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="139" column="29" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B339B0" astOperand2="000001EE53B34490"/>
+    <token id="000001EE53B34490" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="139" column="31" str="lookupTable" scope="000001EE537AC070" type="name" varId="24" exprId="24" astParent="000001EE53B33CB0"/>
+    <token id="000001EE53B33D10" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="139" column="42" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B34190" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="140" column="1" str="}" scope="000001EE537AC070" link="000001EE53B33C50"/>
+    <token id="000001EE53B33F50" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="140" column="25" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B33E90" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="1" str="leResult" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B33FB0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="10" str="leStringRenderer_DrawString" scope="000001EE537AC070" type="name" function="000001EE537C22A0"/>
+    <token id="000001EE53B348B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="37" str="(" scope="000001EE537AC070" link="000001EE53B343D0"/>
+    <token id="000001EE53B34010" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="38" str="struct" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B35390" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="38" str="leStringRenderRequest" scope="000001EE537AC070" type="name" astParent="000001EE53B344F0"/>
+    <token id="000001EE53B344F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="59" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B35390" astOperand2="000001EE53B342B0"/>
+    <token id="000001EE53B342B0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="61" str="req" scope="000001EE537AC070" type="name" varId="25" exprId="25" variable="000001EE53B33B90" astParent="000001EE53B344F0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53B343D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="64" str=")" scope="000001EE537AC070" link="000001EE53B348B0"/>
+    <token id="000001EE53B34790" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="153" column="65" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B347F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="1" str="leResult" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B33110" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="10" str="leStringRenderer_DrawCString" scope="000001EE537AC070" type="name" function="000001EE537C39C0"/>
+    <token id="000001EE53B35C30" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="38" str="(" scope="000001EE537AC070" link="000001EE53B35450"/>
+    <token id="000001EE53B35E10" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="39" str="struct" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B358D0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="39" str="leCStringRenderRequest" scope="000001EE537AC070" type="name" astParent="000001EE53B35990"/>
+    <token id="000001EE53B35990" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="61" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B358D0" astOperand2="000001EE53B35870"/>
+    <token id="000001EE53B35870" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="63" str="req" scope="000001EE537AC070" type="name" varId="26" exprId="26" variable="000001EE53B337D0" astParent="000001EE53B35990" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53B35450" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="66" str=")" scope="000001EE537AC070" link="000001EE53B35C30"/>
+    <token id="000001EE53B35570" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="166" column="67" str=";" scope="000001EE537AC070"/>
+    <token id="000001EE53B34A90" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="1" str="leResult" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B350F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="10" str="leStringRenderer_DrawUString" scope="000001EE537AC070" type="name" function="000001EE537C3A60"/>
+    <token id="000001EE53B35F30" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="38" str="(" scope="000001EE537AC070" link="000001EE53B35A50"/>
+    <token id="000001EE53B359F0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="39" str="struct" scope="000001EE537AC070" type="name"/>
+    <token id="000001EE53B35B70" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="39" str="leUStringRenderRequest" scope="000001EE537AC070" type="name" astParent="000001EE53B34CD0"/>
+    <token id="000001EE53B34CD0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="61" str="*" scope="000001EE537AC070" type="op" isArithmeticalOp="true" astOperand1="000001EE53B35B70" astOperand2="000001EE53B35F90"/>
+    <token id="000001EE53B35F90" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="63" str="req" scope="000001EE537AC070" type="name" varId="27" exprId="27" variable="000001EE53B34AF0" astParent="000001EE53B34CD0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53B35A50" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="66" str=")" scope="000001EE537AC070" link="000001EE53B35F30"/>
+    <token id="000001EE53B35FF0" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" linenr="179" column="67" str=";" scope="000001EE537AC070"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE537AC070" type="Global">
+      <functionList>
+        <function id="000001EE537C22A0" token="0000000000000000" tokenDef="000001EE53B33FB0" name="leStringRenderer_DrawString" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53B33B90"/>
+        </function>
+        <function id="000001EE537C39C0" token="0000000000000000" tokenDef="000001EE53B33110" name="leStringRenderer_DrawCString" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53B337D0"/>
+        </function>
+        <function id="000001EE537C3A60" token="0000000000000000" tokenDef="000001EE53B350F0" name="leStringRenderer_DrawUString" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53B34AF0"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE53B337D0" nameToken="000001EE53B35870" typeStartToken="000001EE53B358D0" typeEndToken="000001EE53B35990" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53B33B90" nameToken="000001EE53B342B0" typeStartToken="000001EE53B35390" typeEndToken="000001EE53B344F0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53B34AF0" nameToken="000001EE53B35F90" typeStartToken="000001EE53B35B70" typeEndToken="000001EE53B34CD0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+  </valueflow>
+  <typedef-info>
+    <info name="leCStringRenderRequest" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" line="130" column="1" used="1"/>
+    <info name="leStringRenderRequest" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" line="59" column="1" used="1"/>
+    <info name="leUStringRenderRequest" file="../src/config/default/gfx/legato/string/legato_string_renderer.h" line="94" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

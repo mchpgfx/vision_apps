@@ -1,0 +1,145 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/generated/le_gen_scheme.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="#"/>
+    <tok fileIndex="0" linenr="1" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="1" column="9" str="LEGATO_INIT_SCHEME_H"/>
+    <tok fileIndex="0" linenr="2" column="1" str="#"/>
+    <tok fileIndex="0" linenr="2" column="2" str="define"/>
+    <tok fileIndex="0" linenr="2" column="9" str="LEGATO_INIT_SCHEME_H"/>
+    <tok fileIndex="0" linenr="4" column="1" str="#"/>
+    <tok fileIndex="0" linenr="4" column="2" str="include"/>
+    <tok fileIndex="0" linenr="4" column="10" str="&quot;gfx/legato/legato.h&quot;"/>
+    <tok fileIndex="0" linenr="6" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="6" column="8" str="const"/>
+    <tok fileIndex="0" linenr="6" column="14" str="leScheme"/>
+    <tok fileIndex="0" linenr="6" column="23" str="WhiteScheme"/>
+    <tok fileIndex="0" linenr="6" column="34" str=";"/>
+    <tok fileIndex="0" linenr="7" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="7" column="8" str="const"/>
+    <tok fileIndex="0" linenr="7" column="14" str="leScheme"/>
+    <tok fileIndex="0" linenr="7" column="23" str="RedScheme"/>
+    <tok fileIndex="0" linenr="7" column="32" str=";"/>
+    <tok fileIndex="0" linenr="8" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="8" column="8" str="const"/>
+    <tok fileIndex="0" linenr="8" column="14" str="leScheme"/>
+    <tok fileIndex="0" linenr="8" column="23" str="GreenScheme"/>
+    <tok fileIndex="0" linenr="8" column="34" str=";"/>
+    <tok fileIndex="0" linenr="9" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="9" column="8" str="const"/>
+    <tok fileIndex="0" linenr="9" column="14" str="leScheme"/>
+    <tok fileIndex="0" linenr="9" column="23" str="BlueScheme"/>
+    <tok fileIndex="0" linenr="9" column="33" str=";"/>
+    <tok fileIndex="0" linenr="10" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="10" column="8" str="const"/>
+    <tok fileIndex="0" linenr="10" column="14" str="leScheme"/>
+    <tok fileIndex="0" linenr="10" column="23" str="clearScheme"/>
+    <tok fileIndex="0" linenr="10" column="34" str=";"/>
+    <tok fileIndex="0" linenr="12" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="13" column="1" str="#"/>
+    <tok fileIndex="0" linenr="13" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="13" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="13" column="21" str="// Provide C++ Compatibility"/>
+    <tok fileIndex="0" linenr="14" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="14" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="14" column="12" str="{"/>
+    <tok fileIndex="0" linenr="15" column="1" str="#"/>
+    <tok fileIndex="0" linenr="15" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="16" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="18" column="1" str="void"/>
+    <tok fileIndex="0" linenr="18" column="6" str="legato_initialize_schemes"/>
+    <tok fileIndex="0" linenr="18" column="31" str="("/>
+    <tok fileIndex="0" linenr="18" column="32" str="void"/>
+    <tok fileIndex="0" linenr="18" column="36" str=")"/>
+    <tok fileIndex="0" linenr="18" column="37" str=";"/>
+    <tok fileIndex="0" linenr="20" column="1" str="//DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="21" column="1" str="#"/>
+    <tok fileIndex="0" linenr="21" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="21" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="22" column="1" str="}"/>
+    <tok fileIndex="0" linenr="23" column="1" str="#"/>
+    <tok fileIndex="0" linenr="23" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="24" column="1" str="//DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="26" column="1" str="#"/>
+    <tok fileIndex="0" linenr="26" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="26" column="8" str="// LEGATO_INIT_SCHEME_H"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="1" str="#ifndef LEGATO_INIT_SCHEME_H"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="2" str="#define LEGATO_INIT_SCHEME_H"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="4" str="#include &quot;gfx/legato/legato.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="13" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="15" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="21" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="23" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="26" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LEGATO_INIT_SCHEME_H" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" line="2" column="9" usefile="../src/config/default/gfx/legato/generated/le_gen_scheme.h" useline="1" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531C9300" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="6" column="1" str="extern" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531C9960" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="6" column="8" str="const" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531CA7A0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="6" column="14" str="leScheme" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531CA800" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="6" column="23" str="WhiteScheme" scope="000001EE5486A430" type="name" varId="1" exprId="1" variable="000001EE52D52F60"/>
+    <token id="000001EE531C9360" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="6" column="34" str=";" scope="000001EE5486A430"/>
+    <token id="000001EE531C94E0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="7" column="1" str="extern" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531C9180" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="7" column="8" str="const" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531CA4A0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="7" column="14" str="leScheme" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531C9A20" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="7" column="23" str="RedScheme" scope="000001EE5486A430" type="name" varId="2" exprId="2" variable="000001EE52D53200"/>
+    <token id="000001EE531CA860" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="7" column="32" str=";" scope="000001EE5486A430"/>
+    <token id="000001EE531CA260" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="8" column="1" str="extern" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531CA680" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="8" column="8" str="const" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531CA500" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="8" column="14" str="leScheme" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531C9D20" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="8" column="23" str="GreenScheme" scope="000001EE5486A430" type="name" varId="3" exprId="3" variable="000001EE52D534A0"/>
+    <token id="000001EE531C93C0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="8" column="34" str=";" scope="000001EE5486A430"/>
+    <token id="000001EE531C9480" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="9" column="1" str="extern" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531C9540" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="9" column="8" str="const" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531CA6E0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="9" column="14" str="leScheme" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531C95A0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="9" column="23" str="BlueScheme" scope="000001EE5486A430" type="name" varId="4" exprId="4" variable="000001EE52D52EF0"/>
+    <token id="000001EE531C9A80" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="9" column="33" str=";" scope="000001EE5486A430"/>
+    <token id="000001EE531C9840" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="10" column="1" str="extern" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531CA0E0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="10" column="8" str="const" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531C9600" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="10" column="14" str="leScheme" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531C9D80" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="10" column="23" str="clearScheme" scope="000001EE5486A430" type="name" varId="5" exprId="5" variable="000001EE52D535F0"/>
+    <token id="000001EE531CA740" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="10" column="34" str=";" scope="000001EE5486A430"/>
+    <token id="000001EE531CA560" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="18" column="1" str="void" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE531CA1A0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="18" column="6" str="legato_initialize_schemes" scope="000001EE5486A430" type="name" function="000001EE52D9E690"/>
+    <token id="000001EE531C9720" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="18" column="31" str="(" scope="000001EE5486A430" isRemovedVoidParameter="true" link="000001EE531C9AE0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531C9AE0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="18" column="36" str=")" scope="000001EE5486A430" link="000001EE531C9720"/>
+    <token id="000001EE531C9EA0" file="../src/config/default/gfx/legato/generated/le_gen_scheme.h" linenr="18" column="37" str=";" scope="000001EE5486A430"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE5486A430" type="Global">
+      <functionList>
+        <function id="000001EE52D9E690" token="0000000000000000" tokenDef="000001EE531CA1A0" name="legato_initialize_schemes" type="Function" access="Public"/>
+      </functionList>
+      <varlist>
+        <var id="000001EE52D52F60"/>
+        <var id="000001EE52D53200"/>
+        <var id="000001EE52D534A0"/>
+        <var id="000001EE52D52EF0"/>
+        <var id="000001EE52D535F0"/>
+      </varlist>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE52D52EF0" nameToken="000001EE531C95A0" typeStartToken="000001EE531CA6E0" typeEndToken="000001EE531CA6E0" access="Global" scope="000001EE5486A430" constness="1" isArray="false" isClass="true" isConst="true" isExtern="true" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D52F60" nameToken="000001EE531CA800" typeStartToken="000001EE531CA7A0" typeEndToken="000001EE531CA7A0" access="Global" scope="000001EE5486A430" constness="1" isArray="false" isClass="true" isConst="true" isExtern="true" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D53200" nameToken="000001EE531C9A20" typeStartToken="000001EE531CA4A0" typeEndToken="000001EE531CA4A0" access="Global" scope="000001EE5486A430" constness="1" isArray="false" isClass="true" isConst="true" isExtern="true" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D534A0" nameToken="000001EE531C9D20" typeStartToken="000001EE531CA500" typeEndToken="000001EE531CA500" access="Global" scope="000001EE5486A430" constness="1" isArray="false" isClass="true" isConst="true" isExtern="true" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D535F0" nameToken="000001EE531C9D80" typeStartToken="000001EE531C9600" typeEndToken="000001EE531C9600" access="Global" scope="000001EE5486A430" constness="1" isArray="false" isClass="true" isConst="true" isExtern="true" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+  </valueflow>
+</dump>
+</dumps>

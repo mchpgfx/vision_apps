@@ -3,23 +3,40 @@
 
 # Microchip MPLAB® Harmony 3 Release Notes
 
-## Vision applications examples Release v3.0.0
+## Vision applications Release v3.1.0
 
-Following vision applications available for below Development boards.
+New Features
 
-* sam9x75-Curiosity board
-* sama5g54-Ek board
-* sama5d27-som1-ek1 board
+* Add VS Code vision applications for sam9x75_curiosity board using visual studio code with MPLAB extensions.
+* move all mplabx vision applications project to apps/mplabx directory.
+* Regenerate sam9x75_curiosity mplabx projects to inline with Vision v3.2.2 and latest Harmony packages versions.
 
 ### Development Tools
 
 * [MPLAB® X IDE v6.25](https://www.microchip.com/mplab/mplab-x-ide)
 * [MPLAB® XC32 C/C++ Compiler v4.60](https://www.microchip.com/mplab/compilers)
 * MPLAB® X IDE plug-ins:
+    * [MPLAB® Code Configurator Plug-In v5.6.4](https://github.com/Microchip-MPLAB-Harmony/mplabx-plugin)
+    * [MPLAB® Code Configurator Core v5.8.4](https://github.com/Microchip-MPLAB-Harmony/mplabx-plugin)
+
+### Dependent Components
+
+* [csp v3.25.2](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.25.2)
+* [core v3.16.3](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.16.3)
+* [Gfx v3.17.0](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.17.0)
+* [vision v3.2.2](https://github.com/Microchip-MPLAB-Harmony/vision/releases/tag/v3.2.2)
+
+## Vision applications examples Release v3.0.0
+
+ Following vision applications available for below Development boards.
+
+ * [MPLAB® X IDE v6.25](https://www.microchip.com/mplab/mplab-x-ide)
+ * [MPLAB® XC32 C/C++ Compiler v4.60](https://www.microchip.com/mplab/compilers)
+ * MPLAB® X IDE plug-ins:
     * [MPLAB® Code Configurator Plug-In v5.5.2](https://github.com/Microchip-MPLAB-Harmony/mplabx-plugin)
     * [MPLAB® Code Configurator Core v5.7.1](https://github.com/Microchip-MPLAB-Harmony/mplabx-plugin)
 
-### Dependent Components
+ ### Dependent Components
 
 * [csp v3.22.2](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.22.2)
 * [core v3.15.1](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.15.1)

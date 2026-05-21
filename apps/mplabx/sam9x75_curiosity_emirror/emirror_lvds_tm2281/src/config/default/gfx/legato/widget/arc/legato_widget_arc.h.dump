@@ -1,0 +1,410 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/widget/arc/legato_widget_arc.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/*******************************************************************************x Module for Microchip Graphics Library - Legato User Interface Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    legato_widget_arc.hxx  Summary:xxx  Description:x    This module implements arc drawing widget functions.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="39" column="1" str="/** \file legato_widget_arc.hx * @brief Arc widget definitions and functions.x *x * @details This module implements arc drawing widget functions.x */"/>
+    <tok fileIndex="0" linenr="45" column="1" str="#"/>
+    <tok fileIndex="0" linenr="45" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="45" column="9" str="LEGATO_WIDGET_ARC_H"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="define"/>
+    <tok fileIndex="0" linenr="46" column="9" str="LEGATO_WIDGET_ARC_H"/>
+    <tok fileIndex="0" linenr="48" column="1" str="#"/>
+    <tok fileIndex="0" linenr="48" column="2" str="include"/>
+    <tok fileIndex="0" linenr="48" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="50" column="1" str="#"/>
+    <tok fileIndex="0" linenr="50" column="2" str="if"/>
+    <tok fileIndex="0" linenr="50" column="5" str="LE_ARC_WIDGET_ENABLED"/>
+    <tok fileIndex="0" linenr="50" column="27" str="=="/>
+    <tok fileIndex="0" linenr="50" column="30" str="1"/>
+    <tok fileIndex="0" linenr="52" column="1" str="#"/>
+    <tok fileIndex="0" linenr="52" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="52" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="53" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="53" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="53" column="12" str="{"/>
+    <tok fileIndex="0" linenr="54" column="1" str="#"/>
+    <tok fileIndex="0" linenr="54" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="56" column="1" str="#"/>
+    <tok fileIndex="0" linenr="56" column="2" str="include"/>
+    <tok fileIndex="0" linenr="56" column="10" str="&quot;gfx/legato/widget/legato_widget.h&quot;"/>
+    <tok fileIndex="0" linenr="58" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="59" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="60" column="1" str="// Section: Data Types and Constants"/>
+    <tok fileIndex="0" linenr="61" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="62" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="64" column="1" str="/* internal use only */"/>
+    <tok fileIndex="0" linenr="65" column="1" str="/**x  * @cond INTERNALx  *x  */"/>
+    <tok fileIndex="0" linenr="69" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="69" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="69" column="16" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="69" column="28" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="69" column="39" str=";"/>
+    <tok fileIndex="0" linenr="71" column="1" str="#"/>
+    <tok fileIndex="0" linenr="71" column="2" str="define"/>
+    <tok fileIndex="0" linenr="71" column="9" str="LE_ARCWIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="71" column="28" str="("/>
+    <tok fileIndex="0" linenr="71" column="29" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="38" str=")"/>
+    <tok fileIndex="0" linenr="71" column="45" str="LE_WIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="71" column="61" str="("/>
+    <tok fileIndex="0" linenr="71" column="62" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="71" str=")"/>
+    <tok fileIndex="0" linenr="71" column="83" str="uint32_t"/>
+    <tok fileIndex="0" linenr="71" column="95" str="("/>
+    <tok fileIndex="0" linenr="71" column="96" str="*"/>
+    <tok fileIndex="0" linenr="71" column="97" str="getRadius"/>
+    <tok fileIndex="0" linenr="71" column="106" str=")"/>
+    <tok fileIndex="0" linenr="71" column="107" str="("/>
+    <tok fileIndex="0" linenr="71" column="108" str="const"/>
+    <tok fileIndex="0" linenr="71" column="114" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="123" str="*"/>
+    <tok fileIndex="0" linenr="71" column="125" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="130" str=")"/>
+    <tok fileIndex="0" linenr="71" column="131" str=";"/>
+    <tok fileIndex="0" linenr="71" column="138" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="150" str="("/>
+    <tok fileIndex="0" linenr="71" column="151" str="*"/>
+    <tok fileIndex="0" linenr="71" column="152" str="setRadius"/>
+    <tok fileIndex="0" linenr="71" column="161" str=")"/>
+    <tok fileIndex="0" linenr="71" column="162" str="("/>
+    <tok fileIndex="0" linenr="71" column="163" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="172" str="*"/>
+    <tok fileIndex="0" linenr="71" column="174" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="179" str=","/>
+    <tok fileIndex="0" linenr="71" column="181" str="uint32_t"/>
+    <tok fileIndex="0" linenr="71" column="190" str="rad"/>
+    <tok fileIndex="0" linenr="71" column="193" str=")"/>
+    <tok fileIndex="0" linenr="71" column="194" str=";"/>
+    <tok fileIndex="0" linenr="71" column="201" str="int32_t"/>
+    <tok fileIndex="0" linenr="71" column="213" str="("/>
+    <tok fileIndex="0" linenr="71" column="214" str="*"/>
+    <tok fileIndex="0" linenr="71" column="215" str="getStartAngle"/>
+    <tok fileIndex="0" linenr="71" column="228" str=")"/>
+    <tok fileIndex="0" linenr="71" column="229" str="("/>
+    <tok fileIndex="0" linenr="71" column="230" str="const"/>
+    <tok fileIndex="0" linenr="71" column="236" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="245" str="*"/>
+    <tok fileIndex="0" linenr="71" column="247" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="252" str=")"/>
+    <tok fileIndex="0" linenr="71" column="253" str=";"/>
+    <tok fileIndex="0" linenr="71" column="260" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="272" str="("/>
+    <tok fileIndex="0" linenr="71" column="273" str="*"/>
+    <tok fileIndex="0" linenr="71" column="274" str="setStartAngle"/>
+    <tok fileIndex="0" linenr="71" column="287" str=")"/>
+    <tok fileIndex="0" linenr="71" column="288" str="("/>
+    <tok fileIndex="0" linenr="71" column="289" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="298" str="*"/>
+    <tok fileIndex="0" linenr="71" column="300" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="305" str=","/>
+    <tok fileIndex="0" linenr="71" column="307" str="int32_t"/>
+    <tok fileIndex="0" linenr="71" column="315" str="ang"/>
+    <tok fileIndex="0" linenr="71" column="318" str=")"/>
+    <tok fileIndex="0" linenr="71" column="319" str=";"/>
+    <tok fileIndex="0" linenr="71" column="326" str="uint32_t"/>
+    <tok fileIndex="0" linenr="71" column="338" str="("/>
+    <tok fileIndex="0" linenr="71" column="339" str="*"/>
+    <tok fileIndex="0" linenr="71" column="340" str="getThickness"/>
+    <tok fileIndex="0" linenr="71" column="352" str=")"/>
+    <tok fileIndex="0" linenr="71" column="353" str="("/>
+    <tok fileIndex="0" linenr="71" column="354" str="const"/>
+    <tok fileIndex="0" linenr="71" column="360" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="369" str="*"/>
+    <tok fileIndex="0" linenr="71" column="371" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="376" str=")"/>
+    <tok fileIndex="0" linenr="71" column="377" str=";"/>
+    <tok fileIndex="0" linenr="71" column="384" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="396" str="("/>
+    <tok fileIndex="0" linenr="71" column="397" str="*"/>
+    <tok fileIndex="0" linenr="71" column="398" str="setThickness"/>
+    <tok fileIndex="0" linenr="71" column="410" str=")"/>
+    <tok fileIndex="0" linenr="71" column="411" str="("/>
+    <tok fileIndex="0" linenr="71" column="412" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="421" str="*"/>
+    <tok fileIndex="0" linenr="71" column="423" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="428" str=","/>
+    <tok fileIndex="0" linenr="71" column="430" str="uint32_t"/>
+    <tok fileIndex="0" linenr="71" column="439" str="val"/>
+    <tok fileIndex="0" linenr="71" column="442" str=")"/>
+    <tok fileIndex="0" linenr="71" column="443" str=";"/>
+    <tok fileIndex="0" linenr="71" column="450" str="int32_t"/>
+    <tok fileIndex="0" linenr="71" column="462" str="("/>
+    <tok fileIndex="0" linenr="71" column="463" str="*"/>
+    <tok fileIndex="0" linenr="71" column="464" str="getCenterAngle"/>
+    <tok fileIndex="0" linenr="71" column="478" str=")"/>
+    <tok fileIndex="0" linenr="71" column="479" str="("/>
+    <tok fileIndex="0" linenr="71" column="480" str="const"/>
+    <tok fileIndex="0" linenr="71" column="486" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="495" str="*"/>
+    <tok fileIndex="0" linenr="71" column="497" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="502" str=")"/>
+    <tok fileIndex="0" linenr="71" column="503" str=";"/>
+    <tok fileIndex="0" linenr="71" column="510" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="522" str="("/>
+    <tok fileIndex="0" linenr="71" column="523" str="*"/>
+    <tok fileIndex="0" linenr="71" column="524" str="setCenterAngle"/>
+    <tok fileIndex="0" linenr="71" column="538" str=")"/>
+    <tok fileIndex="0" linenr="71" column="539" str="("/>
+    <tok fileIndex="0" linenr="71" column="540" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="549" str="*"/>
+    <tok fileIndex="0" linenr="71" column="551" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="556" str=","/>
+    <tok fileIndex="0" linenr="71" column="558" str="int32_t"/>
+    <tok fileIndex="0" linenr="71" column="566" str="ang"/>
+    <tok fileIndex="0" linenr="71" column="569" str=")"/>
+    <tok fileIndex="0" linenr="71" column="570" str=";"/>
+    <tok fileIndex="0" linenr="71" column="577" str="leBool"/>
+    <tok fileIndex="0" linenr="71" column="589" str="("/>
+    <tok fileIndex="0" linenr="71" column="590" str="*"/>
+    <tok fileIndex="0" linenr="71" column="591" str="getRoundEdge"/>
+    <tok fileIndex="0" linenr="71" column="603" str=")"/>
+    <tok fileIndex="0" linenr="71" column="604" str="("/>
+    <tok fileIndex="0" linenr="71" column="605" str="const"/>
+    <tok fileIndex="0" linenr="71" column="611" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="620" str="*"/>
+    <tok fileIndex="0" linenr="71" column="622" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="627" str=")"/>
+    <tok fileIndex="0" linenr="71" column="628" str=";"/>
+    <tok fileIndex="0" linenr="71" column="635" str="leResult"/>
+    <tok fileIndex="0" linenr="71" column="647" str="("/>
+    <tok fileIndex="0" linenr="71" column="648" str="*"/>
+    <tok fileIndex="0" linenr="71" column="649" str="setRoundEdge"/>
+    <tok fileIndex="0" linenr="71" column="661" str=")"/>
+    <tok fileIndex="0" linenr="71" column="662" str="("/>
+    <tok fileIndex="0" linenr="71" column="663" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="71" column="672" str="*"/>
+    <tok fileIndex="0" linenr="71" column="674" str="_this"/>
+    <tok fileIndex="0" linenr="71" column="679" str=","/>
+    <tok fileIndex="0" linenr="71" column="681" str="leBool"/>
+    <tok fileIndex="0" linenr="71" column="688" str="rnd"/>
+    <tok fileIndex="0" linenr="71" column="691" str=")"/>
+    <tok fileIndex="0" linenr="71" column="692" str=";"/>
+    <tok fileIndex="0" linenr="85" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="85" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="85" column="16" str="leArcWidgetVTable"/>
+    <tok fileIndex="0" linenr="86" column="1" str="{"/>
+    <tok fileIndex="0" linenr="87" column="5" str="LE_ARCWIDGET_VTABLE"/>
+    <tok fileIndex="0" linenr="87" column="24" str="("/>
+    <tok fileIndex="0" linenr="87" column="25" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="87" column="36" str=")"/>
+    <tok fileIndex="0" linenr="88" column="1" str="}"/>
+    <tok fileIndex="0" linenr="88" column="3" str="leArcWidgetVTable"/>
+    <tok fileIndex="0" linenr="88" column="20" str=";"/>
+    <tok fileIndex="0" linenr="89" column="1" str="/**x  * @endcondx  *x  */"/>
+    <tok fileIndex="0" linenr="94" column="1" str="/**x * @brief This struct represents a arc widget.x *x * @details A arc widget draws a arc of the specified origin and radius insidex * the widget bounds.  All coordinates are expressed in local widget space. Thex * color of the arc is determined by the widget scheme&apos;s &apos;foreground&apos; color.x */"/>
+    <tok fileIndex="0" linenr="101" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="101" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="101" column="16" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="102" column="1" str="{"/>
+    <tok fileIndex="0" linenr="103" column="5" str="leWidget"/>
+    <tok fileIndex="0" linenr="103" column="14" str="widget"/>
+    <tok fileIndex="0" linenr="103" column="20" str=";"/>
+    <tok fileIndex="0" linenr="103" column="33" str="/**&lt; base widget header#widget.*/"/>
+    <tok fileIndex="0" linenr="104" column="5" str="const"/>
+    <tok fileIndex="0" linenr="104" column="11" str="leArcWidgetVTable"/>
+    <tok fileIndex="0" linenr="104" column="28" str="*"/>
+    <tok fileIndex="0" linenr="104" column="30" str="fn"/>
+    <tok fileIndex="0" linenr="104" column="32" str=";"/>
+    <tok fileIndex="0" linenr="104" column="34" str="/**&lt; virtual function table#fn.*/"/>
+    <tok fileIndex="0" linenr="105" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="105" column="14" str="radius"/>
+    <tok fileIndex="0" linenr="105" column="20" str=";"/>
+    <tok fileIndex="0" linenr="105" column="33" str="/**&lt; the radius of the arc#radius.*/"/>
+    <tok fileIndex="0" linenr="106" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="106" column="13" str="startAngle"/>
+    <tok fileIndex="0" linenr="106" column="23" str=";"/>
+    <tok fileIndex="0" linenr="106" column="33" str="/**&lt; the start angle of the arc#startAngle. */"/>
+    <tok fileIndex="0" linenr="107" column="5" str="int32_t"/>
+    <tok fileIndex="0" linenr="107" column="13" str="centerAngle"/>
+    <tok fileIndex="0" linenr="107" column="24" str=";"/>
+    <tok fileIndex="0" linenr="107" column="33" str="/**&lt; the center angle of the arc#centerAngle. */"/>
+    <tok fileIndex="0" linenr="108" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="108" column="14" str="endAngle"/>
+    <tok fileIndex="0" linenr="108" column="22" str=";"/>
+    <tok fileIndex="0" linenr="108" column="33" str="/**&lt; the end angle of the arc#endAngle. */"/>
+    <tok fileIndex="0" linenr="109" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="109" column="14" str="thickness"/>
+    <tok fileIndex="0" linenr="109" column="23" str=";"/>
+    <tok fileIndex="0" linenr="109" column="33" str="/**&lt; the thickness of the arc#thickness. */"/>
+    <tok fileIndex="0" linenr="110" column="5" str="leBool"/>
+    <tok fileIndex="0" linenr="110" column="12" str="roundEdge"/>
+    <tok fileIndex="0" linenr="110" column="21" str=";"/>
+    <tok fileIndex="0" linenr="110" column="33" str="/**&lt; draws round edge if true#roundEdge.*/"/>
+    <tok fileIndex="0" linenr="111" column="1" str="}"/>
+    <tok fileIndex="0" linenr="111" column="3" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="111" column="14" str=";"/>
+    <tok fileIndex="0" linenr="113" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="114" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="115" column="1" str="// Section: Routines"/>
+    <tok fileIndex="0" linenr="116" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="117" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="119" column="1" str="/**x * @brief Create widget.x * @details Creates a new leArcWidget and allocates memory for the widget through thex * current active context.  Application is responsible for managing the widgetx * pointer until the widget is added to a widget tree.x * @remark use leWidget_Delete() to free this pointer.x * @codex * leArcWidget* wgt = leArcWidget_New();x * @endcodex * @return a widget object pointer.x */"/>
+    <tok fileIndex="0" linenr="130" column="1" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="130" column="12" str="*"/>
+    <tok fileIndex="0" linenr="130" column="14" str="leArcWidget_New"/>
+    <tok fileIndex="0" linenr="130" column="29" str="("/>
+    <tok fileIndex="0" linenr="130" column="30" str="void"/>
+    <tok fileIndex="0" linenr="130" column="34" str=")"/>
+    <tok fileIndex="0" linenr="130" column="35" str=";"/>
+    <tok fileIndex="0" linenr="132" column="1" str="/**x * @brief Initialize widget.x * @details Initializes the leArcWidget &lt;span class=&quot;param&quot;&gt;wgt&lt;/span&gt;.x * @codex * leArcWidget* wgt;x * leArcWidget_Constructor(wgt);x * @endcodex * @param wgt is the widget to initializex * @return void.x */"/>
+    <tok fileIndex="0" linenr="142" column="1" str="void"/>
+    <tok fileIndex="0" linenr="142" column="6" str="leArcWidget_Constructor"/>
+    <tok fileIndex="0" linenr="142" column="29" str="("/>
+    <tok fileIndex="0" linenr="142" column="30" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="142" column="41" str="*"/>
+    <tok fileIndex="0" linenr="142" column="43" str="wgt"/>
+    <tok fileIndex="0" linenr="142" column="46" str=")"/>
+    <tok fileIndex="0" linenr="142" column="47" str=";"/>
+    <tok fileIndex="0" linenr="144" column="1" str="#"/>
+    <tok fileIndex="0" linenr="144" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="144" column="8" str="_DOXYGEN_"/>
+    <tok fileIndex="0" linenr="145" column="1" str="#"/>
+    <tok fileIndex="0" linenr="145" column="2" str="define"/>
+    <tok fileIndex="0" linenr="145" column="9" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="145" column="19" str="struct"/>
+    <tok fileIndex="0" linenr="145" column="26" str="leWidget"/>
+    <tok fileIndex="0" linenr="147" column="1" str="/** * @brief Get radius of an arc * @details Gets the radius of &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;. * @code * leArcWidget* _this; * uint32_t arc = _this-&gt;fn-&gt;getRadius(_this); * @endcode * @param _this is the widget to operate on. * @returns the arc radius */"/>
+    <tok fileIndex="0" linenr="157" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="157" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="157" column="18" str="getRadius"/>
+    <tok fileIndex="0" linenr="157" column="27" str="("/>
+    <tok fileIndex="0" linenr="157" column="28" str="const"/>
+    <tok fileIndex="0" linenr="157" column="34" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="157" column="45" str="*"/>
+    <tok fileIndex="0" linenr="157" column="47" str="_this"/>
+    <tok fileIndex="0" linenr="157" column="52" str=")"/>
+    <tok fileIndex="0" linenr="157" column="53" str=";"/>
+    <tok fileIndex="0" linenr="159" column="1" str="/**x * @brief Set radius of an arc.x * @details Sets the arc radius for &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; tox * &lt;span class=&quot;param&quot;&gt;rad&lt;/span&gt;.x * @codex * leArcWidget* _this;x * leResult res = _this-&gt;fn-&gt;setRadius(_this, rad);x * @endcodex * @param _this is the widget pointer to modify.x * @param rad the arc radiusx * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="171" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="171" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="171" column="18" str="setRadius"/>
+    <tok fileIndex="0" linenr="171" column="27" str="("/>
+    <tok fileIndex="0" linenr="171" column="28" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="171" column="39" str="*"/>
+    <tok fileIndex="0" linenr="171" column="41" str="_this"/>
+    <tok fileIndex="0" linenr="171" column="46" str=","/>
+    <tok fileIndex="0" linenr="172" column="27" str="uint32_t"/>
+    <tok fileIndex="0" linenr="172" column="36" str="rad"/>
+    <tok fileIndex="0" linenr="172" column="39" str=")"/>
+    <tok fileIndex="0" linenr="172" column="40" str=";"/>
+    <tok fileIndex="0" linenr="174" column="1" str="/**x * @brief Get start angle of the arc.x * @details Gets the start angle of &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leArcWidget* _this;x * uint32_t startAngle = _this-&gt;fn-&gt;getStartAngle(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns the start angle valuex */"/>
+    <tok fileIndex="0" linenr="184" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="184" column="9" str="int32_t"/>
+    <tok fileIndex="0" linenr="184" column="17" str="getStartAngle"/>
+    <tok fileIndex="0" linenr="184" column="30" str="("/>
+    <tok fileIndex="0" linenr="184" column="31" str="const"/>
+    <tok fileIndex="0" linenr="184" column="37" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="184" column="48" str="*"/>
+    <tok fileIndex="0" linenr="184" column="50" str="_this"/>
+    <tok fileIndex="0" linenr="184" column="55" str=")"/>
+    <tok fileIndex="0" linenr="184" column="56" str=";"/>
+    <tok fileIndex="0" linenr="186" column="1" str="/**x * @brief Set start angle of an arc.x * @details Sets the start angle for &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; tox * &lt;span class=&quot;param&quot;&gt;angle&lt;/span&gt;.x * @codex * leArcWidget* _this;x * int32_t angle;x * leResult res = _this-&gt;fn-&gt;setStartAngle(_this, angle);x * @endcodex * @param _this is the widget pointer to modify.x * @param angle the starting angle valuex * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="199" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="199" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="199" column="18" str="setStartAngle"/>
+    <tok fileIndex="0" linenr="199" column="31" str="("/>
+    <tok fileIndex="0" linenr="199" column="32" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="199" column="43" str="*"/>
+    <tok fileIndex="0" linenr="199" column="45" str="_this"/>
+    <tok fileIndex="0" linenr="199" column="50" str=","/>
+    <tok fileIndex="0" linenr="200" column="31" str="int32_t"/>
+    <tok fileIndex="0" linenr="200" column="39" str="angle"/>
+    <tok fileIndex="0" linenr="200" column="44" str=")"/>
+    <tok fileIndex="0" linenr="200" column="45" str=";"/>
+    <tok fileIndex="0" linenr="202" column="1" str="/**x * @brief Get thickness of an arc.x * @details Gets the thickness of &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leArcWidget* _this;x * uint32_t thickness = _this-&gt;fn-&gt;getThickness(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns thickness of arc.x */"/>
+    <tok fileIndex="0" linenr="212" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="212" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="212" column="18" str="getThickness"/>
+    <tok fileIndex="0" linenr="212" column="30" str="("/>
+    <tok fileIndex="0" linenr="212" column="31" str="const"/>
+    <tok fileIndex="0" linenr="212" column="37" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="212" column="48" str="*"/>
+    <tok fileIndex="0" linenr="212" column="50" str="_this"/>
+    <tok fileIndex="0" linenr="212" column="55" str=")"/>
+    <tok fileIndex="0" linenr="212" column="56" str=";"/>
+    <tok fileIndex="0" linenr="214" column="1" str="/**x * @brief Set thickness of an arc.x * @details Sets the arc thickness for &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; tox * &lt;span class=&quot;param&quot;&gt;thickness&lt;/span&gt;.x * @codex * leArcWidget* _this;x * leResult res = _this-&gt;fn-&gt;setThickness(_this, thickness);x * @endcodex * @param _this is the widget pointer to modify.x * @param thickness the arc thicknessx * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="226" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="226" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="226" column="18" str="setThickness"/>
+    <tok fileIndex="0" linenr="226" column="30" str="("/>
+    <tok fileIndex="0" linenr="226" column="31" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="226" column="42" str="*"/>
+    <tok fileIndex="0" linenr="226" column="44" str="_this"/>
+    <tok fileIndex="0" linenr="226" column="49" str=","/>
+    <tok fileIndex="0" linenr="227" column="30" str="uint32_t"/>
+    <tok fileIndex="0" linenr="227" column="39" str="thickness"/>
+    <tok fileIndex="0" linenr="227" column="48" str=")"/>
+    <tok fileIndex="0" linenr="227" column="49" str=";"/>
+    <tok fileIndex="0" linenr="229" column="1" str="/**x * @brief Get thickness of an arc.x * @details Gets the arc thickness of &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leArcWidget* _this;x * uint32_t thickness = _this-&gt;fn-&gt;getThickness(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns thickness of arc.x */"/>
+    <tok fileIndex="0" linenr="239" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="239" column="9" str="int32_t"/>
+    <tok fileIndex="0" linenr="239" column="17" str="getCenterAngle"/>
+    <tok fileIndex="0" linenr="239" column="31" str="("/>
+    <tok fileIndex="0" linenr="239" column="32" str="const"/>
+    <tok fileIndex="0" linenr="239" column="38" str="leArcWidget"/>
+    <tok fileIndex="0" linenr="239" column="49" str="*"/>
+    <tok fileIndex="0" linenr="239" column="51" str="_this"/>
+    <tok fileIndex="0" linenr="239" column="56" str=")"/>
+    <tok fileIndex="0" linenr="239" column="57" str=";"/>
+    <tok fileIndex="0" linenr="241" column="1" str="/**x * @brief Set center angle of an arc.x * @details Sets the arc center angle for &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; tox * &lt;span class=&quot;param&quot;&gt;ang&lt;/span&gt;.x * @codex * leArcWidget* _this;x * leResult res = _this-&gt;fn-&gt;setCenterAngle(_this, ang);x * @endcodex * @param _this is the widget pointer to modify.x * @param angle the center angle valuex * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="253" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="253" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="253" column="18" str="setCenterAngle"/>
+    <tok fileIndex="0" linenr="253" column="32" str="("/>
+    <tok fileIndex="0" linenr="253" column="33" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="253" column="42" str="*"/>
+    <tok fileIndex="0" linenr="253" column="44" str="_this"/>
+    <tok fileIndex="0" linenr="253" column="49" str=","/>
+    <tok fileIndex="0" linenr="254" column="33" str="int32_t"/>
+    <tok fileIndex="0" linenr="254" column="41" str="angle"/>
+    <tok fileIndex="0" linenr="254" column="46" str=")"/>
+    <tok fileIndex="0" linenr="254" column="47" str=";"/>
+    <tok fileIndex="0" linenr="256" column="1" str="/**x * @brief Get rounded edge setting.x * @details Gets the arc rounded edge setting of &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt;.x * @codex * leArcWidget* _this;x * leBool round = _this-&gt;fn-&gt;getRoundEdge(_this);x * @endcodex * @param _this is the widget pointer to query.x * @returns LE_TRUE if round edge is set, otherwise LE_FALSE.x */"/>
+    <tok fileIndex="0" linenr="266" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="266" column="9" str="leBool"/>
+    <tok fileIndex="0" linenr="266" column="16" str="getRoundEdge"/>
+    <tok fileIndex="0" linenr="266" column="28" str="("/>
+    <tok fileIndex="0" linenr="266" column="29" str="const"/>
+    <tok fileIndex="0" linenr="266" column="35" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="266" column="44" str="*"/>
+    <tok fileIndex="0" linenr="266" column="46" str="_this"/>
+    <tok fileIndex="0" linenr="266" column="51" str=")"/>
+    <tok fileIndex="0" linenr="266" column="52" str=";"/>
+    <tok fileIndex="0" linenr="268" column="1" str="/**x * @brief Set draw rounded edgesx * @details Sets arc draw rounded edges flag for &lt;span class=&quot;param&quot;&gt;_this&lt;/span&gt; tox * &lt;span class=&quot;param&quot;&gt;round&lt;/span&gt;.x * @codex * leArcWidget* _this;x * leResult res = _this-&gt;fn-&gt;setRoundEdge(_this, round);x * @endcodex * @param _this is the widget pointer to modify.x * @param round the rounded edge valuex * @returns LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="280" column="1" str="virtual"/>
+    <tok fileIndex="0" linenr="280" column="9" str="leResult"/>
+    <tok fileIndex="0" linenr="280" column="18" str="setRoundEdge"/>
+    <tok fileIndex="0" linenr="280" column="30" str="("/>
+    <tok fileIndex="0" linenr="280" column="31" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="280" column="40" str="*"/>
+    <tok fileIndex="0" linenr="280" column="42" str="_this"/>
+    <tok fileIndex="0" linenr="280" column="47" str=","/>
+    <tok fileIndex="0" linenr="281" column="30" str="leBool"/>
+    <tok fileIndex="0" linenr="281" column="37" str="round"/>
+    <tok fileIndex="0" linenr="281" column="42" str=")"/>
+    <tok fileIndex="0" linenr="281" column="43" str=";"/>
+    <tok fileIndex="0" linenr="284" column="1" str="#"/>
+    <tok fileIndex="0" linenr="284" column="2" str="undef"/>
+    <tok fileIndex="0" linenr="284" column="8" str="THIS_TYPE"/>
+    <tok fileIndex="0" linenr="285" column="1" str="#"/>
+    <tok fileIndex="0" linenr="285" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="287" column="1" str="#"/>
+    <tok fileIndex="0" linenr="287" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="287" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="288" column="1" str="}"/>
+    <tok fileIndex="0" linenr="289" column="1" str="#"/>
+    <tok fileIndex="0" linenr="289" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="291" column="1" str="#"/>
+    <tok fileIndex="0" linenr="291" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="291" column="8" str="// LE_ARC_WIDGET_ENABLED"/>
+    <tok fileIndex="0" linenr="292" column="1" str="#"/>
+    <tok fileIndex="0" linenr="292" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="292" column="8" str="/* LEGATO_WIDGET_ARC_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+</dumps>

@@ -1,4 +1,4 @@
-# Camera Demo Applications
+# SAMA5D27-SOM1-EK1 Applications
 
 These application capture video frames from image sensor module either using a Parallel interface ov5640 or OV2540 Image sensor. It then displays the acquired frames on the screen using the following development boards.
 

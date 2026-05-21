@@ -1,0 +1,529 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/core/legato_real_u8.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="#"/>
+    <tok fileIndex="0" linenr="1" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="1" column="9" str="LE_REAL_U8_H"/>
+    <tok fileIndex="0" linenr="2" column="1" str="#"/>
+    <tok fileIndex="0" linenr="2" column="2" str="define"/>
+    <tok fileIndex="0" linenr="2" column="9" str="LE_REAL_U8_H"/>
+    <tok fileIndex="0" linenr="4" column="1" str="#"/>
+    <tok fileIndex="0" linenr="4" column="2" str="include"/>
+    <tok fileIndex="0" linenr="4" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="6" column="1" str="#"/>
+    <tok fileIndex="0" linenr="6" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="6" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="7" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="7" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="7" column="12" str="{"/>
+    <tok fileIndex="0" linenr="8" column="1" str="#"/>
+    <tok fileIndex="0" linenr="8" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="10" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="10" column="9" str="uint32_t"/>
+    <tok fileIndex="0" linenr="10" column="18" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="10" column="27" str=";"/>
+    <tok fileIndex="0" linenr="13" column="1" str="#"/>
+    <tok fileIndex="0" linenr="13" column="2" str="define"/>
+    <tok fileIndex="0" linenr="13" column="9" str="LE_REAL_U8_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="13" column="35" str="6"/>
+    <tok fileIndex="0" linenr="14" column="1" str="#"/>
+    <tok fileIndex="0" linenr="14" column="2" str="define"/>
+    <tok fileIndex="0" linenr="14" column="9" str="LE_REAL_U8_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="14" column="35" str="("/>
+    <tok fileIndex="0" linenr="14" column="36" str="1"/>
+    <tok fileIndex="0" linenr="14" column="38" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="14" column="41" str="LE_REAL_U8_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="14" column="65" str=")"/>
+    <tok fileIndex="0" linenr="15" column="1" str="#"/>
+    <tok fileIndex="0" linenr="15" column="2" str="define"/>
+    <tok fileIndex="0" linenr="15" column="9" str="LE_REAL_U8_255"/>
+    <tok fileIndex="0" linenr="15" column="35" str="("/>
+    <tok fileIndex="0" linenr="15" column="36" str="255"/>
+    <tok fileIndex="0" linenr="15" column="40" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="15" column="43" str="LE_REAL_U8_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="15" column="67" str=")"/>
+    <tok fileIndex="0" linenr="16" column="1" str="#"/>
+    <tok fileIndex="0" linenr="16" column="2" str="define"/>
+    <tok fileIndex="0" linenr="16" column="9" str="LE_REAL_U8_MAX"/>
+    <tok fileIndex="0" linenr="16" column="35" str="("/>
+    <tok fileIndex="0" linenr="16" column="36" str="0xFFFFFFFF"/>
+    <tok fileIndex="0" linenr="16" column="46" str=")"/>
+    <tok fileIndex="0" linenr="17" column="1" str="#"/>
+    <tok fileIndex="0" linenr="17" column="2" str="define"/>
+    <tok fileIndex="0" linenr="17" column="9" str="LE_REAL_U8_MIN"/>
+    <tok fileIndex="0" linenr="17" column="35" str="("/>
+    <tok fileIndex="0" linenr="17" column="36" str="0x00000000"/>
+    <tok fileIndex="0" linenr="17" column="46" str=")"/>
+    <tok fileIndex="0" linenr="19" column="1" str="#"/>
+    <tok fileIndex="0" linenr="19" column="2" str="define"/>
+    <tok fileIndex="0" linenr="19" column="9" str="LE_REAL_U8_ONE"/>
+    <tok fileIndex="0" linenr="19" column="35" str="LE_REAL_U8_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="20" column="1" str="#"/>
+    <tok fileIndex="0" linenr="20" column="2" str="define"/>
+    <tok fileIndex="0" linenr="20" column="9" str="LE_REAL_U8_ONE_OVER_TWO"/>
+    <tok fileIndex="0" linenr="20" column="35" str="("/>
+    <tok fileIndex="0" linenr="20" column="36" str="0x20"/>
+    <tok fileIndex="0" linenr="20" column="40" str=")"/>
+    <tok fileIndex="0" linenr="21" column="1" str="#"/>
+    <tok fileIndex="0" linenr="21" column="2" str="define"/>
+    <tok fileIndex="0" linenr="21" column="9" str="LE_REAL_U8_EPSILON"/>
+    <tok fileIndex="0" linenr="21" column="35" str="("/>
+    <tok fileIndex="0" linenr="21" column="36" str="0x4"/>
+    <tok fileIndex="0" linenr="21" column="39" str=")"/>
+    <tok fileIndex="0" linenr="23" column="1" str="#"/>
+    <tok fileIndex="0" linenr="23" column="2" str="define"/>
+    <tok fileIndex="0" linenr="23" column="9" str="LE_REAL_U8_FROM_UINT"/>
+    <tok fileIndex="0" linenr="23" column="29" str="("/>
+    <tok fileIndex="0" linenr="23" column="30" str="i"/>
+    <tok fileIndex="0" linenr="23" column="31" str=")"/>
+    <tok fileIndex="0" linenr="23" column="35" str="("/>
+    <tok fileIndex="0" linenr="23" column="36" str="("/>
+    <tok fileIndex="0" linenr="23" column="37" str="i"/>
+    <tok fileIndex="0" linenr="23" column="38" str=")"/>
+    <tok fileIndex="0" linenr="23" column="40" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="23" column="43" str="LE_REAL_U8_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="23" column="67" str=")"/>
+    <tok fileIndex="0" linenr="24" column="1" str="#"/>
+    <tok fileIndex="0" linenr="24" column="2" str="define"/>
+    <tok fileIndex="0" linenr="24" column="9" str="LE_REAL_U8_TO_UINT"/>
+    <tok fileIndex="0" linenr="24" column="27" str="("/>
+    <tok fileIndex="0" linenr="24" column="28" str="r"/>
+    <tok fileIndex="0" linenr="24" column="29" str=")"/>
+    <tok fileIndex="0" linenr="24" column="35" str="("/>
+    <tok fileIndex="0" linenr="24" column="36" str="("/>
+    <tok fileIndex="0" linenr="24" column="37" str="r"/>
+    <tok fileIndex="0" linenr="24" column="38" str=")"/>
+    <tok fileIndex="0" linenr="24" column="40" str="&gt;&gt;"/>
+    <tok fileIndex="0" linenr="24" column="43" str="LE_REAL_U8_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="24" column="67" str=")"/>
+    <tok fileIndex="0" linenr="25" column="1" str="#"/>
+    <tok fileIndex="0" linenr="25" column="2" str="define"/>
+    <tok fileIndex="0" linenr="25" column="9" str="LE_REAL_U8_FROM_FLOAT"/>
+    <tok fileIndex="0" linenr="25" column="30" str="("/>
+    <tok fileIndex="0" linenr="25" column="31" str="f"/>
+    <tok fileIndex="0" linenr="25" column="32" str=")"/>
+    <tok fileIndex="0" linenr="25" column="35" str="("/>
+    <tok fileIndex="0" linenr="25" column="36" str="("/>
+    <tok fileIndex="0" linenr="25" column="37" str="int32_t"/>
+    <tok fileIndex="0" linenr="25" column="44" str=")"/>
+    <tok fileIndex="0" linenr="25" column="45" str="("/>
+    <tok fileIndex="0" linenr="25" column="46" str="("/>
+    <tok fileIndex="0" linenr="25" column="47" str="f"/>
+    <tok fileIndex="0" linenr="25" column="48" str=")"/>
+    <tok fileIndex="0" linenr="25" column="50" str="*"/>
+    <tok fileIndex="0" linenr="25" column="52" str="LE_REAL_U8_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="25" column="75" str=")"/>
+    <tok fileIndex="0" linenr="25" column="76" str=")"/>
+    <tok fileIndex="0" linenr="26" column="1" str="#"/>
+    <tok fileIndex="0" linenr="26" column="2" str="define"/>
+    <tok fileIndex="0" linenr="26" column="9" str="LE_REAL_U8_TO_FLOAT"/>
+    <tok fileIndex="0" linenr="26" column="28" str="("/>
+    <tok fileIndex="0" linenr="26" column="29" str="r"/>
+    <tok fileIndex="0" linenr="26" column="30" str=")"/>
+    <tok fileIndex="0" linenr="26" column="35" str="("/>
+    <tok fileIndex="0" linenr="26" column="36" str="("/>
+    <tok fileIndex="0" linenr="26" column="37" str="float"/>
+    <tok fileIndex="0" linenr="26" column="42" str=")"/>
+    <tok fileIndex="0" linenr="26" column="43" str="("/>
+    <tok fileIndex="0" linenr="26" column="44" str="r"/>
+    <tok fileIndex="0" linenr="26" column="45" str=")"/>
+    <tok fileIndex="0" linenr="26" column="47" str="/"/>
+    <tok fileIndex="0" linenr="26" column="49" str="LE_REAL_U8_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="26" column="72" str=")"/>
+    <tok fileIndex="0" linenr="27" column="1" str="#"/>
+    <tok fileIndex="0" linenr="27" column="2" str="define"/>
+    <tok fileIndex="0" linenr="27" column="9" str="LE_REAL_U8_FROM_I16"/>
+    <tok fileIndex="0" linenr="27" column="28" str="("/>
+    <tok fileIndex="0" linenr="27" column="29" str="u"/>
+    <tok fileIndex="0" linenr="27" column="30" str=")"/>
+    <tok fileIndex="0" linenr="27" column="35" str="("/>
+    <tok fileIndex="0" linenr="27" column="36" str="("/>
+    <tok fileIndex="0" linenr="27" column="37" str="u"/>
+    <tok fileIndex="0" linenr="27" column="38" str=")"/>
+    <tok fileIndex="0" linenr="27" column="40" str="&gt;&gt;"/>
+    <tok fileIndex="0" linenr="27" column="43" str="("/>
+    <tok fileIndex="0" linenr="27" column="44" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="27" column="70" str="-"/>
+    <tok fileIndex="0" linenr="27" column="72" str="LE_REAL_U8_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="27" column="96" str=")"/>
+    <tok fileIndex="0" linenr="27" column="97" str=")"/>
+    <tok fileIndex="0" linenr="28" column="1" str="#"/>
+    <tok fileIndex="0" linenr="28" column="2" str="define"/>
+    <tok fileIndex="0" linenr="28" column="9" str="LE_REAL_U8_TO_I16"/>
+    <tok fileIndex="0" linenr="28" column="26" str="("/>
+    <tok fileIndex="0" linenr="28" column="27" str="u"/>
+    <tok fileIndex="0" linenr="28" column="28" str=")"/>
+    <tok fileIndex="0" linenr="28" column="35" str="("/>
+    <tok fileIndex="0" linenr="28" column="36" str="("/>
+    <tok fileIndex="0" linenr="28" column="37" str="u"/>
+    <tok fileIndex="0" linenr="28" column="38" str=")"/>
+    <tok fileIndex="0" linenr="28" column="40" str="&lt;&lt;"/>
+    <tok fileIndex="0" linenr="28" column="43" str="("/>
+    <tok fileIndex="0" linenr="28" column="44" str="LE_REAL_I16_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="28" column="70" str="-"/>
+    <tok fileIndex="0" linenr="28" column="72" str="LE_REAL_U8_FRACTION_BITS"/>
+    <tok fileIndex="0" linenr="28" column="96" str=")"/>
+    <tok fileIndex="0" linenr="28" column="97" str=")"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="define"/>
+    <tok fileIndex="0" linenr="29" column="9" str="LE_REAL_U8_CMP"/>
+    <tok fileIndex="0" linenr="29" column="23" str="("/>
+    <tok fileIndex="0" linenr="29" column="24" str="l"/>
+    <tok fileIndex="0" linenr="29" column="25" str=","/>
+    <tok fileIndex="0" linenr="29" column="27" str="r"/>
+    <tok fileIndex="0" linenr="29" column="28" str=")"/>
+    <tok fileIndex="0" linenr="29" column="35" str="("/>
+    <tok fileIndex="0" linenr="29" column="36" str="("/>
+    <tok fileIndex="0" linenr="29" column="37" str="("/>
+    <tok fileIndex="0" linenr="29" column="38" str="l"/>
+    <tok fileIndex="0" linenr="29" column="39" str=")"/>
+    <tok fileIndex="0" linenr="29" column="41" str="&gt;="/>
+    <tok fileIndex="0" linenr="29" column="44" str="("/>
+    <tok fileIndex="0" linenr="29" column="45" str="r"/>
+    <tok fileIndex="0" linenr="29" column="46" str=")"/>
+    <tok fileIndex="0" linenr="29" column="48" str="-"/>
+    <tok fileIndex="0" linenr="29" column="50" str="LE_REAL_U8_EPSILON"/>
+    <tok fileIndex="0" linenr="29" column="68" str=")"/>
+    <tok fileIndex="0" linenr="29" column="70" str="&amp;&amp;"/>
+    <tok fileIndex="0" linenr="29" column="73" str="("/>
+    <tok fileIndex="0" linenr="29" column="74" str="("/>
+    <tok fileIndex="0" linenr="29" column="75" str="l"/>
+    <tok fileIndex="0" linenr="29" column="76" str=")"/>
+    <tok fileIndex="0" linenr="29" column="78" str="&lt;="/>
+    <tok fileIndex="0" linenr="29" column="81" str="("/>
+    <tok fileIndex="0" linenr="29" column="82" str="r"/>
+    <tok fileIndex="0" linenr="29" column="83" str=")"/>
+    <tok fileIndex="0" linenr="29" column="85" str="+"/>
+    <tok fileIndex="0" linenr="29" column="87" str="LE_REAL_U8_EPSILON"/>
+    <tok fileIndex="0" linenr="29" column="105" str=")"/>
+    <tok fileIndex="0" linenr="29" column="106" str=")"/>
+    <tok fileIndex="0" linenr="30" column="1" str="#"/>
+    <tok fileIndex="0" linenr="30" column="2" str="define"/>
+    <tok fileIndex="0" linenr="30" column="9" str="LE_REAL_U8_SQUARE"/>
+    <tok fileIndex="0" linenr="30" column="26" str="("/>
+    <tok fileIndex="0" linenr="30" column="27" str="r"/>
+    <tok fileIndex="0" linenr="30" column="28" str=")"/>
+    <tok fileIndex="0" linenr="30" column="35" str="LE_REAL_U8_MULTIPLY"/>
+    <tok fileIndex="0" linenr="30" column="54" str="("/>
+    <tok fileIndex="0" linenr="30" column="55" str="r"/>
+    <tok fileIndex="0" linenr="30" column="56" str=","/>
+    <tok fileIndex="0" linenr="30" column="58" str="r"/>
+    <tok fileIndex="0" linenr="30" column="59" str=")"/>
+    <tok fileIndex="0" linenr="31" column="1" str="#"/>
+    <tok fileIndex="0" linenr="31" column="2" str="define"/>
+    <tok fileIndex="0" linenr="31" column="9" str="LE_REAL_U8_MULTIPLY"/>
+    <tok fileIndex="0" linenr="31" column="28" str="("/>
+    <tok fileIndex="0" linenr="31" column="29" str="l"/>
+    <tok fileIndex="0" linenr="31" column="30" str=","/>
+    <tok fileIndex="0" linenr="31" column="32" str="r"/>
+    <tok fileIndex="0" linenr="31" column="33" str=")"/>
+    <tok fileIndex="0" linenr="31" column="35" str="("/>
+    <tok fileIndex="0" linenr="31" column="36" str="("/>
+    <tok fileIndex="0" linenr="31" column="37" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="31" column="46" str=")"/>
+    <tok fileIndex="0" linenr="31" column="47" str="("/>
+    <tok fileIndex="0" linenr="31" column="48" str="("/>
+    <tok fileIndex="0" linenr="31" column="49" str="("/>
+    <tok fileIndex="0" linenr="31" column="50" str="("/>
+    <tok fileIndex="0" linenr="31" column="51" str="uint64_t"/>
+    <tok fileIndex="0" linenr="31" column="59" str=")"/>
+    <tok fileIndex="0" linenr="31" column="60" str="("/>
+    <tok fileIndex="0" linenr="31" column="61" str="l"/>
+    <tok fileIndex="0" linenr="31" column="62" str=")"/>
+    <tok fileIndex="0" linenr="31" column="64" str="*"/>
+    <tok fileIndex="0" linenr="31" column="66" str="("/>
+    <tok fileIndex="0" linenr="31" column="67" str="r"/>
+    <tok fileIndex="0" linenr="31" column="68" str=")"/>
+    <tok fileIndex="0" linenr="31" column="69" str=")"/>
+    <tok fileIndex="0" linenr="31" column="71" str="/"/>
+    <tok fileIndex="0" linenr="31" column="73" str="LE_REAL_U8_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="31" column="96" str=")"/>
+    <tok fileIndex="0" linenr="31" column="97" str=")"/>
+    <tok fileIndex="0" linenr="31" column="98" str=")"/>
+    <tok fileIndex="0" linenr="32" column="1" str="#"/>
+    <tok fileIndex="0" linenr="32" column="2" str="define"/>
+    <tok fileIndex="0" linenr="32" column="9" str="LE_REAL_U8_DIVIDE"/>
+    <tok fileIndex="0" linenr="32" column="26" str="("/>
+    <tok fileIndex="0" linenr="32" column="27" str="l"/>
+    <tok fileIndex="0" linenr="32" column="28" str=","/>
+    <tok fileIndex="0" linenr="32" column="30" str="r"/>
+    <tok fileIndex="0" linenr="32" column="31" str=")"/>
+    <tok fileIndex="0" linenr="32" column="35" str="("/>
+    <tok fileIndex="0" linenr="32" column="36" str="("/>
+    <tok fileIndex="0" linenr="32" column="37" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="32" column="46" str=")"/>
+    <tok fileIndex="0" linenr="32" column="47" str="("/>
+    <tok fileIndex="0" linenr="32" column="48" str="("/>
+    <tok fileIndex="0" linenr="32" column="49" str="("/>
+    <tok fileIndex="0" linenr="32" column="50" str="uint64_t"/>
+    <tok fileIndex="0" linenr="32" column="58" str=")"/>
+    <tok fileIndex="0" linenr="32" column="59" str="("/>
+    <tok fileIndex="0" linenr="32" column="60" str="l"/>
+    <tok fileIndex="0" linenr="32" column="61" str=")"/>
+    <tok fileIndex="0" linenr="32" column="63" str="*"/>
+    <tok fileIndex="0" linenr="32" column="65" str="LE_REAL_U8_FRACTION_SCL"/>
+    <tok fileIndex="0" linenr="32" column="88" str=")"/>
+    <tok fileIndex="0" linenr="32" column="90" str="/"/>
+    <tok fileIndex="0" linenr="32" column="92" str="("/>
+    <tok fileIndex="0" linenr="32" column="93" str="r"/>
+    <tok fileIndex="0" linenr="32" column="94" str=")"/>
+    <tok fileIndex="0" linenr="32" column="95" str=")"/>
+    <tok fileIndex="0" linenr="32" column="96" str=")"/>
+    <tok fileIndex="0" linenr="34" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="34" column="11" str="leReal_u8_Min"/>
+    <tok fileIndex="0" linenr="34" column="24" str="("/>
+    <tok fileIndex="0" linenr="34" column="25" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="34" column="35" str="l"/>
+    <tok fileIndex="0" linenr="34" column="36" str=","/>
+    <tok fileIndex="0" linenr="34" column="38" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="34" column="48" str="r"/>
+    <tok fileIndex="0" linenr="34" column="49" str=")"/>
+    <tok fileIndex="0" linenr="34" column="50" str=";"/>
+    <tok fileIndex="0" linenr="36" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="36" column="11" str="leReal_u8_Max"/>
+    <tok fileIndex="0" linenr="36" column="24" str="("/>
+    <tok fileIndex="0" linenr="36" column="25" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="36" column="35" str="l"/>
+    <tok fileIndex="0" linenr="36" column="36" str=","/>
+    <tok fileIndex="0" linenr="36" column="38" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="36" column="48" str="r"/>
+    <tok fileIndex="0" linenr="36" column="49" str=")"/>
+    <tok fileIndex="0" linenr="36" column="50" str=";"/>
+    <tok fileIndex="0" linenr="38" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="38" column="11" str="leReal_u8_Round"/>
+    <tok fileIndex="0" linenr="38" column="26" str="("/>
+    <tok fileIndex="0" linenr="38" column="27" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="38" column="37" str="rl"/>
+    <tok fileIndex="0" linenr="38" column="39" str=")"/>
+    <tok fileIndex="0" linenr="38" column="40" str=";"/>
+    <tok fileIndex="0" linenr="40" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="40" column="11" str="leReal_u8_Ceiling"/>
+    <tok fileIndex="0" linenr="40" column="28" str="("/>
+    <tok fileIndex="0" linenr="40" column="29" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="40" column="39" str="rl"/>
+    <tok fileIndex="0" linenr="40" column="41" str=")"/>
+    <tok fileIndex="0" linenr="40" column="42" str=";"/>
+    <tok fileIndex="0" linenr="42" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="42" column="11" str="leReal_u8_Middle"/>
+    <tok fileIndex="0" linenr="42" column="27" str="("/>
+    <tok fileIndex="0" linenr="42" column="28" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="42" column="38" str="rl"/>
+    <tok fileIndex="0" linenr="42" column="40" str=")"/>
+    <tok fileIndex="0" linenr="42" column="41" str=";"/>
+    <tok fileIndex="0" linenr="44" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="44" column="11" str="leReal_u8_SquareRoot"/>
+    <tok fileIndex="0" linenr="44" column="31" str="("/>
+    <tok fileIndex="0" linenr="44" column="32" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="44" column="42" str="rl"/>
+    <tok fileIndex="0" linenr="44" column="44" str=")"/>
+    <tok fileIndex="0" linenr="44" column="45" str=";"/>
+    <tok fileIndex="0" linenr="46" column="1" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="46" column="11" str="leReal_u8_InverseSquareRoot"/>
+    <tok fileIndex="0" linenr="46" column="38" str="("/>
+    <tok fileIndex="0" linenr="46" column="39" str="leReal_u8"/>
+    <tok fileIndex="0" linenr="46" column="49" str="rl"/>
+    <tok fileIndex="0" linenr="46" column="51" str=")"/>
+    <tok fileIndex="0" linenr="46" column="52" str=";"/>
+    <tok fileIndex="0" linenr="48" column="1" str="#"/>
+    <tok fileIndex="0" linenr="48" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="48" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="49" column="1" str="}"/>
+    <tok fileIndex="0" linenr="49" column="3" str="/* extern &quot;C&quot; */"/>
+    <tok fileIndex="0" linenr="50" column="1" str="#"/>
+    <tok fileIndex="0" linenr="50" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="52" column="1" str="#"/>
+    <tok fileIndex="0" linenr="52" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="52" column="8" str="/* LE_REAL_U8_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="1" str="#ifndef LE_REAL_U8_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="2" str="#define LE_REAL_U8_H"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="4" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="6" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="8" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="13" str="#define LE_REAL_U8_FRACTION_BITS 6"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="14" str="#define LE_REAL_U8_FRACTION_SCL (1 &lt;&lt; LE_REAL_U8_FRACTION_BITS)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="15" str="#define LE_REAL_U8_255 (255 &lt;&lt; LE_REAL_U8_FRACTION_BITS)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="16" str="#define LE_REAL_U8_MAX (0xFFFFFFFF)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="17" str="#define LE_REAL_U8_MIN (0x00000000)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="19" str="#define LE_REAL_U8_ONE LE_REAL_U8_FRACTION_SCL"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="20" str="#define LE_REAL_U8_ONE_OVER_TWO (0x20)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="21" str="#define LE_REAL_U8_EPSILON (0x4)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="23" str="#define LE_REAL_U8_FROM_UINT(i) ((i) &lt;&lt; LE_REAL_U8_FRACTION_BITS)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="24" str="#define LE_REAL_U8_TO_UINT(r) ((r) &gt;&gt; LE_REAL_U8_FRACTION_BITS)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="25" str="#define LE_REAL_U8_FROM_FLOAT(f) ((int32_t)((f) * LE_REAL_U8_FRACTION_SCL))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="26" str="#define LE_REAL_U8_TO_FLOAT(r) ((float)(r) / LE_REAL_U8_FRACTION_SCL)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="27" str="#define LE_REAL_U8_FROM_I16(u) ((u) &gt;&gt; (LE_REAL_I16_FRACTION_BITS - LE_REAL_U8_FRACTION_BITS))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="28" str="#define LE_REAL_U8_TO_I16(u) ((u) &lt;&lt; (LE_REAL_I16_FRACTION_BITS - LE_REAL_U8_FRACTION_BITS))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="29" str="#define LE_REAL_U8_CMP(l, r) (((l) &gt;= (r) - LE_REAL_U8_EPSILON) &amp;&amp; ((l) &lt;= (r) + LE_REAL_U8_EPSILON))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="30" str="#define LE_REAL_U8_SQUARE(r) LE_REAL_U8_MULTIPLY(r, r)"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="31" str="#define LE_REAL_U8_MULTIPLY(l, r) ((leReal_u8)((((uint64_t)(l) * (r)) / LE_REAL_U8_FRACTION_SCL)))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="32" str="#define LE_REAL_U8_DIVIDE(l, r) ((leReal_u8)(((uint64_t)(l) * LE_REAL_U8_FRACTION_SCL) / (r)))"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="48" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="50" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="52" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_REAL_U8_H" file="../src/config/default/gfx/legato/core/legato_real_u8.h" line="2" column="9" usefile="../src/config/default/gfx/legato/core/legato_real_u8.h" useline="1" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531CCD80" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="1" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CC5A0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="11" str="leReal_u8_Min" scope="000001EE527C3370" type="name" function="000001EE52D9BB70"/>
+    <token id="000001EE531CC540" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="24" str="(" scope="000001EE527C3370" link="000001EE531CC960" values="000001EE530DA470" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CD4A0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="25" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CC2A0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="35" str="l" scope="000001EE527C3370" type="name" varId="1" exprId="1" variable="000001EE533E03D0" values="000001EE530DA590" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CCF60" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="36" str="," scope="000001EE527C3370"/>
+    <token id="000001EE531CD800" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="38" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CD500" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="48" str="r" scope="000001EE527C3370" type="name" varId="2" exprId="2" variable="000001EE533E0428" values="000001EE530DA1D0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CC960" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="49" str=")" scope="000001EE527C3370" link="000001EE531CC540"/>
+    <token id="000001EE531CD560" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="34" column="50" str=";" scope="000001EE527C3370"/>
+    <token id="000001EE531CD860" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="1" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CC180" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="11" str="leReal_u8_Max" scope="000001EE527C3370" type="name" function="000001EE52D9B8F0"/>
+    <token id="000001EE531CCA80" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="24" str="(" scope="000001EE527C3370" link="000001EE531CC9C0" values="000001EE530DA6B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CC1E0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="25" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CCB40" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="35" str="l" scope="000001EE527C3370" type="name" varId="3" exprId="3" variable="000001EE533E00D0" values="000001EE530DA630" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CC240" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="36" str="," scope="000001EE527C3370"/>
+    <token id="000001EE531CC360" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="38" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CC3C0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="48" str="r" scope="000001EE527C3370" type="name" varId="4" exprId="4" variable="000001EE533E0128" values="000001EE530DA270" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CC9C0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="49" str=")" scope="000001EE527C3370" link="000001EE531CCA80"/>
+    <token id="000001EE531CC660" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="36" column="50" str=";" scope="000001EE527C3370"/>
+    <token id="000001EE531CC480" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="38" column="1" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CC4E0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="38" column="11" str="leReal_u8_Round" scope="000001EE527C3370" type="name" function="000001EE52D9BC10"/>
+    <token id="000001EE531CC600" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="38" column="26" str="(" scope="000001EE527C3370" link="000001EE531CC840" values="000001EE530DA790" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CC720" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="38" column="27" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CC7E0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="38" column="37" str="rl" scope="000001EE527C3370" type="name" varId="5" exprId="5" variable="000001EE531CCD20" values="000001EE530DA7B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CC840" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="38" column="39" str=")" scope="000001EE527C3370" link="000001EE531CC600"/>
+    <token id="000001EE531CE880" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="38" column="40" str=";" scope="000001EE527C3370"/>
+    <token id="000001EE531CE8E0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="40" column="1" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CE9A0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="40" column="11" str="leReal_u8_Ceiling" scope="000001EE527C3370" type="name" function="000001EE52D9BD50"/>
+    <token id="000001EE531CDFE0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="40" column="28" str="(" scope="000001EE527C3370" link="000001EE531CDBC0" values="000001EE530DA7D0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CE580" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="40" column="29" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CEFA0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="40" column="39" str="rl" scope="000001EE527C3370" type="name" varId="6" exprId="6" variable="000001EE531CCDE0" values="000001EE530DA1B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CDBC0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="40" column="41" str=")" scope="000001EE527C3370" link="000001EE531CDFE0"/>
+    <token id="000001EE531CE040" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="40" column="42" str=";" scope="000001EE527C3370"/>
+    <token id="000001EE531CE940" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="42" column="1" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CEA00" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="42" column="11" str="leReal_u8_Middle" scope="000001EE527C3370" type="name" function="000001EE52D9A130"/>
+    <token id="000001EE531CEAC0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="42" column="27" str="(" scope="000001EE527C3370" link="000001EE531CEB80" values="000001EE530DA570" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CEB20" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="42" column="28" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CDF20" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="42" column="38" str="rl" scope="000001EE527C3370" type="name" varId="7" exprId="7" variable="000001EE531CD440" values="000001EE530DA5B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CEB80" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="42" column="40" str=")" scope="000001EE527C3370" link="000001EE531CEAC0"/>
+    <token id="000001EE531CE1C0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="42" column="41" str=";" scope="000001EE527C3370"/>
+    <token id="000001EE531CEBE0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="44" column="1" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CE460" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="44" column="11" str="leReal_u8_SquareRoot" scope="000001EE527C3370" type="name" function="000001EE52D9BE90"/>
+    <token id="000001EE531CE220" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="44" column="31" str="(" scope="000001EE527C3370" link="000001EE531CE160" values="000001EE530DA490" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CEC40" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="44" column="32" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CDE00" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="44" column="42" str="rl" scope="000001EE527C3370" type="name" varId="8" exprId="8" variable="000001EE531CD7A0" values="000001EE530DA390" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CE160" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="44" column="44" str=")" scope="000001EE527C3370" link="000001EE531CE220"/>
+    <token id="000001EE531CECA0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="44" column="45" str=";" scope="000001EE527C3370"/>
+    <token id="000001EE531CED60" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="46" column="1" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CD9E0" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="46" column="11" str="leReal_u8_InverseSquareRoot" scope="000001EE527C3370" type="name" function="000001EE52D9C070"/>
+    <token id="000001EE531CEE80" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="46" column="38" str="(" scope="000001EE527C3370" link="000001EE531CDA40" values="000001EE530DA350" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CDE60" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="46" column="39" str="uint32_t" scope="000001EE527C3370" type="name"/>
+    <token id="000001EE531CDC20" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="46" column="49" str="rl" scope="000001EE527C3370" type="name" varId="9" exprId="9" variable="000001EE531CE340" values="000001EE530DA3B0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CDA40" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="46" column="51" str=")" scope="000001EE527C3370" link="000001EE531CEE80"/>
+    <token id="000001EE531CDB00" file="../src/config/default/gfx/legato/core/legato_real_u8.h" linenr="46" column="52" str=";" scope="000001EE527C3370"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C3370" type="Global">
+      <functionList>
+        <function id="000001EE52D9BB70" token="0000000000000000" tokenDef="000001EE531CC5A0" name="leReal_u8_Min" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533E03D0"/>
+          <arg nr="2" variable="000001EE533E0428"/>
+        </function>
+        <function id="000001EE52D9B8F0" token="0000000000000000" tokenDef="000001EE531CC180" name="leReal_u8_Max" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533E00D0"/>
+          <arg nr="2" variable="000001EE533E0128"/>
+        </function>
+        <function id="000001EE52D9BC10" token="0000000000000000" tokenDef="000001EE531CC4E0" name="leReal_u8_Round" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CCD20"/>
+        </function>
+        <function id="000001EE52D9BD50" token="0000000000000000" tokenDef="000001EE531CE9A0" name="leReal_u8_Ceiling" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CCDE0"/>
+        </function>
+        <function id="000001EE52D9A130" token="0000000000000000" tokenDef="000001EE531CEA00" name="leReal_u8_Middle" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CD440"/>
+        </function>
+        <function id="000001EE52D9BE90" token="0000000000000000" tokenDef="000001EE531CE460" name="leReal_u8_SquareRoot" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CD7A0"/>
+        </function>
+        <function id="000001EE52D9C070" token="0000000000000000" tokenDef="000001EE531CD9E0" name="leReal_u8_InverseSquareRoot" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CE340"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE531CCD20" nameToken="000001EE531CC7E0" typeStartToken="000001EE531CC720" typeEndToken="000001EE531CC720" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531CCDE0" nameToken="000001EE531CEFA0" typeStartToken="000001EE531CE580" typeEndToken="000001EE531CE580" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531CD440" nameToken="000001EE531CDF20" typeStartToken="000001EE531CEB20" typeEndToken="000001EE531CEB20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531CD7A0" nameToken="000001EE531CDE00" typeStartToken="000001EE531CEC40" typeEndToken="000001EE531CEC40" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531CE340" nameToken="000001EE531CDC20" typeStartToken="000001EE531CDE60" typeEndToken="000001EE531CDE60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E00D0" nameToken="000001EE531CCB40" typeStartToken="000001EE531CC1E0" typeEndToken="000001EE531CC1E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E0128" nameToken="000001EE531CC3C0" typeStartToken="000001EE531CC360" typeEndToken="000001EE531CC360" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E03D0" nameToken="000001EE531CC2A0" typeStartToken="000001EE531CD4A0" typeEndToken="000001EE531CD4A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533E0428" nameToken="000001EE531CD500" typeStartToken="000001EE531CD800" typeEndToken="000001EE531CD800" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE530DA470">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA590">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA1D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA6B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA630">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA270">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA790">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA7B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA7D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA1B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA570">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA5B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA490">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA390">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA350">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE530DA3B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leReal_u8" file="../src/config/default/gfx/legato/core/legato_real_u8.h" line="10" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

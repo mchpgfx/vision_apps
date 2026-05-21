@@ -1,11 +1,11 @@
-# Vision Example Applications
+# Vision Applications
 
-The following applications are provided to demonstrate basic camera capabilities for 32-bit Microchip Microprocessor  & Microcontroller devices and this application capture video frames from camera module interface and display the captured frames on the display using Microchip development board.
+This directory provides sample applications and reference implementations for developing vision-based solutions on Microchip microprocessors. The projects are designed to demonstrate camera integration, image processing, and display pipelines using Microchip’s Harmony v3 Software Framework.
 
-* [sam9x75_curiosity](./sam9x75_curiosity/readme.md)
-* [sama7g54_ek](./sama7g54_ek/readme.md)
-* [sama5d27_som1_ek1](./sama5d27_som1_ek1/readme.md)
+The applications can be developed and built using:
 
+* [Visual Studio Code](./vscode/readme.md) with MPLAB extensions
+* [MPLABx IDE](./mplabx/readme.md)
 
 
 

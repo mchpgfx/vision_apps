@@ -1,0 +1,686 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/vector/legato_point.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="#"/>
+    <tok fileIndex="0" linenr="1" column="2" str="include"/>
+    <tok fileIndex="0" linenr="1" column="10" str="&quot;gfx/legato/vector/legato_point.h&quot;"/>
+    <tok fileIndex="0" linenr="3" column="1" str="void"/>
+    <tok fileIndex="0" linenr="3" column="6" str="lePoint_Negate"/>
+    <tok fileIndex="0" linenr="3" column="20" str="("/>
+    <tok fileIndex="0" linenr="3" column="21" str="const"/>
+    <tok fileIndex="0" linenr="3" column="27" str="struct"/>
+    <tok fileIndex="0" linenr="3" column="34" str="lePoint"/>
+    <tok fileIndex="0" linenr="3" column="41" str="*"/>
+    <tok fileIndex="0" linenr="3" column="43" str="v"/>
+    <tok fileIndex="0" linenr="3" column="44" str=","/>
+    <tok fileIndex="0" linenr="4" column="21" str="struct"/>
+    <tok fileIndex="0" linenr="4" column="28" str="lePoint"/>
+    <tok fileIndex="0" linenr="4" column="35" str="*"/>
+    <tok fileIndex="0" linenr="4" column="37" str="o"/>
+    <tok fileIndex="0" linenr="4" column="38" str=")"/>
+    <tok fileIndex="0" linenr="5" column="1" str="{"/>
+    <tok fileIndex="0" linenr="6" column="5" str="struct"/>
+    <tok fileIndex="0" linenr="6" column="12" str="lePoint"/>
+    <tok fileIndex="0" linenr="6" column="20" str="res"/>
+    <tok fileIndex="0" linenr="6" column="23" str=";"/>
+    <tok fileIndex="0" linenr="8" column="5" str="res"/>
+    <tok fileIndex="0" linenr="8" column="8" str="."/>
+    <tok fileIndex="0" linenr="8" column="9" str="x"/>
+    <tok fileIndex="0" linenr="8" column="11" str="="/>
+    <tok fileIndex="0" linenr="8" column="13" str="-"/>
+    <tok fileIndex="0" linenr="8" column="14" str="v"/>
+    <tok fileIndex="0" linenr="8" column="15" str="-&gt;"/>
+    <tok fileIndex="0" linenr="8" column="17" str="x"/>
+    <tok fileIndex="0" linenr="8" column="18" str=";"/>
+    <tok fileIndex="0" linenr="9" column="5" str="res"/>
+    <tok fileIndex="0" linenr="9" column="8" str="."/>
+    <tok fileIndex="0" linenr="9" column="9" str="y"/>
+    <tok fileIndex="0" linenr="9" column="11" str="="/>
+    <tok fileIndex="0" linenr="9" column="13" str="-"/>
+    <tok fileIndex="0" linenr="9" column="14" str="v"/>
+    <tok fileIndex="0" linenr="9" column="15" str="-&gt;"/>
+    <tok fileIndex="0" linenr="9" column="17" str="y"/>
+    <tok fileIndex="0" linenr="9" column="18" str=";"/>
+    <tok fileIndex="0" linenr="11" column="5" str="*"/>
+    <tok fileIndex="0" linenr="11" column="6" str="o"/>
+    <tok fileIndex="0" linenr="11" column="8" str="="/>
+    <tok fileIndex="0" linenr="11" column="10" str="res"/>
+    <tok fileIndex="0" linenr="11" column="13" str=";"/>
+    <tok fileIndex="0" linenr="12" column="1" str="}"/>
+    <tok fileIndex="0" linenr="14" column="1" str="leBool"/>
+    <tok fileIndex="0" linenr="14" column="8" str="lePoint_Equals"/>
+    <tok fileIndex="0" linenr="14" column="22" str="("/>
+    <tok fileIndex="0" linenr="14" column="23" str="const"/>
+    <tok fileIndex="0" linenr="14" column="29" str="struct"/>
+    <tok fileIndex="0" linenr="14" column="36" str="lePoint"/>
+    <tok fileIndex="0" linenr="14" column="43" str="*"/>
+    <tok fileIndex="0" linenr="14" column="45" str="l"/>
+    <tok fileIndex="0" linenr="14" column="46" str=","/>
+    <tok fileIndex="0" linenr="15" column="23" str="const"/>
+    <tok fileIndex="0" linenr="15" column="29" str="struct"/>
+    <tok fileIndex="0" linenr="15" column="36" str="lePoint"/>
+    <tok fileIndex="0" linenr="15" column="43" str="*"/>
+    <tok fileIndex="0" linenr="15" column="45" str="r"/>
+    <tok fileIndex="0" linenr="15" column="46" str=")"/>
+    <tok fileIndex="0" linenr="16" column="1" str="{"/>
+    <tok fileIndex="0" linenr="17" column="5" str="return"/>
+    <tok fileIndex="0" linenr="17" column="11" str="("/>
+    <tok fileIndex="0" linenr="17" column="12" str="l"/>
+    <tok fileIndex="0" linenr="17" column="13" str="-&gt;"/>
+    <tok fileIndex="0" linenr="17" column="15" str="x"/>
+    <tok fileIndex="0" linenr="17" column="17" str="=="/>
+    <tok fileIndex="0" linenr="17" column="20" str="r"/>
+    <tok fileIndex="0" linenr="17" column="21" str="-&gt;"/>
+    <tok fileIndex="0" linenr="17" column="23" str="x"/>
+    <tok fileIndex="0" linenr="17" column="25" str="&amp;&amp;"/>
+    <tok fileIndex="0" linenr="17" column="28" str="l"/>
+    <tok fileIndex="0" linenr="17" column="29" str="-&gt;"/>
+    <tok fileIndex="0" linenr="17" column="31" str="y"/>
+    <tok fileIndex="0" linenr="17" column="33" str="=="/>
+    <tok fileIndex="0" linenr="17" column="36" str="r"/>
+    <tok fileIndex="0" linenr="17" column="37" str="-&gt;"/>
+    <tok fileIndex="0" linenr="17" column="39" str="y"/>
+    <tok fileIndex="0" linenr="17" column="40" str=")"/>
+    <tok fileIndex="0" linenr="17" column="41" str=";"/>
+    <tok fileIndex="0" linenr="18" column="1" str="}"/>
+    <tok fileIndex="0" linenr="20" column="1" str="void"/>
+    <tok fileIndex="0" linenr="20" column="6" str="lePoint_Add"/>
+    <tok fileIndex="0" linenr="20" column="17" str="("/>
+    <tok fileIndex="0" linenr="20" column="18" str="const"/>
+    <tok fileIndex="0" linenr="20" column="24" str="struct"/>
+    <tok fileIndex="0" linenr="20" column="31" str="lePoint"/>
+    <tok fileIndex="0" linenr="20" column="38" str="*"/>
+    <tok fileIndex="0" linenr="20" column="40" str="l"/>
+    <tok fileIndex="0" linenr="20" column="41" str=","/>
+    <tok fileIndex="0" linenr="21" column="18" str="const"/>
+    <tok fileIndex="0" linenr="21" column="24" str="struct"/>
+    <tok fileIndex="0" linenr="21" column="31" str="lePoint"/>
+    <tok fileIndex="0" linenr="21" column="38" str="*"/>
+    <tok fileIndex="0" linenr="21" column="40" str="r"/>
+    <tok fileIndex="0" linenr="21" column="41" str=","/>
+    <tok fileIndex="0" linenr="22" column="18" str="struct"/>
+    <tok fileIndex="0" linenr="22" column="25" str="lePoint"/>
+    <tok fileIndex="0" linenr="22" column="32" str="*"/>
+    <tok fileIndex="0" linenr="22" column="34" str="o"/>
+    <tok fileIndex="0" linenr="22" column="35" str=")"/>
+    <tok fileIndex="0" linenr="23" column="1" str="{"/>
+    <tok fileIndex="0" linenr="24" column="5" str="struct"/>
+    <tok fileIndex="0" linenr="24" column="12" str="lePoint"/>
+    <tok fileIndex="0" linenr="24" column="20" str="res"/>
+    <tok fileIndex="0" linenr="24" column="23" str=";"/>
+    <tok fileIndex="0" linenr="26" column="5" str="res"/>
+    <tok fileIndex="0" linenr="26" column="8" str="."/>
+    <tok fileIndex="0" linenr="26" column="9" str="x"/>
+    <tok fileIndex="0" linenr="26" column="11" str="="/>
+    <tok fileIndex="0" linenr="26" column="13" str="l"/>
+    <tok fileIndex="0" linenr="26" column="14" str="-&gt;"/>
+    <tok fileIndex="0" linenr="26" column="16" str="x"/>
+    <tok fileIndex="0" linenr="26" column="18" str="+"/>
+    <tok fileIndex="0" linenr="26" column="20" str="r"/>
+    <tok fileIndex="0" linenr="26" column="21" str="-&gt;"/>
+    <tok fileIndex="0" linenr="26" column="23" str="x"/>
+    <tok fileIndex="0" linenr="26" column="24" str=";"/>
+    <tok fileIndex="0" linenr="27" column="5" str="res"/>
+    <tok fileIndex="0" linenr="27" column="8" str="."/>
+    <tok fileIndex="0" linenr="27" column="9" str="y"/>
+    <tok fileIndex="0" linenr="27" column="11" str="="/>
+    <tok fileIndex="0" linenr="27" column="13" str="l"/>
+    <tok fileIndex="0" linenr="27" column="14" str="-&gt;"/>
+    <tok fileIndex="0" linenr="27" column="16" str="y"/>
+    <tok fileIndex="0" linenr="27" column="18" str="+"/>
+    <tok fileIndex="0" linenr="27" column="20" str="r"/>
+    <tok fileIndex="0" linenr="27" column="21" str="-&gt;"/>
+    <tok fileIndex="0" linenr="27" column="23" str="y"/>
+    <tok fileIndex="0" linenr="27" column="24" str=";"/>
+    <tok fileIndex="0" linenr="29" column="5" str="*"/>
+    <tok fileIndex="0" linenr="29" column="6" str="o"/>
+    <tok fileIndex="0" linenr="29" column="8" str="="/>
+    <tok fileIndex="0" linenr="29" column="10" str="res"/>
+    <tok fileIndex="0" linenr="29" column="13" str=";"/>
+    <tok fileIndex="0" linenr="30" column="1" str="}"/>
+    <tok fileIndex="0" linenr="32" column="1" str="void"/>
+    <tok fileIndex="0" linenr="32" column="6" str="lePoint_Subtract"/>
+    <tok fileIndex="0" linenr="32" column="22" str="("/>
+    <tok fileIndex="0" linenr="32" column="23" str="const"/>
+    <tok fileIndex="0" linenr="32" column="29" str="struct"/>
+    <tok fileIndex="0" linenr="32" column="36" str="lePoint"/>
+    <tok fileIndex="0" linenr="32" column="43" str="*"/>
+    <tok fileIndex="0" linenr="32" column="45" str="l"/>
+    <tok fileIndex="0" linenr="32" column="46" str=","/>
+    <tok fileIndex="0" linenr="33" column="23" str="const"/>
+    <tok fileIndex="0" linenr="33" column="29" str="struct"/>
+    <tok fileIndex="0" linenr="33" column="36" str="lePoint"/>
+    <tok fileIndex="0" linenr="33" column="43" str="*"/>
+    <tok fileIndex="0" linenr="33" column="45" str="r"/>
+    <tok fileIndex="0" linenr="33" column="46" str=","/>
+    <tok fileIndex="0" linenr="34" column="23" str="struct"/>
+    <tok fileIndex="0" linenr="34" column="30" str="lePoint"/>
+    <tok fileIndex="0" linenr="34" column="37" str="*"/>
+    <tok fileIndex="0" linenr="34" column="39" str="o"/>
+    <tok fileIndex="0" linenr="34" column="40" str=")"/>
+    <tok fileIndex="0" linenr="35" column="1" str="{"/>
+    <tok fileIndex="0" linenr="36" column="5" str="struct"/>
+    <tok fileIndex="0" linenr="36" column="12" str="lePoint"/>
+    <tok fileIndex="0" linenr="36" column="20" str="res"/>
+    <tok fileIndex="0" linenr="36" column="23" str=";"/>
+    <tok fileIndex="0" linenr="38" column="5" str="res"/>
+    <tok fileIndex="0" linenr="38" column="8" str="."/>
+    <tok fileIndex="0" linenr="38" column="9" str="x"/>
+    <tok fileIndex="0" linenr="38" column="11" str="="/>
+    <tok fileIndex="0" linenr="38" column="13" str="l"/>
+    <tok fileIndex="0" linenr="38" column="14" str="-&gt;"/>
+    <tok fileIndex="0" linenr="38" column="16" str="x"/>
+    <tok fileIndex="0" linenr="38" column="18" str="-"/>
+    <tok fileIndex="0" linenr="38" column="20" str="r"/>
+    <tok fileIndex="0" linenr="38" column="21" str="-&gt;"/>
+    <tok fileIndex="0" linenr="38" column="23" str="x"/>
+    <tok fileIndex="0" linenr="38" column="24" str=";"/>
+    <tok fileIndex="0" linenr="39" column="5" str="res"/>
+    <tok fileIndex="0" linenr="39" column="8" str="."/>
+    <tok fileIndex="0" linenr="39" column="9" str="y"/>
+    <tok fileIndex="0" linenr="39" column="11" str="="/>
+    <tok fileIndex="0" linenr="39" column="13" str="l"/>
+    <tok fileIndex="0" linenr="39" column="14" str="-&gt;"/>
+    <tok fileIndex="0" linenr="39" column="16" str="y"/>
+    <tok fileIndex="0" linenr="39" column="18" str="-"/>
+    <tok fileIndex="0" linenr="39" column="20" str="r"/>
+    <tok fileIndex="0" linenr="39" column="21" str="-&gt;"/>
+    <tok fileIndex="0" linenr="39" column="23" str="y"/>
+    <tok fileIndex="0" linenr="39" column="24" str=";"/>
+    <tok fileIndex="0" linenr="41" column="5" str="*"/>
+    <tok fileIndex="0" linenr="41" column="6" str="o"/>
+    <tok fileIndex="0" linenr="41" column="8" str="="/>
+    <tok fileIndex="0" linenr="41" column="10" str="res"/>
+    <tok fileIndex="0" linenr="41" column="13" str=";"/>
+    <tok fileIndex="0" linenr="42" column="1" str="}"/>
+    <tok fileIndex="0" linenr="44" column="1" str="void"/>
+    <tok fileIndex="0" linenr="44" column="6" str="lePoint_Scale"/>
+    <tok fileIndex="0" linenr="44" column="19" str="("/>
+    <tok fileIndex="0" linenr="44" column="20" str="const"/>
+    <tok fileIndex="0" linenr="44" column="26" str="struct"/>
+    <tok fileIndex="0" linenr="44" column="33" str="lePoint"/>
+    <tok fileIndex="0" linenr="44" column="40" str="*"/>
+    <tok fileIndex="0" linenr="44" column="42" str="v"/>
+    <tok fileIndex="0" linenr="44" column="43" str=","/>
+    <tok fileIndex="0" linenr="45" column="20" str="float"/>
+    <tok fileIndex="0" linenr="45" column="26" str="f"/>
+    <tok fileIndex="0" linenr="45" column="27" str=","/>
+    <tok fileIndex="0" linenr="46" column="20" str="struct"/>
+    <tok fileIndex="0" linenr="46" column="27" str="lePoint"/>
+    <tok fileIndex="0" linenr="46" column="34" str="*"/>
+    <tok fileIndex="0" linenr="46" column="36" str="o"/>
+    <tok fileIndex="0" linenr="46" column="37" str=")"/>
+    <tok fileIndex="0" linenr="47" column="1" str="{"/>
+    <tok fileIndex="0" linenr="48" column="5" str="struct"/>
+    <tok fileIndex="0" linenr="48" column="12" str="lePoint"/>
+    <tok fileIndex="0" linenr="48" column="20" str="res"/>
+    <tok fileIndex="0" linenr="48" column="23" str=";"/>
+    <tok fileIndex="0" linenr="50" column="5" str="res"/>
+    <tok fileIndex="0" linenr="50" column="8" str="."/>
+    <tok fileIndex="0" linenr="50" column="9" str="x"/>
+    <tok fileIndex="0" linenr="50" column="11" str="="/>
+    <tok fileIndex="0" linenr="50" column="13" str="("/>
+    <tok fileIndex="0" linenr="50" column="14" str="int32_t"/>
+    <tok fileIndex="0" linenr="50" column="21" str=")"/>
+    <tok fileIndex="0" linenr="50" column="22" str="("/>
+    <tok fileIndex="0" linenr="50" column="23" str="("/>
+    <tok fileIndex="0" linenr="50" column="24" str="float"/>
+    <tok fileIndex="0" linenr="50" column="29" str=")"/>
+    <tok fileIndex="0" linenr="50" column="30" str="v"/>
+    <tok fileIndex="0" linenr="50" column="31" str="-&gt;"/>
+    <tok fileIndex="0" linenr="50" column="33" str="x"/>
+    <tok fileIndex="0" linenr="50" column="35" str="*"/>
+    <tok fileIndex="0" linenr="50" column="37" str="f"/>
+    <tok fileIndex="0" linenr="50" column="38" str=")"/>
+    <tok fileIndex="0" linenr="50" column="39" str=";"/>
+    <tok fileIndex="0" linenr="51" column="5" str="res"/>
+    <tok fileIndex="0" linenr="51" column="8" str="."/>
+    <tok fileIndex="0" linenr="51" column="9" str="y"/>
+    <tok fileIndex="0" linenr="51" column="11" str="="/>
+    <tok fileIndex="0" linenr="51" column="13" str="("/>
+    <tok fileIndex="0" linenr="51" column="14" str="int32_t"/>
+    <tok fileIndex="0" linenr="51" column="21" str=")"/>
+    <tok fileIndex="0" linenr="51" column="22" str="("/>
+    <tok fileIndex="0" linenr="51" column="23" str="("/>
+    <tok fileIndex="0" linenr="51" column="24" str="float"/>
+    <tok fileIndex="0" linenr="51" column="29" str=")"/>
+    <tok fileIndex="0" linenr="51" column="30" str="v"/>
+    <tok fileIndex="0" linenr="51" column="31" str="-&gt;"/>
+    <tok fileIndex="0" linenr="51" column="33" str="y"/>
+    <tok fileIndex="0" linenr="51" column="35" str="*"/>
+    <tok fileIndex="0" linenr="51" column="37" str="f"/>
+    <tok fileIndex="0" linenr="51" column="38" str=")"/>
+    <tok fileIndex="0" linenr="51" column="39" str=";"/>
+    <tok fileIndex="0" linenr="53" column="5" str="*"/>
+    <tok fileIndex="0" linenr="53" column="6" str="o"/>
+    <tok fileIndex="0" linenr="53" column="8" str="="/>
+    <tok fileIndex="0" linenr="53" column="10" str="res"/>
+    <tok fileIndex="0" linenr="53" column="13" str=";"/>
+    <tok fileIndex="0" linenr="54" column="1" str="}"/>
+    <tok fileIndex="0" linenr="56" column="1" str="const"/>
+    <tok fileIndex="0" linenr="56" column="7" str="struct"/>
+    <tok fileIndex="0" linenr="56" column="14" str="lePoint"/>
+    <tok fileIndex="0" linenr="56" column="22" str="LE_POINT_ZERO"/>
+    <tok fileIndex="0" linenr="56" column="36" str="="/>
+    <tok fileIndex="0" linenr="57" column="1" str="{"/>
+    <tok fileIndex="0" linenr="58" column="5" str="."/>
+    <tok fileIndex="0" linenr="58" column="6" str="x"/>
+    <tok fileIndex="0" linenr="58" column="8" str="="/>
+    <tok fileIndex="0" linenr="58" column="10" str="0"/>
+    <tok fileIndex="0" linenr="58" column="11" str=","/>
+    <tok fileIndex="0" linenr="59" column="5" str="."/>
+    <tok fileIndex="0" linenr="59" column="6" str="y"/>
+    <tok fileIndex="0" linenr="59" column="8" str="="/>
+    <tok fileIndex="0" linenr="59" column="10" str="0"/>
+    <tok fileIndex="0" linenr="60" column="1" str="}"/>
+    <tok fileIndex="0" linenr="60" column="2" str=";"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="1" str="#include &quot;gfx/legato/vector/legato_point.h&quot;"/>
+  </directivelist>
+  <tokenlist>
+    <token id="000001EE552AFC50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="1" str="void" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552AF890" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="6" str="lePoint_Negate" scope="000001EE5530F580" type="name" function="000001EE553868B0"/>
+    <token id="000001EE552B06D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="20" str="(" scope="000001EE5530F580" link="000001EE552B02B0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE552AF290" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="21" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552AFB30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="27" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552AF7D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="34" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B0730"/>
+    <token id="000001EE552B0730" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="41" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552AF650" astOperand1="000001EE552AF7D0" astOperand2="000001EE552B0010"/>
+    <token id="000001EE552B0010" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="43" str="v" scope="000001EE5530F580" type="name" varId="1" exprId="1" variable="000001EE53841510" astParent="000001EE552B0730" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552AF650" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="3" column="44" str="," scope="000001EE5530F580" astOperand1="000001EE552B0730" astOperand2="000001EE552AF2F0"/>
+    <token id="000001EE552AF4D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="4" column="21" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552AF470" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="4" column="28" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552AF2F0"/>
+    <token id="000001EE552AF2F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="4" column="35" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552AF650" astOperand1="000001EE552AF470" astOperand2="000001EE552B03D0"/>
+    <token id="000001EE552B03D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="4" column="37" str="o" scope="000001EE5530F580" type="name" varId="2" exprId="2" variable="000001EE53841568" astParent="000001EE552AF2F0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE552B02B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="4" column="38" str=")" scope="000001EE5530F580" link="000001EE552B06D0"/>
+    <token id="000001EE552AF530" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="5" column="1" str="{" scope="000001EE5530F6C0" link="000001EE552B0130"/>
+    <token id="000001EE552AFB90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="6" column="5" str="struct" scope="000001EE5530F6C0" type="name"/>
+    <token id="000001EE552B0790" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="6" column="12" str="lePoint" scope="000001EE5530F6C0" type="name"/>
+    <token id="000001EE552B0310" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="6" column="20" str="res" scope="000001EE5530F6C0" type="name" varId="3" exprId="3" variable="000001EE52D49AA0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B05B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="6" column="23" str=";" scope="000001EE5530F6C0"/>
+    <token id="000001EE552AF350" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="5" str="res" scope="000001EE5530F6C0" type="name" varId="3" exprId="3" variable="000001EE52D49AA0" values="000001EE55504010" astParent="000001EE552B0430" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B0430" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="8" str="." scope="000001EE5530F6C0" exprId="1073741867" astParent="000001EE552AF590" astOperand1="000001EE552AF350" astOperand2="000001EE552B07F0"/>
+    <token id="000001EE552B07F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="9" str="x" scope="000001EE5530F6C0" type="name" varId="4" exprId="1073741828" values="000001EE555040B0" astParent="000001EE552B0430"/>
+    <token id="000001EE552AF590" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="11" str="=" scope="000001EE5530F6C0" type="op" isAssignmentOp="true" exprId="1073741868" astOperand1="000001EE552B0430" astOperand2="000001EE552B0370"/>
+    <token id="000001EE552B0370" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="13" str="-" scope="000001EE5530F6C0" type="op" isArithmeticalOp="true" exprId="1073741869" astParent="000001EE552AF590" astOperand1="000001EE552AF5F0"/>
+    <token id="000001EE552AF3B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="14" str="v" scope="000001EE5530F6C0" type="name" varId="1" exprId="1" variable="000001EE53841510" astParent="000001EE552AF5F0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552AF5F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="15" str="." scope="000001EE5530F6C0" exprId="1073741870" astParent="000001EE552B0370" astOperand1="000001EE552AF3B0" astOperand2="000001EE552AF410" originalName="->"/>
+    <token id="000001EE552AF410" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="17" str="x" scope="000001EE5530F6C0" type="name" varId="5" exprId="1073741829" astParent="000001EE552AF5F0"/>
+    <token id="000001EE552AF6B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="8" column="18" str=";" scope="000001EE5530F6C0"/>
+    <token id="000001EE552AF830" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="5" str="res" scope="000001EE5530F6C0" type="name" varId="3" exprId="3" variable="000001EE52D49AA0" astParent="000001EE552AF8F0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552AF8F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="8" str="." scope="000001EE5530F6C0" exprId="1073741871" astParent="000001EE552AFBF0" astOperand1="000001EE552AF830" astOperand2="000001EE552AFF50"/>
+    <token id="000001EE552AFF50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="9" str="y" scope="000001EE5530F6C0" type="name" varId="6" exprId="1073741830" astParent="000001EE552AF8F0"/>
+    <token id="000001EE552AFBF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="11" str="=" scope="000001EE5530F6C0" type="op" isAssignmentOp="true" exprId="1073741872" astOperand1="000001EE552AF8F0" astOperand2="000001EE552AFD10"/>
+    <token id="000001EE552AFD10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="13" str="-" scope="000001EE5530F6C0" type="op" isArithmeticalOp="true" exprId="1073741873" astParent="000001EE552AFBF0" astOperand1="000001EE552AFDD0"/>
+    <token id="000001EE552AFD70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="14" str="v" scope="000001EE5530F6C0" type="name" varId="1" exprId="1" variable="000001EE53841510" astParent="000001EE552AFDD0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552AFDD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="15" str="." scope="000001EE5530F6C0" exprId="1073741874" astParent="000001EE552AFD10" astOperand1="000001EE552AFD70" astOperand2="000001EE552AFE30" originalName="->"/>
+    <token id="000001EE552AFE30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="17" str="y" scope="000001EE5530F6C0" type="name" varId="7" exprId="1073741831" astParent="000001EE552AFDD0"/>
+    <token id="000001EE552AFE90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="9" column="18" str=";" scope="000001EE5530F6C0"/>
+    <token id="000001EE552B0250" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="11" column="5" str="*" scope="000001EE5530F6C0" type="op" isArithmeticalOp="true" exprId="1073741875" astParent="000001EE552AFEF0" astOperand1="000001EE552B08B0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B08B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="11" column="6" str="o" scope="000001EE5530F6C0" type="name" varId="2" exprId="2" variable="000001EE53841568" astParent="000001EE552B0250" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE552AFEF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="11" column="8" str="=" scope="000001EE5530F6C0" type="op" isAssignmentOp="true" exprId="1073741876" astOperand1="000001EE552B0250" astOperand2="000001EE552AFFB0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552AFFB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="11" column="10" str="res" scope="000001EE5530F6C0" type="name" varId="3" exprId="3" variable="000001EE52D49AA0" astParent="000001EE552AFEF0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B00D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="11" column="13" str=";" scope="000001EE5530F6C0"/>
+    <token id="000001EE552B0130" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="12" column="1" str="}" scope="000001EE5530F6C0" link="000001EE552AF530"/>
+    <token id="000001EE552B0190" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="1" str="leBool" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B0850" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="8" str="lePoint_Equals" scope="000001EE5530F580" type="name" function="000001EE55386B30"/>
+    <token id="000001EE552B01F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="22" str="(" scope="000001EE5530F580" link="000001EE552B20B0"/>
+    <token id="000001EE552B0A30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="23" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B1030" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="29" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B0EB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="36" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B1750"/>
+    <token id="000001EE552B1750" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="43" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B11B0" astOperand1="000001EE552B0EB0" astOperand2="000001EE552B0F10"/>
+    <token id="000001EE552B0F10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="45" str="l" scope="000001EE5530F580" type="name" varId="8" exprId="8" variable="000001EE5383FC50" astParent="000001EE552B1750" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B11B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="14" column="46" str="," scope="000001EE5530F580" astOperand1="000001EE552B1750" astOperand2="000001EE552B0970"/>
+    <token id="000001EE552B10F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="15" column="23" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B15D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="15" column="29" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B0910" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="15" column="36" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B0970"/>
+    <token id="000001EE552B0970" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="15" column="43" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B11B0" astOperand1="000001EE552B0910" astOperand2="000001EE552B1A50"/>
+    <token id="000001EE552B1A50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="15" column="45" str="r" scope="000001EE5530F580" type="name" varId="9" exprId="9" variable="000001EE5383FCA8" astParent="000001EE552B0970" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B20B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="15" column="46" str=")" scope="000001EE5530F580" link="000001EE552B01F0"/>
+    <token id="000001EE552B1270" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="16" column="1" str="{" scope="000001EE5530F080" link="000001EE552B0FD0"/>
+    <token id="000001EE552B12D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="5" str="return" scope="000001EE5530F080" type="name" astOperand1="000001EE552B0AF0"/>
+    <token id="000001EE552B1450" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="11" str="(" scope="000001EE5530F080" link="000001EE552B1D50" exprId="1073741877"/>
+    <token id="000001EE552B1870" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="12" str="l" scope="000001EE5530F080" type="name" varId="8" exprId="8" variable="000001EE5383FC50" astParent="000001EE552B1690" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B1690" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="13" str="." scope="000001EE5530F080" exprId="1073741878" astParent="000001EE552B1DB0" astOperand1="000001EE552B1870" astOperand2="000001EE552B0A90" originalName="->"/>
+    <token id="000001EE552B0A90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="15" str="x" scope="000001EE5530F080" type="name" varId="10" exprId="1073741834" astParent="000001EE552B1690"/>
+    <token id="000001EE552B1DB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="17" str="==" scope="000001EE5530F080" type="op" isComparisonOp="true" exprId="1073741879" values="000001EE55503270" astParent="000001EE552B0AF0" astOperand1="000001EE552B1690" astOperand2="000001EE552B1BD0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE552B18D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="20" str="r" scope="000001EE5530F080" type="name" varId="9" exprId="9" variable="000001EE5383FCA8" astParent="000001EE552B1BD0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B1BD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="21" str="." scope="000001EE5530F080" exprId="1073741880" astParent="000001EE552B1DB0" astOperand1="000001EE552B18D0" astOperand2="000001EE552B0CD0" originalName="->"/>
+    <token id="000001EE552B0CD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="23" str="x" scope="000001EE5530F080" type="name" varId="11" exprId="1073741835" astParent="000001EE552B1BD0"/>
+    <token id="000001EE552B0AF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="25" str="&amp;&amp;" scope="000001EE5530F080" type="op" isLogicalOp="true" exprId="1073741881" values="000001EE55503290" astParent="000001EE552B12D0" astOperand1="000001EE552B1DB0" astOperand2="000001EE552B1CF0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE552B1150" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="28" str="l" scope="000001EE5530F080" type="name" varId="8" exprId="8" variable="000001EE5383FC50" astParent="000001EE552B0F70" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B0F70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="29" str="." scope="000001EE5530F080" exprId="1073741882" astParent="000001EE552B1CF0" astOperand1="000001EE552B1150" astOperand2="000001EE552B16F0" originalName="->"/>
+    <token id="000001EE552B16F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="31" str="y" scope="000001EE5530F080" type="name" varId="12" exprId="1073741836" astParent="000001EE552B0F70"/>
+    <token id="000001EE552B1CF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="33" str="==" scope="000001EE5530F080" type="op" isComparisonOp="true" exprId="1073741883" values="000001EE55503F50" astParent="000001EE552B0AF0" astOperand1="000001EE552B0F70" astOperand2="000001EE552B17B0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE552B1F90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="36" str="r" scope="000001EE5530F080" type="name" varId="9" exprId="9" variable="000001EE5383FCA8" astParent="000001EE552B17B0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B17B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="37" str="." scope="000001EE5530F080" exprId="1073741884" astParent="000001EE552B1CF0" astOperand1="000001EE552B1F90" astOperand2="000001EE552B1C90" originalName="->"/>
+    <token id="000001EE552B1C90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="39" str="y" scope="000001EE5530F080" type="name" varId="13" exprId="1073741837" astParent="000001EE552B17B0"/>
+    <token id="000001EE552B1D50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="40" str=")" scope="000001EE5530F080" link="000001EE552B1450"/>
+    <token id="000001EE552B1930" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="17" column="41" str=";" scope="000001EE5530F080"/>
+    <token id="000001EE552B0FD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="18" column="1" str="}" scope="000001EE5530F080" link="000001EE552B1270"/>
+    <token id="000001EE552B1FF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="1" str="void" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B0B50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="6" str="lePoint_Add" scope="000001EE5530F580" type="name" function="000001EE55387030"/>
+    <token id="000001EE552B0C10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="17" str="(" scope="000001EE5530F580" link="000001EE552B3070" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE552B0C70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="18" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B0E50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="24" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B1990" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="31" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B0D30"/>
+    <token id="000001EE552B0D30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="38" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B19F0" astOperand1="000001EE552B1990" astOperand2="000001EE552B1810"/>
+    <token id="000001EE552B1810" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="40" str="l" scope="000001EE5530F580" type="name" varId="14" exprId="14" variable="000001EE5273BE70" astParent="000001EE552B0D30" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B19F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="20" column="41" str="," scope="000001EE5530F580" astParent="000001EE552B1C30" astOperand1="000001EE552B0D30" astOperand2="000001EE552B1B10"/>
+    <token id="000001EE552B0D90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="21" column="18" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B1AB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="21" column="24" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B0DF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="21" column="31" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B1B10"/>
+    <token id="000001EE552B1B10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="21" column="38" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B19F0" astOperand1="000001EE552B0DF0" astOperand2="000001EE552B1B70"/>
+    <token id="000001EE552B1B70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="21" column="40" str="r" scope="000001EE5530F580" type="name" varId="15" exprId="15" variable="000001EE5273BEC8" astParent="000001EE552B1B10" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B1C30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="21" column="41" str="," scope="000001EE5530F580" astOperand1="000001EE552B19F0" astOperand2="000001EE552B1F30"/>
+    <token id="000001EE552B1E70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="22" column="18" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B1ED0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="22" column="25" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B1F30"/>
+    <token id="000001EE552B1F30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="22" column="32" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B1C30" astOperand1="000001EE552B1ED0" astOperand2="000001EE552B28F0"/>
+    <token id="000001EE552B28F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="22" column="34" str="o" scope="000001EE5530F580" type="name" varId="16" exprId="16" variable="000001EE5273BF20" astParent="000001EE552B1F30" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE552B3070" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="22" column="35" str=")" scope="000001EE5530F580" link="000001EE552B0C10"/>
+    <token id="000001EE552B36D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="23" column="1" str="{" scope="000001EE5530F1C0" link="000001EE552B2E30"/>
+    <token id="000001EE552B2830" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="24" column="5" str="struct" scope="000001EE5530F1C0" type="name"/>
+    <token id="000001EE552B2AD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="24" column="12" str="lePoint" scope="000001EE5530F1C0" type="name"/>
+    <token id="000001EE552B3310" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="24" column="20" str="res" scope="000001EE5530F1C0" type="name" varId="17" exprId="17" variable="000001EE52D487D0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B3370" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="24" column="23" str=";" scope="000001EE5530F1C0"/>
+    <token id="000001EE552B2D10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="5" str="res" scope="000001EE5530F1C0" type="name" varId="17" exprId="17" variable="000001EE52D487D0" values="000001EE55503D30" astParent="000001EE552B2D70" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B2D70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="8" str="." scope="000001EE5530F1C0" exprId="1073741885" astParent="000001EE552B2950" astOperand1="000001EE552B2D10" astOperand2="000001EE552B2470"/>
+    <token id="000001EE552B2470" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="9" str="x" scope="000001EE5530F1C0" type="name" varId="18" exprId="1073741842" values="000001EE55503B70" astParent="000001EE552B2D70"/>
+    <token id="000001EE552B2950" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="11" str="=" scope="000001EE5530F1C0" type="op" isAssignmentOp="true" exprId="1073741886" astOperand1="000001EE552B2D70" astOperand2="000001EE552B3550"/>
+    <token id="000001EE552B31F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="13" str="l" scope="000001EE5530F1C0" type="name" varId="14" exprId="14" variable="000001EE5273BE70" astParent="000001EE552B2F50" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B2F50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="14" str="." scope="000001EE5530F1C0" exprId="1073741887" astParent="000001EE552B3550" astOperand1="000001EE552B31F0" astOperand2="000001EE552B2BF0" originalName="->"/>
+    <token id="000001EE552B2BF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="16" str="x" scope="000001EE5530F1C0" type="name" varId="19" exprId="1073741843" astParent="000001EE552B2F50"/>
+    <token id="000001EE552B3550" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="18" str="+" scope="000001EE5530F1C0" type="op" isArithmeticalOp="true" exprId="1073741888" astParent="000001EE552B2950" astOperand1="000001EE552B2F50" astOperand2="000001EE552B37F0"/>
+    <token id="000001EE552B2170" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="20" str="r" scope="000001EE5530F1C0" type="name" varId="15" exprId="15" variable="000001EE5273BEC8" astParent="000001EE552B37F0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B37F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="21" str="." scope="000001EE5530F1C0" exprId="1073741889" astParent="000001EE552B3550" astOperand1="000001EE552B2170" astOperand2="000001EE552B2B30" originalName="->"/>
+    <token id="000001EE552B2B30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="23" str="x" scope="000001EE5530F1C0" type="name" varId="20" exprId="1073741844" astParent="000001EE552B37F0"/>
+    <token id="000001EE552B24D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="26" column="24" str=";" scope="000001EE5530F1C0"/>
+    <token id="000001EE552B2DD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="5" str="res" scope="000001EE5530F1C0" type="name" varId="17" exprId="17" variable="000001EE52D487D0" astParent="000001EE552B3010" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B3010" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="8" str="." scope="000001EE5530F1C0" exprId="1073741890" astParent="000001EE552B3250" astOperand1="000001EE552B2DD0" astOperand2="000001EE552B3430"/>
+    <token id="000001EE552B3430" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="9" str="y" scope="000001EE5530F1C0" type="name" varId="21" exprId="1073741845" astParent="000001EE552B3010"/>
+    <token id="000001EE552B3250" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="11" str="=" scope="000001EE5530F1C0" type="op" isAssignmentOp="true" exprId="1073741891" astOperand1="000001EE552B3010" astOperand2="000001EE552B3730"/>
+    <token id="000001EE552B32B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="13" str="l" scope="000001EE5530F1C0" type="name" varId="14" exprId="14" variable="000001EE5273BE70" astParent="000001EE552B38B0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B38B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="14" str="." scope="000001EE5530F1C0" exprId="1073741892" astParent="000001EE552B3730" astOperand1="000001EE552B32B0" astOperand2="000001EE552B33D0" originalName="->"/>
+    <token id="000001EE552B33D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="16" str="y" scope="000001EE5530F1C0" type="name" varId="22" exprId="1073741846" astParent="000001EE552B38B0"/>
+    <token id="000001EE552B3730" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="18" str="+" scope="000001EE5530F1C0" type="op" isArithmeticalOp="true" exprId="1073741893" astParent="000001EE552B3250" astOperand1="000001EE552B38B0" astOperand2="000001EE552B3850"/>
+    <token id="000001EE552B3490" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="20" str="r" scope="000001EE5530F1C0" type="name" varId="15" exprId="15" variable="000001EE5273BEC8" astParent="000001EE552B3850" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B3850" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="21" str="." scope="000001EE5530F1C0" exprId="1073741894" astParent="000001EE552B3730" astOperand1="000001EE552B3490" astOperand2="000001EE552B29B0" originalName="->"/>
+    <token id="000001EE552B29B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="23" str="y" scope="000001EE5530F1C0" type="name" varId="23" exprId="1073741847" astParent="000001EE552B3850"/>
+    <token id="000001EE552B2530" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="27" column="24" str=";" scope="000001EE5530F1C0"/>
+    <token id="000001EE552B2590" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="29" column="5" str="*" scope="000001EE5530F1C0" type="op" isArithmeticalOp="true" exprId="1073741895" astParent="000001EE552B34F0" astOperand1="000001EE552B2A10" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B2A10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="29" column="6" str="o" scope="000001EE5530F1C0" type="name" varId="16" exprId="16" variable="000001EE5273BF20" astParent="000001EE552B2590" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE552B34F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="29" column="8" str="=" scope="000001EE5530F1C0" type="op" isAssignmentOp="true" exprId="1073741896" astOperand1="000001EE552B2590" astOperand2="000001EE552B2A70" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B2A70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="29" column="10" str="res" scope="000001EE5530F1C0" type="name" varId="17" exprId="17" variable="000001EE52D487D0" astParent="000001EE552B34F0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B2C50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="29" column="13" str=";" scope="000001EE5530F1C0"/>
+    <token id="000001EE552B2E30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="30" column="1" str="}" scope="000001EE5530F1C0" link="000001EE552B36D0"/>
+    <token id="000001EE552B2CB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="1" str="void" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B35B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="6" str="lePoint_Subtract" scope="000001EE5530F580" type="name" function="000001EE55387170"/>
+    <token id="000001EE552B2650" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="22" str="(" scope="000001EE5530F580" link="000001EE552B3130" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE552B3610" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="23" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B3670" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="29" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B23B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="36" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B2110"/>
+    <token id="000001EE552B2110" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="43" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B21D0" astOperand1="000001EE552B23B0" astOperand2="000001EE552B25F0"/>
+    <token id="000001EE552B25F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="45" str="l" scope="000001EE5530F580" type="name" varId="24" exprId="24" variable="000001EE5273BA30" astParent="000001EE552B2110" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B21D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="32" column="46" str="," scope="000001EE5530F580" astParent="000001EE552B2290" astOperand1="000001EE552B2110" astOperand2="000001EE552B2EF0"/>
+    <token id="000001EE552B30D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="33" column="23" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B2E90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="33" column="29" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B2230" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="33" column="36" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B2EF0"/>
+    <token id="000001EE552B2EF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="33" column="43" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B21D0" astOperand1="000001EE552B2230" astOperand2="000001EE552B2890"/>
+    <token id="000001EE552B2890" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="33" column="45" str="r" scope="000001EE5530F580" type="name" varId="25" exprId="25" variable="000001EE5273BA88" astParent="000001EE552B2EF0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B2290" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="33" column="46" str="," scope="000001EE5530F580" astOperand1="000001EE552B21D0" astOperand2="000001EE552B27D0"/>
+    <token id="000001EE552B22F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="34" column="23" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B2FB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="34" column="30" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B27D0"/>
+    <token id="000001EE552B27D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="34" column="37" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B2290" astOperand1="000001EE552B2FB0" astOperand2="000001EE552B2350"/>
+    <token id="000001EE552B2350" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="34" column="39" str="o" scope="000001EE5530F580" type="name" varId="26" exprId="26" variable="000001EE5273BAE0" astParent="000001EE552B27D0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE552B3130" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="34" column="40" str=")" scope="000001EE5530F580" link="000001EE552B2650"/>
+    <token id="000001EE552B26B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="35" column="1" str="{" scope="000001EE52CBEC00" link="000001EE552B5B30"/>
+    <token id="000001EE552B2710" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="36" column="5" str="struct" scope="000001EE52CBEC00" type="name"/>
+    <token id="000001EE552B2770" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="36" column="12" str="lePoint" scope="000001EE52CBEC00" type="name"/>
+    <token id="000001EE552B3190" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="36" column="20" str="res" scope="000001EE52CBEC00" type="name" varId="27" exprId="27" variable="000001EE52D49090" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B4BD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="36" column="23" str=";" scope="000001EE52CBEC00"/>
+    <token id="000001EE552B4CF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="5" str="res" scope="000001EE52CBEC00" type="name" varId="27" exprId="27" variable="000001EE52D49090" values="000001EE55503990" astParent="000001EE552B3C70" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B3C70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="8" str="." scope="000001EE52CBEC00" exprId="1073741897" astParent="000001EE552B4F30" astOperand1="000001EE552B4CF0" astOperand2="000001EE552B4450"/>
+    <token id="000001EE552B4450" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="9" str="x" scope="000001EE52CBEC00" type="name" varId="28" exprId="1073741852" values="000001EE55503F10" astParent="000001EE552B3C70"/>
+    <token id="000001EE552B4F30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="11" str="=" scope="000001EE52CBEC00" type="op" isAssignmentOp="true" exprId="1073741898" astOperand1="000001EE552B3C70" astOperand2="000001EE552B4ED0"/>
+    <token id="000001EE552B4DB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="13" str="l" scope="000001EE52CBEC00" type="name" varId="24" exprId="24" variable="000001EE5273BA30" astParent="000001EE552B4E70" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B4E70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="14" str="." scope="000001EE52CBEC00" exprId="1073741899" astParent="000001EE552B4ED0" astOperand1="000001EE552B4DB0" astOperand2="000001EE552B3AF0" originalName="->"/>
+    <token id="000001EE552B3AF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="16" str="x" scope="000001EE52CBEC00" type="name" varId="29" exprId="1073741853" astParent="000001EE552B4E70"/>
+    <token id="000001EE552B4ED0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="18" str="-" scope="000001EE52CBEC00" type="op" isArithmeticalOp="true" exprId="1073741900" astParent="000001EE552B4F30" astOperand1="000001EE552B4E70" astOperand2="000001EE552B3D90"/>
+    <token id="000001EE552B4F90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="20" str="r" scope="000001EE52CBEC00" type="name" varId="25" exprId="25" variable="000001EE5273BA88" astParent="000001EE552B3D90" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B3D90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="21" str="." scope="000001EE52CBEC00" exprId="1073741901" astParent="000001EE552B4ED0" astOperand1="000001EE552B4F90" astOperand2="000001EE552B4FF0" originalName="->"/>
+    <token id="000001EE552B4FF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="23" str="x" scope="000001EE52CBEC00" type="name" varId="30" exprId="1073741854" astParent="000001EE552B3D90"/>
+    <token id="000001EE552B3DF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="38" column="24" str=";" scope="000001EE52CBEC00"/>
+    <token id="000001EE552B3E50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="5" str="res" scope="000001EE52CBEC00" type="name" varId="27" exprId="27" variable="000001EE52D49090" astParent="000001EE552B3EB0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B3EB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="8" str="." scope="000001EE52CBEC00" exprId="1073741902" astParent="000001EE552B4090" astOperand1="000001EE552B3E50" astOperand2="000001EE552B4030"/>
+    <token id="000001EE552B4030" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="9" str="y" scope="000001EE52CBEC00" type="name" varId="31" exprId="1073741855" astParent="000001EE552B3EB0"/>
+    <token id="000001EE552B4090" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="11" str="=" scope="000001EE52CBEC00" type="op" isAssignmentOp="true" exprId="1073741903" astOperand1="000001EE552B3EB0" astOperand2="000001EE552B46F0"/>
+    <token id="000001EE552B4630" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="13" str="l" scope="000001EE52CBEC00" type="name" varId="24" exprId="24" variable="000001EE5273BA30" astParent="000001EE552B4690" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B4690" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="14" str="." scope="000001EE52CBEC00" exprId="1073741904" astParent="000001EE552B46F0" astOperand1="000001EE552B4630" astOperand2="000001EE552B4750" originalName="->"/>
+    <token id="000001EE552B4750" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="16" str="y" scope="000001EE52CBEC00" type="name" varId="32" exprId="1073741856" astParent="000001EE552B4690"/>
+    <token id="000001EE552B46F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="18" str="-" scope="000001EE52CBEC00" type="op" isArithmeticalOp="true" exprId="1073741905" astParent="000001EE552B4090" astOperand1="000001EE552B4690" astOperand2="000001EE552B5890"/>
+    <token id="000001EE552B47B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="20" str="r" scope="000001EE52CBEC00" type="name" varId="25" exprId="25" variable="000001EE5273BA88" astParent="000001EE552B5890" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B5890" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="21" str="." scope="000001EE52CBEC00" exprId="1073741906" astParent="000001EE552B46F0" astOperand1="000001EE552B47B0" astOperand2="000001EE552B5CB0" originalName="->"/>
+    <token id="000001EE552B5CB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="23" str="y" scope="000001EE52CBEC00" type="name" varId="33" exprId="1073741857" astParent="000001EE552B5890"/>
+    <token id="000001EE552B5110" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="39" column="24" str=";" scope="000001EE52CBEC00"/>
+    <token id="000001EE552B5170" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="41" column="5" str="*" scope="000001EE52CBEC00" type="op" isArithmeticalOp="true" exprId="1073741907" astParent="000001EE552B68B0" astOperand1="000001EE552B6250" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B6250" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="41" column="6" str="o" scope="000001EE52CBEC00" type="name" varId="26" exprId="26" variable="000001EE5273BAE0" astParent="000001EE552B5170" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE552B68B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="41" column="8" str="=" scope="000001EE52CBEC00" type="op" isAssignmentOp="true" exprId="1073741908" astOperand1="000001EE552B5170" astOperand2="000001EE552B5A70" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B5A70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="41" column="10" str="res" scope="000001EE52CBEC00" type="name" varId="27" exprId="27" variable="000001EE52D49090" astParent="000001EE552B68B0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B5AD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="41" column="13" str=";" scope="000001EE52CBEC00"/>
+    <token id="000001EE552B5B30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="42" column="1" str="}" scope="000001EE52CBEC00" link="000001EE552B26B0"/>
+    <token id="000001EE552B6070" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="1" str="void" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B5D10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="6" str="lePoint_Scale" scope="000001EE5530F580" type="name" function="000001EE55387670"/>
+    <token id="000001EE552B6850" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="19" str="(" scope="000001EE5530F580" link="000001EE552B6130" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE552B65B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="20" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B60D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="26" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B63D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="33" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B54D0"/>
+    <token id="000001EE552B54D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="40" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B5830" astOperand1="000001EE552B63D0" astOperand2="000001EE552B5290"/>
+    <token id="000001EE552B5290" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="42" str="v" scope="000001EE5530F580" type="name" varId="34" exprId="34" variable="000001EE5273BB40" astParent="000001EE552B54D0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B5830" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="44" column="43" str="," scope="000001EE5530F580" astParent="000001EE552B64F0" astOperand1="000001EE552B54D0" astOperand2="000001EE552B5B90"/>
+    <token id="000001EE552B56B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="45" column="20" str="float" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B5B90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="45" column="26" str="f" scope="000001EE5530F580" type="name" varId="35" exprId="35" variable="000001EE5273BB98" astParent="000001EE552B5830" valueType-type="float" valueType-reference="None"/>
+    <token id="000001EE552B64F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="45" column="27" str="," scope="000001EE5530F580" astOperand1="000001EE552B5830" astOperand2="000001EE552B6490"/>
+    <token id="000001EE552B6790" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="46" column="20" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B5C50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="46" column="27" str="lePoint" scope="000001EE5530F580" type="name" astParent="000001EE552B6490"/>
+    <token id="000001EE552B6490" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="46" column="34" str="*" scope="000001EE5530F580" type="op" isArithmeticalOp="true" astParent="000001EE552B64F0" astOperand1="000001EE552B5C50" astOperand2="000001EE552B6550"/>
+    <token id="000001EE552B6550" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="46" column="36" str="o" scope="000001EE5530F580" type="name" varId="36" exprId="36" variable="000001EE5273BBF0" astParent="000001EE552B6490" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE552B6130" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="46" column="37" str=")" scope="000001EE5530F580" link="000001EE552B6850"/>
+    <token id="000001EE552B5710" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="47" column="1" str="{" scope="000001EE52CBE480" link="000001EE552B7D50"/>
+    <token id="000001EE552B67F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="48" column="5" str="struct" scope="000001EE52CBE480" type="name"/>
+    <token id="000001EE552B52F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="48" column="12" str="lePoint" scope="000001EE52CBE480" type="name"/>
+    <token id="000001EE552B51D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="48" column="20" str="res" scope="000001EE52CBE480" type="name" varId="37" exprId="37" variable="000001EE52D49C60" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B53B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="48" column="23" str=";" scope="000001EE52CBE480"/>
+    <token id="000001EE552B5650" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="5" str="res" scope="000001EE52CBE480" type="name" varId="37" exprId="37" variable="000001EE52D49C60" values="000001EE55503A90" astParent="000001EE552B6190" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B6190" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="8" str="." scope="000001EE52CBE480" exprId="1073741909" astParent="000001EE552B5EF0" astOperand1="000001EE552B5650" astOperand2="000001EE552B5530"/>
+    <token id="000001EE552B5530" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="9" str="x" scope="000001EE52CBE480" type="name" varId="38" exprId="1073741862" values="000001EE55503DD0" astParent="000001EE552B6190"/>
+    <token id="000001EE552B5EF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="11" str="=" scope="000001EE52CBE480" type="op" isAssignmentOp="true" exprId="1073741910" astOperand1="000001EE552B6190" astOperand2="000001EE552B6010"/>
+    <token id="000001EE552B6010" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="13" str="(" scope="000001EE52CBE480" isCast="true" link="000001EE552B57D0" exprId="1073741911" astParent="000001EE552B5EF0" astOperand1="000001EE552B58F0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE552B5350" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="14" str="int32_t" scope="000001EE52CBE480" type="name"/>
+    <token id="000001EE552B57D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="21" str=")" scope="000001EE52CBE480" link="000001EE552B6010"/>
+    <token id="000001EE552B5230" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="22" str="(" scope="000001EE52CBE480" link="000001EE552B66D0" exprId="1073741912"/>
+    <token id="000001EE552B5D70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="23" str="(" scope="000001EE52CBE480" isCast="true" link="000001EE552B5DD0" exprId="1073741913" astParent="000001EE552B58F0" astOperand1="000001EE552B6430" valueType-type="float" valueType-reference="None"/>
+    <token id="000001EE552B5410" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="24" str="float" scope="000001EE52CBE480" type="name"/>
+    <token id="000001EE552B5DD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="29" str=")" scope="000001EE52CBE480" link="000001EE552B5D70"/>
+    <token id="000001EE552B5770" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="30" str="v" scope="000001EE52CBE480" type="name" varId="34" exprId="34" variable="000001EE5273BB40" astParent="000001EE552B6430" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B6430" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="31" str="." scope="000001EE52CBE480" exprId="1073741914" astParent="000001EE552B5D70" astOperand1="000001EE552B5770" astOperand2="000001EE552B6730" originalName="->"/>
+    <token id="000001EE552B6730" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="33" str="x" scope="000001EE52CBE480" type="name" varId="39" exprId="1073741863" astParent="000001EE552B6430"/>
+    <token id="000001EE552B58F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="35" str="*" scope="000001EE52CBE480" type="op" isArithmeticalOp="true" exprId="1073741915" astParent="000001EE552B6010" astOperand1="000001EE552B5D70" astOperand2="000001EE552B61F0" valueType-type="float" valueType-reference="None"/>
+    <token id="000001EE552B61F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="37" str="f" scope="000001EE52CBE480" type="name" varId="35" exprId="35" variable="000001EE5273BB98" astParent="000001EE552B58F0" valueType-type="float" valueType-reference="None"/>
+    <token id="000001EE552B66D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="38" str=")" scope="000001EE52CBE480" link="000001EE552B5230"/>
+    <token id="000001EE552B5950" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="50" column="39" str=";" scope="000001EE52CBE480"/>
+    <token id="000001EE552B5BF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="5" str="res" scope="000001EE52CBE480" type="name" varId="37" exprId="37" variable="000001EE52D49C60" astParent="000001EE552B6310" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B6310" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="8" str="." scope="000001EE52CBE480" exprId="1073741916" astParent="000001EE552B5E30" astOperand1="000001EE552B5BF0" astOperand2="000001EE552B6370"/>
+    <token id="000001EE552B6370" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="9" str="y" scope="000001EE52CBE480" type="name" varId="40" exprId="1073741864" astParent="000001EE552B6310"/>
+    <token id="000001EE552B5E30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="11" str="=" scope="000001EE52CBE480" type="op" isAssignmentOp="true" exprId="1073741917" astOperand1="000001EE552B6310" astOperand2="000001EE552B5E90"/>
+    <token id="000001EE552B5E90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="13" str="(" scope="000001EE52CBE480" isCast="true" link="000001EE552B59B0" exprId="1073741918" astParent="000001EE552B5E30" astOperand1="000001EE552B5A10" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE552B5470" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="14" str="int32_t" scope="000001EE52CBE480" type="name"/>
+    <token id="000001EE552B59B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="21" str=")" scope="000001EE52CBE480" link="000001EE552B5E90"/>
+    <token id="000001EE552B62B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="22" str="(" scope="000001EE52CBE480" link="000001EE552B78D0" exprId="1073741919"/>
+    <token id="000001EE552B5F50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="23" str="(" scope="000001EE52CBE480" isCast="true" link="000001EE552B6610" exprId="1073741920" astParent="000001EE552B5A10" astOperand1="000001EE552B55F0" valueType-type="float" valueType-reference="None"/>
+    <token id="000001EE552B5FB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="24" str="float" scope="000001EE52CBE480" type="name"/>
+    <token id="000001EE552B6610" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="29" str=")" scope="000001EE52CBE480" link="000001EE552B5F50"/>
+    <token id="000001EE552B5590" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="30" str="v" scope="000001EE52CBE480" type="name" varId="34" exprId="34" variable="000001EE5273BB40" astParent="000001EE552B55F0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B55F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="31" str="." scope="000001EE52CBE480" exprId="1073741921" astParent="000001EE552B5F50" astOperand1="000001EE552B5590" astOperand2="000001EE552B6670" originalName="->"/>
+    <token id="000001EE552B6670" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="33" str="y" scope="000001EE52CBE480" type="name" varId="41" exprId="1073741865" astParent="000001EE552B55F0"/>
+    <token id="000001EE552B5A10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="35" str="*" scope="000001EE52CBE480" type="op" isArithmeticalOp="true" exprId="1073741922" astParent="000001EE552B5E90" astOperand1="000001EE552B5F50" astOperand2="000001EE552B7630" valueType-type="float" valueType-reference="None"/>
+    <token id="000001EE552B7630" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="37" str="f" scope="000001EE52CBE480" type="name" varId="35" exprId="35" variable="000001EE5273BB98" astParent="000001EE552B5A10" valueType-type="float" valueType-reference="None"/>
+    <token id="000001EE552B78D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="38" str=")" scope="000001EE52CBE480" link="000001EE552B62B0"/>
+    <token id="000001EE552B7C30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="51" column="39" str=";" scope="000001EE52CBE480"/>
+    <token id="000001EE552B7B10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="53" column="5" str="*" scope="000001EE52CBE480" type="op" isArithmeticalOp="true" exprId="1073741923" astParent="000001EE552B80B0" astOperand1="000001EE552B7B70" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B7B70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="53" column="6" str="o" scope="000001EE52CBE480" type="name" varId="36" exprId="36" variable="000001EE5273BBF0" astParent="000001EE552B7B10" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE552B80B0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="53" column="8" str="=" scope="000001EE52CBE480" type="op" isAssignmentOp="true" exprId="1073741924" astOperand1="000001EE552B7B10" astOperand2="000001EE552B7BD0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B7BD0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="53" column="10" str="res" scope="000001EE52CBE480" type="name" varId="37" exprId="37" variable="000001EE52D49C60" astParent="000001EE552B80B0" valueType-type="record" valueType-reference="None"/>
+    <token id="000001EE552B7F30" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="53" column="13" str=";" scope="000001EE52CBE480"/>
+    <token id="000001EE552B7D50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="54" column="1" str="}" scope="000001EE52CBE480" link="000001EE552B5710"/>
+    <token id="000001EE552B7F90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="56" column="1" str="const" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B70F0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="56" column="7" str="struct" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B6D90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="56" column="14" str="lePoint" scope="000001EE5530F580" type="name"/>
+    <token id="000001EE552B6DF0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="56" column="22" str="LE_POINT_ZERO" scope="000001EE5530F580" type="name" varId="42" exprId="42" variable="000001EE52D48ED0" astParent="000001EE552B7150" valueType-type="record" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B7150" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="56" column="36" str="=" scope="000001EE5530F580" type="op" isAssignmentOp="true" astOperand1="000001EE552B6DF0" astOperand2="000001EE552B7E10" valueType-type="record" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B7E10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="57" column="1" str="{" scope="000001EE5530F580" link="000001EE552B6BB0" astParent="000001EE552B7150" astOperand1="000001EE552B6A90" valueType-type="record" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE552B72D0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="58" column="5" str="." scope="000001EE5530F580" astParent="000001EE552B7510" astOperand1="000001EE552B7330"/>
+    <token id="000001EE552B7330" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="58" column="6" str="x" scope="000001EE5530F580" type="name" varId="43" exprId="43" astParent="000001EE552B72D0"/>
+    <token id="000001EE552B7510" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="58" column="8" str="=" scope="000001EE5530F580" type="op" isAssignmentOp="true" values="000001EE55503550" astParent="000001EE552B6A90" astOperand1="000001EE552B72D0" astOperand2="000001EE552B7390"/>
+    <token id="000001EE552B7390" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="58" column="10" str="0" scope="000001EE5530F580" type="number" isInt="true" values="000001EE55503650" astParent="000001EE552B7510" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE552B6A90" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="58" column="11" str="," scope="000001EE5530F580" astParent="000001EE552B7E10" astOperand1="000001EE552B7510" astOperand2="000001EE552B7E70"/>
+    <token id="000001EE552B6F10" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="59" column="5" str="." scope="000001EE5530F580" astParent="000001EE552B7E70" astOperand1="000001EE552B6E50"/>
+    <token id="000001EE552B6E50" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="59" column="6" str="y" scope="000001EE5530F580" type="name" varId="44" exprId="44" astParent="000001EE552B6F10"/>
+    <token id="000001EE552B7E70" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="59" column="8" str="=" scope="000001EE5530F580" type="op" isAssignmentOp="true" values="000001EE55503710" astParent="000001EE552B6A90" astOperand1="000001EE552B6F10" astOperand2="000001EE552B6910"/>
+    <token id="000001EE552B6910" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="59" column="10" str="0" scope="000001EE5530F580" type="number" isInt="true" values="000001EE55503370" astParent="000001EE552B7E70" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE552B6BB0" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="60" column="1" str="}" scope="000001EE5530F580" link="000001EE552B7E10"/>
+    <token id="000001EE552B6970" file="../src/config/default/gfx/legato/vector/legato_point.c" linenr="60" column="2" str=";" scope="000001EE5530F580"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE5530F580" type="Global">
+      <functionList>
+        <function id="000001EE553868B0" token="000001EE552AF890" tokenDef="000001EE552AF890" name="lePoint_Negate" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53841510"/>
+          <arg nr="2" variable="000001EE53841568"/>
+        </function>
+        <function id="000001EE55386B30" token="000001EE552B0850" tokenDef="000001EE552B0850" name="lePoint_Equals" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5383FC50"/>
+          <arg nr="2" variable="000001EE5383FCA8"/>
+        </function>
+        <function id="000001EE55387030" token="000001EE552B0B50" tokenDef="000001EE552B0B50" name="lePoint_Add" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BE70"/>
+          <arg nr="2" variable="000001EE5273BEC8"/>
+          <arg nr="3" variable="000001EE5273BF20"/>
+        </function>
+        <function id="000001EE55387170" token="000001EE552B35B0" tokenDef="000001EE552B35B0" name="lePoint_Subtract" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BA30"/>
+          <arg nr="2" variable="000001EE5273BA88"/>
+          <arg nr="3" variable="000001EE5273BAE0"/>
+        </function>
+        <function id="000001EE55387670" token="000001EE552B5D10" tokenDef="000001EE552B5D10" name="lePoint_Scale" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BB40"/>
+          <arg nr="2" variable="000001EE5273BB98"/>
+          <arg nr="3" variable="000001EE5273BBF0"/>
+        </function>
+      </functionList>
+      <varlist>
+        <var id="000001EE52D48ED0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE5530F6C0" type="Function" className="lePoint_Negate" bodyStart="000001EE552AF530" bodyEnd="000001EE552B0130" nestedIn="000001EE5530F580" function="000001EE553868B0">
+      <varlist>
+        <var id="000001EE52D49AA0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE5530F080" type="Function" className="lePoint_Equals" bodyStart="000001EE552B1270" bodyEnd="000001EE552B0FD0" nestedIn="000001EE5530F580" function="000001EE55386B30"/>
+    <scope id="000001EE5530F1C0" type="Function" className="lePoint_Add" bodyStart="000001EE552B36D0" bodyEnd="000001EE552B2E30" nestedIn="000001EE5530F580" function="000001EE55387030">
+      <varlist>
+        <var id="000001EE52D487D0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE52CBEC00" type="Function" className="lePoint_Subtract" bodyStart="000001EE552B26B0" bodyEnd="000001EE552B5B30" nestedIn="000001EE5530F580" function="000001EE55387170">
+      <varlist>
+        <var id="000001EE52D49090"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE52CBE480" type="Function" className="lePoint_Scale" bodyStart="000001EE552B5710" bodyEnd="000001EE552B7D50" nestedIn="000001EE5530F580" function="000001EE55387670">
+      <varlist>
+        <var id="000001EE52D49C60"/>
+      </varlist>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273BA30" nameToken="000001EE552B25F0" typeStartToken="000001EE552B23B0" typeEndToken="000001EE552B2110" access="Argument" scope="000001EE52CBEC00" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BA88" nameToken="000001EE552B2890" typeStartToken="000001EE552B2230" typeEndToken="000001EE552B2EF0" access="Argument" scope="000001EE52CBEC00" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BAE0" nameToken="000001EE552B2350" typeStartToken="000001EE552B2FB0" typeEndToken="000001EE552B27D0" access="Argument" scope="000001EE52CBEC00" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BB40" nameToken="000001EE552B5290" typeStartToken="000001EE552B63D0" typeEndToken="000001EE552B54D0" access="Argument" scope="000001EE52CBE480" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BB98" nameToken="000001EE552B5B90" typeStartToken="000001EE552B56B0" typeEndToken="000001EE552B56B0" access="Argument" scope="000001EE52CBE480" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BBF0" nameToken="000001EE552B6550" typeStartToken="000001EE552B5C50" typeEndToken="000001EE552B6490" access="Argument" scope="000001EE52CBE480" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BE70" nameToken="000001EE552B1810" typeStartToken="000001EE552B1990" typeEndToken="000001EE552B0D30" access="Argument" scope="000001EE5530F1C0" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BEC8" nameToken="000001EE552B1B70" typeStartToken="000001EE552B0DF0" typeEndToken="000001EE552B1B10" access="Argument" scope="000001EE5530F1C0" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BF20" nameToken="000001EE552B28F0" typeStartToken="000001EE552B1ED0" typeEndToken="000001EE552B1F30" access="Argument" scope="000001EE5530F1C0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D487D0" nameToken="000001EE552B3310" typeStartToken="000001EE552B2AD0" typeEndToken="000001EE552B2AD0" access="Local" scope="000001EE5530F1C0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D48ED0" nameToken="000001EE552B6DF0" typeStartToken="000001EE552B6D90" typeEndToken="000001EE552B6D90" access="Global" scope="000001EE5530F580" constness="1" isArray="false" isClass="true" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D49090" nameToken="000001EE552B3190" typeStartToken="000001EE552B2770" typeEndToken="000001EE552B2770" access="Local" scope="000001EE52CBEC00" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D49AA0" nameToken="000001EE552B0310" typeStartToken="000001EE552B0790" typeEndToken="000001EE552B0790" access="Local" scope="000001EE5530F6C0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D49C60" nameToken="000001EE552B51D0" typeStartToken="000001EE552B52F0" typeEndToken="000001EE552B52F0" access="Local" scope="000001EE52CBE480" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5383FC50" nameToken="000001EE552B0F10" typeStartToken="000001EE552B0EB0" typeEndToken="000001EE552B1750" access="Argument" scope="000001EE5530F080" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5383FCA8" nameToken="000001EE552B1A50" typeStartToken="000001EE552B0910" typeEndToken="000001EE552B0970" access="Argument" scope="000001EE5530F080" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53841510" nameToken="000001EE552B0010" typeStartToken="000001EE552AF7D0" typeEndToken="000001EE552B0730" access="Argument" scope="000001EE5530F6C0" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53841568" nameToken="000001EE552B03D0" typeStartToken="000001EE552AF470" typeEndToken="000001EE552AF2F0" access="Argument" scope="000001EE5530F6C0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE55504010">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE555040B0">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503270">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503290">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503F50">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503D30">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503B70">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503990">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503F10">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503A90">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503DD0">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503550">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503650">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503710">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE55503370">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

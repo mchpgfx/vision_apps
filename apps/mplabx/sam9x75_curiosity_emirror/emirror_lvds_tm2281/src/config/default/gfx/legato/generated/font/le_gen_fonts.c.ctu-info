@@ -1,0 +1,4 @@
+{"summary": "MisraExternalIdentifiers", "data": [{"name": "NotoSans_Regular_glyphs", "file": "../src/config/default/gfx/legato/generated/font/le_gen_fonts.c", "line": 154, "column": 15, "decl": false}, {"name": "NotoSans_Regular", "file": "../src/config/default/gfx/legato/generated/font/le_gen_fonts.c", "line": 1583, "column": 14, "decl": false}, {"name": "NotoSans_Regular_data", "file": "../src/config/default/gfx/legato/generated/font/le_gen_fonts.c", "line": 28, "column": 15, "decl": false}]}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": []}
+{"summary": "MisraUsage", "data": [{"name": "NotoSans_Regular", "file": "../src/config/default/gfx/legato/generated/font/le_gen_fonts.c"}, {"name": "NotoSans_Regular_glyphs", "file": "../src/config/default/gfx/legato/generated/font/le_gen_fonts.c"}, {"name": "NotoSans_Regular_data", "file": "../src/config/default/gfx/legato/generated/font/le_gen_fonts.c"}]}

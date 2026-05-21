@@ -1,0 +1,4 @@
+{"summary": "MisraMacro", "data": [{"name": "LE_HARMONY_H", "used": true, "file": "../src/config/default/gfx/legato/generated/le_gen_harmony.h", "line": 43, "column": 0}]}
+{"summary": "MisraExternalIdentifiers", "data": [{"name": "Legato_Initialize", "file": "../src/config/default/gfx/legato/generated/le_gen_harmony.h", "line": 69, "column": 6, "decl": true}, {"name": "Legato_Tasks", "file": "../src/config/default/gfx/legato/generated/le_gen_harmony.h", "line": 79, "column": 6, "decl": true}]}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": []}

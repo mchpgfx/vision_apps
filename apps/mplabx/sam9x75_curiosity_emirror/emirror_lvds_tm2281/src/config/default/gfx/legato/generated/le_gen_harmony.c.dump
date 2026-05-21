@@ -1,0 +1,641 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/generated/le_gen_harmony.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="2" column="1" str="/*******************************************************************************x* Copyright (C)  Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="25" column="1" str="#"/>
+    <tok fileIndex="0" linenr="25" column="2" str="include"/>
+    <tok fileIndex="0" linenr="25" column="10" str="&quot;gfx/legato/generated/le_gen_harmony.h&quot;"/>
+    <tok fileIndex="0" linenr="27" column="1" str="#"/>
+    <tok fileIndex="0" linenr="27" column="2" str="include"/>
+    <tok fileIndex="0" linenr="27" column="10" str="&quot;definitions.h&quot;"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="include"/>
+    <tok fileIndex="0" linenr="29" column="10" str="&quot;system/input/sys_input.h&quot;"/>
+    <tok fileIndex="0" linenr="31" column="1" str="// Input System Service interface code"/>
+    <tok fileIndex="0" linenr="32" column="1" str="SYS_INP_InputListener"/>
+    <tok fileIndex="0" linenr="32" column="23" str="inputListener"/>
+    <tok fileIndex="0" linenr="32" column="36" str=";"/>
+    <tok fileIndex="0" linenr="34" column="1" str="static"/>
+    <tok fileIndex="0" linenr="34" column="8" str="void"/>
+    <tok fileIndex="0" linenr="34" column="13" str="touchDownHandler"/>
+    <tok fileIndex="0" linenr="34" column="29" str="("/>
+    <tok fileIndex="0" linenr="34" column="30" str="const"/>
+    <tok fileIndex="0" linenr="34" column="36" str="SYS_INP_TouchStateEvent"/>
+    <tok fileIndex="0" linenr="34" column="59" str="*"/>
+    <tok fileIndex="0" linenr="34" column="61" str="const"/>
+    <tok fileIndex="0" linenr="34" column="67" str="evt"/>
+    <tok fileIndex="0" linenr="34" column="70" str=")"/>
+    <tok fileIndex="0" linenr="34" column="71" str=";"/>
+    <tok fileIndex="0" linenr="35" column="1" str="static"/>
+    <tok fileIndex="0" linenr="35" column="8" str="void"/>
+    <tok fileIndex="0" linenr="35" column="13" str="touchUpHandler"/>
+    <tok fileIndex="0" linenr="35" column="27" str="("/>
+    <tok fileIndex="0" linenr="35" column="28" str="const"/>
+    <tok fileIndex="0" linenr="35" column="34" str="SYS_INP_TouchStateEvent"/>
+    <tok fileIndex="0" linenr="35" column="57" str="*"/>
+    <tok fileIndex="0" linenr="35" column="59" str="const"/>
+    <tok fileIndex="0" linenr="35" column="65" str="evt"/>
+    <tok fileIndex="0" linenr="35" column="68" str=")"/>
+    <tok fileIndex="0" linenr="35" column="69" str=";"/>
+    <tok fileIndex="0" linenr="36" column="1" str="static"/>
+    <tok fileIndex="0" linenr="36" column="8" str="void"/>
+    <tok fileIndex="0" linenr="36" column="13" str="touchMoveHandler"/>
+    <tok fileIndex="0" linenr="36" column="29" str="("/>
+    <tok fileIndex="0" linenr="36" column="30" str="const"/>
+    <tok fileIndex="0" linenr="36" column="36" str="SYS_INP_TouchMoveEvent"/>
+    <tok fileIndex="0" linenr="36" column="58" str="*"/>
+    <tok fileIndex="0" linenr="36" column="60" str="const"/>
+    <tok fileIndex="0" linenr="36" column="66" str="evt"/>
+    <tok fileIndex="0" linenr="36" column="69" str=")"/>
+    <tok fileIndex="0" linenr="36" column="70" str=";"/>
+    <tok fileIndex="0" linenr="39" column="1" str="static"/>
+    <tok fileIndex="0" linenr="39" column="8" str="LegatoState"/>
+    <tok fileIndex="0" linenr="39" column="20" str="legatoState"/>
+    <tok fileIndex="0" linenr="39" column="31" str=";"/>
+    <tok fileIndex="0" linenr="41" column="1" str="void"/>
+    <tok fileIndex="0" linenr="41" column="6" str="Legato_Initialize"/>
+    <tok fileIndex="0" linenr="41" column="23" str="("/>
+    <tok fileIndex="0" linenr="41" column="24" str="void"/>
+    <tok fileIndex="0" linenr="41" column="28" str=")"/>
+    <tok fileIndex="0" linenr="42" column="1" str="{"/>
+    <tok fileIndex="0" linenr="44" column="5" str="gfxIOCTLArg_Palette"/>
+    <tok fileIndex="0" linenr="44" column="25" str="pal"/>
+    <tok fileIndex="0" linenr="44" column="28" str=";"/>
+    <tok fileIndex="0" linenr="46" column="5" str="leInitialize"/>
+    <tok fileIndex="0" linenr="46" column="17" str="("/>
+    <tok fileIndex="0" linenr="46" column="18" str="&amp;"/>
+    <tok fileIndex="0" linenr="46" column="19" str="gfxDriverInterface"/>
+    <tok fileIndex="0" linenr="46" column="37" str=","/>
+    <tok fileIndex="0" linenr="46" column="39" str="&amp;"/>
+    <tok fileIndex="0" linenr="46" column="40" str="gfxGPUInterface"/>
+    <tok fileIndex="0" linenr="46" column="55" str=")"/>
+    <tok fileIndex="0" linenr="46" column="56" str=";"/>
+    <tok fileIndex="0" linenr="48" column="5" str="pal"/>
+    <tok fileIndex="0" linenr="48" column="8" str="."/>
+    <tok fileIndex="0" linenr="48" column="9" str="palette"/>
+    <tok fileIndex="0" linenr="48" column="17" str="="/>
+    <tok fileIndex="0" linenr="48" column="19" str="leGlobalPalette"/>
+    <tok fileIndex="0" linenr="48" column="34" str="."/>
+    <tok fileIndex="0" linenr="48" column="35" str="header"/>
+    <tok fileIndex="0" linenr="48" column="41" str="."/>
+    <tok fileIndex="0" linenr="48" column="42" str="address"/>
+    <tok fileIndex="0" linenr="48" column="49" str=";"/>
+    <tok fileIndex="0" linenr="49" column="5" str="pal"/>
+    <tok fileIndex="0" linenr="49" column="8" str="."/>
+    <tok fileIndex="0" linenr="49" column="9" str="mode"/>
+    <tok fileIndex="0" linenr="49" column="14" str="="/>
+    <tok fileIndex="0" linenr="49" column="16" str="("/>
+    <tok fileIndex="0" linenr="49" column="17" str="int"/>
+    <tok fileIndex="0" linenr="49" column="20" str=")"/>
+    <tok fileIndex="0" linenr="49" column="21" str="leGlobalPalette"/>
+    <tok fileIndex="0" linenr="49" column="36" str="."/>
+    <tok fileIndex="0" linenr="49" column="37" str="colorMode"/>
+    <tok fileIndex="0" linenr="49" column="46" str=";"/>
+    <tok fileIndex="0" linenr="50" column="5" str="pal"/>
+    <tok fileIndex="0" linenr="50" column="8" str="."/>
+    <tok fileIndex="0" linenr="50" column="9" str="colorCount"/>
+    <tok fileIndex="0" linenr="50" column="20" str="="/>
+    <tok fileIndex="0" linenr="50" column="22" str="leGlobalPalette"/>
+    <tok fileIndex="0" linenr="50" column="37" str="."/>
+    <tok fileIndex="0" linenr="50" column="38" str="colorCount"/>
+    <tok fileIndex="0" linenr="50" column="48" str=";"/>
+    <tok fileIndex="0" linenr="52" column="5" str="gfxDriverInterface"/>
+    <tok fileIndex="0" linenr="52" column="23" str="."/>
+    <tok fileIndex="0" linenr="52" column="24" str="ioctl"/>
+    <tok fileIndex="0" linenr="52" column="29" str="("/>
+    <tok fileIndex="0" linenr="52" column="30" str="GFX_IOCTL_SET_PALETTE"/>
+    <tok fileIndex="0" linenr="52" column="51" str=","/>
+    <tok fileIndex="0" linenr="52" column="53" str="&amp;"/>
+    <tok fileIndex="0" linenr="52" column="54" str="pal"/>
+    <tok fileIndex="0" linenr="52" column="57" str=")"/>
+    <tok fileIndex="0" linenr="52" column="58" str=";"/>
+    <tok fileIndex="0" linenr="55" column="5" str="legato_initializeScreenState"/>
+    <tok fileIndex="0" linenr="55" column="33" str="("/>
+    <tok fileIndex="0" linenr="55" column="34" str=")"/>
+    <tok fileIndex="0" linenr="55" column="35" str=";"/>
+    <tok fileIndex="0" linenr="58" column="5" str="inputListener"/>
+    <tok fileIndex="0" linenr="58" column="18" str="."/>
+    <tok fileIndex="0" linenr="58" column="19" str="handleTouchDown"/>
+    <tok fileIndex="0" linenr="58" column="35" str="="/>
+    <tok fileIndex="0" linenr="58" column="37" str="&amp;"/>
+    <tok fileIndex="0" linenr="58" column="38" str="touchDownHandler"/>
+    <tok fileIndex="0" linenr="58" column="54" str=";"/>
+    <tok fileIndex="0" linenr="59" column="5" str="inputListener"/>
+    <tok fileIndex="0" linenr="59" column="18" str="."/>
+    <tok fileIndex="0" linenr="59" column="19" str="handleTouchUp"/>
+    <tok fileIndex="0" linenr="59" column="33" str="="/>
+    <tok fileIndex="0" linenr="59" column="35" str="&amp;"/>
+    <tok fileIndex="0" linenr="59" column="36" str="touchUpHandler"/>
+    <tok fileIndex="0" linenr="59" column="50" str=";"/>
+    <tok fileIndex="0" linenr="60" column="5" str="inputListener"/>
+    <tok fileIndex="0" linenr="60" column="18" str="."/>
+    <tok fileIndex="0" linenr="60" column="19" str="handleTouchMove"/>
+    <tok fileIndex="0" linenr="60" column="35" str="="/>
+    <tok fileIndex="0" linenr="60" column="37" str="&amp;"/>
+    <tok fileIndex="0" linenr="60" column="38" str="touchMoveHandler"/>
+    <tok fileIndex="0" linenr="60" column="54" str=";"/>
+    <tok fileIndex="0" linenr="62" column="5" str="legatoState"/>
+    <tok fileIndex="0" linenr="62" column="17" str="="/>
+    <tok fileIndex="0" linenr="62" column="19" str="LEGATO_STATE_INIT"/>
+    <tok fileIndex="0" linenr="62" column="36" str=";"/>
+    <tok fileIndex="0" linenr="63" column="1" str="}"/>
+    <tok fileIndex="0" linenr="65" column="1" str="void"/>
+    <tok fileIndex="0" linenr="65" column="6" str="Legato_Tasks"/>
+    <tok fileIndex="0" linenr="65" column="18" str="("/>
+    <tok fileIndex="0" linenr="65" column="19" str="void"/>
+    <tok fileIndex="0" linenr="65" column="23" str=")"/>
+    <tok fileIndex="0" linenr="66" column="1" str="{"/>
+    <tok fileIndex="0" linenr="67" column="5" str="switch"/>
+    <tok fileIndex="0" linenr="67" column="11" str="("/>
+    <tok fileIndex="0" linenr="67" column="12" str="legatoState"/>
+    <tok fileIndex="0" linenr="67" column="23" str=")"/>
+    <tok fileIndex="0" linenr="68" column="5" str="{"/>
+    <tok fileIndex="0" linenr="69" column="9" str="case"/>
+    <tok fileIndex="0" linenr="69" column="14" str="LEGATO_STATE_INIT"/>
+    <tok fileIndex="0" linenr="69" column="31" str=":"/>
+    <tok fileIndex="0" linenr="70" column="9" str="{"/>
+    <tok fileIndex="0" linenr="71" column="13" str="SYS_INP_AddListener"/>
+    <tok fileIndex="0" linenr="71" column="32" str="("/>
+    <tok fileIndex="0" linenr="71" column="33" str="&amp;"/>
+    <tok fileIndex="0" linenr="71" column="34" str="inputListener"/>
+    <tok fileIndex="0" linenr="71" column="47" str=")"/>
+    <tok fileIndex="0" linenr="71" column="48" str=";"/>
+    <tok fileIndex="0" linenr="73" column="13" str="legatoState"/>
+    <tok fileIndex="0" linenr="73" column="25" str="="/>
+    <tok fileIndex="0" linenr="73" column="27" str="LEGATO_STATE_RUNNING"/>
+    <tok fileIndex="0" linenr="73" column="47" str=";"/>
+    <tok fileIndex="0" linenr="75" column="13" str="break"/>
+    <tok fileIndex="0" linenr="75" column="18" str=";"/>
+    <tok fileIndex="0" linenr="76" column="9" str="}"/>
+    <tok fileIndex="0" linenr="77" column="9" str="case"/>
+    <tok fileIndex="0" linenr="77" column="14" str="LEGATO_STATE_RUNNING"/>
+    <tok fileIndex="0" linenr="77" column="34" str=":"/>
+    <tok fileIndex="0" linenr="78" column="9" str="{"/>
+    <tok fileIndex="0" linenr="79" column="13" str="//Legato_DemoModeProcessEvents();"/>
+    <tok fileIndex="0" linenr="81" column="13" str="legato_updateScreenState"/>
+    <tok fileIndex="0" linenr="81" column="37" str="("/>
+    <tok fileIndex="0" linenr="81" column="38" str=")"/>
+    <tok fileIndex="0" linenr="81" column="39" str=";"/>
+    <tok fileIndex="0" linenr="83" column="13" str="leUpdate"/>
+    <tok fileIndex="0" linenr="83" column="21" str="("/>
+    <tok fileIndex="0" linenr="83" column="22" str="0"/>
+    <tok fileIndex="0" linenr="83" column="23" str=")"/>
+    <tok fileIndex="0" linenr="83" column="24" str=";"/>
+    <tok fileIndex="0" linenr="85" column="13" str="break"/>
+    <tok fileIndex="0" linenr="85" column="18" str=";"/>
+    <tok fileIndex="0" linenr="86" column="9" str="}"/>
+    <tok fileIndex="0" linenr="88" column="9" str="default"/>
+    <tok fileIndex="0" linenr="88" column="16" str=":"/>
+    <tok fileIndex="0" linenr="89" column="9" str="{"/>
+    <tok fileIndex="0" linenr="90" column="13" str="break"/>
+    <tok fileIndex="0" linenr="90" column="18" str=";"/>
+    <tok fileIndex="0" linenr="91" column="9" str="}"/>
+    <tok fileIndex="0" linenr="92" column="5" str="}"/>
+    <tok fileIndex="0" linenr="93" column="1" str="}"/>
+    <tok fileIndex="0" linenr="95" column="1" str="void"/>
+    <tok fileIndex="0" linenr="95" column="6" str="touchDownHandler"/>
+    <tok fileIndex="0" linenr="95" column="22" str="("/>
+    <tok fileIndex="0" linenr="95" column="23" str="const"/>
+    <tok fileIndex="0" linenr="95" column="29" str="SYS_INP_TouchStateEvent"/>
+    <tok fileIndex="0" linenr="95" column="52" str="*"/>
+    <tok fileIndex="0" linenr="95" column="54" str="const"/>
+    <tok fileIndex="0" linenr="95" column="60" str="evt"/>
+    <tok fileIndex="0" linenr="95" column="63" str=")"/>
+    <tok fileIndex="0" linenr="96" column="1" str="{"/>
+    <tok fileIndex="0" linenr="97" column="5" str="leInput_InjectTouchDown"/>
+    <tok fileIndex="0" linenr="97" column="28" str="("/>
+    <tok fileIndex="0" linenr="97" column="29" str="evt"/>
+    <tok fileIndex="0" linenr="97" column="32" str="-&gt;"/>
+    <tok fileIndex="0" linenr="97" column="34" str="index"/>
+    <tok fileIndex="0" linenr="97" column="39" str=","/>
+    <tok fileIndex="0" linenr="97" column="41" str="evt"/>
+    <tok fileIndex="0" linenr="97" column="44" str="-&gt;"/>
+    <tok fileIndex="0" linenr="97" column="46" str="x"/>
+    <tok fileIndex="0" linenr="97" column="47" str=","/>
+    <tok fileIndex="0" linenr="97" column="49" str="evt"/>
+    <tok fileIndex="0" linenr="97" column="52" str="-&gt;"/>
+    <tok fileIndex="0" linenr="97" column="54" str="y"/>
+    <tok fileIndex="0" linenr="97" column="55" str=")"/>
+    <tok fileIndex="0" linenr="97" column="56" str=";"/>
+    <tok fileIndex="0" linenr="98" column="1" str="}"/>
+    <tok fileIndex="0" linenr="100" column="1" str="void"/>
+    <tok fileIndex="0" linenr="100" column="6" str="touchUpHandler"/>
+    <tok fileIndex="0" linenr="100" column="20" str="("/>
+    <tok fileIndex="0" linenr="100" column="21" str="const"/>
+    <tok fileIndex="0" linenr="100" column="27" str="SYS_INP_TouchStateEvent"/>
+    <tok fileIndex="0" linenr="100" column="50" str="*"/>
+    <tok fileIndex="0" linenr="100" column="52" str="const"/>
+    <tok fileIndex="0" linenr="100" column="58" str="evt"/>
+    <tok fileIndex="0" linenr="100" column="61" str=")"/>
+    <tok fileIndex="0" linenr="101" column="1" str="{"/>
+    <tok fileIndex="0" linenr="102" column="5" str="leInput_InjectTouchUp"/>
+    <tok fileIndex="0" linenr="102" column="26" str="("/>
+    <tok fileIndex="0" linenr="102" column="27" str="evt"/>
+    <tok fileIndex="0" linenr="102" column="30" str="-&gt;"/>
+    <tok fileIndex="0" linenr="102" column="32" str="index"/>
+    <tok fileIndex="0" linenr="102" column="37" str=","/>
+    <tok fileIndex="0" linenr="102" column="39" str="evt"/>
+    <tok fileIndex="0" linenr="102" column="42" str="-&gt;"/>
+    <tok fileIndex="0" linenr="102" column="44" str="x"/>
+    <tok fileIndex="0" linenr="102" column="45" str=","/>
+    <tok fileIndex="0" linenr="102" column="47" str="evt"/>
+    <tok fileIndex="0" linenr="102" column="50" str="-&gt;"/>
+    <tok fileIndex="0" linenr="102" column="52" str="y"/>
+    <tok fileIndex="0" linenr="102" column="53" str=")"/>
+    <tok fileIndex="0" linenr="102" column="54" str=";"/>
+    <tok fileIndex="0" linenr="103" column="1" str="}"/>
+    <tok fileIndex="0" linenr="105" column="1" str="void"/>
+    <tok fileIndex="0" linenr="105" column="6" str="touchMoveHandler"/>
+    <tok fileIndex="0" linenr="105" column="22" str="("/>
+    <tok fileIndex="0" linenr="105" column="23" str="const"/>
+    <tok fileIndex="0" linenr="105" column="29" str="SYS_INP_TouchMoveEvent"/>
+    <tok fileIndex="0" linenr="105" column="51" str="*"/>
+    <tok fileIndex="0" linenr="105" column="53" str="const"/>
+    <tok fileIndex="0" linenr="105" column="59" str="evt"/>
+    <tok fileIndex="0" linenr="105" column="62" str=")"/>
+    <tok fileIndex="0" linenr="106" column="1" str="{"/>
+    <tok fileIndex="0" linenr="107" column="5" str="leInput_InjectTouchMoved"/>
+    <tok fileIndex="0" linenr="107" column="29" str="("/>
+    <tok fileIndex="0" linenr="107" column="30" str="evt"/>
+    <tok fileIndex="0" linenr="107" column="33" str="-&gt;"/>
+    <tok fileIndex="0" linenr="107" column="35" str="index"/>
+    <tok fileIndex="0" linenr="107" column="40" str=","/>
+    <tok fileIndex="0" linenr="107" column="42" str="evt"/>
+    <tok fileIndex="0" linenr="107" column="45" str="-&gt;"/>
+    <tok fileIndex="0" linenr="107" column="47" str="x"/>
+    <tok fileIndex="0" linenr="107" column="48" str=","/>
+    <tok fileIndex="0" linenr="107" column="50" str="evt"/>
+    <tok fileIndex="0" linenr="107" column="53" str="-&gt;"/>
+    <tok fileIndex="0" linenr="107" column="55" str="y"/>
+    <tok fileIndex="0" linenr="107" column="56" str=")"/>
+    <tok fileIndex="0" linenr="107" column="57" str=";"/>
+    <tok fileIndex="0" linenr="108" column="1" str="}"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="25" str="#include &quot;gfx/legato/generated/le_gen_harmony.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="27" str="#include &quot;definitions.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="29" str="#include &quot;system/input/sys_input.h&quot;"/>
+  </directivelist>
+  <tokenlist>
+    <token id="000001EE533FD3C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="32" column="1" str="SYS_INP_InputListener" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FDCC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="32" column="23" str="inputListener" scope="000001EE5486AE30" type="name" varId="1" exprId="1" variable="000001EE52D512F0"/>
+    <token id="000001EE533FD2A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="32" column="36" str=";" scope="000001EE5486AE30"/>
+    <token id="000001EE533FE500" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="1" str="static" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FD600" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="8" str="void" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FD660" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="13" str="touchDownHandler" scope="000001EE5486AE30" type="name" function="000001EE534349A0"/>
+    <token id="000001EE533FDC60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="29" str="(" scope="000001EE5486AE30" link="000001EE533FD9C0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533FE6E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="30" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FDD20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="36" str="SYS_INP_TouchStateEvent" scope="000001EE5486AE30" type="name" astParent="000001EE533FDD80"/>
+    <token id="000001EE533FDD80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="59" str="*" scope="000001EE5486AE30" type="op" isArithmeticalOp="true" astOperand1="000001EE533FDD20" astOperand2="000001EE533FD780"/>
+    <token id="000001EE533FE560" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="61" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FD780" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="67" str="evt" scope="000001EE5486AE30" type="name" varId="2" exprId="2" astParent="000001EE533FDD80"/>
+    <token id="000001EE533FD9C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="70" str=")" scope="000001EE5486AE30" link="000001EE533FDC60"/>
+    <token id="000001EE533FE440" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="34" column="71" str=";" scope="000001EE5486AE30"/>
+    <token id="000001EE533FD8A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="1" str="static" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FE7A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="8" str="void" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FE380" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="13" str="touchUpHandler" scope="000001EE5486AE30" type="name" function="000001EE53434A40"/>
+    <token id="000001EE533FD6C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="27" str="(" scope="000001EE5486AE30" link="000001EE533FDEA0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533FDFC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="28" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FDB40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="34" str="SYS_INP_TouchStateEvent" scope="000001EE5486AE30" type="name" astParent="000001EE533FE800"/>
+    <token id="000001EE533FE800" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="57" str="*" scope="000001EE5486AE30" type="op" isArithmeticalOp="true" astOperand1="000001EE533FDB40" astOperand2="000001EE533FD720"/>
+    <token id="000001EE533FE5C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="59" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FD720" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="65" str="evt" scope="000001EE5486AE30" type="name" varId="3" exprId="3" astParent="000001EE533FE800"/>
+    <token id="000001EE533FDEA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="68" str=")" scope="000001EE5486AE30" link="000001EE533FD6C0"/>
+    <token id="000001EE533FD420" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="35" column="69" str=";" scope="000001EE5486AE30"/>
+    <token id="000001EE533FE620" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="1" str="static" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FD480" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="8" str="void" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FDC00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="13" str="touchMoveHandler" scope="000001EE5486AE30" type="name" function="000001EE534338C0"/>
+    <token id="000001EE533FE020" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="29" str="(" scope="000001EE5486AE30" link="000001EE533FE080" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533FDF00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="30" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FD4E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="36" str="SYS_INP_TouchMoveEvent" scope="000001EE5486AE30" type="name" astParent="000001EE533FD900"/>
+    <token id="000001EE533FD900" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="58" str="*" scope="000001EE5486AE30" type="op" isArithmeticalOp="true" astOperand1="000001EE533FD4E0" astOperand2="000001EE533FD840"/>
+    <token id="000001EE533FDF60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="60" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FD840" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="66" str="evt" scope="000001EE5486AE30" type="name" varId="4" exprId="4" astParent="000001EE533FD900"/>
+    <token id="000001EE533FE080" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="69" str=")" scope="000001EE5486AE30" link="000001EE533FE020"/>
+    <token id="000001EE533FD960" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="36" column="70" str=";" scope="000001EE5486AE30"/>
+    <token id="000001EE533FDA20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="39" column="1" str="static" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FE0E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="39" column="8" str="LegatoState" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FE140" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="39" column="20" str="legatoState" scope="000001EE5486AE30" type="name" varId="5" exprId="5" variable="000001EE52D53510"/>
+    <token id="000001EE533FE260" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="39" column="31" str=";" scope="000001EE5486AE30"/>
+    <token id="000001EE533FF040" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="41" column="1" str="void" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE533FFE80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="41" column="6" str="Legato_Initialize" scope="000001EE5486AE30" type="name" function="000001EE53432600"/>
+    <token id="000001EE533FF3A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="41" column="23" str="(" scope="000001EE5486AE30" isRemovedVoidParameter="true" link="000001EE533FF1C0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533FF1C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="41" column="28" str=")" scope="000001EE5486AE30" link="000001EE533FF3A0"/>
+    <token id="000001EE533FEB00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="42" column="1" str="{" scope="000001EE5486ACF0" link="000001EE53401320"/>
+    <token id="000001EE533FF340" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="44" column="5" str="gfxIOCTLArg_Palette" scope="000001EE5486ACF0" type="name"/>
+    <token id="000001EE533FFFA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="44" column="25" str="pal" scope="000001EE5486ACF0" type="name" varId="6" exprId="6" variable="000001EE52D54540"/>
+    <token id="000001EE533FEA40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="44" column="28" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE533FECE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="5" str="leInitialize" scope="000001EE5486ACF0" type="name" astParent="000001EE533FE980"/>
+    <token id="000001EE533FE980" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="17" str="(" scope="000001EE5486ACF0" link="000001EE533FF520" exprId="1073741852" astOperand1="000001EE533FECE0" astOperand2="000001EE533FFA60"/>
+    <token id="000001EE533FFCA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="18" str="&amp;" scope="000001EE5486ACF0" type="op" exprId="1073741853" values="000001EE5534EA20" astParent="000001EE533FFA60" astOperand1="000001EE533FEE60"/>
+    <token id="000001EE533FEE60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="19" str="gfxDriverInterface" scope="000001EE5486ACF0" type="name" exprId="1073741846" astParent="000001EE533FFCA0"/>
+    <token id="000001EE533FFA60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="37" str="," scope="000001EE5486ACF0" astParent="000001EE533FE980" astOperand1="000001EE533FFCA0" astOperand2="000001EE533FFDC0"/>
+    <token id="000001EE533FFDC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="39" str="&amp;" scope="000001EE5486ACF0" type="op" exprId="1073741854" values="000001EE5534EB40" astParent="000001EE533FFA60" astOperand1="000001EE533FFD00"/>
+    <token id="000001EE533FFD00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="40" str="gfxGPUInterface" scope="000001EE5486ACF0" type="name" exprId="1073741847" astParent="000001EE533FFDC0"/>
+    <token id="000001EE533FF520" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="55" str=")" scope="000001EE5486ACF0" link="000001EE533FE980"/>
+    <token id="000001EE533FEB60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="46" column="56" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE533FE9E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="5" str="pal" scope="000001EE5486ACF0" type="name" varId="6" exprId="6" variable="000001EE52D54540" values="000001EE5534F260" astParent="000001EE534000C0"/>
+    <token id="000001EE534000C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="8" str="." scope="000001EE5486ACF0" exprId="1073741855" astParent="000001EE533FED40" astOperand1="000001EE533FE9E0" astOperand2="000001EE533FFE20"/>
+    <token id="000001EE533FFE20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="9" str="palette" scope="000001EE5486ACF0" type="name" varId="7" exprId="1073741831" values="000001EE5534F840" astParent="000001EE534000C0"/>
+    <token id="000001EE533FED40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="17" str="=" scope="000001EE5486ACF0" type="op" isAssignmentOp="true" exprId="1073741856" astOperand1="000001EE534000C0" astOperand2="000001EE533FEC20"/>
+    <token id="000001EE533FF280" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="19" str="leGlobalPalette" scope="000001EE5486ACF0" type="name" astParent="000001EE533FF0A0"/>
+    <token id="000001EE533FF0A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="34" str="." scope="000001EE5486ACF0" exprId="1073741857" astParent="000001EE533FEC20" astOperand1="000001EE533FF280" astOperand2="000001EE533FF8E0"/>
+    <token id="000001EE533FF8E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="35" str="header" scope="000001EE5486ACF0" type="name" astParent="000001EE533FF0A0"/>
+    <token id="000001EE533FEC20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="41" str="." scope="000001EE5486ACF0" exprId="1073741858" astParent="000001EE533FED40" astOperand1="000001EE533FF0A0" astOperand2="000001EE533FF580"/>
+    <token id="000001EE533FF580" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="42" str="address" scope="000001EE5486ACF0" type="name" exprId="1073741848" astParent="000001EE533FEC20"/>
+    <token id="000001EE533FFEE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="48" column="49" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE533FFD60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="5" str="pal" scope="000001EE5486ACF0" type="name" varId="6" exprId="6" variable="000001EE52D54540" astParent="000001EE533FF2E0"/>
+    <token id="000001EE533FF2E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="8" str="." scope="000001EE5486ACF0" exprId="1073741859" astParent="000001EE533FEF20" astOperand1="000001EE533FFD60" astOperand2="000001EE533FEDA0"/>
+    <token id="000001EE533FEDA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="9" str="mode" scope="000001EE5486ACF0" type="name" varId="8" exprId="1073741832" astParent="000001EE533FF2E0"/>
+    <token id="000001EE533FEF20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="14" str="=" scope="000001EE5486ACF0" type="op" isAssignmentOp="true" exprId="1073741860" astOperand1="000001EE533FF2E0" astOperand2="000001EE533FF400"/>
+    <token id="000001EE533FF400" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="16" str="(" scope="000001EE5486ACF0" isCast="true" link="000001EE533FF820" exprId="1073741861" astParent="000001EE533FEF20" astOperand1="000001EE533FFF40" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE533FF5E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="17" str="int" scope="000001EE5486ACF0" type="name"/>
+    <token id="000001EE533FF820" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="20" str=")" scope="000001EE5486ACF0" link="000001EE533FF400"/>
+    <token id="000001EE533FF100" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="21" str="leGlobalPalette" scope="000001EE5486ACF0" type="name" astParent="000001EE533FFF40"/>
+    <token id="000001EE533FFF40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="36" str="." scope="000001EE5486ACF0" exprId="1073741862" astParent="000001EE533FF400" astOperand1="000001EE533FF100" astOperand2="000001EE533FF460"/>
+    <token id="000001EE533FF460" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="37" str="colorMode" scope="000001EE5486ACF0" type="name" exprId="1073741849" astParent="000001EE533FFF40"/>
+    <token id="000001EE533FEAA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="49" column="46" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE533FFBE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="50" column="5" str="pal" scope="000001EE5486ACF0" type="name" varId="6" exprId="6" variable="000001EE52D54540" astParent="000001EE533FF4C0"/>
+    <token id="000001EE533FF4C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="50" column="8" str="." scope="000001EE5486ACF0" exprId="1073741863" astParent="000001EE533FFAC0" astOperand1="000001EE533FFBE0" astOperand2="000001EE533FFC40"/>
+    <token id="000001EE533FFC40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="50" column="9" str="colorCount" scope="000001EE5486ACF0" type="name" varId="9" exprId="1073741833" astParent="000001EE533FF4C0"/>
+    <token id="000001EE533FFAC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="50" column="20" str="=" scope="000001EE5486ACF0" type="op" isAssignmentOp="true" exprId="1073741864" astOperand1="000001EE533FF4C0" astOperand2="000001EE533FEBC0"/>
+    <token id="000001EE533FFB20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="50" column="22" str="leGlobalPalette" scope="000001EE5486ACF0" type="name" astParent="000001EE533FEBC0"/>
+    <token id="000001EE533FEBC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="50" column="37" str="." scope="000001EE5486ACF0" exprId="1073741865" astParent="000001EE533FFAC0" astOperand1="000001EE533FFB20" astOperand2="000001EE533FF6A0"/>
+    <token id="000001EE533FF6A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="50" column="38" str="colorCount" scope="000001EE5486ACF0" type="name" exprId="1073741850" astParent="000001EE533FEBC0"/>
+    <token id="000001EE533FF640" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="50" column="48" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE53400000" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="5" str="gfxDriverInterface" scope="000001EE5486ACF0" type="name" astParent="000001EE533FF700"/>
+    <token id="000001EE533FF700" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="23" str="." scope="000001EE5486ACF0" exprId="1073741866" astParent="000001EE53400060" astOperand1="000001EE53400000" astOperand2="000001EE533FEC80"/>
+    <token id="000001EE533FEC80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="24" str="ioctl" scope="000001EE5486ACF0" type="name" astParent="000001EE533FF700"/>
+    <token id="000001EE53400060" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="29" str="(" scope="000001EE5486ACF0" link="000001EE533FF760" exprId="1073741867" astOperand1="000001EE533FF700" astOperand2="000001EE533FEEC0"/>
+    <token id="000001EE533FEE00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="30" str="GFX_IOCTL_SET_PALETTE" scope="000001EE5486ACF0" type="name" astParent="000001EE533FEEC0"/>
+    <token id="000001EE533FEEC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="51" str="," scope="000001EE5486ACF0" astParent="000001EE53400060" astOperand1="000001EE533FEE00" astOperand2="000001EE533FEF80"/>
+    <token id="000001EE533FEF80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="53" str="&amp;" scope="000001EE5486ACF0" type="op" exprId="1073741868" values="000001EE5534EAC0" astParent="000001EE533FEEC0" astOperand1="000001EE533FEFE0"/>
+    <token id="000001EE533FEFE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="54" str="pal" scope="000001EE5486ACF0" type="name" varId="6" exprId="6" variable="000001EE52D54540" astParent="000001EE533FEF80"/>
+    <token id="000001EE533FF760" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="57" str=")" scope="000001EE5486ACF0" link="000001EE53400060"/>
+    <token id="000001EE533FF9A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="52" column="58" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE533FF160" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="55" column="5" str="legato_initializeScreenState" scope="000001EE5486ACF0" type="name" astParent="000001EE533FF220"/>
+    <token id="000001EE533FF220" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="55" column="33" str="(" scope="000001EE5486ACF0" link="000001EE533FF7C0" exprId="1073741869" astOperand1="000001EE533FF160"/>
+    <token id="000001EE533FF7C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="55" column="34" str=")" scope="000001EE5486ACF0" link="000001EE533FF220"/>
+    <token id="000001EE533FF880" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="55" column="35" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE533FF940" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="58" column="5" str="inputListener" scope="000001EE5486ACF0" type="name" varId="1" exprId="1" variable="000001EE52D512F0" astParent="000001EE533FFA00"/>
+    <token id="000001EE533FFA00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="58" column="18" str="." scope="000001EE5486ACF0" exprId="1073741870" astParent="000001EE53401440" astOperand1="000001EE533FF940" astOperand2="000001EE533FFB80"/>
+    <token id="000001EE533FFB80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="58" column="19" str="handleTouchDown" scope="000001EE5486ACF0" type="name" varId="10" exprId="1073741834" astParent="000001EE533FFA00"/>
+    <token id="000001EE53401440" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="58" column="35" str="=" scope="000001EE5486ACF0" type="op" isAssignmentOp="true" exprId="1073741871" values="000001EE5534F740" astOperand1="000001EE533FFA00" astOperand2="000001EE534008A0"/>
+    <token id="000001EE534008A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="58" column="37" str="&amp;" scope="000001EE5486ACF0" type="op" exprId="1073741872" values="000001EE5534EDA0" astParent="000001EE53401440" astOperand1="000001EE534006C0"/>
+    <token id="000001EE534006C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="58" column="38" str="touchDownHandler" scope="000001EE5486ACF0" type="name" function="000001EE534349A0" astParent="000001EE534008A0"/>
+    <token id="000001EE534005A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="58" column="54" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE53400FC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="59" column="5" str="inputListener" scope="000001EE5486ACF0" type="name" varId="1" exprId="1" variable="000001EE52D512F0" astParent="000001EE53400480"/>
+    <token id="000001EE53400480" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="59" column="18" str="." scope="000001EE5486ACF0" exprId="1073741873" astParent="000001EE53401800" astOperand1="000001EE53400FC0" astOperand2="000001EE534002A0"/>
+    <token id="000001EE534002A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="59" column="19" str="handleTouchUp" scope="000001EE5486ACF0" type="name" varId="11" exprId="1073741835" astParent="000001EE53400480"/>
+    <token id="000001EE53401800" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="59" column="33" str="=" scope="000001EE5486ACF0" type="op" isAssignmentOp="true" exprId="1073741874" values="000001EE5534F600" astOperand1="000001EE53400480" astOperand2="000001EE534013E0"/>
+    <token id="000001EE534013E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="59" column="35" str="&amp;" scope="000001EE5486ACF0" type="op" exprId="1073741875" values="000001EE5534EF40" astParent="000001EE53401800" astOperand1="000001EE53400600"/>
+    <token id="000001EE53400600" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="59" column="36" str="touchUpHandler" scope="000001EE5486ACF0" type="name" function="000001EE53434A40" astParent="000001EE534013E0"/>
+    <token id="000001EE53400DE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="59" column="50" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE53400120" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="60" column="5" str="inputListener" scope="000001EE5486ACF0" type="name" varId="1" exprId="1" variable="000001EE52D512F0" astParent="000001EE534015C0"/>
+    <token id="000001EE534015C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="60" column="18" str="." scope="000001EE5486ACF0" exprId="1073741876" astParent="000001EE534010E0" astOperand1="000001EE53400120" astOperand2="000001EE53400300"/>
+    <token id="000001EE53400300" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="60" column="19" str="handleTouchMove" scope="000001EE5486ACF0" type="name" varId="12" exprId="1073741836" astParent="000001EE534015C0"/>
+    <token id="000001EE534010E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="60" column="35" str="=" scope="000001EE5486ACF0" type="op" isAssignmentOp="true" exprId="1073741877" values="000001EE5534F5A0" astOperand1="000001EE534015C0" astOperand2="000001EE53400E40"/>
+    <token id="000001EE53400E40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="60" column="37" str="&amp;" scope="000001EE5486ACF0" type="op" exprId="1073741878" values="000001EE5534EA40" astParent="000001EE534010E0" astOperand1="000001EE53400900"/>
+    <token id="000001EE53400900" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="60" column="38" str="touchMoveHandler" scope="000001EE5486ACF0" type="name" function="000001EE534338C0" astParent="000001EE53400E40"/>
+    <token id="000001EE534014A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="60" column="54" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE534004E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="62" column="5" str="legatoState" scope="000001EE5486ACF0" type="name" varId="5" exprId="5" variable="000001EE52D53510" astParent="000001EE53400960"/>
+    <token id="000001EE53400960" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="62" column="17" str="=" scope="000001EE5486ACF0" type="op" isAssignmentOp="true" exprId="1073741879" astOperand1="000001EE534004E0" astOperand2="000001EE53400840"/>
+    <token id="000001EE53400840" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="62" column="19" str="LEGATO_STATE_INIT" scope="000001EE5486ACF0" type="name" exprId="1073741851" astParent="000001EE53400960"/>
+    <token id="000001EE53401080" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="62" column="36" str=";" scope="000001EE5486ACF0"/>
+    <token id="000001EE53401320" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="63" column="1" str="}" scope="000001EE5486ACF0" link="000001EE533FEB00"/>
+    <token id="000001EE53400360" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="65" column="1" str="void" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53401500" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="65" column="6" str="Legato_Tasks" scope="000001EE5486AE30" type="name" function="000001EE534362A0"/>
+    <token id="000001EE534009C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="65" column="18" str="(" scope="000001EE5486AE30" isRemovedVoidParameter="true" link="000001EE53400A20" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE53400A20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="65" column="23" str=")" scope="000001EE5486AE30" link="000001EE534009C0"/>
+    <token id="000001EE53400EA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="66" column="1" str="{" scope="000001EE5486A7F0" link="000001EE534033C0"/>
+    <token id="000001EE53401560" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="67" column="5" str="switch" scope="000001EE5486A7F0" type="name" astParent="000001EE53400C00"/>
+    <token id="000001EE53400C00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="67" column="11" str="(" scope="000001EE5486A7F0" link="000001EE53400A80" exprId="1073741881" astOperand1="000001EE53401560" astOperand2="000001EE53400180"/>
+    <token id="000001EE53400180" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="67" column="12" str="legatoState" scope="000001EE5486A7F0" type="name" varId="5" exprId="5" variable="000001EE52D53510" astParent="000001EE53400C00"/>
+    <token id="000001EE53400A80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="67" column="23" str=")" scope="000001EE5486A7F0" link="000001EE53400C00"/>
+    <token id="000001EE53400420" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="68" column="5" str="{" scope="000001EE5486A430" link="000001EE53403E40"/>
+    <token id="000001EE53400AE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="69" column="9" str="case" scope="000001EE5486A430" type="name" astOperand1="000001EE53400720"/>
+    <token id="000001EE53400720" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="69" column="14" str="LEGATO_STATE_INIT" scope="000001EE5486A430" type="name" astParent="000001EE53400AE0"/>
+    <token id="000001EE53400B40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="69" column="31" str=":" scope="000001EE5486A430" exprId="58"/>
+    <token id="000001EE53404F20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="69" column="0" str=";" scope="000001EE5486A430"/>
+    <token id="000001EE53400C60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="70" column="9" str="{" scope="000001EE5486A070" link="000001EE53402040"/>
+    <token id="000001EE53400CC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="71" column="13" str="SYS_INP_AddListener" scope="000001EE5486A070" type="name" astParent="000001EE53400F60"/>
+    <token id="000001EE53400F60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="71" column="32" str="(" scope="000001EE5486A070" link="000001EE53401620" exprId="1073741883" astOperand1="000001EE53400CC0" astOperand2="000001EE53401860"/>
+    <token id="000001EE53401860" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="71" column="33" str="&amp;" scope="000001EE5486A070" type="op" exprId="1073741884" values="000001EE5534EDE0" astParent="000001EE53400F60" astOperand1="000001EE53401380"/>
+    <token id="000001EE53401380" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="71" column="34" str="inputListener" scope="000001EE5486A070" type="name" varId="1" exprId="1" variable="000001EE52D512F0" astParent="000001EE53401860"/>
+    <token id="000001EE53401620" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="71" column="47" str=")" scope="000001EE5486A070" link="000001EE53400F60"/>
+    <token id="000001EE534016E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="71" column="48" str=";" scope="000001EE5486A070"/>
+    <token id="000001EE53401020" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="73" column="13" str="legatoState" scope="000001EE5486A070" type="name" varId="5" exprId="5" variable="000001EE52D53510" astParent="000001EE53401140"/>
+    <token id="000001EE53401140" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="73" column="25" str="=" scope="000001EE5486A070" type="op" isAssignmentOp="true" exprId="1073741885" astOperand1="000001EE53401020" astOperand2="000001EE534011A0"/>
+    <token id="000001EE534011A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="73" column="27" str="LEGATO_STATE_RUNNING" scope="000001EE5486A070" type="name" exprId="1073741880" astParent="000001EE53401140"/>
+    <token id="000001EE534018C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="73" column="47" str=";" scope="000001EE5486A070"/>
+    <token id="000001EE53401D40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="75" column="13" str="break" scope="000001EE5486A070" type="name"/>
+    <token id="000001EE53402340" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="75" column="18" str=";" scope="000001EE5486A070"/>
+    <token id="000001EE53402040" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="76" column="9" str="}" scope="000001EE5486A070" link="000001EE53400C60"/>
+    <token id="000001EE53401C20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="77" column="9" str="case" scope="000001EE5486A430" type="name" astOperand1="000001EE53401C80"/>
+    <token id="000001EE53401C80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="77" column="14" str="LEGATO_STATE_RUNNING" scope="000001EE5486A430" type="name" astParent="000001EE53401C20"/>
+    <token id="000001EE53401CE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="77" column="34" str=":" scope="000001EE5486A430" exprId="58"/>
+    <token id="000001EE53405040" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="77" column="0" str=";" scope="000001EE5486A430"/>
+    <token id="000001EE53401F80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="78" column="9" str="{" scope="000001EE5486ABB0" link="000001EE53404440"/>
+    <token id="000001EE53401FE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="81" column="13" str="legato_updateScreenState" scope="000001EE5486ABB0" type="name" astParent="000001EE534020A0"/>
+    <token id="000001EE534020A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="81" column="37" str="(" scope="000001EE5486ABB0" link="000001EE53402100" exprId="1073741887" astOperand1="000001EE53401FE0"/>
+    <token id="000001EE53402100" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="81" column="38" str=")" scope="000001EE5486ABB0" link="000001EE534020A0"/>
+    <token id="000001EE53402220" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="81" column="39" str=";" scope="000001EE5486ABB0"/>
+    <token id="000001EE53404020" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="83" column="13" str="leUpdate" scope="000001EE5486ABB0" type="name" astParent="000001EE53403900"/>
+    <token id="000001EE53403900" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="83" column="21" str="(" scope="000001EE5486ABB0" link="000001EE53403BA0" exprId="1073741888" astOperand1="000001EE53404020" astOperand2="000001EE53404680"/>
+    <token id="000001EE53404680" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="83" column="22" str="0" scope="000001EE5486ABB0" type="number" isInt="true" values="000001EE5534ED80" astParent="000001EE53403900" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE53403BA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="83" column="23" str=")" scope="000001EE5486ABB0" link="000001EE53403900"/>
+    <token id="000001EE53403240" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="83" column="24" str=";" scope="000001EE5486ABB0"/>
+    <token id="000001EE534043E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="85" column="13" str="break" scope="000001EE5486ABB0" type="name"/>
+    <token id="000001EE53403B40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="85" column="18" str=";" scope="000001EE5486ABB0"/>
+    <token id="000001EE53404440" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="86" column="9" str="}" scope="000001EE5486ABB0" link="000001EE53401F80"/>
+    <token id="000001EE534042C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="88" column="9" str="default" scope="000001EE5486A430" type="name"/>
+    <token id="000001EE53404320" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="88" column="16" str=":" scope="000001EE5486A430" exprId="58"/>
+    <token id="000001EE53406060" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="88" column="0" str=";" scope="000001EE5486A430"/>
+    <token id="000001EE53403120" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="89" column="9" str="{" scope="000001EE5486A2F0" link="000001EE534036C0"/>
+    <token id="000001EE53403F60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="90" column="13" str="break" scope="000001EE5486A2F0" type="name"/>
+    <token id="000001EE53404560" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="90" column="18" str=";" scope="000001EE5486A2F0"/>
+    <token id="000001EE534036C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="91" column="9" str="}" scope="000001EE5486A2F0" link="000001EE53403120"/>
+    <token id="000001EE53403E40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="92" column="5" str="}" scope="000001EE5486A430" link="000001EE53400420"/>
+    <token id="000001EE534033C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="93" column="1" str="}" scope="000001EE5486A7F0" link="000001EE53400EA0"/>
+    <token id="000001EE53403360" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="1" str="void" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE534032A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="6" str="touchDownHandler" scope="000001EE5486AE30" type="name" function="000001EE534349A0"/>
+    <token id="000001EE534031E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="22" str="(" scope="000001EE5486AE30" link="000001EE534047A0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE53403420" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="23" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53403FC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="29" str="SYS_INP_TouchStateEvent" scope="000001EE5486AE30" type="name" astParent="000001EE53404500"/>
+    <token id="000001EE53404500" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="52" str="*" scope="000001EE5486AE30" type="op" isArithmeticalOp="true" astOperand1="000001EE53403FC0" astOperand2="000001EE53404260"/>
+    <token id="000001EE53404140" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="54" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53404260" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="60" str="evt" scope="000001EE5486AE30" type="name" varId="13" exprId="13" variable="000001EE53400660" astParent="000001EE53404500"/>
+    <token id="000001EE534047A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="95" column="63" str=")" scope="000001EE5486AE30" link="000001EE534031E0"/>
+    <token id="000001EE534041A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="96" column="1" str="{" scope="000001EE5486A570" link="000001EE53403540"/>
+    <token id="000001EE534046E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="5" str="leInput_InjectTouchDown" scope="000001EE5486A570" type="name" astParent="000001EE53403480"/>
+    <token id="000001EE53403480" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="28" str="(" scope="000001EE5486A570" link="000001EE53403300" exprId="1073741890" astOperand1="000001EE534046E0" astOperand2="000001EE534034E0"/>
+    <token id="000001EE534044A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="29" str="evt" scope="000001EE5486A570" type="name" varId="13" exprId="13" variable="000001EE53400660" astParent="000001EE534045C0"/>
+    <token id="000001EE534045C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="32" str="." scope="000001EE5486A570" exprId="1073741891" astParent="000001EE53404080" astOperand1="000001EE534044A0" astOperand2="000001EE53404740" originalName="->"/>
+    <token id="000001EE53404740" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="34" str="index" scope="000001EE5486A570" type="name" varId="14" exprId="1073741838" astParent="000001EE534045C0"/>
+    <token id="000001EE53404080" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="39" str="," scope="000001EE5486A570" astParent="000001EE534034E0" astOperand1="000001EE534045C0" astOperand2="000001EE534037E0"/>
+    <token id="000001EE53403A80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="41" str="evt" scope="000001EE5486A570" type="name" varId="13" exprId="13" variable="000001EE53400660" astParent="000001EE534037E0"/>
+    <token id="000001EE534037E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="44" str="." scope="000001EE5486A570" exprId="1073741892" astParent="000001EE53404080" astOperand1="000001EE53403A80" astOperand2="000001EE53404380" originalName="->"/>
+    <token id="000001EE53404380" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="46" str="x" scope="000001EE5486A570" type="name" varId="15" exprId="1073741839" astParent="000001EE534037E0"/>
+    <token id="000001EE534034E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="47" str="," scope="000001EE5486A570" astParent="000001EE53403480" astOperand1="000001EE53404080" astOperand2="000001EE53404860"/>
+    <token id="000001EE53404800" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="49" str="evt" scope="000001EE5486A570" type="name" varId="13" exprId="13" variable="000001EE53400660" astParent="000001EE53404860"/>
+    <token id="000001EE53404860" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="52" str="." scope="000001EE5486A570" exprId="1073741893" astParent="000001EE534034E0" astOperand1="000001EE53404800" astOperand2="000001EE53403180" originalName="->"/>
+    <token id="000001EE53403180" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="54" str="y" scope="000001EE5486A570" type="name" varId="16" exprId="1073741840" astParent="000001EE53404860"/>
+    <token id="000001EE53403300" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="55" str=")" scope="000001EE5486A570" link="000001EE53403480"/>
+    <token id="000001EE53403D20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="97" column="56" str=";" scope="000001EE5486A570"/>
+    <token id="000001EE53403540" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="98" column="1" str="}" scope="000001EE5486A570" link="000001EE534041A0"/>
+    <token id="000001EE534035A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="1" str="void" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53403660" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="6" str="touchUpHandler" scope="000001EE5486AE30" type="name" function="000001EE53434A40"/>
+    <token id="000001EE53403720" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="20" str="(" scope="000001EE5486AE30" link="000001EE53403960" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE53403780" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="21" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53403840" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="27" str="SYS_INP_TouchStateEvent" scope="000001EE5486AE30" type="name" astParent="000001EE534040E0"/>
+    <token id="000001EE534040E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="50" str="*" scope="000001EE5486AE30" type="op" isArithmeticalOp="true" astOperand1="000001EE53403840" astOperand2="000001EE53403D80"/>
+    <token id="000001EE534038A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="52" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53403D80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="58" str="evt" scope="000001EE5486AE30" type="name" varId="17" exprId="17" variable="000001EE534050A0" astParent="000001EE534040E0"/>
+    <token id="000001EE53403960" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="100" column="61" str=")" scope="000001EE5486AE30" link="000001EE53403720"/>
+    <token id="000001EE534039C0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="101" column="1" str="{" scope="000001EE5486A930" link="000001EE534056A0"/>
+    <token id="000001EE53404200" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="5" str="leInput_InjectTouchUp" scope="000001EE5486A930" type="name" astParent="000001EE53403A20"/>
+    <token id="000001EE53403A20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="26" str="(" scope="000001EE5486A930" link="000001EE53405B20" exprId="1073741894" astOperand1="000001EE53404200" astOperand2="000001EE53405BE0"/>
+    <token id="000001EE53403C00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="27" str="evt" scope="000001EE5486A930" type="name" varId="17" exprId="17" variable="000001EE534050A0" astParent="000001EE53403DE0"/>
+    <token id="000001EE53403DE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="30" str="." scope="000001EE5486A930" exprId="1073741895" astParent="000001EE53403CC0" astOperand1="000001EE53403C00" astOperand2="000001EE53403C60" originalName="->"/>
+    <token id="000001EE53403C60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="32" str="index" scope="000001EE5486A930" type="name" varId="18" exprId="1073741842" astParent="000001EE53403DE0"/>
+    <token id="000001EE53403CC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="37" str="," scope="000001EE5486A930" astParent="000001EE53405BE0" astOperand1="000001EE53403DE0" astOperand2="000001EE534053A0"/>
+    <token id="000001EE53405E20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="39" str="evt" scope="000001EE5486A930" type="name" varId="17" exprId="17" variable="000001EE534050A0" astParent="000001EE534053A0"/>
+    <token id="000001EE534053A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="42" str="." scope="000001EE5486A930" exprId="1073741896" astParent="000001EE53403CC0" astOperand1="000001EE53405E20" astOperand2="000001EE53404A40" originalName="->"/>
+    <token id="000001EE53404A40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="44" str="x" scope="000001EE5486A930" type="name" varId="19" exprId="1073741843" astParent="000001EE534053A0"/>
+    <token id="000001EE53405BE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="45" str="," scope="000001EE5486A930" astParent="000001EE53403A20" astOperand1="000001EE53403CC0" astOperand2="000001EE53405C40"/>
+    <token id="000001EE53405340" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="47" str="evt" scope="000001EE5486A930" type="name" varId="17" exprId="17" variable="000001EE534050A0" astParent="000001EE53405C40"/>
+    <token id="000001EE53405C40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="50" str="." scope="000001EE5486A930" exprId="1073741897" astParent="000001EE53405BE0" astOperand1="000001EE53405340" astOperand2="000001EE53405AC0" originalName="->"/>
+    <token id="000001EE53405AC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="52" str="y" scope="000001EE5486A930" type="name" varId="20" exprId="1073741844" astParent="000001EE53405C40"/>
+    <token id="000001EE53405B20" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="53" str=")" scope="000001EE5486A930" link="000001EE53403A20"/>
+    <token id="000001EE53404920" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="102" column="54" str=";" scope="000001EE5486A930"/>
+    <token id="000001EE534056A0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="103" column="1" str="}" scope="000001EE5486A930" link="000001EE534039C0"/>
+    <token id="000001EE53405D60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="1" str="void" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53405160" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="6" str="touchMoveHandler" scope="000001EE5486AE30" type="name" function="000001EE534338C0"/>
+    <token id="000001EE53404CE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="22" str="(" scope="000001EE5486AE30" link="000001EE53406000" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE53404B60" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="23" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53404B00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="29" str="SYS_INP_TouchMoveEvent" scope="000001EE5486AE30" type="name" astParent="000001EE534049E0"/>
+    <token id="000001EE534049E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="51" str="*" scope="000001EE5486AE30" type="op" isArithmeticalOp="true" astOperand1="000001EE53404B00" astOperand2="000001EE53405CA0"/>
+    <token id="000001EE53404D40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="53" str="const" scope="000001EE5486AE30" type="name"/>
+    <token id="000001EE53405CA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="59" str="evt" scope="000001EE5486AE30" type="name" varId="21" exprId="21" variable="000001EE53404980" astParent="000001EE534049E0"/>
+    <token id="000001EE53406000" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="105" column="62" str=")" scope="000001EE5486AE30" link="000001EE53404CE0"/>
+    <token id="000001EE53405D00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="106" column="1" str="{" scope="000001EE5486AA70" link="000001EE53405520"/>
+    <token id="000001EE53404F80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="5" str="leInput_InjectTouchMoved" scope="000001EE5486AA70" type="name" astParent="000001EE53405FA0"/>
+    <token id="000001EE53405FA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="29" str="(" scope="000001EE5486AA70" link="000001EE53404EC0" exprId="1073741898" astOperand1="000001EE53404F80" astOperand2="000001EE53405700"/>
+    <token id="000001EE53405940" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="30" str="evt" scope="000001EE5486AA70" type="name" varId="21" exprId="21" variable="000001EE53404980" astParent="000001EE53404DA0"/>
+    <token id="000001EE53404DA0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="33" str="." scope="000001EE5486AA70" exprId="1073741899" astParent="000001EE53404E00" astOperand1="000001EE53405940" astOperand2="000001EE534055E0" originalName="->"/>
+    <token id="000001EE534055E0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="35" str="index" scope="000001EE5486AA70" type="name" varId="22" exprId="1073741846" astParent="000001EE53404DA0"/>
+    <token id="000001EE53404E00" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="40" str="," scope="000001EE5486AA70" astParent="000001EE53405700" astOperand1="000001EE53404DA0" astOperand2="000001EE53405E80"/>
+    <token id="000001EE53405DC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="42" str="evt" scope="000001EE5486AA70" type="name" varId="21" exprId="21" variable="000001EE53404980" astParent="000001EE53405E80"/>
+    <token id="000001EE53405E80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="45" str="." scope="000001EE5486AA70" exprId="1073741900" astParent="000001EE53404E00" astOperand1="000001EE53405DC0" astOperand2="000001EE53405EE0" originalName="->"/>
+    <token id="000001EE53405EE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="47" str="x" scope="000001EE5486AA70" type="name" varId="23" exprId="1073741847" astParent="000001EE53405E80"/>
+    <token id="000001EE53405700" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="48" str="," scope="000001EE5486AA70" astParent="000001EE53405FA0" astOperand1="000001EE53404E00" astOperand2="000001EE53404FE0"/>
+    <token id="000001EE53405280" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="50" str="evt" scope="000001EE5486AA70" type="name" varId="21" exprId="21" variable="000001EE53404980" astParent="000001EE53404FE0"/>
+    <token id="000001EE53404FE0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="53" str="." scope="000001EE5486AA70" exprId="1073741901" astParent="000001EE53405700" astOperand1="000001EE53405280" astOperand2="000001EE53405B80" originalName="->"/>
+    <token id="000001EE53405B80" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="55" str="y" scope="000001EE5486AA70" type="name" varId="24" exprId="1073741848" astParent="000001EE53404FE0"/>
+    <token id="000001EE53404EC0" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="56" str=")" scope="000001EE5486AA70" link="000001EE53405FA0"/>
+    <token id="000001EE53405F40" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="107" column="57" str=";" scope="000001EE5486AA70"/>
+    <token id="000001EE53405520" file="../src/config/default/gfx/legato/generated/le_gen_harmony.c" linenr="108" column="1" str="}" scope="000001EE5486AA70" link="000001EE53405D00"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE5486AE30" type="Global">
+      <functionList>
+        <function id="000001EE534349A0" token="000001EE534032A0" tokenDef="000001EE533FD660" name="touchDownHandler" type="Function" access="Public" isStatic="true">
+          <arg nr="1" variable="000001EE53400660"/>
+        </function>
+        <function id="000001EE53434A40" token="000001EE53403660" tokenDef="000001EE533FE380" name="touchUpHandler" type="Function" access="Public" isStatic="true">
+          <arg nr="1" variable="000001EE534050A0"/>
+        </function>
+        <function id="000001EE534338C0" token="000001EE53405160" tokenDef="000001EE533FDC00" name="touchMoveHandler" type="Function" access="Public" isStatic="true">
+          <arg nr="1" variable="000001EE53404980"/>
+        </function>
+        <function id="000001EE53432600" token="000001EE533FFE80" tokenDef="000001EE533FFE80" name="Legato_Initialize" type="Function" access="Public"/>
+        <function id="000001EE534362A0" token="000001EE53401500" tokenDef="000001EE53401500" name="Legato_Tasks" type="Function" access="Public"/>
+      </functionList>
+      <varlist>
+        <var id="000001EE52D512F0"/>
+        <var id="000001EE52D53510"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE5486ACF0" type="Function" className="Legato_Initialize" bodyStart="000001EE533FEB00" bodyEnd="000001EE53401320" nestedIn="000001EE5486AE30" function="000001EE53432600">
+      <varlist>
+        <var id="000001EE52D54540"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE5486A7F0" type="Function" className="Legato_Tasks" bodyStart="000001EE53400EA0" bodyEnd="000001EE534033C0" nestedIn="000001EE5486AE30" function="000001EE534362A0"/>
+    <scope id="000001EE5486A430" type="Switch" bodyStart="000001EE53400420" bodyEnd="000001EE53403E40" nestedIn="000001EE5486A7F0"/>
+    <scope id="000001EE5486A070" type="Unconditional" bodyStart="000001EE53400C60" bodyEnd="000001EE53402040" nestedIn="000001EE5486A430"/>
+    <scope id="000001EE5486ABB0" type="Unconditional" bodyStart="000001EE53401F80" bodyEnd="000001EE53404440" nestedIn="000001EE5486A430"/>
+    <scope id="000001EE5486A2F0" type="Unconditional" bodyStart="000001EE53403120" bodyEnd="000001EE534036C0" nestedIn="000001EE5486A430"/>
+    <scope id="000001EE5486A570" type="Function" className="touchDownHandler" bodyStart="000001EE534041A0" bodyEnd="000001EE53403540" nestedIn="000001EE5486AE30" function="000001EE534349A0"/>
+    <scope id="000001EE5486A930" type="Function" className="touchUpHandler" bodyStart="000001EE534039C0" bodyEnd="000001EE534056A0" nestedIn="000001EE5486AE30" function="000001EE53434A40"/>
+    <scope id="000001EE5486AA70" type="Function" className="touchMoveHandler" bodyStart="000001EE53405D00" bodyEnd="000001EE53405520" nestedIn="000001EE5486AE30" function="000001EE534338C0"/>
+  </scopes>
+  <variables>
+    <var id="000001EE52D512F0" nameToken="000001EE533FDCC0" typeStartToken="000001EE533FD3C0" typeEndToken="000001EE533FD3C0" access="Global" scope="000001EE5486AE30" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D53510" nameToken="000001EE533FE140" typeStartToken="000001EE533FE0E0" typeEndToken="000001EE533FE0E0" access="Global" scope="000001EE5486AE30" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="true" isVolatile="false"/>
+    <var id="000001EE52D54540" nameToken="000001EE533FFFA0" typeStartToken="000001EE533FF340" typeEndToken="000001EE533FF340" access="Local" scope="000001EE5486ACF0" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53400660" nameToken="000001EE53404260" typeStartToken="000001EE53403FC0" typeEndToken="000001EE53404500" access="Argument" scope="000001EE5486A570" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53404980" nameToken="000001EE53405CA0" typeStartToken="000001EE53404B00" typeEndToken="000001EE534049E0" access="Argument" scope="000001EE5486AA70" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE534050A0" nameToken="000001EE53403D80" typeStartToken="000001EE53403840" typeEndToken="000001EE534040E0" access="Argument" scope="000001EE5486A930" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE5534EA20">
+      <value lifetime="000001EE533FEE60" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534EB40">
+      <value lifetime="000001EE533FFD00" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F260">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5534F840">
+      <value uninit="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5534EAC0">
+      <value lifetime="000001EE533FEFE0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F740">
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534EDA0">
+      <value lifetime="000001EE534006C0" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F600">
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534EF40">
+      <value lifetime="000001EE53400600" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534F5A0">
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534EA40">
+      <value lifetime="000001EE53400900" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534EDE0">
+      <value lifetime="000001EE53401380" lifetime-scope="Local" lifetime-kind="Address" bound="Point" possible="true" path="0"/>
+      <value intvalue="0" bound="Point" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5534ED80">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

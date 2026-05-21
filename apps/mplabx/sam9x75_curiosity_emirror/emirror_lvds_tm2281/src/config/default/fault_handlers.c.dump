@@ -1,0 +1,230 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/fault_handlers.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2019 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x *******************************************************************************/"/>
+    <tok fileIndex="0" linenr="23" column="1" str="#"/>
+    <tok fileIndex="0" linenr="23" column="2" str="include"/>
+    <tok fileIndex="0" linenr="23" column="10" str="&lt;stdint.h&gt;"/>
+    <tok fileIndex="0" linenr="24" column="1" str="#"/>
+    <tok fileIndex="0" linenr="24" column="2" str="include"/>
+    <tok fileIndex="0" linenr="24" column="10" str="&lt;stdbool.h&gt;"/>
+    <tok fileIndex="0" linenr="26" column="1" str="void"/>
+    <tok fileIndex="0" linenr="26" column="6" str="undefined_instruction_irq_handler"/>
+    <tok fileIndex="0" linenr="26" column="40" str="("/>
+    <tok fileIndex="0" linenr="26" column="41" str="void"/>
+    <tok fileIndex="0" linenr="26" column="45" str=")"/>
+    <tok fileIndex="0" linenr="26" column="46" str=";"/>
+    <tok fileIndex="0" linenr="27" column="1" str="void"/>
+    <tok fileIndex="0" linenr="27" column="6" str="software_interrupt_irq_handler"/>
+    <tok fileIndex="0" linenr="27" column="36" str="("/>
+    <tok fileIndex="0" linenr="27" column="37" str="void"/>
+    <tok fileIndex="0" linenr="27" column="41" str=")"/>
+    <tok fileIndex="0" linenr="27" column="42" str=";"/>
+    <tok fileIndex="0" linenr="28" column="1" str="void"/>
+    <tok fileIndex="0" linenr="28" column="6" str="data_abort_irq_handler"/>
+    <tok fileIndex="0" linenr="28" column="28" str="("/>
+    <tok fileIndex="0" linenr="28" column="29" str="void"/>
+    <tok fileIndex="0" linenr="28" column="33" str=")"/>
+    <tok fileIndex="0" linenr="28" column="34" str=";"/>
+    <tok fileIndex="0" linenr="29" column="1" str="void"/>
+    <tok fileIndex="0" linenr="29" column="6" str="prefetch_abort_irq_handler"/>
+    <tok fileIndex="0" linenr="29" column="32" str="("/>
+    <tok fileIndex="0" linenr="29" column="33" str="void"/>
+    <tok fileIndex="0" linenr="29" column="37" str=")"/>
+    <tok fileIndex="0" linenr="29" column="38" str=";"/>
+    <tok fileIndex="0" linenr="31" column="1" str="void"/>
+    <tok fileIndex="0" linenr="31" column="6" str="__attribute"/>
+    <tok fileIndex="0" linenr="31" column="17" str="("/>
+    <tok fileIndex="0" linenr="31" column="18" str="("/>
+    <tok fileIndex="0" linenr="31" column="19" str="weak"/>
+    <tok fileIndex="0" linenr="31" column="23" str=","/>
+    <tok fileIndex="0" linenr="31" column="25" str="noreturn"/>
+    <tok fileIndex="0" linenr="31" column="33" str=")"/>
+    <tok fileIndex="0" linenr="31" column="34" str=")"/>
+    <tok fileIndex="0" linenr="31" column="36" str="undefined_instruction_irq_handler"/>
+    <tok fileIndex="0" linenr="31" column="70" str="("/>
+    <tok fileIndex="0" linenr="31" column="71" str="void"/>
+    <tok fileIndex="0" linenr="31" column="75" str=")"/>
+    <tok fileIndex="0" linenr="32" column="1" str="{"/>
+    <tok fileIndex="0" linenr="33" column="5" str="while"/>
+    <tok fileIndex="0" linenr="33" column="10" str="("/>
+    <tok fileIndex="0" linenr="33" column="11" str="true"/>
+    <tok fileIndex="0" linenr="33" column="15" str=")"/>
+    <tok fileIndex="0" linenr="34" column="5" str="{"/>
+    <tok fileIndex="0" linenr="35" column="9" str="/* Spin forever */"/>
+    <tok fileIndex="0" linenr="36" column="5" str="}"/>
+    <tok fileIndex="0" linenr="37" column="1" str="}"/>
+    <tok fileIndex="0" linenr="39" column="1" str="void"/>
+    <tok fileIndex="0" linenr="39" column="6" str="__attribute"/>
+    <tok fileIndex="0" linenr="39" column="17" str="("/>
+    <tok fileIndex="0" linenr="39" column="18" str="("/>
+    <tok fileIndex="0" linenr="39" column="19" str="weak"/>
+    <tok fileIndex="0" linenr="39" column="23" str=","/>
+    <tok fileIndex="0" linenr="39" column="25" str="noreturn"/>
+    <tok fileIndex="0" linenr="39" column="33" str=")"/>
+    <tok fileIndex="0" linenr="39" column="34" str=")"/>
+    <tok fileIndex="0" linenr="39" column="36" str="software_interrupt_irq_handler"/>
+    <tok fileIndex="0" linenr="39" column="66" str="("/>
+    <tok fileIndex="0" linenr="39" column="67" str="void"/>
+    <tok fileIndex="0" linenr="39" column="71" str=")"/>
+    <tok fileIndex="0" linenr="40" column="1" str="{"/>
+    <tok fileIndex="0" linenr="41" column="5" str="while"/>
+    <tok fileIndex="0" linenr="41" column="10" str="("/>
+    <tok fileIndex="0" linenr="41" column="11" str="true"/>
+    <tok fileIndex="0" linenr="41" column="15" str=")"/>
+    <tok fileIndex="0" linenr="42" column="5" str="{"/>
+    <tok fileIndex="0" linenr="43" column="9" str="/* Spin forever */"/>
+    <tok fileIndex="0" linenr="44" column="5" str="}"/>
+    <tok fileIndex="0" linenr="45" column="1" str="}"/>
+    <tok fileIndex="0" linenr="47" column="1" str="void"/>
+    <tok fileIndex="0" linenr="47" column="6" str="__attribute"/>
+    <tok fileIndex="0" linenr="47" column="17" str="("/>
+    <tok fileIndex="0" linenr="47" column="18" str="("/>
+    <tok fileIndex="0" linenr="47" column="19" str="weak"/>
+    <tok fileIndex="0" linenr="47" column="23" str=","/>
+    <tok fileIndex="0" linenr="47" column="25" str="noreturn"/>
+    <tok fileIndex="0" linenr="47" column="33" str=")"/>
+    <tok fileIndex="0" linenr="47" column="34" str=")"/>
+    <tok fileIndex="0" linenr="47" column="36" str="data_abort_irq_handler"/>
+    <tok fileIndex="0" linenr="47" column="58" str="("/>
+    <tok fileIndex="0" linenr="47" column="59" str="void"/>
+    <tok fileIndex="0" linenr="47" column="63" str=")"/>
+    <tok fileIndex="0" linenr="48" column="1" str="{"/>
+    <tok fileIndex="0" linenr="49" column="5" str="while"/>
+    <tok fileIndex="0" linenr="49" column="10" str="("/>
+    <tok fileIndex="0" linenr="49" column="11" str="true"/>
+    <tok fileIndex="0" linenr="49" column="15" str=")"/>
+    <tok fileIndex="0" linenr="50" column="5" str="{"/>
+    <tok fileIndex="0" linenr="51" column="9" str="/* Spin forever */"/>
+    <tok fileIndex="0" linenr="52" column="5" str="}"/>
+    <tok fileIndex="0" linenr="53" column="1" str="}"/>
+    <tok fileIndex="0" linenr="55" column="1" str="void"/>
+    <tok fileIndex="0" linenr="55" column="6" str="__attribute"/>
+    <tok fileIndex="0" linenr="55" column="17" str="("/>
+    <tok fileIndex="0" linenr="55" column="18" str="("/>
+    <tok fileIndex="0" linenr="55" column="19" str="weak"/>
+    <tok fileIndex="0" linenr="55" column="23" str=","/>
+    <tok fileIndex="0" linenr="55" column="25" str="noreturn"/>
+    <tok fileIndex="0" linenr="55" column="33" str=")"/>
+    <tok fileIndex="0" linenr="55" column="34" str=")"/>
+    <tok fileIndex="0" linenr="55" column="36" str="prefetch_abort_irq_handler"/>
+    <tok fileIndex="0" linenr="55" column="62" str="("/>
+    <tok fileIndex="0" linenr="55" column="63" str="void"/>
+    <tok fileIndex="0" linenr="55" column="67" str=")"/>
+    <tok fileIndex="0" linenr="56" column="1" str="{"/>
+    <tok fileIndex="0" linenr="57" column="5" str="while"/>
+    <tok fileIndex="0" linenr="57" column="10" str="("/>
+    <tok fileIndex="0" linenr="57" column="11" str="true"/>
+    <tok fileIndex="0" linenr="57" column="15" str=")"/>
+    <tok fileIndex="0" linenr="58" column="5" str="{"/>
+    <tok fileIndex="0" linenr="59" column="9" str="/* Spin forever */"/>
+    <tok fileIndex="0" linenr="60" column="5" str="}"/>
+    <tok fileIndex="0" linenr="61" column="1" str="}"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/fault_handlers.c" linenr="23" str="#include &lt;stdint.h&gt;"/>
+    <directive file="../src/config/default/fault_handlers.c" linenr="24" str="#include &lt;stdbool.h&gt;"/>
+  </directivelist>
+  <tokenlist>
+    <token id="000001EE52EF3040" file="../src/config/default/fault_handlers.c" linenr="26" column="1" str="void" scope="000001EE52FFE7B0" type="name"/>
+    <token id="000001EE52EF3880" file="../src/config/default/fault_handlers.c" linenr="26" column="6" str="undefined_instruction_irq_handler" scope="000001EE52FFE7B0" type="name" function="000001EE530D8C80"/>
+    <token id="000001EE52EF2AA0" file="../src/config/default/fault_handlers.c" linenr="26" column="40" str="(" scope="000001EE52FFE7B0" isRemovedVoidParameter="true" link="000001EE52EF2EC0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EF2EC0" file="../src/config/default/fault_handlers.c" linenr="26" column="45" str=")" scope="000001EE52FFE7B0" link="000001EE52EF2AA0"/>
+    <token id="000001EE52EF2E00" file="../src/config/default/fault_handlers.c" linenr="26" column="46" str=";" scope="000001EE52FFE7B0"/>
+    <token id="000001EE52EF2A40" file="../src/config/default/fault_handlers.c" linenr="27" column="1" str="void" scope="000001EE52FFE7B0" type="name"/>
+    <token id="000001EE52EF2DA0" file="../src/config/default/fault_handlers.c" linenr="27" column="6" str="software_interrupt_irq_handler" scope="000001EE52FFE7B0" type="name" function="000001EE530D8D20"/>
+    <token id="000001EE52EF3220" file="../src/config/default/fault_handlers.c" linenr="27" column="36" str="(" scope="000001EE52FFE7B0" isRemovedVoidParameter="true" link="000001EE52EF3A00" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EF3A00" file="../src/config/default/fault_handlers.c" linenr="27" column="41" str=")" scope="000001EE52FFE7B0" link="000001EE52EF3220"/>
+    <token id="000001EE52EF32E0" file="../src/config/default/fault_handlers.c" linenr="27" column="42" str=";" scope="000001EE52FFE7B0"/>
+    <token id="000001EE52EF3340" file="../src/config/default/fault_handlers.c" linenr="28" column="1" str="void" scope="000001EE52FFE7B0" type="name"/>
+    <token id="000001EE52EF30A0" file="../src/config/default/fault_handlers.c" linenr="28" column="6" str="data_abort_irq_handler" scope="000001EE52FFE7B0" type="name" function="000001EE530D9180"/>
+    <token id="000001EE52EF31C0" file="../src/config/default/fault_handlers.c" linenr="28" column="28" str="(" scope="000001EE52FFE7B0" isRemovedVoidParameter="true" link="000001EE52EF3FA0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EF3FA0" file="../src/config/default/fault_handlers.c" linenr="28" column="33" str=")" scope="000001EE52FFE7B0" link="000001EE52EF31C0"/>
+    <token id="000001EE52EF4000" file="../src/config/default/fault_handlers.c" linenr="28" column="34" str=";" scope="000001EE52FFE7B0"/>
+    <token id="000001EE52EF3160" file="../src/config/default/fault_handlers.c" linenr="29" column="1" str="void" scope="000001EE52FFE7B0" type="name"/>
+    <token id="000001EE52EF33A0" file="../src/config/default/fault_handlers.c" linenr="29" column="6" str="prefetch_abort_irq_handler" scope="000001EE52FFE7B0" type="name" function="000001EE530D8F00"/>
+    <token id="000001EE52EF2B00" file="../src/config/default/fault_handlers.c" linenr="29" column="32" str="(" scope="000001EE52FFE7B0" isRemovedVoidParameter="true" link="000001EE52EF3820" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EF3820" file="../src/config/default/fault_handlers.c" linenr="29" column="37" str=")" scope="000001EE52FFE7B0" link="000001EE52EF2B00"/>
+    <token id="000001EE52EF3940" file="../src/config/default/fault_handlers.c" linenr="29" column="38" str=";" scope="000001EE52FFE7B0"/>
+    <token id="000001EE52EF2C20" file="../src/config/default/fault_handlers.c" linenr="31" column="1" str="void" scope="000001EE52FFE7B0" type="name"/>
+    <token id="000001EE52EF3400" file="../src/config/default/fault_handlers.c" linenr="31" column="36" str="undefined_instruction_irq_handler" scope="000001EE52FFE7B0" type="name" function="000001EE530D8C80"/>
+    <token id="000001EE52EF34C0" file="../src/config/default/fault_handlers.c" linenr="31" column="70" str="(" scope="000001EE52FFE7B0" isRemovedVoidParameter="true" link="000001EE52EF4060" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EF4060" file="../src/config/default/fault_handlers.c" linenr="31" column="75" str=")" scope="000001EE52FFE7B0" link="000001EE52EF34C0"/>
+    <token id="000001EE52EF3AC0" file="../src/config/default/fault_handlers.c" linenr="32" column="1" str="{" scope="000001EE52FFD9F0" link="000001EE52EF35E0"/>
+    <token id="000001EE52EF2F80" file="../src/config/default/fault_handlers.c" linenr="33" column="5" str="while" scope="000001EE52FFD9F0" type="name" astParent="000001EE52EF2920"/>
+    <token id="000001EE52EF2920" file="../src/config/default/fault_handlers.c" linenr="33" column="10" str="(" scope="000001EE52FFD9F0" link="000001EE52EF2CE0" exprId="1073741825" astOperand1="000001EE52EF2F80" astOperand2="000001EE52EF2980"/>
+    <token id="000001EE52EF2980" file="../src/config/default/fault_handlers.c" linenr="33" column="11" str="true" scope="000001EE52FFD9F0" type="name" astParent="000001EE52EF2920" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EF2CE0" file="../src/config/default/fault_handlers.c" linenr="33" column="15" str=")" scope="000001EE52FFD9F0" link="000001EE52EF2920"/>
+    <token id="000001EE52EF3BE0" file="../src/config/default/fault_handlers.c" linenr="34" column="5" str="{" scope="000001EE52FFDC70" link="000001EE52EF2E60"/>
+    <token id="000001EE52EF2E60" file="../src/config/default/fault_handlers.c" linenr="36" column="5" str="}" scope="000001EE52FFDC70" link="000001EE52EF3BE0"/>
+    <token id="000001EE52EF35E0" file="../src/config/default/fault_handlers.c" linenr="37" column="1" str="}" scope="000001EE52FFD9F0" link="000001EE52EF3AC0"/>
+    <token id="000001EE52EF3700" file="../src/config/default/fault_handlers.c" linenr="39" column="1" str="void" scope="000001EE52FFE7B0" type="name"/>
+    <token id="000001EE52EF3520" file="../src/config/default/fault_handlers.c" linenr="39" column="36" str="software_interrupt_irq_handler" scope="000001EE52FFE7B0" type="name" function="000001EE530D8D20"/>
+    <token id="000001EE52EF3DC0" file="../src/config/default/fault_handlers.c" linenr="39" column="66" str="(" scope="000001EE52FFE7B0" isRemovedVoidParameter="true" link="000001EE52EF3EE0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EF3EE0" file="../src/config/default/fault_handlers.c" linenr="39" column="71" str=")" scope="000001EE52FFE7B0" link="000001EE52EF3DC0"/>
+    <token id="000001EE52EF5380" file="../src/config/default/fault_handlers.c" linenr="40" column="1" str="{" scope="000001EE52FFDDB0" link="000001EE52EF4840"/>
+    <token id="000001EE52EF4CC0" file="../src/config/default/fault_handlers.c" linenr="41" column="5" str="while" scope="000001EE52FFDDB0" type="name" astParent="000001EE52EF53E0"/>
+    <token id="000001EE52EF53E0" file="../src/config/default/fault_handlers.c" linenr="41" column="10" str="(" scope="000001EE52FFDDB0" link="000001EE52EF46C0" exprId="1073741826" astOperand1="000001EE52EF4CC0" astOperand2="000001EE52EF4240"/>
+    <token id="000001EE52EF4240" file="../src/config/default/fault_handlers.c" linenr="41" column="11" str="true" scope="000001EE52FFDDB0" type="name" astParent="000001EE52EF53E0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EF46C0" file="../src/config/default/fault_handlers.c" linenr="41" column="15" str=")" scope="000001EE52FFDDB0" link="000001EE52EF53E0"/>
+    <token id="000001EE52EF4780" file="../src/config/default/fault_handlers.c" linenr="42" column="5" str="{" scope="000001EE52FFDEF0" link="000001EE52EF56E0"/>
+    <token id="000001EE52EF56E0" file="../src/config/default/fault_handlers.c" linenr="44" column="5" str="}" scope="000001EE52FFDEF0" link="000001EE52EF4780"/>
+    <token id="000001EE52EF4840" file="../src/config/default/fault_handlers.c" linenr="45" column="1" str="}" scope="000001EE52FFDDB0" link="000001EE52EF5380"/>
+    <token id="000001EE52EF4AE0" file="../src/config/default/fault_handlers.c" linenr="47" column="1" str="void" scope="000001EE52FFE7B0" type="name"/>
+    <token id="000001EE52EF4EA0" file="../src/config/default/fault_handlers.c" linenr="47" column="36" str="data_abort_irq_handler" scope="000001EE52FFE7B0" type="name" function="000001EE530D9180"/>
+    <token id="000001EE52EE70A0" file="../src/config/default/fault_handlers.c" linenr="47" column="58" str="(" scope="000001EE52FFE7B0" isRemovedVoidParameter="true" link="000001EE52EE6D40" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EE6D40" file="../src/config/default/fault_handlers.c" linenr="47" column="63" str=")" scope="000001EE52FFE7B0" link="000001EE52EE70A0"/>
+    <token id="000001EE52EE7160" file="../src/config/default/fault_handlers.c" linenr="48" column="1" str="{" scope="000001EE52FFDB30" link="000001EE52EE8DE0"/>
+    <token id="000001EE52EE83C0" file="../src/config/default/fault_handlers.c" linenr="49" column="5" str="while" scope="000001EE52FFDB30" type="name" astParent="000001EE52EE8840"/>
+    <token id="000001EE52EE8840" file="../src/config/default/fault_handlers.c" linenr="49" column="10" str="(" scope="000001EE52FFDB30" link="000001EE52EE86C0" exprId="1073741827" astOperand1="000001EE52EE83C0" astOperand2="000001EE52EE9740"/>
+    <token id="000001EE52EE9740" file="../src/config/default/fault_handlers.c" linenr="49" column="11" str="true" scope="000001EE52FFDB30" type="name" astParent="000001EE52EE8840" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EE86C0" file="../src/config/default/fault_handlers.c" linenr="49" column="15" str=")" scope="000001EE52FFDB30" link="000001EE52EE8840"/>
+    <token id="000001EE52EE97A0" file="../src/config/default/fault_handlers.c" linenr="50" column="5" str="{" scope="000001EE52FFE030" link="000001EE52EE9200"/>
+    <token id="000001EE52EE9200" file="../src/config/default/fault_handlers.c" linenr="52" column="5" str="}" scope="000001EE52FFE030" link="000001EE52EE97A0"/>
+    <token id="000001EE52EE8DE0" file="../src/config/default/fault_handlers.c" linenr="53" column="1" str="}" scope="000001EE52FFDB30" link="000001EE52EE7160"/>
+    <token id="000001EE52EE82A0" file="../src/config/default/fault_handlers.c" linenr="55" column="1" str="void" scope="000001EE52FFE7B0" type="name"/>
+    <token id="000001EE52EE8B40" file="../src/config/default/fault_handlers.c" linenr="55" column="36" str="prefetch_abort_irq_handler" scope="000001EE52FFE7B0" type="name" function="000001EE530D8F00"/>
+    <token id="000001EE52EE81E0" file="../src/config/default/fault_handlers.c" linenr="55" column="62" str="(" scope="000001EE52FFE7B0" isRemovedVoidParameter="true" link="000001EE52EE8660" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EE8660" file="../src/config/default/fault_handlers.c" linenr="55" column="67" str=")" scope="000001EE52FFE7B0" link="000001EE52EE81E0"/>
+    <token id="000001EE52EE8A80" file="../src/config/default/fault_handlers.c" linenr="56" column="1" str="{" scope="000001EE52FFE170" link="000001EE52EE95C0"/>
+    <token id="000001EE52EE88A0" file="../src/config/default/fault_handlers.c" linenr="57" column="5" str="while" scope="000001EE52FFE170" type="name" astParent="000001EE52EE8EA0"/>
+    <token id="000001EE52EE8EA0" file="../src/config/default/fault_handlers.c" linenr="57" column="10" str="(" scope="000001EE52FFE170" link="000001EE52EE8BA0" exprId="1073741828" astOperand1="000001EE52EE88A0" astOperand2="000001EE52EE90E0"/>
+    <token id="000001EE52EE90E0" file="../src/config/default/fault_handlers.c" linenr="57" column="11" str="true" scope="000001EE52FFE170" type="name" astParent="000001EE52EE8EA0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EE8BA0" file="../src/config/default/fault_handlers.c" linenr="57" column="15" str=")" scope="000001EE52FFE170" link="000001EE52EE8EA0"/>
+    <token id="000001EE52EE93E0" file="../src/config/default/fault_handlers.c" linenr="58" column="5" str="{" scope="000001EE52FFE2B0" link="000001EE52EE8CC0"/>
+    <token id="000001EE52EE8CC0" file="../src/config/default/fault_handlers.c" linenr="60" column="5" str="}" scope="000001EE52FFE2B0" link="000001EE52EE93E0"/>
+    <token id="000001EE52EE95C0" file="../src/config/default/fault_handlers.c" linenr="61" column="1" str="}" scope="000001EE52FFE170" link="000001EE52EE8A80"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52FFE7B0" type="Global">
+      <functionList>
+        <function id="000001EE530D8C80" token="000001EE52EF3400" tokenDef="000001EE52EF3880" name="undefined_instruction_irq_handler" type="Function" access="Public"/>
+        <function id="000001EE530D8D20" token="000001EE52EF3520" tokenDef="000001EE52EF2DA0" name="software_interrupt_irq_handler" type="Function" access="Public"/>
+        <function id="000001EE530D9180" token="000001EE52EF4EA0" tokenDef="000001EE52EF30A0" name="data_abort_irq_handler" type="Function" access="Public"/>
+        <function id="000001EE530D8F00" token="000001EE52EE8B40" tokenDef="000001EE52EF33A0" name="prefetch_abort_irq_handler" type="Function" access="Public"/>
+      </functionList>
+    </scope>
+    <scope id="000001EE52FFD9F0" type="Function" className="undefined_instruction_irq_handler" bodyStart="000001EE52EF3AC0" bodyEnd="000001EE52EF35E0" nestedIn="000001EE52FFE7B0" function="000001EE530D8C80"/>
+    <scope id="000001EE52FFDC70" type="While" bodyStart="000001EE52EF3BE0" bodyEnd="000001EE52EF2E60" nestedIn="000001EE52FFD9F0"/>
+    <scope id="000001EE52FFDDB0" type="Function" className="software_interrupt_irq_handler" bodyStart="000001EE52EF5380" bodyEnd="000001EE52EF4840" nestedIn="000001EE52FFE7B0" function="000001EE530D8D20"/>
+    <scope id="000001EE52FFDEF0" type="While" bodyStart="000001EE52EF4780" bodyEnd="000001EE52EF56E0" nestedIn="000001EE52FFDDB0"/>
+    <scope id="000001EE52FFDB30" type="Function" className="data_abort_irq_handler" bodyStart="000001EE52EE7160" bodyEnd="000001EE52EE8DE0" nestedIn="000001EE52FFE7B0" function="000001EE530D9180"/>
+    <scope id="000001EE52FFE030" type="While" bodyStart="000001EE52EE97A0" bodyEnd="000001EE52EE9200" nestedIn="000001EE52FFDB30"/>
+    <scope id="000001EE52FFE170" type="Function" className="prefetch_abort_irq_handler" bodyStart="000001EE52EE8A80" bodyEnd="000001EE52EE95C0" nestedIn="000001EE52FFE7B0" function="000001EE530D8F00"/>
+    <scope id="000001EE52FFE2B0" type="While" bodyStart="000001EE52EE93E0" bodyEnd="000001EE52EE8CC0" nestedIn="000001EE52FFE170"/>
+  </scopes>
+  <variables>
+  </variables>
+  <valueflow>
+  </valueflow>
+</dump>
+</dumps>

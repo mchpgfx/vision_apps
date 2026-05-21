@@ -1,0 +1,964 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/memory/legato_variableheap.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="23" column="1" str="/** \file legato_variableheap.hx * @brief Variable heap functions and definitions.x *x * @details Internal library use onlyx */"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="29" column="9" str="LEGATO_VARIABLEHEAP_H"/>
+    <tok fileIndex="0" linenr="30" column="1" str="#"/>
+    <tok fileIndex="0" linenr="30" column="2" str="define"/>
+    <tok fileIndex="0" linenr="30" column="9" str="LEGATO_VARIABLEHEAP_H"/>
+    <tok fileIndex="0" linenr="32" column="1" str="#"/>
+    <tok fileIndex="0" linenr="32" column="2" str="include"/>
+    <tok fileIndex="0" linenr="32" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="34" column="1" str="#"/>
+    <tok fileIndex="0" linenr="34" column="2" str="if"/>
+    <tok fileIndex="0" linenr="34" column="5" str="LE_MEMORY_MANAGER_ENABLE"/>
+    <tok fileIndex="0" linenr="34" column="30" str="=="/>
+    <tok fileIndex="0" linenr="34" column="33" str="1"/>
+    <tok fileIndex="0" linenr="36" column="1" str="#"/>
+    <tok fileIndex="0" linenr="36" column="2" str="if"/>
+    <tok fileIndex="0" linenr="36" column="5" str="LE_USE_DEBUG_ALLOCATOR"/>
+    <tok fileIndex="0" linenr="36" column="28" str="=="/>
+    <tok fileIndex="0" linenr="36" column="31" str="1"/>
+    <tok fileIndex="0" linenr="37" column="1" str="#"/>
+    <tok fileIndex="0" linenr="37" column="2" str="define"/>
+    <tok fileIndex="0" linenr="37" column="9" str="LE_VHEAP_ALLOC"/>
+    <tok fileIndex="0" linenr="37" column="23" str="("/>
+    <tok fileIndex="0" linenr="37" column="24" str="heap"/>
+    <tok fileIndex="0" linenr="37" column="28" str=","/>
+    <tok fileIndex="0" linenr="37" column="30" str="size"/>
+    <tok fileIndex="0" linenr="37" column="34" str=")"/>
+    <tok fileIndex="0" linenr="37" column="36" str="leVariableHeap_Alloc"/>
+    <tok fileIndex="0" linenr="37" column="56" str="("/>
+    <tok fileIndex="0" linenr="37" column="57" str="heap"/>
+    <tok fileIndex="0" linenr="37" column="61" str=","/>
+    <tok fileIndex="0" linenr="37" column="63" str="size"/>
+    <tok fileIndex="0" linenr="37" column="67" str=","/>
+    <tok fileIndex="0" linenr="37" column="69" str="__LINE__"/>
+    <tok fileIndex="0" linenr="37" column="77" str=","/>
+    <tok fileIndex="0" linenr="37" column="79" str="__FUNCTION__"/>
+    <tok fileIndex="0" linenr="37" column="91" str=","/>
+    <tok fileIndex="0" linenr="37" column="93" str="__FILE__"/>
+    <tok fileIndex="0" linenr="37" column="101" str=")"/>
+    <tok fileIndex="0" linenr="38" column="1" str="#"/>
+    <tok fileIndex="0" linenr="38" column="2" str="define"/>
+    <tok fileIndex="0" linenr="38" column="9" str="LE_VHEAP_REALLOC"/>
+    <tok fileIndex="0" linenr="38" column="25" str="("/>
+    <tok fileIndex="0" linenr="38" column="26" str="heap"/>
+    <tok fileIndex="0" linenr="38" column="30" str=","/>
+    <tok fileIndex="0" linenr="38" column="32" str="ptr"/>
+    <tok fileIndex="0" linenr="38" column="35" str=","/>
+    <tok fileIndex="0" linenr="38" column="37" str="size"/>
+    <tok fileIndex="0" linenr="38" column="41" str=")"/>
+    <tok fileIndex="0" linenr="38" column="43" str="leVariableHeap_Realloc"/>
+    <tok fileIndex="0" linenr="38" column="65" str="("/>
+    <tok fileIndex="0" linenr="38" column="66" str="heap"/>
+    <tok fileIndex="0" linenr="38" column="70" str=","/>
+    <tok fileIndex="0" linenr="38" column="72" str="ptr"/>
+    <tok fileIndex="0" linenr="38" column="75" str=","/>
+    <tok fileIndex="0" linenr="38" column="77" str="size"/>
+    <tok fileIndex="0" linenr="38" column="81" str=","/>
+    <tok fileIndex="0" linenr="38" column="83" str="__LINE__"/>
+    <tok fileIndex="0" linenr="38" column="91" str=","/>
+    <tok fileIndex="0" linenr="38" column="93" str="__FUNCTION__"/>
+    <tok fileIndex="0" linenr="38" column="105" str=","/>
+    <tok fileIndex="0" linenr="38" column="107" str="__FILE__"/>
+    <tok fileIndex="0" linenr="38" column="115" str=")"/>
+    <tok fileIndex="0" linenr="39" column="1" str="#"/>
+    <tok fileIndex="0" linenr="39" column="2" str="else"/>
+    <tok fileIndex="0" linenr="40" column="1" str="#"/>
+    <tok fileIndex="0" linenr="40" column="2" str="define"/>
+    <tok fileIndex="0" linenr="40" column="9" str="LE_VHEAP_ALLOC"/>
+    <tok fileIndex="0" linenr="40" column="23" str="("/>
+    <tok fileIndex="0" linenr="40" column="24" str="heap"/>
+    <tok fileIndex="0" linenr="40" column="28" str=","/>
+    <tok fileIndex="0" linenr="40" column="30" str="size"/>
+    <tok fileIndex="0" linenr="40" column="34" str=")"/>
+    <tok fileIndex="0" linenr="40" column="36" str="leVariableHeap_Alloc"/>
+    <tok fileIndex="0" linenr="40" column="56" str="("/>
+    <tok fileIndex="0" linenr="40" column="57" str="heap"/>
+    <tok fileIndex="0" linenr="40" column="61" str=","/>
+    <tok fileIndex="0" linenr="40" column="63" str="size"/>
+    <tok fileIndex="0" linenr="40" column="67" str=")"/>
+    <tok fileIndex="0" linenr="41" column="1" str="#"/>
+    <tok fileIndex="0" linenr="41" column="2" str="define"/>
+    <tok fileIndex="0" linenr="41" column="9" str="LE_VHEAP_REALLOC"/>
+    <tok fileIndex="0" linenr="41" column="25" str="("/>
+    <tok fileIndex="0" linenr="41" column="26" str="heap"/>
+    <tok fileIndex="0" linenr="41" column="30" str=","/>
+    <tok fileIndex="0" linenr="41" column="32" str="ptr"/>
+    <tok fileIndex="0" linenr="41" column="35" str=","/>
+    <tok fileIndex="0" linenr="41" column="37" str="size"/>
+    <tok fileIndex="0" linenr="41" column="41" str=")"/>
+    <tok fileIndex="0" linenr="41" column="43" str="leVariableHeap_Realloc"/>
+    <tok fileIndex="0" linenr="41" column="65" str="("/>
+    <tok fileIndex="0" linenr="41" column="66" str="ptr"/>
+    <tok fileIndex="0" linenr="41" column="69" str=","/>
+    <tok fileIndex="0" linenr="41" column="71" str="size"/>
+    <tok fileIndex="0" linenr="41" column="75" str=")"/>
+    <tok fileIndex="0" linenr="42" column="1" str="#"/>
+    <tok fileIndex="0" linenr="42" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="44" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="45" column="1" str="/* Structure:x    struct leVariableHeapxx  Summary:x    Defines a variable heap object.  A variable heap is an allocator isx    capable of allocating blocks of a variable size.  This heap is flexiblex    in capability but suffers from fragmentation and possibly slower allocationx    times than a fixed heap.  Good for larger allocation sizes.xx    leBool initialized - indicates whether the heap has been properly initializedx    size_t size - the overall size of the heapx    size_t used - the amount of space the heap is currently usingx    size_t maxUsage - the highest amount of usage the heap has seenx    void* data - pointer to the heap datax    void* allocList - a linked list of allocation data blocksx    void* freeList - a linked list of free data blocksx    size_t allocBlockCount - the number of blocks currently allocatedx    size_t freeBlockCount - the number of blocks in the free listx*/"/>
+    <tok fileIndex="0" linenr="64" column="1" str="/**x * @brief This struct represents a variable heap.x * @details A variable heap is an allocator is capable of allocating blocksx * of a variable size.  This heap is flexible in capability but suffers fromx * fragmentation and possibly slower allocation times than a fixed heap.  Goodx * for larger allocation sizes.x */"/>
+    <tok fileIndex="0" linenr="71" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="71" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="71" column="16" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="72" column="1" str="{"/>
+    <tok fileIndex="0" linenr="73" column="5" str="leBool"/>
+    <tok fileIndex="0" linenr="73" column="12" str="initialized"/>
+    <tok fileIndex="0" linenr="73" column="23" str=";"/>
+    <tok fileIndex="0" linenr="74" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="74" column="12" str="size"/>
+    <tok fileIndex="0" linenr="74" column="16" str=";"/>
+    <tok fileIndex="0" linenr="75" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="75" column="12" str="used"/>
+    <tok fileIndex="0" linenr="75" column="16" str=";"/>
+    <tok fileIndex="0" linenr="76" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="76" column="12" str="maxUsage"/>
+    <tok fileIndex="0" linenr="76" column="20" str=";"/>
+    <tok fileIndex="0" linenr="78" column="5" str="void"/>
+    <tok fileIndex="0" linenr="78" column="9" str="*"/>
+    <tok fileIndex="0" linenr="78" column="11" str="data"/>
+    <tok fileIndex="0" linenr="78" column="15" str=";"/>
+    <tok fileIndex="0" linenr="80" column="5" str="void"/>
+    <tok fileIndex="0" linenr="80" column="9" str="*"/>
+    <tok fileIndex="0" linenr="80" column="11" str="allocList"/>
+    <tok fileIndex="0" linenr="80" column="20" str=";"/>
+    <tok fileIndex="0" linenr="81" column="5" str="void"/>
+    <tok fileIndex="0" linenr="81" column="9" str="*"/>
+    <tok fileIndex="0" linenr="81" column="11" str="freeList"/>
+    <tok fileIndex="0" linenr="81" column="19" str=";"/>
+    <tok fileIndex="0" linenr="83" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="83" column="12" str="allocBlockCount"/>
+    <tok fileIndex="0" linenr="83" column="27" str=";"/>
+    <tok fileIndex="0" linenr="84" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="84" column="12" str="freeBlockCount"/>
+    <tok fileIndex="0" linenr="84" column="26" str=";"/>
+    <tok fileIndex="0" linenr="85" column="1" str="}"/>
+    <tok fileIndex="0" linenr="85" column="3" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="85" column="17" str=";"/>
+    <tok fileIndex="0" linenr="87" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="88" column="1" str="/**x * @brief Initialize Heap.x * @details .x * @codex * leVariableHeap* heap;x * void* data;x * size_t size;x * leResult res = leVariableHeap_Init(heap, data, size);x * @endcodex * @param heap the pointer to the heap objectx * @param size the size of the heap in bytesx * @param data pointer to the data buffer to use for the heap.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="102" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="102" column="10" str="leVariableHeap_Init"/>
+    <tok fileIndex="0" linenr="102" column="29" str="("/>
+    <tok fileIndex="0" linenr="102" column="30" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="102" column="44" str="*"/>
+    <tok fileIndex="0" linenr="102" column="46" str="heap"/>
+    <tok fileIndex="0" linenr="102" column="50" str=","/>
+    <tok fileIndex="0" linenr="103" column="30" str="void"/>
+    <tok fileIndex="0" linenr="103" column="34" str="*"/>
+    <tok fileIndex="0" linenr="103" column="36" str="data"/>
+    <tok fileIndex="0" linenr="103" column="40" str=","/>
+    <tok fileIndex="0" linenr="104" column="30" str="size_t"/>
+    <tok fileIndex="0" linenr="104" column="37" str="size"/>
+    <tok fileIndex="0" linenr="104" column="41" str=")"/>
+    <tok fileIndex="0" linenr="104" column="42" str=";"/>
+    <tok fileIndex="0" linenr="106" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="107" column="1" str="/**x * @brief Destory Heap.x * @details .x * @codex * leVariableHeap* heap;x * leVariableHeap_Destroy(heap);x * @param heap pointer to the heap objectx * @endcodex * @return void.x */"/>
+    <tok fileIndex="0" linenr="117" column="1" str="void"/>
+    <tok fileIndex="0" linenr="117" column="6" str="leVariableHeap_Destroy"/>
+    <tok fileIndex="0" linenr="117" column="28" str="("/>
+    <tok fileIndex="0" linenr="117" column="29" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="117" column="43" str="*"/>
+    <tok fileIndex="0" linenr="117" column="45" str="heap"/>
+    <tok fileIndex="0" linenr="117" column="49" str=")"/>
+    <tok fileIndex="0" linenr="117" column="50" str=";"/>
+    <tok fileIndex="0" linenr="119" column="1" str="#"/>
+    <tok fileIndex="0" linenr="119" column="2" str="if"/>
+    <tok fileIndex="0" linenr="119" column="5" str="LE_USE_DEBUG_ALLOCATOR"/>
+    <tok fileIndex="0" linenr="119" column="28" str="=="/>
+    <tok fileIndex="0" linenr="119" column="31" str="1"/>
+    <tok fileIndex="0" linenr="120" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="121" column="1" str="/* Function:x    void* leVariableHeap_Alloc(leVariableHeap* heap,x                               size_t size,x                               size_t lineNum,x                               const char* funcName,x                               const char* fileName)xx  Summary:x    Allocates a block from a variable heap.xx  Description:x    Allocates a block from a variable heap.  This is the debug version of thisx    function and requires additional parameters.xx    Use the LE_MALLOC macro to automatically differentiate betweenx    this function and its non-debug counterpart.xx  Parameters:x    leVariableHeap* heap - pointer to the heap objectx    size_t size - the sizex    size_t lineNum - the file line number where this allocation occuredx    const char* funcName - the function name where this allocation occuredx    const char* fileName - the file name where this allocation occuredxx  Returns:x    leResultx*/"/>
+    <tok fileIndex="0" linenr="148" column="1" str="void"/>
+    <tok fileIndex="0" linenr="148" column="5" str="*"/>
+    <tok fileIndex="0" linenr="148" column="7" str="leVariableHeap_Alloc"/>
+    <tok fileIndex="0" linenr="148" column="27" str="("/>
+    <tok fileIndex="0" linenr="148" column="28" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="148" column="42" str="*"/>
+    <tok fileIndex="0" linenr="148" column="44" str="heap"/>
+    <tok fileIndex="0" linenr="148" column="48" str=","/>
+    <tok fileIndex="0" linenr="149" column="28" str="size_t"/>
+    <tok fileIndex="0" linenr="149" column="35" str="size"/>
+    <tok fileIndex="0" linenr="149" column="39" str=","/>
+    <tok fileIndex="0" linenr="150" column="28" str="size_t"/>
+    <tok fileIndex="0" linenr="150" column="35" str="lineNum"/>
+    <tok fileIndex="0" linenr="150" column="42" str=","/>
+    <tok fileIndex="0" linenr="151" column="28" str="const"/>
+    <tok fileIndex="0" linenr="151" column="34" str="char"/>
+    <tok fileIndex="0" linenr="151" column="38" str="*"/>
+    <tok fileIndex="0" linenr="151" column="40" str="funcName"/>
+    <tok fileIndex="0" linenr="151" column="48" str=","/>
+    <tok fileIndex="0" linenr="152" column="28" str="const"/>
+    <tok fileIndex="0" linenr="152" column="34" str="char"/>
+    <tok fileIndex="0" linenr="152" column="38" str="*"/>
+    <tok fileIndex="0" linenr="152" column="40" str="fileName"/>
+    <tok fileIndex="0" linenr="152" column="48" str=")"/>
+    <tok fileIndex="0" linenr="152" column="49" str=";"/>
+    <tok fileIndex="0" linenr="153" column="1" str="#"/>
+    <tok fileIndex="0" linenr="153" column="2" str="else"/>
+    <tok fileIndex="0" linenr="154" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="155" column="1" str="/**x * @brief Allocate a block.x * @details Allocates a block from a variable heap.x * @codex * leVariableHeap* heap;x * void* block = leVariableHeap_Alloc(heap, size);x * @param heap pointer to the heap objectx * @param size the size of block to allocatex * @endcodex * @return void pointer.x */"/>
+    <tok fileIndex="0" linenr="166" column="1" str="void"/>
+    <tok fileIndex="0" linenr="166" column="5" str="*"/>
+    <tok fileIndex="0" linenr="166" column="7" str="leVariableHeap_Alloc"/>
+    <tok fileIndex="0" linenr="166" column="27" str="("/>
+    <tok fileIndex="0" linenr="166" column="28" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="166" column="42" str="*"/>
+    <tok fileIndex="0" linenr="166" column="44" str="heap"/>
+    <tok fileIndex="0" linenr="166" column="48" str=","/>
+    <tok fileIndex="0" linenr="167" column="28" str="size_t"/>
+    <tok fileIndex="0" linenr="167" column="35" str="size"/>
+    <tok fileIndex="0" linenr="167" column="39" str=")"/>
+    <tok fileIndex="0" linenr="167" column="40" str=";"/>
+    <tok fileIndex="0" linenr="168" column="1" str="#"/>
+    <tok fileIndex="0" linenr="168" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="170" column="1" str="#"/>
+    <tok fileIndex="0" linenr="170" column="2" str="if"/>
+    <tok fileIndex="0" linenr="170" column="5" str="LE_USE_DEBUG_ALLOCATOR"/>
+    <tok fileIndex="0" linenr="170" column="28" str="=="/>
+    <tok fileIndex="0" linenr="170" column="31" str="1"/>
+    <tok fileIndex="0" linenr="171" column="1" str="/** * @brief Reallocate a block. * @details Reallocates a block from a variable heap. * @code * leVariableHeap* heap; * void* ptr = leVariableHeap_Realloc(heap, ptr, size, lineNum, funcName, fileName); * @param heap pointer to the heap object * @param ptr the address to reallocate * @param size the size of block to allocate * @param lineNum the file line number of the caller * @param funcName the function name of the caller * @param fileName the file name of the caller * @endcode * @return void pointer. */"/>
+    <tok fileIndex="0" linenr="186" column="1" str="void"/>
+    <tok fileIndex="0" linenr="186" column="5" str="*"/>
+    <tok fileIndex="0" linenr="186" column="7" str="leVariableHeap_Realloc"/>
+    <tok fileIndex="0" linenr="186" column="29" str="("/>
+    <tok fileIndex="0" linenr="186" column="30" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="186" column="44" str="*"/>
+    <tok fileIndex="0" linenr="186" column="46" str="heap"/>
+    <tok fileIndex="0" linenr="186" column="50" str=","/>
+    <tok fileIndex="0" linenr="187" column="30" str="void"/>
+    <tok fileIndex="0" linenr="187" column="34" str="*"/>
+    <tok fileIndex="0" linenr="187" column="36" str="ptr"/>
+    <tok fileIndex="0" linenr="187" column="39" str=","/>
+    <tok fileIndex="0" linenr="188" column="30" str="size_t"/>
+    <tok fileIndex="0" linenr="188" column="37" str="size"/>
+    <tok fileIndex="0" linenr="188" column="41" str=","/>
+    <tok fileIndex="0" linenr="189" column="30" str="size_t"/>
+    <tok fileIndex="0" linenr="189" column="37" str="lineNum"/>
+    <tok fileIndex="0" linenr="189" column="44" str=","/>
+    <tok fileIndex="0" linenr="190" column="30" str="const"/>
+    <tok fileIndex="0" linenr="190" column="36" str="char"/>
+    <tok fileIndex="0" linenr="190" column="40" str="*"/>
+    <tok fileIndex="0" linenr="190" column="42" str="funcName"/>
+    <tok fileIndex="0" linenr="190" column="50" str=","/>
+    <tok fileIndex="0" linenr="191" column="30" str="const"/>
+    <tok fileIndex="0" linenr="191" column="36" str="char"/>
+    <tok fileIndex="0" linenr="191" column="40" str="*"/>
+    <tok fileIndex="0" linenr="191" column="42" str="fileName"/>
+    <tok fileIndex="0" linenr="191" column="50" str=")"/>
+    <tok fileIndex="0" linenr="191" column="51" str=";"/>
+    <tok fileIndex="0" linenr="193" column="1" str="#"/>
+    <tok fileIndex="0" linenr="193" column="2" str="else"/>
+    <tok fileIndex="0" linenr="194" column="1" str="/** * @brief Reallocate a block. * @details Reallocates a block from a variable heap. * @code * leVariableHeap* heap; * void* ptr = leVariableHeap_Realloc(heap, ptr, size); * @param heap pointer to the heap object * @param ptr the address to reallocate * @param size the size of block to allocate * @endcode * @return void pointer. */"/>
+    <tok fileIndex="0" linenr="206" column="1" str="void"/>
+    <tok fileIndex="0" linenr="206" column="5" str="*"/>
+    <tok fileIndex="0" linenr="206" column="7" str="leVariableHeap_Realloc"/>
+    <tok fileIndex="0" linenr="206" column="29" str="("/>
+    <tok fileIndex="0" linenr="206" column="30" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="206" column="44" str="*"/>
+    <tok fileIndex="0" linenr="206" column="46" str="heap"/>
+    <tok fileIndex="0" linenr="206" column="50" str=","/>
+    <tok fileIndex="0" linenr="207" column="30" str="void"/>
+    <tok fileIndex="0" linenr="207" column="34" str="*"/>
+    <tok fileIndex="0" linenr="207" column="36" str="ptr"/>
+    <tok fileIndex="0" linenr="207" column="39" str=","/>
+    <tok fileIndex="0" linenr="208" column="30" str="size_t"/>
+    <tok fileIndex="0" linenr="208" column="37" str="size"/>
+    <tok fileIndex="0" linenr="208" column="41" str=")"/>
+    <tok fileIndex="0" linenr="208" column="42" str=";"/>
+    <tok fileIndex="0" linenr="209" column="1" str="#"/>
+    <tok fileIndex="0" linenr="209" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="210" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="211" column="1" str="/**x * @brief Free a block.x * @details Frees a block from a variable heap.x * @codex * leVariableHeap* heap;x * void* ptr;x * leResult res = leVariableHeap_Free(heap, ptr);x * @param heap pointer to the heap objectx * @param ptr the pointer to look forx * @endcodex * @return void.x */"/>
+    <tok fileIndex="0" linenr="223" column="1" str="void"/>
+    <tok fileIndex="0" linenr="223" column="6" str="leVariableHeap_Free"/>
+    <tok fileIndex="0" linenr="223" column="25" str="("/>
+    <tok fileIndex="0" linenr="223" column="26" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="223" column="40" str="*"/>
+    <tok fileIndex="0" linenr="223" column="42" str="heap"/>
+    <tok fileIndex="0" linenr="223" column="46" str=","/>
+    <tok fileIndex="0" linenr="224" column="26" str="void"/>
+    <tok fileIndex="0" linenr="224" column="30" str="*"/>
+    <tok fileIndex="0" linenr="224" column="32" str="ptr"/>
+    <tok fileIndex="0" linenr="224" column="35" str=")"/>
+    <tok fileIndex="0" linenr="224" column="36" str=";"/>
+    <tok fileIndex="0" linenr="226" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="227" column="1" str="/**x * @brief Query heap by pointer.x * @details Queries a heap by pointer. Determines if &lt;span class=&quot;param&quot;&gt;heap&lt;/span&gt; containsx * &lt;span class=&quot;param&quot;&gt;ptr&lt;/span&gt;.x * @codex * leVariableHeap* heap;x * void* ptr;x * leResult res = leVariableHeap_Contains(heap, ptr);x * @param heap pointer to the heap objectx * @param ptr the pointer to look forx * @endcodex * @return LE_TRUE if contained, otherwise LE_FALSE.x */"/>
+    <tok fileIndex="0" linenr="240" column="1" str="leBool"/>
+    <tok fileIndex="0" linenr="240" column="8" str="leVariableHeap_Contains"/>
+    <tok fileIndex="0" linenr="240" column="31" str="("/>
+    <tok fileIndex="0" linenr="240" column="32" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="240" column="46" str="*"/>
+    <tok fileIndex="0" linenr="240" column="48" str="heap"/>
+    <tok fileIndex="0" linenr="240" column="52" str=","/>
+    <tok fileIndex="0" linenr="241" column="32" str="void"/>
+    <tok fileIndex="0" linenr="241" column="36" str="*"/>
+    <tok fileIndex="0" linenr="241" column="38" str="ptr"/>
+    <tok fileIndex="0" linenr="241" column="41" str=")"/>
+    <tok fileIndex="0" linenr="241" column="42" str=";"/>
+    <tok fileIndex="0" linenr="243" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="244" column="1" str="/**x * @brief Validate heap.x * @details Validates a &lt;span class=&quot;param&quot;&gt;heap&lt;/span&gt;.  Validation involvesx * scanning the heap blocks to look for errors.  The amount of checking isx * dependent on the heap debug level.  When heap debugging is enabled the heapx * will use extra memory to store block checksums.  These checksums are verifiedx * to look for buffer overruns or other errors.x * @codex * leVariableHeap* heap;x * leResult res = leVariableHeap_Validate(heap);x * @param heap is the pointer to the heap objectx * @endcodex * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="258" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="258" column="10" str="leVariableHeap_Validate"/>
+    <tok fileIndex="0" linenr="258" column="33" str="("/>
+    <tok fileIndex="0" linenr="258" column="34" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="258" column="48" str="*"/>
+    <tok fileIndex="0" linenr="258" column="50" str="heap"/>
+    <tok fileIndex="0" linenr="258" column="54" str=")"/>
+    <tok fileIndex="0" linenr="258" column="55" str=";"/>
+    <tok fileIndex="0" linenr="260" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="261" column="1" str="/**x * @brief Get size of allocated pointer.x * @details Get size of allocated &lt;span class=&quot;param&quot;&gt;ptr&lt;/span&gt; inx * &lt;span class=&quot;param&quot;&gt;heap&lt;/span&gt;.x * @codex * leVariableHeap* heap;x * void* ptr;x * size_t size = leVariableHeap_SizeOf(heap, ptr);xx * @endcodex * @return the size of the pointer, otherwise zero if it wasn&apos;t found.x */"/>
+    <tok fileIndex="0" linenr="273" column="1" str="size_t"/>
+    <tok fileIndex="0" linenr="273" column="8" str="leVariableHeap_SizeOf"/>
+    <tok fileIndex="0" linenr="273" column="29" str="("/>
+    <tok fileIndex="0" linenr="273" column="30" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="273" column="44" str="*"/>
+    <tok fileIndex="0" linenr="273" column="46" str="heap"/>
+    <tok fileIndex="0" linenr="273" column="50" str=","/>
+    <tok fileIndex="0" linenr="274" column="30" str="void"/>
+    <tok fileIndex="0" linenr="274" column="34" str="*"/>
+    <tok fileIndex="0" linenr="274" column="36" str="ptr"/>
+    <tok fileIndex="0" linenr="274" column="39" str=")"/>
+    <tok fileIndex="0" linenr="274" column="40" str=";"/>
+    <tok fileIndex="0" linenr="276" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="278" column="1" str="/**x * @brief Dumps the contents of heapx * @details Dumps the contents of a heap to STDOUT.x * @codex * leVariableHeap* heap;x * leBool dumpRecords;x * leVariableHeap_Dump(heap, dumpRecords);x * @param heap pointer to the heap objectx * @param dumpRecords set to true to dump the actual block data arraysx * @endcodex * @return void.x */"/>
+    <tok fileIndex="0" linenr="290" column="1" str="void"/>
+    <tok fileIndex="0" linenr="290" column="6" str="leVariableHeap_Dump"/>
+    <tok fileIndex="0" linenr="290" column="25" str="("/>
+    <tok fileIndex="0" linenr="290" column="26" str="leVariableHeap"/>
+    <tok fileIndex="0" linenr="290" column="40" str="*"/>
+    <tok fileIndex="0" linenr="290" column="42" str="heap"/>
+    <tok fileIndex="0" linenr="290" column="46" str=","/>
+    <tok fileIndex="0" linenr="291" column="26" str="leBool"/>
+    <tok fileIndex="0" linenr="291" column="33" str="dumpRecords"/>
+    <tok fileIndex="0" linenr="291" column="44" str=")"/>
+    <tok fileIndex="0" linenr="291" column="45" str=";"/>
+    <tok fileIndex="0" linenr="293" column="1" str="#"/>
+    <tok fileIndex="0" linenr="293" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="293" column="8" str="// LE_MEMORY_MANAGER_ENABLE"/>
+    <tok fileIndex="0" linenr="295" column="1" str="#"/>
+    <tok fileIndex="0" linenr="295" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="295" column="8" str="/* LEGATO_VARIABLEHEAP_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="LE_MEMORY_MANAGER_ENABLE=1">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="29" str="#ifndef LEGATO_VARIABLEHEAP_H"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="30" str="#define LEGATO_VARIABLEHEAP_H"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="32" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="34" str="#if LE_MEMORY_MANAGER_ENABLE == 1"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="36" str="#if LE_USE_DEBUG_ALLOCATOR == 1"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="37" str="#define LE_VHEAP_ALLOC(heap, size) leVariableHeap_Alloc(heap, size, __LINE__, __FUNCTION__, __FILE__)"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="38" str="#define LE_VHEAP_REALLOC(heap, ptr, size) leVariableHeap_Realloc(heap, ptr, size, __LINE__, __FUNCTION__, __FILE__)"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="39" str="#else"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="40" str="#define LE_VHEAP_ALLOC(heap, size) leVariableHeap_Alloc(heap, size)"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="41" str="#define LE_VHEAP_REALLOC(heap, ptr, size) leVariableHeap_Realloc(ptr, size)"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="42" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="119" str="#if LE_USE_DEBUG_ALLOCATOR == 1"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="153" str="#else"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="168" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="170" str="#if LE_USE_DEBUG_ALLOCATOR == 1"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="193" str="#else"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="209" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="293" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="295" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_MEMORY_MANAGER_ENABLE" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="34" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_MEMORY_MANAGER_ENABLE" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="34" usecolumn="5" is-known-value="false"/>
+    <macro name="LEGATO_VARIABLEHEAP_H" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="30" column="9" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="29" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <simplecpp-if-cond>
+    <if-cond file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="34" column="2" E="1 == 1" result="1"/>
+    <if-cond file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="36" column="2" E="LE_USE_DEBUG_ALLOCATOR == 1" result="0"/>
+    <if-cond file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="119" column="2" E="LE_USE_DEBUG_ALLOCATOR == 1" result="0"/>
+    <if-cond file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="170" column="2" E="LE_USE_DEBUG_ALLOCATOR == 1" result="0"/>
+  </simplecpp-if-cond>
+  <tokenlist>
+    <token id="000001EE53407560" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="71" column="9" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE53406C00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="71" column="16" str="leVariableHeap" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE53406C60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="72" column="1" str="{" scope="000001EE527C3D70" link="000001EE53408B20"/>
+    <token id="000001EE53406120" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="73" column="5" str="leBool" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE53406240" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="73" column="12" str="initialized" scope="000001EE527C3D70" type="name" varId="1" exprId="1"/>
+    <token id="000001EE53407680" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="73" column="23" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE534077A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="74" column="5" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE534062A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="74" column="12" str="size" scope="000001EE527C3D70" type="name" varId="2" exprId="2"/>
+    <token id="000001EE53406CC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="74" column="16" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53406D20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="75" column="5" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE534067E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="75" column="12" str="used" scope="000001EE527C3D70" type="name" varId="3" exprId="3"/>
+    <token id="000001EE534064E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="75" column="16" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53406DE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="76" column="5" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE53406540" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="76" column="12" str="maxUsage" scope="000001EE527C3D70" type="name" varId="4" exprId="4"/>
+    <token id="000001EE534065A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="76" column="20" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53406780" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="78" column="5" str="void" scope="000001EE527C3D70" type="name" astParent="000001EE53406600"/>
+    <token id="000001EE53406600" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="78" column="9" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astOperand1="000001EE53406780" astOperand2="000001EE53407140"/>
+    <token id="000001EE53407140" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="78" column="11" str="data" scope="000001EE527C3D70" type="name" varId="5" exprId="5" astParent="000001EE53406600"/>
+    <token id="000001EE53406660" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="78" column="15" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53406F00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="80" column="5" str="void" scope="000001EE527C3D70" type="name" astParent="000001EE534066C0"/>
+    <token id="000001EE534066C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="80" column="9" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astOperand1="000001EE53406F00" astOperand2="000001EE53406EA0"/>
+    <token id="000001EE53406EA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="80" column="11" str="allocList" scope="000001EE527C3D70" type="name" varId="6" exprId="6" astParent="000001EE534066C0"/>
+    <token id="000001EE53406FC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="80" column="20" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53407020" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="81" column="5" str="void" scope="000001EE527C3D70" type="name" astParent="000001EE53407080"/>
+    <token id="000001EE53407080" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="81" column="9" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astOperand1="000001EE53407020" astOperand2="000001EE53407200"/>
+    <token id="000001EE53407200" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="81" column="11" str="freeList" scope="000001EE527C3D70" type="name" varId="7" exprId="7" astParent="000001EE53407080"/>
+    <token id="000001EE53408100" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="81" column="19" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53408A00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="83" column="5" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE53409000" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="83" column="12" str="allocBlockCount" scope="000001EE527C3D70" type="name" varId="8" exprId="8"/>
+    <token id="000001EE53408A60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="83" column="27" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53409060" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="84" column="5" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE534090C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="84" column="12" str="freeBlockCount" scope="000001EE527C3D70" type="name" varId="9" exprId="9"/>
+    <token id="000001EE53408AC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="84" column="26" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53408B20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="85" column="1" str="}" scope="000001EE527C3D70" link="000001EE53406C60"/>
+    <token id="000001EE534086A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="85" column="17" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE534085E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="1" str="leResult" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE53407D40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="10" str="leVariableHeap_Init" scope="000001EE527C3D70" type="name" function="000001EE54392F80"/>
+    <token id="000001EE53408520" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="29" str="(" scope="000001EE527C3D70" link="000001EE534080A0"/>
+    <token id="000001EE53407920" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="30" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533ECC80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="30" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE53408B80"/>
+    <token id="000001EE53408B80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="44" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE53408BE0" astOperand1="000001EE533ECC80" astOperand2="000001EE534083A0"/>
+    <token id="000001EE534083A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="46" str="heap" scope="000001EE527C3D70" type="name" varId="10" exprId="10" variable="000001EE5273A2D0" astParent="000001EE53408B80" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53408BE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="50" str="," scope="000001EE527C3D70" astParent="000001EE53407980" astOperand1="000001EE53408B80" astOperand2="000001EE53408D60"/>
+    <token id="000001EE53408C40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="103" column="30" str="void" scope="000001EE527C3D70" type="name" astParent="000001EE53408D60"/>
+    <token id="000001EE53408D60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="103" column="34" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE53408BE0" astOperand1="000001EE53408C40" astOperand2="000001EE53407F20"/>
+    <token id="000001EE53407F20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="103" column="36" str="data" scope="000001EE527C3D70" type="name" varId="11" exprId="11" variable="000001EE5273A328" astParent="000001EE53408D60" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53407980" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="103" column="40" str="," scope="000001EE527C3D70" values="000001EE55502DD0" astOperand1="000001EE53408BE0" astOperand2="000001EE534079E0"/>
+    <token id="000001EE53408E20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="104" column="30" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE534079E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="104" column="37" str="size" scope="000001EE527C3D70" type="name" varId="12" exprId="12" variable="000001EE5273A380" values="000001EE55503150" astParent="000001EE53407980" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE534080A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="104" column="41" str=")" scope="000001EE527C3D70" link="000001EE53408520"/>
+    <token id="000001EE53408640" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="104" column="42" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53407A40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="1" str="void" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE53407AA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="6" str="leVariableHeap_Destroy" scope="000001EE527C3D70" type="name" function="000001EE54391540"/>
+    <token id="000001EE53407B60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="28" str="(" scope="000001EE527C3D70" link="000001EE53407BC0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE53407E00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="29" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533ECDA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="29" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE53408820"/>
+    <token id="000001EE53408820" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="43" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astOperand1="000001EE533ECDA0" astOperand2="000001EE53407C20"/>
+    <token id="000001EE53407C20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="45" str="heap" scope="000001EE527C3D70" type="name" varId="13" exprId="13" variable="000001EE53408D00" astParent="000001EE53408820" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53407BC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="49" str=")" scope="000001EE527C3D70" link="000001EE53407B60"/>
+    <token id="000001EE53407DA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="50" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE53407FE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="1" str="void" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE534081C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="5" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE53408220" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="7" str="leVariableHeap_Alloc" scope="000001EE527C3D70" type="name" function="000001EE54393700"/>
+    <token id="000001EE53408400" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="27" str="(" scope="000001EE527C3D70" link="000001EE53409780" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53408340" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="28" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533ED520" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="28" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE53408460"/>
+    <token id="000001EE53408460" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="42" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE53408760" astOperand1="000001EE533ED520" astOperand2="000001EE53408700"/>
+    <token id="000001EE53408700" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="44" str="heap" scope="000001EE527C3D70" type="name" varId="14" exprId="14" variable="000001EE543D3A20" astParent="000001EE53408460" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE53408760" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="166" column="48" str="," scope="000001EE527C3D70" values="000001EE55502AF0" astOperand1="000001EE53408460" astOperand2="000001EE5340A140"/>
+    <token id="000001EE534087C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="167" column="28" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE5340A140" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="167" column="35" str="size" scope="000001EE527C3D70" type="name" varId="15" exprId="15" variable="000001EE543D3A78" values="000001EE55503010" astParent="000001EE53408760" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE53409780" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="167" column="39" str=")" scope="000001EE527C3D70" link="000001EE53408400"/>
+    <token id="000001EE534091E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="167" column="40" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE5340A620" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="1" str="void" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE5340A7A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="5" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE5340A680" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="7" str="leVariableHeap_Realloc" scope="000001EE527C3D70" type="name" function="000001EE54393020"/>
+    <token id="000001EE534097E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="29" str="(" scope="000001EE527C3D70" link="000001EE53409420" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE5340A2C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="30" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533ECB60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="30" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE5340A320"/>
+    <token id="000001EE5340A320" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="44" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE5340A4A0" astOperand1="000001EE533ECB60" astOperand2="000001EE53409240"/>
+    <token id="000001EE53409240" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="46" str="heap" scope="000001EE527C3D70" type="name" varId="16" exprId="16" variable="000001EE5273BA30" astParent="000001EE5340A320" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE5340A4A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="206" column="50" str="," scope="000001EE527C3D70" astParent="000001EE5340A8C0" astOperand1="000001EE5340A320" astOperand2="000001EE5340A800"/>
+    <token id="000001EE5340A440" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="207" column="30" str="void" scope="000001EE527C3D70" type="name" astParent="000001EE5340A800"/>
+    <token id="000001EE5340A800" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="207" column="34" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE5340A4A0" astOperand1="000001EE5340A440" astOperand2="000001EE534099C0"/>
+    <token id="000001EE534099C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="207" column="36" str="ptr" scope="000001EE527C3D70" type="name" varId="17" exprId="17" variable="000001EE5273BA88" astParent="000001EE5340A800" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE5340A8C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="207" column="39" str="," scope="000001EE527C3D70" values="000001EE55502EB0" astOperand1="000001EE5340A4A0" astOperand2="000001EE53409120"/>
+    <token id="000001EE53409A80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="208" column="30" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE53409120" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="208" column="37" str="size" scope="000001EE527C3D70" type="name" varId="18" exprId="18" variable="000001EE5273BAE0" values="000001EE55502F50" astParent="000001EE5340A8C0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE53409420" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="208" column="41" str=")" scope="000001EE527C3D70" link="000001EE534097E0"/>
+    <token id="000001EE534098A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="208" column="42" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE533ED9A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="1" str="void" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533ECE00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="6" str="leVariableHeap_Free" scope="000001EE527C3D70" type="name" function="000001EE54391E00"/>
+    <token id="000001EE533ED6A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="25" str="(" scope="000001EE527C3D70" link="000001EE533EC920" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533ECAA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="26" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533EF320" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="26" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE533ECE60"/>
+    <token id="000001EE533ECE60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="40" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE533EDEE0" astOperand1="000001EE533EF320" astOperand2="000001EE533ECC20"/>
+    <token id="000001EE533ECC20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="42" str="heap" scope="000001EE527C3D70" type="name" varId="19" exprId="19" variable="000001EE543D5D60" astParent="000001EE533ECE60" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EDEE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="46" str="," scope="000001EE527C3D70" astOperand1="000001EE533ECE60" astOperand2="000001EE533ECCE0"/>
+    <token id="000001EE533ED1C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="26" str="void" scope="000001EE527C3D70" type="name" astParent="000001EE533ECCE0"/>
+    <token id="000001EE533ECCE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="30" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE533EDEE0" astOperand1="000001EE533ED1C0" astOperand2="000001EE533ECBC0"/>
+    <token id="000001EE533ECBC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="32" str="ptr" scope="000001EE527C3D70" type="name" varId="20" exprId="20" variable="000001EE543D5DB8" astParent="000001EE533ECCE0" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EC920" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="35" str=")" scope="000001EE527C3D70" link="000001EE533ED6A0"/>
+    <token id="000001EE533ED7C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="36" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE533ED280" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="1" str="leBool" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533ED8E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="8" str="leVariableHeap_Contains" scope="000001EE527C3D70" type="name" function="000001EE54392260"/>
+    <token id="000001EE533ED820" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="31" str="(" scope="000001EE527C3D70" link="000001EE533ED940"/>
+    <token id="000001EE533EDD00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="32" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533EF080" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="32" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE533EDF40"/>
+    <token id="000001EE533EDF40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="46" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE533EDD60" astOperand1="000001EE533EF080" astOperand2="000001EE533ED040"/>
+    <token id="000001EE533ED040" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="48" str="heap" scope="000001EE527C3D70" type="name" varId="21" exprId="21" variable="000001EE543D53A0" astParent="000001EE533EDF40" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EDD60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="52" str="," scope="000001EE527C3D70" astOperand1="000001EE533EDF40" astOperand2="000001EE533EE0C0"/>
+    <token id="000001EE533ECD40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="32" str="void" scope="000001EE527C3D70" type="name" astParent="000001EE533EE0C0"/>
+    <token id="000001EE533EE0C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="36" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE533EDD60" astOperand1="000001EE533ECD40" astOperand2="000001EE533ED460"/>
+    <token id="000001EE533ED460" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="38" str="ptr" scope="000001EE527C3D70" type="name" varId="22" exprId="22" variable="000001EE543D53F8" astParent="000001EE533EE0C0" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533ED940" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="41" str=")" scope="000001EE527C3D70" link="000001EE533ED820"/>
+    <token id="000001EE533ED580" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="42" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE533ED700" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="1" str="leResult" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533EDAC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="10" str="leVariableHeap_Validate" scope="000001EE527C3D70" type="name" function="000001EE543930C0"/>
+    <token id="000001EE533ED2E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="33" str="(" scope="000001EE527C3D70" link="000001EE533EE000"/>
+    <token id="000001EE533ED340" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="34" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533EE120" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="34" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE533EDFA0"/>
+    <token id="000001EE533EDFA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="48" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astOperand1="000001EE533EE120" astOperand2="000001EE533ED760"/>
+    <token id="000001EE533ED760" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="50" str="heap" scope="000001EE527C3D70" type="name" varId="23" exprId="23" variable="000001EE533EEFC0" astParent="000001EE533EDFA0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EE000" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="54" str=")" scope="000001EE527C3D70" link="000001EE533ED2E0"/>
+    <token id="000001EE533EDA00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="55" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE533EE060" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="1" str="long" scope="000001EE527C3D70" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533ED880" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="8" str="leVariableHeap_SizeOf" scope="000001EE527C3D70" type="name" function="000001EE54391A40"/>
+    <token id="000001EE533EDDC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="29" str="(" scope="000001EE527C3D70" link="000001EE533ED220" values="000001EE55503030" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE533EDBE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="30" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533EEA20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="30" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE533EDE20"/>
+    <token id="000001EE533EDE20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="44" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE533EC980" astOperand1="000001EE533EEA20" astOperand2="000001EE533ECA40"/>
+    <token id="000001EE533ECA40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="46" str="heap" scope="000001EE527C3D70" type="name" varId="24" exprId="24" variable="000001EE543D5E20" astParent="000001EE533EDE20" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EC980" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="50" str="," scope="000001EE527C3D70" astOperand1="000001EE533EDE20" astOperand2="000001EE533ED100"/>
+    <token id="000001EE533ED0A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="30" str="void" scope="000001EE527C3D70" type="name" astParent="000001EE533ED100"/>
+    <token id="000001EE533ED100" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="34" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE533EC980" astOperand1="000001EE533ED0A0" astOperand2="000001EE533EDB20"/>
+    <token id="000001EE533EDB20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="36" str="ptr" scope="000001EE527C3D70" type="name" varId="25" exprId="25" variable="000001EE543D5E78" astParent="000001EE533ED100" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533ED220" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="39" str=")" scope="000001EE527C3D70" link="000001EE533EDDC0"/>
+    <token id="000001EE533EDB80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="40" str=";" scope="000001EE527C3D70"/>
+    <token id="000001EE533ED400" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="1" str="void" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533EDC40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="6" str="leVariableHeap_Dump" scope="000001EE527C3D70" type="name" function="000001EE54391900"/>
+    <token id="000001EE533ED3A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="25" str="(" scope="000001EE527C3D70" link="000001EE533ECB00" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533ED5E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="26" str="struct" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533EF740" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="26" str="leVariableHeap" scope="000001EE527C3D70" type="name" astParent="000001EE533ECEC0"/>
+    <token id="000001EE533ECEC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="40" str="*" scope="000001EE527C3D70" type="op" isArithmeticalOp="true" astParent="000001EE533EC9E0" astOperand1="000001EE533EF740" astOperand2="000001EE533EDCA0"/>
+    <token id="000001EE533EDCA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="42" str="heap" scope="000001EE527C3D70" type="name" varId="26" exprId="26" variable="000001EE543D5460" astParent="000001EE533ECEC0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EC9E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="46" str="," scope="000001EE527C3D70" astOperand1="000001EE533ECEC0" astOperand2="000001EE533ED4C0"/>
+    <token id="000001EE533EDE80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="291" column="26" str="leBool" scope="000001EE527C3D70" type="name"/>
+    <token id="000001EE533ED4C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="291" column="33" str="dumpRecords" scope="000001EE527C3D70" type="name" varId="27" exprId="27" variable="000001EE543D54B8" astParent="000001EE533EC9E0"/>
+    <token id="000001EE533ECB00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="291" column="44" str=")" scope="000001EE527C3D70" link="000001EE533ED3A0"/>
+    <token id="000001EE533ECF20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="291" column="45" str=";" scope="000001EE527C3D70"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C3D70" type="Global">
+      <functionList>
+        <function id="000001EE54392F80" token="0000000000000000" tokenDef="000001EE53407D40" name="leVariableHeap_Init" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273A2D0"/>
+          <arg nr="2" variable="000001EE5273A328"/>
+          <arg nr="3" variable="000001EE5273A380"/>
+        </function>
+        <function id="000001EE54391540" token="0000000000000000" tokenDef="000001EE53407AA0" name="leVariableHeap_Destroy" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53408D00"/>
+        </function>
+        <function id="000001EE54393700" token="0000000000000000" tokenDef="000001EE53408220" name="leVariableHeap_Alloc" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D3A20"/>
+          <arg nr="2" variable="000001EE543D3A78"/>
+        </function>
+        <function id="000001EE54393020" token="0000000000000000" tokenDef="000001EE5340A680" name="leVariableHeap_Realloc" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BA30"/>
+          <arg nr="2" variable="000001EE5273BA88"/>
+          <arg nr="3" variable="000001EE5273BAE0"/>
+        </function>
+        <function id="000001EE54391E00" token="0000000000000000" tokenDef="000001EE533ECE00" name="leVariableHeap_Free" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D5D60"/>
+          <arg nr="2" variable="000001EE543D5DB8"/>
+        </function>
+        <function id="000001EE54392260" token="0000000000000000" tokenDef="000001EE533ED8E0" name="leVariableHeap_Contains" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D53A0"/>
+          <arg nr="2" variable="000001EE543D53F8"/>
+        </function>
+        <function id="000001EE543930C0" token="0000000000000000" tokenDef="000001EE533EDAC0" name="leVariableHeap_Validate" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533EEFC0"/>
+        </function>
+        <function id="000001EE54391A40" token="0000000000000000" tokenDef="000001EE533ED880" name="leVariableHeap_SizeOf" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D5E20"/>
+          <arg nr="2" variable="000001EE543D5E78"/>
+        </function>
+        <function id="000001EE54391900" token="0000000000000000" tokenDef="000001EE533EDC40" name="leVariableHeap_Dump" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D5460"/>
+          <arg nr="2" variable="000001EE543D54B8"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273A2D0" nameToken="000001EE534083A0" typeStartToken="000001EE533ECC80" typeEndToken="000001EE53408B80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273A328" nameToken="000001EE53407F20" typeStartToken="000001EE53408C40" typeEndToken="000001EE53408D60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273A380" nameToken="000001EE534079E0" typeStartToken="000001EE53408E20" typeEndToken="000001EE53408E20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BA30" nameToken="000001EE53409240" typeStartToken="000001EE533ECB60" typeEndToken="000001EE5340A320" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BA88" nameToken="000001EE534099C0" typeStartToken="000001EE5340A440" typeEndToken="000001EE5340A800" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BAE0" nameToken="000001EE53409120" typeStartToken="000001EE53409A80" typeEndToken="000001EE53409A80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533EEFC0" nameToken="000001EE533ED760" typeStartToken="000001EE533EE120" typeEndToken="000001EE533EDFA0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53408D00" nameToken="000001EE53407C20" typeStartToken="000001EE533ECDA0" typeEndToken="000001EE53408820" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D3A20" nameToken="000001EE53408700" typeStartToken="000001EE533ED520" typeEndToken="000001EE53408460" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D3A78" nameToken="000001EE5340A140" typeStartToken="000001EE534087C0" typeEndToken="000001EE534087C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D53A0" nameToken="000001EE533ED040" typeStartToken="000001EE533EF080" typeEndToken="000001EE533EDF40" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D53F8" nameToken="000001EE533ED460" typeStartToken="000001EE533ECD40" typeEndToken="000001EE533EE0C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D5460" nameToken="000001EE533EDCA0" typeStartToken="000001EE533EF740" typeEndToken="000001EE533ECEC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D54B8" nameToken="000001EE533ED4C0" typeStartToken="000001EE533EDE80" typeEndToken="000001EE533EDE80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D5D60" nameToken="000001EE533ECC20" typeStartToken="000001EE533EF320" typeEndToken="000001EE533ECE60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D5DB8" nameToken="000001EE533ECBC0" typeStartToken="000001EE533ED1C0" typeEndToken="000001EE533ECCE0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D5E20" nameToken="000001EE533ECA40" typeStartToken="000001EE533EEA20" typeEndToken="000001EE533EDE20" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D5E78" nameToken="000001EE533EDB20" typeStartToken="000001EE533ED0A0" typeEndToken="000001EE533ED100" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE55502DD0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503150">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502AF0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503010">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502EB0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502F50">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503030">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leVariableHeap" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="71" column="1" used="1"/>
+  </typedef-info>
+</dump>
+<dump cfg="LE_MEMORY_MANAGER_ENABLE=1;LE_USE_DEBUG_ALLOCATOR=1">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="29" str="#ifndef LEGATO_VARIABLEHEAP_H"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="30" str="#define LEGATO_VARIABLEHEAP_H"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="32" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="34" str="#if LE_MEMORY_MANAGER_ENABLE == 1"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="36" str="#if LE_USE_DEBUG_ALLOCATOR == 1"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="37" str="#define LE_VHEAP_ALLOC(heap, size) leVariableHeap_Alloc(heap, size, __LINE__, __FUNCTION__, __FILE__)"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="38" str="#define LE_VHEAP_REALLOC(heap, ptr, size) leVariableHeap_Realloc(heap, ptr, size, __LINE__, __FUNCTION__, __FILE__)"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="39" str="#else"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="40" str="#define LE_VHEAP_ALLOC(heap, size) leVariableHeap_Alloc(heap, size)"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="41" str="#define LE_VHEAP_REALLOC(heap, ptr, size) leVariableHeap_Realloc(ptr, size)"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="42" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="119" str="#if LE_USE_DEBUG_ALLOCATOR == 1"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="153" str="#else"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="168" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="170" str="#if LE_USE_DEBUG_ALLOCATOR == 1"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="193" str="#else"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="209" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="293" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="295" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_MEMORY_MANAGER_ENABLE" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="34" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_MEMORY_MANAGER_ENABLE" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="34" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_USE_DEBUG_ALLOCATOR" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="36" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_USE_DEBUG_ALLOCATOR" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="119" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_USE_DEBUG_ALLOCATOR" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="170" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_USE_DEBUG_ALLOCATOR" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="36" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_USE_DEBUG_ALLOCATOR" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="119" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_USE_DEBUG_ALLOCATOR" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="170" usecolumn="5" is-known-value="false"/>
+    <macro name="LEGATO_VARIABLEHEAP_H" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="30" column="9" usefile="../src/config/default/gfx/legato/memory/legato_variableheap.h" useline="29" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <simplecpp-if-cond>
+    <if-cond file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="34" column="2" E="1 == 1" result="1"/>
+    <if-cond file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="36" column="2" E="1 == 1" result="1"/>
+    <if-cond file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="119" column="2" E="1 == 1" result="1"/>
+    <if-cond file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="170" column="2" E="1 == 1" result="1"/>
+  </simplecpp-if-cond>
+  <tokenlist>
+    <token id="000001EE533EDE20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="71" column="9" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533ECC20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="71" column="16" str="leVariableHeap" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533ED6A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="72" column="1" str="{" scope="000001EE527C3730" link="000001EE533ED400"/>
+    <token id="000001EE533ECBC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="73" column="5" str="leBool" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533EDA00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="73" column="12" str="initialized" scope="000001EE527C3730" type="name" varId="1" exprId="1"/>
+    <token id="000001EE533EE0C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="73" column="23" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533EC920" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="74" column="5" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533ED040" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="74" column="12" str="size" scope="000001EE527C3730" type="name" varId="2" exprId="2"/>
+    <token id="000001EE533ED280" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="74" column="16" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533ED340" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="75" column="5" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533ECCE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="75" column="12" str="used" scope="000001EE527C3730" type="name" varId="3" exprId="3"/>
+    <token id="000001EE533EDD00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="75" column="16" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533ED3A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="76" column="5" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533EDAC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="76" column="12" str="maxUsage" scope="000001EE527C3730" type="name" varId="4" exprId="4"/>
+    <token id="000001EE533EDF40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="76" column="20" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533EDCA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="78" column="5" str="void" scope="000001EE527C3730" type="name" astParent="000001EE533EE060"/>
+    <token id="000001EE533EE060" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="78" column="9" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astOperand1="000001EE533EDCA0" astOperand2="000001EE533EC9E0"/>
+    <token id="000001EE533EC9E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="78" column="11" str="data" scope="000001EE527C3730" type="name" varId="5" exprId="5" astParent="000001EE533EE060"/>
+    <token id="000001EE533EDE80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="78" column="15" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533ED7C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="80" column="5" str="void" scope="000001EE527C3730" type="name" astParent="000001EE533EDD60"/>
+    <token id="000001EE533EDD60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="80" column="9" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astOperand1="000001EE533ED7C0" astOperand2="000001EE533EDEE0"/>
+    <token id="000001EE533EDEE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="80" column="11" str="allocList" scope="000001EE527C3730" type="name" varId="6" exprId="6" astParent="000001EE533EDD60"/>
+    <token id="000001EE533ED1C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="80" column="20" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533EDB80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="81" column="5" str="void" scope="000001EE527C3730" type="name" astParent="000001EE533ED9A0"/>
+    <token id="000001EE533ED9A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="81" column="9" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astOperand1="000001EE533EDB80" astOperand2="000001EE533ED220"/>
+    <token id="000001EE533ED220" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="81" column="11" str="freeList" scope="000001EE527C3730" type="name" varId="7" exprId="7" astParent="000001EE533ED9A0"/>
+    <token id="000001EE533ED2E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="81" column="19" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533EC980" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="83" column="5" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533ECA40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="83" column="12" str="allocBlockCount" scope="000001EE527C3730" type="name" varId="8" exprId="8"/>
+    <token id="000001EE533EDFA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="83" column="27" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533EDC40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="84" column="5" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533ECD40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="84" column="12" str="freeBlockCount" scope="000001EE527C3730" type="name" varId="9" exprId="9"/>
+    <token id="000001EE533EDDC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="84" column="26" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533ED400" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="85" column="1" str="}" scope="000001EE527C3730" link="000001EE533ED6A0"/>
+    <token id="000001EE533ECAA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="85" column="17" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533ECB00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="1" str="leResult" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533ECDA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="10" str="leVariableHeap_Init" scope="000001EE527C3730" type="name" function="000001EE543930C0"/>
+    <token id="000001EE533ECB60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="29" str="(" scope="000001EE527C3730" link="000001EE533ECF80"/>
+    <token id="000001EE533ED820" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="30" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F4F60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="30" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533ECC80"/>
+    <token id="000001EE533ECC80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="44" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533ED460" astOperand1="000001EE533F4F60" astOperand2="000001EE533ECE00"/>
+    <token id="000001EE533ECE00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="46" str="heap" scope="000001EE527C3730" type="name" varId="10" exprId="10" variable="000001EE5273AA40" astParent="000001EE533ECC80" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533ED460" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="102" column="50" str="," scope="000001EE527C3730" astParent="000001EE533ED520" astOperand1="000001EE533ECC80" astOperand2="000001EE533ECE60"/>
+    <token id="000001EE533EDBE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="103" column="30" str="void" scope="000001EE527C3730" type="name" astParent="000001EE533ECE60"/>
+    <token id="000001EE533ECE60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="103" column="34" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533ED460" astOperand1="000001EE533EDBE0" astOperand2="000001EE533ED4C0"/>
+    <token id="000001EE533ED4C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="103" column="36" str="data" scope="000001EE527C3730" type="name" varId="11" exprId="11" variable="000001EE5273AA98" astParent="000001EE533ECE60" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533ED520" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="103" column="40" str="," scope="000001EE527C3730" values="000001EE55502D30" astOperand1="000001EE533ED460" astOperand2="000001EE533ECF20"/>
+    <token id="000001EE533ECEC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="104" column="30" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533ECF20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="104" column="37" str="size" scope="000001EE527C3730" type="name" varId="12" exprId="12" variable="000001EE5273AAF0" values="000001EE55502D10" astParent="000001EE533ED520" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE533ECF80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="104" column="41" str=")" scope="000001EE527C3730" link="000001EE533ECB60"/>
+    <token id="000001EE533ED0A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="104" column="42" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533ED100" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="1" str="void" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533ED580" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="6" str="leVariableHeap_Destroy" scope="000001EE527C3730" type="name" function="000001EE543929E0"/>
+    <token id="000001EE533ED5E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="28" str="(" scope="000001EE527C3730" link="000001EE533ED8E0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533ED700" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="29" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F5380" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="29" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533ED760"/>
+    <token id="000001EE533ED760" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="43" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astOperand1="000001EE533F5380" astOperand2="000001EE533ED880"/>
+    <token id="000001EE533ED880" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="45" str="heap" scope="000001EE527C3730" type="name" varId="13" exprId="13" variable="000001EE533EDB20" astParent="000001EE533ED760" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533ED8E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="49" str=")" scope="000001EE527C3730" link="000001EE533ED5E0"/>
+    <token id="000001EE533ED940" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="117" column="50" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533EE120" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="1" str="void" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533EF0E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="5" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533EEEA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="7" str="leVariableHeap_Alloc" scope="000001EE527C3730" type="name" function="000001EE54393520"/>
+    <token id="000001EE533EE4E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="27" str="(" scope="000001EE527C3730" link="000001EE533EE180" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EEAE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="28" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F4FC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="28" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533EF380"/>
+    <token id="000001EE533EF380" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="42" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533EE5A0" astOperand1="000001EE533F4FC0" astOperand2="000001EE533EE360"/>
+    <token id="000001EE533EE360" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="44" str="heap" scope="000001EE527C3730" type="name" varId="14" exprId="14" variable="000001EE543BC5B0" astParent="000001EE533EF380" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EE5A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="148" column="48" str="," scope="000001EE527C3730" values="000001EE55502F70" astParent="000001EE533EF1A0" astOperand1="000001EE533EF380" astOperand2="000001EE533EE900"/>
+    <token id="000001EE533EE3C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="149" column="28" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533EE900" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="149" column="35" str="size" scope="000001EE527C3730" type="name" varId="15" exprId="15" variable="000001EE543BC608" values="000001EE55502D50" astParent="000001EE533EE5A0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE533EF1A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="149" column="39" str="," scope="000001EE527C3730" values="000001EE55502DB0" astParent="000001EE533EF8C0" astOperand1="000001EE533EE5A0" astOperand2="000001EE533EF2C0"/>
+    <token id="000001EE533EF7A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="150" column="28" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533EF2C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="150" column="35" str="lineNum" scope="000001EE527C3730" type="name" varId="16" exprId="16" variable="000001EE543BC660" values="000001EE55502D90" astParent="000001EE533EF1A0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE533EF8C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="150" column="42" str="," scope="000001EE527C3730" astParent="000001EE533EEF00" astOperand1="000001EE533EF1A0" astOperand2="000001EE533EF320"/>
+    <token id="000001EE533EF680" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="151" column="28" str="const" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533EF200" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="151" column="34" str="char" scope="000001EE527C3730" type="name" astParent="000001EE533EF320"/>
+    <token id="000001EE533EF320" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="151" column="38" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533EF8C0" astOperand1="000001EE533EF200" astOperand2="000001EE533EF500"/>
+    <token id="000001EE533EF500" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="151" column="40" str="funcName" scope="000001EE527C3730" type="name" varId="17" exprId="17" variable="000001EE543BC6B8" astParent="000001EE533EF320" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE533EEF00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="151" column="48" str="," scope="000001EE527C3730" astOperand1="000001EE533EF8C0" astOperand2="000001EE533EEC60"/>
+    <token id="000001EE533EED80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="152" column="28" str="const" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533EF560" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="152" column="34" str="char" scope="000001EE527C3730" type="name" astParent="000001EE533EEC60"/>
+    <token id="000001EE533EEC60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="152" column="38" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533EEF00" astOperand1="000001EE533EF560" astOperand2="000001EE533EED20"/>
+    <token id="000001EE533EED20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="152" column="40" str="fileName" scope="000001EE527C3730" type="name" varId="18" exprId="18" variable="000001EE543BC710" astParent="000001EE533EEC60" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE533EE180" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="152" column="48" str=")" scope="000001EE527C3730" link="000001EE533EE4E0"/>
+    <token id="000001EE533EF140" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="152" column="49" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533EEC00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="1" str="void" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533EF3E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="5" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE533EF5C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="7" str="leVariableHeap_Realloc" scope="000001EE527C3730" type="name" function="000001EE54391CC0"/>
+    <token id="000001EE533EE6C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="29" str="(" scope="000001EE527C3730" link="000001EE533EEB40" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EF740" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="30" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F52C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="30" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533EF4A0"/>
+    <token id="000001EE533EF4A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="44" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533EE9C0" astOperand1="000001EE533F52C0" astOperand2="000001EE533EF620"/>
+    <token id="000001EE533EF620" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="46" str="heap" scope="000001EE527C3730" type="name" varId="19" exprId="19" variable="000001EE543BB6D0" astParent="000001EE533EF4A0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EE9C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="186" column="50" str="," scope="000001EE527C3730" astParent="000001EE533EEFC0" astOperand1="000001EE533EF4A0" astOperand2="000001EE533EF800"/>
+    <token id="000001EE533EECC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="187" column="30" str="void" scope="000001EE527C3730" type="name" astParent="000001EE533EF800"/>
+    <token id="000001EE533EF800" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="187" column="34" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533EE9C0" astOperand1="000001EE533EECC0" astOperand2="000001EE533EE1E0"/>
+    <token id="000001EE533EE1E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="187" column="36" str="ptr" scope="000001EE527C3730" type="name" varId="20" exprId="20" variable="000001EE543BB728" astParent="000001EE533EF800" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533EEFC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="187" column="39" str="," scope="000001EE527C3730" values="000001EE55503690" astParent="000001EE533EF020" astOperand1="000001EE533EE9C0" astOperand2="000001EE533EE600"/>
+    <token id="000001EE533EE240" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="188" column="30" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533EE600" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="188" column="37" str="size" scope="000001EE527C3730" type="name" varId="21" exprId="21" variable="000001EE543BB780" values="000001EE55503710" astParent="000001EE533EEFC0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE533EF020" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="188" column="41" str="," scope="000001EE527C3730" values="000001EE555038F0" astParent="000001EE533EE300" astOperand1="000001EE533EEFC0" astOperand2="000001EE533EF080"/>
+    <token id="000001EE533EE420" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="189" column="30" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533EF080" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="189" column="37" str="lineNum" scope="000001EE527C3730" type="name" varId="22" exprId="22" variable="000001EE543BB7D8" values="000001EE55503510" astParent="000001EE533EF020" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE533EE300" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="189" column="44" str="," scope="000001EE527C3730" astParent="000001EE533EEDE0" astOperand1="000001EE533EF020" astOperand2="000001EE533EE2A0"/>
+    <token id="000001EE533EE480" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="190" column="30" str="const" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533EE840" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="190" column="36" str="char" scope="000001EE527C3730" type="name" astParent="000001EE533EE2A0"/>
+    <token id="000001EE533EE2A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="190" column="40" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533EE300" astOperand1="000001EE533EE840" astOperand2="000001EE533EEA20"/>
+    <token id="000001EE533EEA20" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="190" column="42" str="funcName" scope="000001EE527C3730" type="name" varId="23" exprId="23" variable="000001EE543BB830" astParent="000001EE533EE2A0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE533EEDE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="190" column="50" str="," scope="000001EE527C3730" astOperand1="000001EE533EE300" astOperand2="000001EE533EE660"/>
+    <token id="000001EE533EE540" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="191" column="30" str="const" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533EEA80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="191" column="36" str="char" scope="000001EE527C3730" type="name" astParent="000001EE533EE660"/>
+    <token id="000001EE533EE660" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="191" column="40" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533EEDE0" astOperand1="000001EE533EEA80" astOperand2="000001EE533EE720"/>
+    <token id="000001EE533EE720" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="191" column="42" str="fileName" scope="000001EE527C3730" type="name" varId="24" exprId="24" variable="000001EE543BB888" astParent="000001EE533EE660" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE533EEB40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="191" column="50" str=")" scope="000001EE527C3730" link="000001EE533EE6C0"/>
+    <token id="000001EE533EEE40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="191" column="51" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533EFDA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="1" str="void" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F0E80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="6" str="leVariableHeap_Free" scope="000001EE527C3730" type="name" function="000001EE54392940"/>
+    <token id="000001EE533F0FA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="25" str="(" scope="000001EE527C3730" link="000001EE533F26E0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533F1000" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="26" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F4C60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="26" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533F0AC0"/>
+    <token id="000001EE533F0AC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="40" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533F04C0" astOperand1="000001EE533F4C60" astOperand2="000001EE533F0160"/>
+    <token id="000001EE533F0160" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="42" str="heap" scope="000001EE527C3730" type="name" varId="25" exprId="25" variable="000001EE543D58E0" astParent="000001EE533F0AC0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533F04C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="223" column="46" str="," scope="000001EE527C3730" astOperand1="000001EE533F0AC0" astOperand2="000001EE533EFB60"/>
+    <token id="000001EE533F1060" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="26" str="void" scope="000001EE527C3730" type="name" astParent="000001EE533EFB60"/>
+    <token id="000001EE533EFB60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="30" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533F04C0" astOperand1="000001EE533F1060" astOperand2="000001EE533F24A0"/>
+    <token id="000001EE533F24A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="32" str="ptr" scope="000001EE527C3730" type="name" varId="26" exprId="26" variable="000001EE543D5938" astParent="000001EE533EFB60" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533F26E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="35" str=")" scope="000001EE527C3730" link="000001EE533F0FA0"/>
+    <token id="000001EE533F2380" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="224" column="36" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533F1A80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="1" str="leBool" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F1C60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="8" str="leVariableHeap_Contains" scope="000001EE527C3730" type="name" function="000001EE54391180"/>
+    <token id="000001EE533F1EA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="31" str="(" scope="000001EE527C3730" link="000001EE533F2800"/>
+    <token id="000001EE533F2020" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="32" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F4DE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="32" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533F16C0"/>
+    <token id="000001EE533F16C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="46" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533F1F60" astOperand1="000001EE533F4DE0" astOperand2="000001EE533F27A0"/>
+    <token id="000001EE533F27A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="48" str="heap" scope="000001EE527C3730" type="name" varId="27" exprId="27" variable="000001EE543D44A0" astParent="000001EE533F16C0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533F1F60" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="240" column="52" str="," scope="000001EE527C3730" astOperand1="000001EE533F16C0" astOperand2="000001EE533F20E0"/>
+    <token id="000001EE533F1FC0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="32" str="void" scope="000001EE527C3730" type="name" astParent="000001EE533F20E0"/>
+    <token id="000001EE533F20E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="36" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533F1F60" astOperand1="000001EE533F1FC0" astOperand2="000001EE533F1540"/>
+    <token id="000001EE533F1540" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="38" str="ptr" scope="000001EE527C3730" type="name" varId="28" exprId="28" variable="000001EE543D44F8" astParent="000001EE533F20E0" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533F2800" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="41" str=")" scope="000001EE527C3730" link="000001EE533F1EA0"/>
+    <token id="000001EE533F15A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="241" column="42" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533F11E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="1" str="leResult" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F47E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="10" str="leVariableHeap_Validate" scope="000001EE527C3730" type="name" function="000001EE543926C0"/>
+    <token id="000001EE533F43C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="33" str="(" scope="000001EE527C3730" link="000001EE533F4420"/>
+    <token id="000001EE533F4180" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="34" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F4360" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="34" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533F5620"/>
+    <token id="000001EE533F5620" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="48" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astOperand1="000001EE533F4360" astOperand2="000001EE533F5800"/>
+    <token id="000001EE533F5800" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="50" str="heap" scope="000001EE527C3730" type="name" varId="29" exprId="29" variable="000001EE533EE000" astParent="000001EE533F5620" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533F4420" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="54" str=")" scope="000001EE527C3730" link="000001EE533F43C0"/>
+    <token id="000001EE533F4F00" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="258" column="55" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533F4480" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="1" str="long" scope="000001EE527C3730" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE533F4D80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="8" str="leVariableHeap_SizeOf" scope="000001EE527C3730" type="name" function="000001EE54393660"/>
+    <token id="000001EE533F58C0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="29" str="(" scope="000001EE527C3730" link="000001EE533F41E0" values="000001EE55503790" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE533F4840" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="30" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F5320" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="30" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533F4A80"/>
+    <token id="000001EE533F4A80" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="44" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533F56E0" astOperand1="000001EE533F5320" astOperand2="000001EE533F4B40"/>
+    <token id="000001EE533F4B40" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="46" str="heap" scope="000001EE527C3730" type="name" varId="30" exprId="30" variable="000001EE543D43E0" astParent="000001EE533F4A80" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533F56E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="273" column="50" str="," scope="000001EE527C3730" astOperand1="000001EE533F4A80" astOperand2="000001EE533F4540"/>
+    <token id="000001EE533F4960" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="30" str="void" scope="000001EE527C3730" type="name" astParent="000001EE533F4540"/>
+    <token id="000001EE533F4540" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="34" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533F56E0" astOperand1="000001EE533F4960" astOperand2="000001EE533F45A0"/>
+    <token id="000001EE533F45A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="36" str="ptr" scope="000001EE527C3730" type="name" varId="31" exprId="31" variable="000001EE543D4438" astParent="000001EE533F4540" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533F41E0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="39" str=")" scope="000001EE527C3730" link="000001EE533F58C0"/>
+    <token id="000001EE533F5680" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="274" column="40" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE533F5860" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="1" str="void" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F54A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="6" str="leVariableHeap_Dump" scope="000001EE527C3730" type="name" function="000001EE54393700"/>
+    <token id="000001EE533F4600" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="25" str="(" scope="000001EE527C3730" link="000001EE533F4660" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE533F5260" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="26" str="struct" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F4720" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="26" str="leVariableHeap" scope="000001EE527C3730" type="name" astParent="000001EE533F4240"/>
+    <token id="000001EE533F4240" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="40" str="*" scope="000001EE527C3730" type="op" isArithmeticalOp="true" astParent="000001EE533F48A0" astOperand1="000001EE533F4720" astOperand2="000001EE533F42A0"/>
+    <token id="000001EE533F42A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="42" str="heap" scope="000001EE527C3730" type="name" varId="32" exprId="32" variable="000001EE543D3AE0" astParent="000001EE533F4240" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE533F48A0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="290" column="46" str="," scope="000001EE527C3730" astOperand1="000001EE533F4240" astOperand2="000001EE533F4BA0"/>
+    <token id="000001EE533F4AE0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="291" column="26" str="leBool" scope="000001EE527C3730" type="name"/>
+    <token id="000001EE533F4BA0" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="291" column="33" str="dumpRecords" scope="000001EE527C3730" type="name" varId="33" exprId="33" variable="000001EE543D3B38" astParent="000001EE533F48A0"/>
+    <token id="000001EE533F4660" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="291" column="44" str=")" scope="000001EE527C3730" link="000001EE533F4600"/>
+    <token id="000001EE533F5500" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" linenr="291" column="45" str=";" scope="000001EE527C3730"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C3730" type="Global">
+      <functionList>
+        <function id="000001EE543930C0" token="0000000000000000" tokenDef="000001EE533ECDA0" name="leVariableHeap_Init" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273AA40"/>
+          <arg nr="2" variable="000001EE5273AA98"/>
+          <arg nr="3" variable="000001EE5273AAF0"/>
+        </function>
+        <function id="000001EE543929E0" token="0000000000000000" tokenDef="000001EE533ED580" name="leVariableHeap_Destroy" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533EDB20"/>
+        </function>
+        <function id="000001EE54393520" token="0000000000000000" tokenDef="000001EE533EEEA0" name="leVariableHeap_Alloc" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543BC5B0"/>
+          <arg nr="2" variable="000001EE543BC608"/>
+          <arg nr="3" variable="000001EE543BC660"/>
+          <arg nr="4" variable="000001EE543BC6B8"/>
+          <arg nr="5" variable="000001EE543BC710"/>
+        </function>
+        <function id="000001EE54391CC0" token="0000000000000000" tokenDef="000001EE533EF5C0" name="leVariableHeap_Realloc" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543BB6D0"/>
+          <arg nr="2" variable="000001EE543BB728"/>
+          <arg nr="3" variable="000001EE543BB780"/>
+          <arg nr="4" variable="000001EE543BB7D8"/>
+          <arg nr="5" variable="000001EE543BB830"/>
+          <arg nr="6" variable="000001EE543BB888"/>
+        </function>
+        <function id="000001EE54392940" token="0000000000000000" tokenDef="000001EE533F0E80" name="leVariableHeap_Free" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D58E0"/>
+          <arg nr="2" variable="000001EE543D5938"/>
+        </function>
+        <function id="000001EE54391180" token="0000000000000000" tokenDef="000001EE533F1C60" name="leVariableHeap_Contains" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D44A0"/>
+          <arg nr="2" variable="000001EE543D44F8"/>
+        </function>
+        <function id="000001EE543926C0" token="0000000000000000" tokenDef="000001EE533F47E0" name="leVariableHeap_Validate" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533EE000"/>
+        </function>
+        <function id="000001EE54393660" token="0000000000000000" tokenDef="000001EE533F4D80" name="leVariableHeap_SizeOf" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D43E0"/>
+          <arg nr="2" variable="000001EE543D4438"/>
+        </function>
+        <function id="000001EE54393700" token="0000000000000000" tokenDef="000001EE533F54A0" name="leVariableHeap_Dump" type="Function" access="Public">
+          <arg nr="1" variable="000001EE543D3AE0"/>
+          <arg nr="2" variable="000001EE543D3B38"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273AA40" nameToken="000001EE533ECE00" typeStartToken="000001EE533F4F60" typeEndToken="000001EE533ECC80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AA98" nameToken="000001EE533ED4C0" typeStartToken="000001EE533EDBE0" typeEndToken="000001EE533ECE60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273AAF0" nameToken="000001EE533ECF20" typeStartToken="000001EE533ECEC0" typeEndToken="000001EE533ECEC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533EDB20" nameToken="000001EE533ED880" typeStartToken="000001EE533F5380" typeEndToken="000001EE533ED760" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533EE000" nameToken="000001EE533F5800" typeStartToken="000001EE533F4360" typeEndToken="000001EE533F5620" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BB6D0" nameToken="000001EE533EF620" typeStartToken="000001EE533F52C0" typeEndToken="000001EE533EF4A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BB728" nameToken="000001EE533EE1E0" typeStartToken="000001EE533EECC0" typeEndToken="000001EE533EF800" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BB780" nameToken="000001EE533EE600" typeStartToken="000001EE533EE240" typeEndToken="000001EE533EE240" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BB7D8" nameToken="000001EE533EF080" typeStartToken="000001EE533EE420" typeEndToken="000001EE533EE420" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BB830" nameToken="000001EE533EEA20" typeStartToken="000001EE533EE840" typeEndToken="000001EE533EE2A0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BB888" nameToken="000001EE533EE720" typeStartToken="000001EE533EEA80" typeEndToken="000001EE533EE660" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BC5B0" nameToken="000001EE533EE360" typeStartToken="000001EE533F4FC0" typeEndToken="000001EE533EF380" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BC608" nameToken="000001EE533EE900" typeStartToken="000001EE533EE3C0" typeEndToken="000001EE533EE3C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BC660" nameToken="000001EE533EF2C0" typeStartToken="000001EE533EF7A0" typeEndToken="000001EE533EF7A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BC6B8" nameToken="000001EE533EF500" typeStartToken="000001EE533EF200" typeEndToken="000001EE533EF320" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543BC710" nameToken="000001EE533EED20" typeStartToken="000001EE533EF560" typeEndToken="000001EE533EEC60" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D3AE0" nameToken="000001EE533F42A0" typeStartToken="000001EE533F4720" typeEndToken="000001EE533F4240" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D3B38" nameToken="000001EE533F4BA0" typeStartToken="000001EE533F4AE0" typeEndToken="000001EE533F4AE0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D43E0" nameToken="000001EE533F4B40" typeStartToken="000001EE533F5320" typeEndToken="000001EE533F4A80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D4438" nameToken="000001EE533F45A0" typeStartToken="000001EE533F4960" typeEndToken="000001EE533F4540" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D44A0" nameToken="000001EE533F27A0" typeStartToken="000001EE533F4DE0" typeEndToken="000001EE533F16C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D44F8" nameToken="000001EE533F1540" typeStartToken="000001EE533F1FC0" typeEndToken="000001EE533F20E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D58E0" nameToken="000001EE533F0160" typeStartToken="000001EE533F4C60" typeEndToken="000001EE533F0AC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE543D5938" nameToken="000001EE533F24A0" typeStartToken="000001EE533F1060" typeEndToken="000001EE533EFB60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE55502D30">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502D10">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502F70">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502D50">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502DB0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55502D90">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503690">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503710">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE555038F0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503510">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE55503790">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leVariableHeap" file="../src/config/default/gfx/legato/memory/legato_variableheap.h" line="71" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

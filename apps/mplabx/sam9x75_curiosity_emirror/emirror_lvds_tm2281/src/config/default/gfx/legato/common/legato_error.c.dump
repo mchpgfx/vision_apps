@@ -1,0 +1,579 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/common/legato_error.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="2" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="27" column="1" str="#"/>
+    <tok fileIndex="0" linenr="27" column="2" str="include"/>
+    <tok fileIndex="0" linenr="27" column="10" str="&quot;gfx/legato/common/legato_error.h&quot;"/>
+    <tok fileIndex="0" linenr="29" column="1" str="#"/>
+    <tok fileIndex="0" linenr="29" column="2" str="include"/>
+    <tok fileIndex="0" linenr="29" column="10" str="&lt;stdio.h&gt;"/>
+    <tok fileIndex="0" linenr="30" column="1" str="#"/>
+    <tok fileIndex="0" linenr="30" column="2" str="include"/>
+    <tok fileIndex="0" linenr="30" column="10" str="&lt;stdarg.h&gt;"/>
+    <tok fileIndex="0" linenr="31" column="1" str="#"/>
+    <tok fileIndex="0" linenr="31" column="2" str="include"/>
+    <tok fileIndex="0" linenr="31" column="10" str="&lt;stdlib.h&gt;"/>
+    <tok fileIndex="0" linenr="33" column="1" str="#"/>
+    <tok fileIndex="0" linenr="33" column="2" str="if"/>
+    <tok fileIndex="0" linenr="33" column="5" str="LE_ASSERT_ENABLE"/>
+    <tok fileIndex="0" linenr="33" column="22" str="=="/>
+    <tok fileIndex="0" linenr="33" column="25" str="1"/>
+    <tok fileIndex="0" linenr="35" column="1" str="#"/>
+    <tok fileIndex="0" linenr="35" column="2" str="define"/>
+    <tok fileIndex="0" linenr="35" column="9" str="LE_ERRORMSG_SIZE"/>
+    <tok fileIndex="0" linenr="35" column="26" str="196"/>
+    <tok fileIndex="0" linenr="37" column="1" str="static"/>
+    <tok fileIndex="0" linenr="37" column="8" str="char"/>
+    <tok fileIndex="0" linenr="37" column="13" str="errorMsg"/>
+    <tok fileIndex="0" linenr="37" column="21" str="["/>
+    <tok fileIndex="0" linenr="37" column="22" str="LE_ERRORMSG_SIZE"/>
+    <tok fileIndex="0" linenr="37" column="38" str="]"/>
+    <tok fileIndex="0" linenr="37" column="39" str=";"/>
+    <tok fileIndex="0" linenr="39" column="1" str="const"/>
+    <tok fileIndex="0" linenr="39" column="7" str="char"/>
+    <tok fileIndex="0" linenr="39" column="11" str="*"/>
+    <tok fileIndex="0" linenr="39" column="13" str="leGetErrorMessage"/>
+    <tok fileIndex="0" linenr="39" column="30" str="("/>
+    <tok fileIndex="0" linenr="39" column="31" str=")"/>
+    <tok fileIndex="0" linenr="40" column="1" str="{"/>
+    <tok fileIndex="0" linenr="41" column="5" str="return"/>
+    <tok fileIndex="0" linenr="41" column="12" str="errorMsg"/>
+    <tok fileIndex="0" linenr="41" column="20" str=";"/>
+    <tok fileIndex="0" linenr="42" column="1" str="}"/>
+    <tok fileIndex="0" linenr="44" column="1" str="void"/>
+    <tok fileIndex="0" linenr="44" column="6" str="leSetErrorMessage"/>
+    <tok fileIndex="0" linenr="44" column="23" str="("/>
+    <tok fileIndex="0" linenr="44" column="24" str="const"/>
+    <tok fileIndex="0" linenr="44" column="30" str="char"/>
+    <tok fileIndex="0" linenr="44" column="34" str="*"/>
+    <tok fileIndex="0" linenr="44" column="36" str="msg"/>
+    <tok fileIndex="0" linenr="44" column="39" str=")"/>
+    <tok fileIndex="0" linenr="45" column="1" str="{"/>
+    <tok fileIndex="0" linenr="46" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="46" column="12" str="len"/>
+    <tok fileIndex="0" linenr="46" column="15" str=";"/>
+    <tok fileIndex="0" linenr="48" column="5" str="errorMsg"/>
+    <tok fileIndex="0" linenr="48" column="13" str="["/>
+    <tok fileIndex="0" linenr="48" column="14" str="0"/>
+    <tok fileIndex="0" linenr="48" column="15" str="]"/>
+    <tok fileIndex="0" linenr="48" column="17" str="="/>
+    <tok fileIndex="0" linenr="48" column="19" str="&apos;\0&apos;"/>
+    <tok fileIndex="0" linenr="48" column="23" str=";"/>
+    <tok fileIndex="0" linenr="50" column="5" str="if"/>
+    <tok fileIndex="0" linenr="50" column="7" str="("/>
+    <tok fileIndex="0" linenr="50" column="8" str="msg"/>
+    <tok fileIndex="0" linenr="50" column="12" str="=="/>
+    <tok fileIndex="0" linenr="50" column="15" str="NULL"/>
+    <tok fileIndex="0" linenr="50" column="19" str=")"/>
+    <tok fileIndex="0" linenr="51" column="9" str="return"/>
+    <tok fileIndex="0" linenr="51" column="15" str=";"/>
+    <tok fileIndex="0" linenr="53" column="5" str="len"/>
+    <tok fileIndex="0" linenr="53" column="9" str="="/>
+    <tok fileIndex="0" linenr="53" column="11" str="strlen"/>
+    <tok fileIndex="0" linenr="53" column="17" str="("/>
+    <tok fileIndex="0" linenr="53" column="18" str="msg"/>
+    <tok fileIndex="0" linenr="53" column="21" str=")"/>
+    <tok fileIndex="0" linenr="53" column="22" str=";"/>
+    <tok fileIndex="0" linenr="55" column="5" str="if"/>
+    <tok fileIndex="0" linenr="55" column="7" str="("/>
+    <tok fileIndex="0" linenr="55" column="8" str="len"/>
+    <tok fileIndex="0" linenr="55" column="12" str="&gt;="/>
+    <tok fileIndex="0" linenr="55" column="15" str="LE_ERRORMSG_SIZE"/>
+    <tok fileIndex="0" linenr="55" column="32" str="-"/>
+    <tok fileIndex="0" linenr="55" column="34" str="1"/>
+    <tok fileIndex="0" linenr="55" column="35" str=")"/>
+    <tok fileIndex="0" linenr="56" column="5" str="{"/>
+    <tok fileIndex="0" linenr="57" column="9" str="memcpy"/>
+    <tok fileIndex="0" linenr="57" column="15" str="("/>
+    <tok fileIndex="0" linenr="57" column="16" str="errorMsg"/>
+    <tok fileIndex="0" linenr="57" column="24" str=","/>
+    <tok fileIndex="0" linenr="57" column="26" str="msg"/>
+    <tok fileIndex="0" linenr="57" column="29" str=","/>
+    <tok fileIndex="0" linenr="57" column="31" str="LE_ERRORMSG_SIZE"/>
+    <tok fileIndex="0" linenr="57" column="48" str="-"/>
+    <tok fileIndex="0" linenr="57" column="50" str="1"/>
+    <tok fileIndex="0" linenr="57" column="51" str=")"/>
+    <tok fileIndex="0" linenr="57" column="52" str=";"/>
+    <tok fileIndex="0" linenr="58" column="9" str="errorMsg"/>
+    <tok fileIndex="0" linenr="58" column="17" str="["/>
+    <tok fileIndex="0" linenr="58" column="18" str="LE_ERRORMSG_SIZE"/>
+    <tok fileIndex="0" linenr="58" column="35" str="-"/>
+    <tok fileIndex="0" linenr="58" column="37" str="1"/>
+    <tok fileIndex="0" linenr="58" column="38" str="]"/>
+    <tok fileIndex="0" linenr="58" column="40" str="="/>
+    <tok fileIndex="0" linenr="58" column="42" str="&apos;\0&apos;"/>
+    <tok fileIndex="0" linenr="58" column="46" str=";"/>
+    <tok fileIndex="0" linenr="59" column="5" str="}"/>
+    <tok fileIndex="0" linenr="60" column="5" str="else"/>
+    <tok fileIndex="0" linenr="61" column="5" str="{"/>
+    <tok fileIndex="0" linenr="62" column="9" str="strcpy"/>
+    <tok fileIndex="0" linenr="62" column="15" str="("/>
+    <tok fileIndex="0" linenr="62" column="16" str="errorMsg"/>
+    <tok fileIndex="0" linenr="62" column="24" str=","/>
+    <tok fileIndex="0" linenr="62" column="26" str="msg"/>
+    <tok fileIndex="0" linenr="62" column="29" str=")"/>
+    <tok fileIndex="0" linenr="62" column="30" str=";"/>
+    <tok fileIndex="0" linenr="63" column="5" str="}"/>
+    <tok fileIndex="0" linenr="65" column="1" str="//#ifdef WIN32"/>
+    <tok fileIndex="0" linenr="66" column="5" str="printf"/>
+    <tok fileIndex="0" linenr="66" column="11" str="("/>
+    <tok fileIndex="0" linenr="66" column="12" str="&quot;%s\n&quot;"/>
+    <tok fileIndex="0" linenr="66" column="18" str=","/>
+    <tok fileIndex="0" linenr="66" column="20" str="errorMsg"/>
+    <tok fileIndex="0" linenr="66" column="28" str=")"/>
+    <tok fileIndex="0" linenr="66" column="29" str=";"/>
+    <tok fileIndex="0" linenr="67" column="1" str="//#endif"/>
+    <tok fileIndex="0" linenr="69" column="5" str="while"/>
+    <tok fileIndex="0" linenr="69" column="10" str="("/>
+    <tok fileIndex="0" linenr="69" column="11" str="1"/>
+    <tok fileIndex="0" linenr="69" column="12" str=")"/>
+    <tok fileIndex="0" linenr="69" column="13" str="{"/>
+    <tok fileIndex="0" linenr="69" column="15" str="}"/>
+    <tok fileIndex="0" linenr="70" column="1" str="}"/>
+    <tok fileIndex="0" linenr="72" column="1" str="void"/>
+    <tok fileIndex="0" linenr="72" column="6" str="leSprintfErrorMessage"/>
+    <tok fileIndex="0" linenr="72" column="27" str="("/>
+    <tok fileIndex="0" linenr="72" column="28" str="const"/>
+    <tok fileIndex="0" linenr="72" column="34" str="char"/>
+    <tok fileIndex="0" linenr="72" column="38" str="*"/>
+    <tok fileIndex="0" linenr="72" column="40" str="fmt"/>
+    <tok fileIndex="0" linenr="72" column="43" str=","/>
+    <tok fileIndex="0" linenr="72" column="45" str="..."/>
+    <tok fileIndex="0" linenr="72" column="48" str=")"/>
+    <tok fileIndex="0" linenr="73" column="1" str="{"/>
+    <tok fileIndex="0" linenr="74" column="5" str="va_list"/>
+    <tok fileIndex="0" linenr="74" column="12" str="("/>
+    <tok fileIndex="0" linenr="74" column="13" str="args"/>
+    <tok fileIndex="0" linenr="74" column="17" str=")"/>
+    <tok fileIndex="0" linenr="74" column="18" str=";"/>
+    <tok fileIndex="0" linenr="75" column="5" str="va_start"/>
+    <tok fileIndex="0" linenr="75" column="13" str="("/>
+    <tok fileIndex="0" linenr="75" column="14" str="args"/>
+    <tok fileIndex="0" linenr="75" column="18" str=","/>
+    <tok fileIndex="0" linenr="75" column="20" str="fmt"/>
+    <tok fileIndex="0" linenr="75" column="23" str=")"/>
+    <tok fileIndex="0" linenr="75" column="24" str=";"/>
+    <tok fileIndex="0" linenr="77" column="5" str="vsnprintf"/>
+    <tok fileIndex="0" linenr="77" column="14" str="("/>
+    <tok fileIndex="0" linenr="77" column="15" str="errorMsg"/>
+    <tok fileIndex="0" linenr="77" column="23" str=","/>
+    <tok fileIndex="0" linenr="77" column="25" str="LE_ERRORMSG_SIZE"/>
+    <tok fileIndex="0" linenr="77" column="41" str=","/>
+    <tok fileIndex="0" linenr="77" column="43" str="fmt"/>
+    <tok fileIndex="0" linenr="77" column="46" str=","/>
+    <tok fileIndex="0" linenr="77" column="48" str="args"/>
+    <tok fileIndex="0" linenr="77" column="52" str=")"/>
+    <tok fileIndex="0" linenr="77" column="53" str=";"/>
+    <tok fileIndex="0" linenr="79" column="5" str="va_end"/>
+    <tok fileIndex="0" linenr="79" column="11" str="("/>
+    <tok fileIndex="0" linenr="79" column="12" str="args"/>
+    <tok fileIndex="0" linenr="79" column="16" str=")"/>
+    <tok fileIndex="0" linenr="79" column="17" str=";"/>
+    <tok fileIndex="0" linenr="81" column="1" str="//#ifdef WIN32"/>
+    <tok fileIndex="0" linenr="82" column="5" str="printf"/>
+    <tok fileIndex="0" linenr="82" column="11" str="("/>
+    <tok fileIndex="0" linenr="82" column="12" str="&quot;%s\n&quot;"/>
+    <tok fileIndex="0" linenr="82" column="18" str=","/>
+    <tok fileIndex="0" linenr="82" column="20" str="errorMsg"/>
+    <tok fileIndex="0" linenr="82" column="28" str=")"/>
+    <tok fileIndex="0" linenr="82" column="29" str=";"/>
+    <tok fileIndex="0" linenr="83" column="1" str="//#endif"/>
+    <tok fileIndex="0" linenr="85" column="5" str="while"/>
+    <tok fileIndex="0" linenr="85" column="10" str="("/>
+    <tok fileIndex="0" linenr="85" column="11" str="1"/>
+    <tok fileIndex="0" linenr="85" column="12" str=")"/>
+    <tok fileIndex="0" linenr="85" column="13" str="{"/>
+    <tok fileIndex="0" linenr="85" column="15" str="}"/>
+    <tok fileIndex="0" linenr="86" column="1" str="}"/>
+    <tok fileIndex="0" linenr="88" column="1" str="void"/>
+    <tok fileIndex="0" linenr="88" column="6" str="leAssert"/>
+    <tok fileIndex="0" linenr="88" column="14" str="("/>
+    <tok fileIndex="0" linenr="88" column="15" str=")"/>
+    <tok fileIndex="0" linenr="89" column="1" str="{"/>
+    <tok fileIndex="0" linenr="90" column="5" str="printf"/>
+    <tok fileIndex="0" linenr="90" column="11" str="("/>
+    <tok fileIndex="0" linenr="90" column="12" str="&quot;%s\n&quot;"/>
+    <tok fileIndex="0" linenr="90" column="18" str=","/>
+    <tok fileIndex="0" linenr="90" column="20" str="errorMsg"/>
+    <tok fileIndex="0" linenr="90" column="28" str=")"/>
+    <tok fileIndex="0" linenr="90" column="29" str=";"/>
+    <tok fileIndex="0" linenr="92" column="5" str="while"/>
+    <tok fileIndex="0" linenr="92" column="10" str="("/>
+    <tok fileIndex="0" linenr="92" column="11" str="1"/>
+    <tok fileIndex="0" linenr="92" column="12" str=")"/>
+    <tok fileIndex="0" linenr="92" column="13" str="{"/>
+    <tok fileIndex="0" linenr="92" column="15" str="}"/>
+    <tok fileIndex="0" linenr="93" column="5" str="//exit(0);"/>
+    <tok fileIndex="0" linenr="94" column="1" str="}"/>
+    <tok fileIndex="0" linenr="96" column="1" str="#"/>
+    <tok fileIndex="0" linenr="96" column="2" str="endif"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="LE_ASSERT_ENABLE=1">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/common/legato_error.c" linenr="27" str="#include &quot;gfx/legato/common/legato_error.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_error.c" linenr="29" str="#include &lt;stdio.h&gt;"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_error.c" linenr="30" str="#include &lt;stdarg.h&gt;"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_error.c" linenr="31" str="#include &lt;stdlib.h&gt;"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_error.c" linenr="33" str="#if LE_ASSERT_ENABLE == 1"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_error.c" linenr="35" str="#define LE_ERRORMSG_SIZE 196"/>
+    <directive file="../src/config/default/gfx/legato/common/legato_error.c" linenr="96" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LE_ASSERT_ENABLE" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/common/legato_error.c" useline="33" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_ASSERT_ENABLE" file="" line="1" column="1" usefile="../src/config/default/gfx/legato/common/legato_error.c" useline="33" usecolumn="5" is-known-value="false"/>
+    <macro name="LE_ERRORMSG_SIZE" file="../src/config/default/gfx/legato/common/legato_error.c" line="35" column="9" usefile="../src/config/default/gfx/legato/common/legato_error.c" useline="37" usecolumn="22" is-known-value="true"/>
+    <macro name="LE_ERRORMSG_SIZE" file="../src/config/default/gfx/legato/common/legato_error.c" line="35" column="9" usefile="../src/config/default/gfx/legato/common/legato_error.c" useline="55" usecolumn="15" is-known-value="true"/>
+    <macro name="LE_ERRORMSG_SIZE" file="../src/config/default/gfx/legato/common/legato_error.c" line="35" column="9" usefile="../src/config/default/gfx/legato/common/legato_error.c" useline="57" usecolumn="31" is-known-value="true"/>
+    <macro name="LE_ERRORMSG_SIZE" file="../src/config/default/gfx/legato/common/legato_error.c" line="35" column="9" usefile="../src/config/default/gfx/legato/common/legato_error.c" useline="58" usecolumn="18" is-known-value="true"/>
+    <macro name="LE_ERRORMSG_SIZE" file="../src/config/default/gfx/legato/common/legato_error.c" line="35" column="9" usefile="../src/config/default/gfx/legato/common/legato_error.c" useline="77" usecolumn="25" is-known-value="true"/>
+  </macro-usage>
+  <simplecpp-if-cond>
+    <if-cond file="../src/config/default/gfx/legato/common/legato_error.c" line="33" column="2" E="1 == 1" result="1"/>
+  </simplecpp-if-cond>
+  <tokenlist>
+    <token id="000001EE531E1F60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="37" column="1" str="static" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E2740" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="37" column="8" str="char" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E17E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="37" column="13" str="errorMsg" scope="000001EE527C39B0" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E26E0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E26E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="37" column="21" str="[" scope="000001EE527C39B0" link="000001EE531E1540" astOperand1="000001EE531E17E0" astOperand2="000001EE531E1A80" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E1A80" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="37" column="22" str="196" scope="000001EE527C39B0" type="number" isInt="true" isExpandedMacro="true" values="000001EE52E14410" astParent="000001EE531E26E0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1540" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="37" column="38" str="]" scope="000001EE527C39B0" link="000001EE531E26E0"/>
+    <token id="000001EE531E1AE0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="37" column="39" str=";" scope="000001EE527C39B0"/>
+    <token id="000001EE531E22C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="39" column="1" str="const" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E1960" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="39" column="7" str="char" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E1A20" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="39" column="11" str="*" scope="000001EE527C39B0" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531E2320" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="39" column="13" str="leGetErrorMessage" scope="000001EE527C39B0" type="name" function="000001EE52CD5550"/>
+    <token id="000001EE531E2560" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="39" column="30" str="(" scope="000001EE527C39B0" link="000001EE531E1F00" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E1F00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="39" column="31" str=")" scope="000001EE527C39B0" link="000001EE531E2560"/>
+    <token id="000001EE531E25C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="40" column="1" str="{" scope="000001EE527C34B0" link="000001EE531E2680"/>
+    <token id="000001EE531E23E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="41" column="5" str="return" scope="000001EE527C34B0" type="name" astOperand1="000001EE531E2440" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E2440" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="41" column="12" str="errorMsg" scope="000001EE527C34B0" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" values="000001EE52E14C90" astParent="000001EE531E23E0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E2620" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="41" column="20" str=";" scope="000001EE527C34B0"/>
+    <token id="000001EE531E2680" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="42" column="1" str="}" scope="000001EE527C34B0" link="000001EE531E25C0"/>
+    <token id="000001EE531E16C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="44" column="1" str="void" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E2800" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="44" column="6" str="leSetErrorMessage" scope="000001EE527C39B0" type="name" function="000001EE530D8D20"/>
+    <token id="000001EE531E1D80" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="44" column="23" str="(" scope="000001EE527C39B0" link="000001EE531E14E0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531E1720" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="44" column="24" str="const" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E1E40" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="44" column="30" str="char" scope="000001EE527C39B0" type="name" astParent="000001EE531E20E0"/>
+    <token id="000001EE531E20E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="44" column="34" str="*" scope="000001EE527C39B0" type="op" isArithmeticalOp="true" astOperand1="000001EE531E1E40" astOperand2="000001EE531E27A0"/>
+    <token id="000001EE531E27A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="44" column="36" str="msg" scope="000001EE527C39B0" type="name" varId="2" exprId="2" variable="000001EE531E6AC0" astParent="000001EE531E20E0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E14E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="44" column="39" str=")" scope="000001EE527C39B0" link="000001EE531E1D80"/>
+    <token id="000001EE531E1B40" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="45" column="1" str="{" scope="000001EE527C3230" link="000001EE531E47E0"/>
+    <token id="000001EE531E28C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="46" column="5" str="long" scope="000001EE527C3230" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE531E1840" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="46" column="12" str="len" scope="000001EE527C3230" type="name" varId="3" exprId="3" variable="000001EE52D4E030" values="000001EE52E149F0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE531E1FC0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="46" column="15" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE531E11E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="48" column="5" str="errorMsg" scope="000001EE527C3230" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E1BA0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E1BA0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="48" column="13" str="[" scope="000001EE527C3230" link="000001EE531E1240" exprId="1073741829" values="000001EE52E14E70" astParent="000001EE531E12A0" astOperand1="000001EE531E11E0" astOperand2="000001EE531E1120" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E1120" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="48" column="14" str="0" scope="000001EE527C3230" type="number" isInt="true" values="000001EE52E14690" astParent="000001EE531E1BA0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1240" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="48" column="15" str="]" scope="000001EE527C3230" link="000001EE531E1BA0"/>
+    <token id="000001EE531E12A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="48" column="17" str="=" scope="000001EE527C3230" type="op" isAssignmentOp="true" exprId="1073741830" values="000001EE52E145F0" astOperand1="000001EE531E1BA0" astOperand2="000001EE531E19C0" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E19C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="48" column="19" str="&apos;\0&apos;" scope="000001EE527C3230" type="char" values="000001EE52E14590" astParent="000001EE531E12A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E1300" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="48" column="23" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE531E15A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="50" column="5" str="if" scope="000001EE527C3230" type="name" astParent="000001EE531E1360"/>
+    <token id="000001EE531E1360" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="50" column="7" str="(" scope="000001EE527C3230" link="000001EE531E2140" exprId="1073741831" astOperand1="000001EE531E15A0" astOperand2="000001EE531E2020"/>
+    <token id="000001EE531E13C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="50" column="8" str="msg" scope="000001EE527C3230" type="name" varId="2" exprId="2" variable="000001EE531E6AC0" astParent="000001EE531E2020" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E2020" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="50" column="12" str="==" scope="000001EE527C3230" type="op" isComparisonOp="true" exprId="1073741832" values="000001EE52E14B70" astParent="000001EE531E1360" astOperand1="000001EE531E13C0" astOperand2="000001EE531E1420" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531E1420" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="50" column="15" str="NULL" scope="000001EE527C3230" type="name" values="000001EE52E14610" astParent="000001EE531E2020"/>
+    <token id="000001EE531E2140" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="50" column="19" str=")" scope="000001EE527C3230" link="000001EE531E1360"/>
+    <token id="000001EE531E5B60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="50" column="0" str="{" scope="000001EE527C3870" link="000001EE531E63A0"/>
+    <token id="000001EE531E1780" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="51" column="9" str="return" scope="000001EE527C3870" type="name" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531E18A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="51" column="15" str=";" scope="000001EE527C3870"/>
+    <token id="000001EE531E63A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="51" column="0" str="}" scope="000001EE527C3870" link="000001EE531E5B60"/>
+    <token id="000001EE531E1900" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="53" column="5" str="len" scope="000001EE527C3230" type="name" varId="3" exprId="3" variable="000001EE52D4E030" values="000001EE52E14910" astParent="000001EE531E2F80" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE531E2F80" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="53" column="9" str="=" scope="000001EE527C3230" type="op" isAssignmentOp="true" exprId="1073741833" values="000001EE52E14A10" astOperand1="000001EE531E1900" astOperand2="000001EE531E36A0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE531E4000" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="53" column="11" str="strlen" scope="000001EE527C3230" type="name" astParent="000001EE531E36A0"/>
+    <token id="000001EE531E36A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="53" column="17" str="(" scope="000001EE527C3230" link="000001EE531E3760" exprId="1073741834" values="000001EE52E14810" astParent="000001EE531E2F80" astOperand1="000001EE531E4000" astOperand2="000001EE531E3AC0" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE531E3AC0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="53" column="18" str="msg" scope="000001EE527C3230" type="name" varId="2" exprId="2" variable="000001EE531E6AC0" values="000001EE52E14B30" astParent="000001EE531E36A0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E3760" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="53" column="21" str=")" scope="000001EE527C3230" link="000001EE531E36A0"/>
+    <token id="000001EE531E2B00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="53" column="22" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE531E30A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="55" column="5" str="if" scope="000001EE527C3230" type="name" astParent="000001EE531E2A40"/>
+    <token id="000001EE531E2A40" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="55" column="7" str="(" scope="000001EE527C3230" link="000001EE531E2EC0" exprId="1073741835" astOperand1="000001EE531E30A0" astOperand2="000001EE531E3880"/>
+    <token id="000001EE531E2C80" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="55" column="8" str="len" scope="000001EE527C3230" type="name" varId="3" exprId="3" variable="000001EE52D4E030" values="000001EE52E14890" astParent="000001EE531E3880" valueType-type="long" valueType-sign="unsigned" valueType-reference="None" valueType-originalTypeName="size_t"/>
+    <token id="000001EE531E3880" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="55" column="12" str="&gt;=" scope="000001EE527C3230" type="op" isComparisonOp="true" exprId="1073741836" values="000001EE52E14A30" astParent="000001EE531E2A40" astOperand1="000001EE531E2C80" astOperand2="000001EE531E2920" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531E4060" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="55" column="15" str="196" scope="000001EE527C3230" type="number" isInt="true" isExpandedMacro="true" values="000001EE52E14330" astParent="000001EE531E2920" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E2920" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="55" column="32" str="-" scope="000001EE527C3230" type="op" isArithmeticalOp="true" exprId="1073741837" values="000001EE52E14630" astParent="000001EE531E3880" astOperand1="000001EE531E4060" astOperand2="000001EE531E37C0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E37C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="55" column="34" str="1" scope="000001EE527C3230" type="number" isInt="true" values="000001EE52E142D0" astParent="000001EE531E2920" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E2EC0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="55" column="35" str=")" scope="000001EE527C3230" link="000001EE531E2A40"/>
+    <token id="000001EE531E3820" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="56" column="5" str="{" scope="000001EE527C3C30" link="000001EE531E3280"/>
+    <token id="000001EE531E2B60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="9" str="memcpy" scope="000001EE527C3C30" type="name" astParent="000001EE531E3A00"/>
+    <token id="000001EE531E3A00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="15" str="(" scope="000001EE527C3C30" link="000001EE531E2E00" exprId="1073741838" astOperand1="000001EE531E2B60" astOperand2="000001EE531E2CE0" valueType-type="void" valueType-pointer="1" valueType-reference="None" valueType-originalTypeName="void *"/>
+    <token id="000001EE531E32E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="16" str="errorMsg" scope="000001EE527C3C30" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E3100" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E3100" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="24" str="," scope="000001EE527C3C30" astParent="000001EE531E2CE0" astOperand1="000001EE531E32E0" astOperand2="000001EE531E2C20"/>
+    <token id="000001EE531E2C20" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="26" str="msg" scope="000001EE527C3C30" type="name" varId="2" exprId="2" variable="000001EE531E6AC0" values="000001EE52E14BF0" astParent="000001EE531E3100" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E2CE0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="29" str="," scope="000001EE527C3C30" astParent="000001EE531E3A00" astOperand1="000001EE531E3100" astOperand2="000001EE531E3B20"/>
+    <token id="000001EE531E3A60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="31" str="196" scope="000001EE527C3C30" type="number" isInt="true" isExpandedMacro="true" values="000001EE52E13F50" astParent="000001EE531E3B20" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E3B20" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="48" str="-" scope="000001EE527C3C30" type="op" isArithmeticalOp="true" exprId="1073741839" values="000001EE52E13F90" astParent="000001EE531E2CE0" astOperand1="000001EE531E3A60" astOperand2="000001EE531E3580" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E3580" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="50" str="1" scope="000001EE527C3C30" type="number" isInt="true" values="000001EE52E13F70" astParent="000001EE531E3B20" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E2E00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="51" str=")" scope="000001EE527C3C30" link="000001EE531E3A00"/>
+    <token id="000001EE531E2DA0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="57" column="52" str=";" scope="000001EE527C3C30"/>
+    <token id="000001EE531E2FE0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="9" str="errorMsg" scope="000001EE527C3C30" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E29E0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E29E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="17" str="[" scope="000001EE527C3C30" link="000001EE531E3460" exprId="1073741840" values="000001EE52E14B10" astParent="000001EE531E3160" astOperand1="000001EE531E2FE0" astOperand2="000001EE531E3B80" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E3520" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="18" str="196" scope="000001EE527C3C30" type="number" isInt="true" isExpandedMacro="true" values="000001EE52E14350" astParent="000001EE531E3B80" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E3B80" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="35" str="-" scope="000001EE527C3C30" type="op" isArithmeticalOp="true" exprId="1073741841" values="000001EE52E14190" astParent="000001EE531E29E0" astOperand1="000001EE531E3520" astOperand2="000001EE531E2E60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E2E60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="37" str="1" scope="000001EE527C3C30" type="number" isInt="true" values="000001EE52E13FB0" astParent="000001EE531E3B80" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E3460" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="38" str="]" scope="000001EE527C3C30" link="000001EE531E29E0"/>
+    <token id="000001EE531E3160" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="40" str="=" scope="000001EE527C3C30" type="op" isAssignmentOp="true" exprId="1073741842" values="000001EE52E14070" astOperand1="000001EE531E29E0" astOperand2="000001EE531E31C0" valueType-type="char" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531E31C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="42" str="&apos;\0&apos;" scope="000001EE527C3C30" type="char" values="000001EE52E14030" astParent="000001EE531E3160" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E3220" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="58" column="46" str=";" scope="000001EE527C3C30"/>
+    <token id="000001EE531E3280" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="59" column="5" str="}" scope="000001EE527C3C30" link="000001EE531E3820"/>
+    <token id="000001EE531E3BE0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="60" column="5" str="else" scope="000001EE527C3230" type="name"/>
+    <token id="000001EE531E3DC0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="61" column="5" str="{" scope="000001EE527C30F0" link="000001EE531E3C40"/>
+    <token id="000001EE531E3E80" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="62" column="9" str="strcpy" scope="000001EE527C30F0" type="name" astParent="000001EE531E40C0"/>
+    <token id="000001EE531E40C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="62" column="15" str="(" scope="000001EE527C30F0" link="000001EE531E3400" exprId="1073741843" astOperand1="000001EE531E3E80" astOperand2="000001EE531E3340" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None" valueType-originalTypeName="char *"/>
+    <token id="000001EE531E3D60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="62" column="16" str="errorMsg" scope="000001EE527C30F0" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E3340" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E3340" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="62" column="24" str="," scope="000001EE527C30F0" astParent="000001EE531E40C0" astOperand1="000001EE531E3D60" astOperand2="000001EE531E33A0"/>
+    <token id="000001EE531E33A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="62" column="26" str="msg" scope="000001EE527C30F0" type="name" varId="2" exprId="2" variable="000001EE531E6AC0" values="000001EE52E14950" astParent="000001EE531E3340" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E3400" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="62" column="29" str=")" scope="000001EE527C30F0" link="000001EE531E40C0"/>
+    <token id="000001EE531E34C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="62" column="30" str=";" scope="000001EE527C30F0"/>
+    <token id="000001EE531E3C40" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="63" column="5" str="}" scope="000001EE527C30F0" link="000001EE531E3DC0"/>
+    <token id="000001EE531E35E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="66" column="5" str="printf" scope="000001EE527C3230" type="name" astParent="000001EE531E3CA0"/>
+    <token id="000001EE531E3CA0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="66" column="11" str="(" scope="000001EE527C3230" link="000001EE531E3F40" exprId="1073741844" astOperand1="000001EE531E35E0" astOperand2="000001EE531E3E20" valueType-type="int" valueType-sign="signed" valueType-reference="None" valueType-originalTypeName="int"/>
+    <token id="000001EE531E3D00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="66" column="12" str="&quot;%s\n&quot;" scope="000001EE527C3230" type="string" strlen="3" values="000001EE52E140D0" astParent="000001EE531E3E20" valueType-type="char" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E3E20" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="66" column="18" str="," scope="000001EE527C3230" astParent="000001EE531E3CA0" astOperand1="000001EE531E3D00" astOperand2="000001EE531E3EE0"/>
+    <token id="000001EE531E3EE0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="66" column="20" str="errorMsg" scope="000001EE527C3230" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E3E20" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E3F40" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="66" column="28" str=")" scope="000001EE527C3230" link="000001EE531E3CA0"/>
+    <token id="000001EE531E5800" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="66" column="29" str=";" scope="000001EE527C3230"/>
+    <token id="000001EE531E43C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="69" column="5" str="while" scope="000001EE527C3230" type="name" astParent="000001EE531E4BA0"/>
+    <token id="000001EE531E4BA0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="69" column="10" str="(" scope="000001EE527C3230" link="000001EE531E41E0" exprId="1073741845" astOperand1="000001EE531E43C0" astOperand2="000001EE531E53E0"/>
+    <token id="000001EE531E53E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="69" column="11" str="1" scope="000001EE527C3230" type="number" isInt="true" values="000001EE52E14090" astParent="000001EE531E4BA0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E41E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="69" column="12" str=")" scope="000001EE527C3230" link="000001EE531E4BA0"/>
+    <token id="000001EE531E4F60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="69" column="13" str="{" scope="000001EE527C3AF0" link="000001EE531E5740"/>
+    <token id="000001EE531E5740" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="69" column="15" str="}" scope="000001EE527C3AF0" link="000001EE531E4F60"/>
+    <token id="000001EE531E47E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="70" column="1" str="}" scope="000001EE527C3230" link="000001EE531E1B40"/>
+    <token id="000001EE531E56E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="1" str="void" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E42A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="6" str="leSprintfErrorMessage" scope="000001EE527C39B0" type="name" function="000001EE530D6160"/>
+    <token id="000001EE531E4A80" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="27" str="(" scope="000001EE527C39B0" link="000001EE531E4EA0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531E5260" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="28" str="const" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E4960" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="34" str="char" scope="000001EE527C39B0" type="name" astParent="000001EE531E4A20"/>
+    <token id="000001EE531E4A20" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="38" str="*" scope="000001EE527C39B0" type="op" isArithmeticalOp="true" astParent="000001EE531E4D20" astOperand1="000001EE531E4960" astOperand2="000001EE531E4C00"/>
+    <token id="000001EE531E4C00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="40" str="fmt" scope="000001EE527C39B0" type="name" varId="4" exprId="4" variable="000001EE533B1750" astParent="000001EE531E4A20" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E4D20" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="43" str="," scope="000001EE527C39B0" astOperand1="000001EE531E4A20" astOperand2="000001EE531E5560"/>
+    <token id="000001EE531E5560" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="45" str="..." scope="000001EE527C39B0" astParent="000001EE531E4D20"/>
+    <token id="000001EE531E4EA0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="72" column="48" str=")" scope="000001EE527C39B0" link="000001EE531E4A80"/>
+    <token id="000001EE531E54A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="73" column="1" str="{" scope="000001EE527C35F0" link="000001EE531E4900"/>
+    <token id="000001EE531E51A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="74" column="5" str="va_list" scope="000001EE527C35F0" type="name" astParent="000001EE531E5440"/>
+    <token id="000001EE531E5440" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="74" column="12" str="(" scope="000001EE527C35F0" link="000001EE531E5380" exprId="1073741847" astOperand1="000001EE531E51A0" astOperand2="000001EE531E55C0" valueType-type="pod" valueType-reference="None"/>
+    <token id="000001EE531E55C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="74" column="13" str="args" scope="000001EE527C35F0" type="name" exprId="22" astParent="000001EE531E5440"/>
+    <token id="000001EE531E5380" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="74" column="17" str=")" scope="000001EE527C35F0" link="000001EE531E5440"/>
+    <token id="000001EE531E4600" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="74" column="18" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531E4480" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="75" column="5" str="va_start" scope="000001EE527C35F0" type="name" astParent="000001EE531E52C0"/>
+    <token id="000001EE531E52C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="75" column="13" str="(" scope="000001EE527C35F0" link="000001EE531E50E0" exprId="1073741848" astOperand1="000001EE531E4480" astOperand2="000001EE531E46C0" valueType-type="void" valueType-reference="None" valueType-originalTypeName="void"/>
+    <token id="000001EE531E4D80" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="75" column="14" str="args" scope="000001EE527C35F0" type="name" astParent="000001EE531E46C0"/>
+    <token id="000001EE531E46C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="75" column="18" str="," scope="000001EE527C35F0" astParent="000001EE531E52C0" astOperand1="000001EE531E4D80" astOperand2="000001EE531E4DE0"/>
+    <token id="000001EE531E4DE0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="75" column="20" str="fmt" scope="000001EE527C35F0" type="name" varId="4" exprId="4" variable="000001EE533B1750" astParent="000001EE531E46C0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E50E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="75" column="23" str=")" scope="000001EE527C35F0" link="000001EE531E52C0"/>
+    <token id="000001EE531E5200" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="75" column="24" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531E44E0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="5" str="vsnprintf" scope="000001EE527C35F0" type="name" astParent="000001EE531E4AE0"/>
+    <token id="000001EE531E4AE0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="14" str="(" scope="000001EE527C35F0" link="000001EE531E5860" exprId="1073741849" astOperand1="000001EE531E44E0" astOperand2="000001EE531E5620" valueType-type="int" valueType-sign="signed" valueType-reference="None" valueType-originalTypeName="int"/>
+    <token id="000001EE531E57A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="15" str="errorMsg" scope="000001EE527C35F0" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E4840" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E4840" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="23" str="," scope="000001EE527C35F0" astParent="000001EE531E4180" astOperand1="000001EE531E57A0" astOperand2="000001EE531E4F00"/>
+    <token id="000001EE531E4F00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="25" str="196" scope="000001EE527C35F0" type="number" isInt="true" isExpandedMacro="true" values="000001EE52E14370" astParent="000001EE531E4840" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E4180" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="41" str="," scope="000001EE527C35F0" astParent="000001EE531E5620" astOperand1="000001EE531E4840" astOperand2="000001EE531E4B40"/>
+    <token id="000001EE531E4B40" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="43" str="fmt" scope="000001EE527C35F0" type="name" varId="4" exprId="4" variable="000001EE533B1750" astParent="000001EE531E4180" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E5620" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="46" str="," scope="000001EE527C35F0" astParent="000001EE531E4AE0" astOperand1="000001EE531E4180" astOperand2="000001EE531E5680"/>
+    <token id="000001EE531E5680" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="48" str="args" scope="000001EE527C35F0" type="name" astParent="000001EE531E5620"/>
+    <token id="000001EE531E5860" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="52" str=")" scope="000001EE527C35F0" link="000001EE531E4AE0"/>
+    <token id="000001EE531E49C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="77" column="53" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531E5500" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="79" column="5" str="va_end" scope="000001EE527C35F0" type="name" astParent="000001EE531E4540"/>
+    <token id="000001EE531E4540" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="79" column="11" str="(" scope="000001EE527C35F0" link="000001EE531E58C0" exprId="1073741850" astOperand1="000001EE531E5500" astOperand2="000001EE531E5320" valueType-type="void" valueType-reference="None" valueType-originalTypeName="void"/>
+    <token id="000001EE531E5320" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="79" column="12" str="args" scope="000001EE527C35F0" type="name" exprId="22" astParent="000001EE531E4540"/>
+    <token id="000001EE531E58C0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="79" column="16" str=")" scope="000001EE527C35F0" link="000001EE531E4540"/>
+    <token id="000001EE531E4CC0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="79" column="17" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531E4120" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="82" column="5" str="printf" scope="000001EE527C35F0" type="name" astParent="000001EE531E5080"/>
+    <token id="000001EE531E5080" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="82" column="11" str="(" scope="000001EE527C35F0" link="000001EE531E4720" exprId="1073741851" astOperand1="000001EE531E4120" astOperand2="000001EE531E45A0" valueType-type="int" valueType-sign="signed" valueType-reference="None" valueType-originalTypeName="int"/>
+    <token id="000001EE531E4240" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="82" column="12" str="&quot;%s\n&quot;" scope="000001EE527C35F0" type="string" strlen="3" values="000001EE52E140F0" astParent="000001EE531E45A0" valueType-type="char" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E45A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="82" column="18" str="," scope="000001EE527C35F0" astParent="000001EE531E5080" astOperand1="000001EE531E4240" astOperand2="000001EE531E4300"/>
+    <token id="000001EE531E4300" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="82" column="20" str="errorMsg" scope="000001EE527C35F0" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E45A0" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E4720" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="82" column="28" str=")" scope="000001EE527C35F0" link="000001EE531E5080"/>
+    <token id="000001EE531E4360" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="82" column="29" str=";" scope="000001EE527C35F0"/>
+    <token id="000001EE531E4E40" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="85" column="5" str="while" scope="000001EE527C35F0" type="name" astParent="000001EE531E4420"/>
+    <token id="000001EE531E4420" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="85" column="10" str="(" scope="000001EE527C35F0" link="000001EE531E4660" exprId="1073741852" astOperand1="000001EE531E4E40" astOperand2="000001EE531E4FC0"/>
+    <token id="000001EE531E4FC0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="85" column="11" str="1" scope="000001EE527C35F0" type="number" isInt="true" values="000001EE52E143D0" astParent="000001EE531E4420" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E4660" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="85" column="12" str=")" scope="000001EE527C35F0" link="000001EE531E4420"/>
+    <token id="000001EE531E48A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="85" column="13" str="{" scope="000001EE527C3370" link="000001EE531E4780"/>
+    <token id="000001EE531E4780" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="85" column="15" str="}" scope="000001EE527C3370" link="000001EE531E48A0"/>
+    <token id="000001EE531E4900" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="86" column="1" str="}" scope="000001EE527C35F0" link="000001EE531E54A0"/>
+    <token id="000001EE531E5140" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="88" column="1" str="void" scope="000001EE527C39B0" type="name"/>
+    <token id="000001EE531E4C60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="88" column="6" str="leAssert" scope="000001EE527C39B0" type="name" function="000001EE530D6FC0"/>
+    <token id="000001EE531E5020" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="88" column="14" str="(" scope="000001EE527C39B0" link="000001EE531E6700" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531E6700" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="88" column="15" str=")" scope="000001EE527C39B0" link="000001EE531E5020"/>
+    <token id="000001EE531E5E60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="89" column="1" str="{" scope="000001EE527C3730" link="000001EE531E5EC0"/>
+    <token id="000001EE531E6760" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="90" column="5" str="printf" scope="000001EE527C3730" type="name" astParent="000001EE531E5B00"/>
+    <token id="000001EE531E5B00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="90" column="11" str="(" scope="000001EE527C3730" link="000001EE531E5BC0" exprId="1073741853" astOperand1="000001EE531E6760" astOperand2="000001EE531E6220" valueType-type="int" valueType-sign="signed" valueType-reference="None" valueType-originalTypeName="int"/>
+    <token id="000001EE531E6580" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="90" column="12" str="&quot;%s\n&quot;" scope="000001EE527C3730" type="string" strlen="3" values="000001EE52E14110" astParent="000001EE531E6220" valueType-type="char" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531E6220" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="90" column="18" str="," scope="000001EE527C3730" astParent="000001EE531E5B00" astOperand1="000001EE531E6580" astOperand2="000001EE531E60A0"/>
+    <token id="000001EE531E60A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="90" column="20" str="errorMsg" scope="000001EE527C3730" type="name" varId="1" exprId="1" variable="000001EE52D4EEA0" astParent="000001EE531E6220" valueType-type="char" valueType-sign="unsigned" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531E5BC0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="90" column="28" str=")" scope="000001EE527C3730" link="000001EE531E5B00"/>
+    <token id="000001EE531E5C20" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="90" column="29" str=";" scope="000001EE527C3730"/>
+    <token id="000001EE531E69A0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="92" column="5" str="while" scope="000001EE527C3730" type="name" astParent="000001EE531E6A60"/>
+    <token id="000001EE531E6A60" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="92" column="10" str="(" scope="000001EE527C3730" link="000001EE531E5DA0" exprId="1073741854" astOperand1="000001EE531E69A0" astOperand2="000001EE531E6520"/>
+    <token id="000001EE531E6520" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="92" column="11" str="1" scope="000001EE527C3730" type="number" isInt="true" values="000001EE52E140B0" astParent="000001EE531E6A60" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531E5DA0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="92" column="12" str=")" scope="000001EE527C3730" link="000001EE531E6A60"/>
+    <token id="000001EE531E6340" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="92" column="13" str="{" scope="000001EE52A94000" link="000001EE531E6A00"/>
+    <token id="000001EE531E6A00" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="92" column="15" str="}" scope="000001EE52A94000" link="000001EE531E6340"/>
+    <token id="000001EE531E5EC0" file="../src/config/default/gfx/legato/common/legato_error.c" linenr="94" column="1" str="}" scope="000001EE527C3730" link="000001EE531E5E60"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE527C39B0" type="Global">
+      <functionList>
+        <function id="000001EE52CD5550" token="000001EE531E2320" tokenDef="000001EE531E2320" name="leGetErrorMessage" type="Function" access="Public"/>
+        <function id="000001EE530D8D20" token="000001EE531E2800" tokenDef="000001EE531E2800" name="leSetErrorMessage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531E6AC0"/>
+        </function>
+        <function id="000001EE530D6160" token="000001EE531E42A0" tokenDef="000001EE531E42A0" name="leSprintfErrorMessage" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B1750"/>
+          <arg nr="2" variable="000001EE533B17A8"/>
+        </function>
+        <function id="000001EE530D6FC0" token="000001EE531E4C60" tokenDef="000001EE531E4C60" name="leAssert" type="Function" access="Public"/>
+      </functionList>
+      <varlist>
+        <var id="000001EE52D4EEA0"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C34B0" type="Function" className="leGetErrorMessage" bodyStart="000001EE531E25C0" bodyEnd="000001EE531E2680" nestedIn="000001EE527C39B0" function="000001EE52CD5550"/>
+    <scope id="000001EE527C3230" type="Function" className="leSetErrorMessage" bodyStart="000001EE531E1B40" bodyEnd="000001EE531E47E0" nestedIn="000001EE527C39B0" function="000001EE530D8D20">
+      <varlist>
+        <var id="000001EE52D4E030"/>
+      </varlist>
+    </scope>
+    <scope id="000001EE527C3870" type="If" bodyStart="000001EE531E5B60" bodyEnd="000001EE531E63A0" nestedIn="000001EE527C3230"/>
+    <scope id="000001EE527C3C30" type="If" bodyStart="000001EE531E3820" bodyEnd="000001EE531E3280" nestedIn="000001EE527C3230"/>
+    <scope id="000001EE527C30F0" type="Else" bodyStart="000001EE531E3DC0" bodyEnd="000001EE531E3C40" nestedIn="000001EE527C3230"/>
+    <scope id="000001EE527C3AF0" type="While" bodyStart="000001EE531E4F60" bodyEnd="000001EE531E5740" nestedIn="000001EE527C3230"/>
+    <scope id="000001EE527C35F0" type="Function" className="leSprintfErrorMessage" bodyStart="000001EE531E54A0" bodyEnd="000001EE531E4900" nestedIn="000001EE527C39B0" function="000001EE530D6160"/>
+    <scope id="000001EE527C3370" type="While" bodyStart="000001EE531E48A0" bodyEnd="000001EE531E4780" nestedIn="000001EE527C35F0"/>
+    <scope id="000001EE527C3730" type="Function" className="leAssert" bodyStart="000001EE531E5E60" bodyEnd="000001EE531E5EC0" nestedIn="000001EE527C39B0" function="000001EE530D6FC0"/>
+    <scope id="000001EE52A94000" type="While" bodyStart="000001EE531E6340" bodyEnd="000001EE531E6A00" nestedIn="000001EE527C3730"/>
+  </scopes>
+  <variables>
+    <var id="000001EE52D4E030" nameToken="000001EE531E1840" typeStartToken="000001EE531E28C0" typeEndToken="000001EE531E28C0" access="Local" scope="000001EE527C3230" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52D4EEA0" nameToken="000001EE531E17E0" typeStartToken="000001EE531E2740" typeEndToken="000001EE531E2740" access="Global" scope="000001EE527C39B0" constness="0" isArray="true" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="true" isVolatile="false"/>
+    <var id="000001EE531E6AC0" nameToken="000001EE531E27A0" typeStartToken="000001EE531E1E40" typeEndToken="000001EE531E20E0" access="Argument" scope="000001EE527C3230" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B1750" nameToken="000001EE531E4C00" typeStartToken="000001EE531E4960" typeEndToken="000001EE531E4A20" access="Argument" scope="000001EE527C35F0" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B17A8" nameToken="0000000000000000" typeStartToken="000001EE531E5560" typeEndToken="000001EE531E5560" access="Argument" scope="000001EE527C35F0" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE52E14410">
+      <value intvalue="196" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14C90">
+      <value lifetime="000001EE531E17E0" lifetime-scope="Local" lifetime-kind="Object" bound="Point" possible="true" path="0"/>
+    </values>
+    <values id="000001EE52E149F0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14E70">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14690">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E145F0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14590">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14B70">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14610">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14910">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14A10">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14810">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14B30">
+      <value intvalue="0" bound="Point" condition-line="50" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14890">
+      <value symbolic="000001EE531E36A0" symbolic-delta="0" bound="Point" known="true" path="0"/>
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14A30">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14330">
+      <value intvalue="196" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14630">
+      <value intvalue="195" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E142D0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14BF0">
+      <value intvalue="0" bound="Point" condition-line="50" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E13F50">
+      <value intvalue="196" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E13F90">
+      <value intvalue="195" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E13F70">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14B10">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E14350">
+      <value intvalue="196" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14190">
+      <value intvalue="195" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E13FB0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14070">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14030">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14950">
+      <value intvalue="0" bound="Point" condition-line="50" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E140D0">
+      <value tokvalue="000001EE531E3D00" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14090">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14370">
+      <value intvalue="196" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E140F0">
+      <value tokvalue="000001EE531E4240" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E143D0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14110">
+      <value tokvalue="000001EE531E6580" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E140B0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

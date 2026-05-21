@@ -1,0 +1,308 @@
+<?xml version="1.0"?>
+<dumps language="c">
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x  LVDSC Peripheral Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    plib_lvdsc.cxx  Summary:x    Contains LVDSC peripheral library function definitions.xx  Description:x    This library implements a SUBSET of the register configurationsx    for the LVDSC peripheral.xx    Created with MPLAB Harmony Version 3.0x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="20" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="21" column="1" str="/*******************************************************************************x* Copyright (C) 2023 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="43" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="45" column="1" str="#"/>
+    <tok fileIndex="0" linenr="45" column="2" str="include"/>
+    <tok fileIndex="0" linenr="45" column="10" str="&quot;device.h&quot;"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="include"/>
+    <tok fileIndex="0" linenr="46" column="10" str="&quot;gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.h&quot;"/>
+    <tok fileIndex="0" linenr="48" column="1" str="/*******************************************************************************  Function:    void LVDSC_Initialize ( void )  Summary:    Initializes the LVDSC peripheral.  Remarks: */"/>
+    <tok fileIndex="0" linenr="58" column="1" str="void"/>
+    <tok fileIndex="0" linenr="58" column="6" str="LVDSC_Initialize"/>
+    <tok fileIndex="0" linenr="58" column="22" str="("/>
+    <tok fileIndex="0" linenr="58" column="23" str="void"/>
+    <tok fileIndex="0" linenr="58" column="27" str=")"/>
+    <tok fileIndex="0" linenr="59" column="1" str="{"/>
+    <tok fileIndex="0" linenr="60" column="5" str="/* Enable LVDSC Peripheral Clock */"/>
+    <tok fileIndex="0" linenr="61" column="5" str="PMC_REGS"/>
+    <tok fileIndex="0" linenr="61" column="13" str="-&gt;"/>
+    <tok fileIndex="0" linenr="61" column="15" str="PMC_PCR"/>
+    <tok fileIndex="0" linenr="61" column="23" str="="/>
+    <tok fileIndex="0" linenr="61" column="25" str="PMC_PCR_CMD_Msk"/>
+    <tok fileIndex="0" linenr="61" column="41" str="|"/>
+    <tok fileIndex="0" linenr="62" column="25" str="PMC_PCR_PID"/>
+    <tok fileIndex="0" linenr="62" column="36" str="("/>
+    <tok fileIndex="0" linenr="62" column="37" str="ID_LVDSC"/>
+    <tok fileIndex="0" linenr="62" column="45" str=")"/>
+    <tok fileIndex="0" linenr="62" column="47" str="|"/>
+    <tok fileIndex="0" linenr="63" column="25" str="PMC_PCR_EN_Msk"/>
+    <tok fileIndex="0" linenr="63" column="39" str=";"/>
+    <tok fileIndex="0" linenr="65" column="5" str="/* Disable LVDS Serializer */"/>
+    <tok fileIndex="0" linenr="66" column="5" str="LVDSC_REGS"/>
+    <tok fileIndex="0" linenr="66" column="15" str="-&gt;"/>
+    <tok fileIndex="0" linenr="66" column="17" str="LVDSC_CR"/>
+    <tok fileIndex="0" linenr="66" column="26" str="="/>
+    <tok fileIndex="0" linenr="66" column="28" str="LVDSC_CR_SER_EN"/>
+    <tok fileIndex="0" linenr="66" column="43" str="("/>
+    <tok fileIndex="0" linenr="66" column="44" str="0"/>
+    <tok fileIndex="0" linenr="66" column="45" str=")"/>
+    <tok fileIndex="0" linenr="66" column="46" str=";"/>
+    <tok fileIndex="0" linenr="67" column="5" str="while"/>
+    <tok fileIndex="0" linenr="67" column="11" str="("/>
+    <tok fileIndex="0" linenr="67" column="12" str="("/>
+    <tok fileIndex="0" linenr="67" column="13" str="LVDSC_REGS"/>
+    <tok fileIndex="0" linenr="67" column="23" str="-&gt;"/>
+    <tok fileIndex="0" linenr="67" column="25" str="LVDSC_SR"/>
+    <tok fileIndex="0" linenr="67" column="34" str="&amp;"/>
+    <tok fileIndex="0" linenr="67" column="36" str="LVDSC_SR_CS_Msk"/>
+    <tok fileIndex="0" linenr="67" column="51" str=")"/>
+    <tok fileIndex="0" linenr="67" column="53" str="!="/>
+    <tok fileIndex="0" linenr="67" column="56" str="0"/>
+    <tok fileIndex="0" linenr="67" column="57" str=")"/>
+    <tok fileIndex="0" linenr="67" column="58" str=";"/>
+    <tok fileIndex="0" linenr="69" column="5" str="/* Configuration */"/>
+    <tok fileIndex="0" linenr="70" column="5" str="LVDSC_REGS"/>
+    <tok fileIndex="0" linenr="70" column="15" str="-&gt;"/>
+    <tok fileIndex="0" linenr="70" column="17" str="LVDSC_CFGR"/>
+    <tok fileIndex="0" linenr="70" column="28" str="="/>
+    <tok fileIndex="0" linenr="70" column="30" str="LVDSC_CFGR_LCDC_PIXSIZE"/>
+    <tok fileIndex="0" linenr="70" column="53" str="("/>
+    <tok fileIndex="0" linenr="70" column="54" str="LVDSC_CFGR_LCDC_PIXSIZE_24BITS_Val"/>
+    <tok fileIndex="0" linenr="70" column="88" str=")"/>
+    <tok fileIndex="0" linenr="70" column="90" str="|"/>
+    <tok fileIndex="0" linenr="71" column="13" str="LVDSC_CFGR_MAPPING"/>
+    <tok fileIndex="0" linenr="71" column="31" str="("/>
+    <tok fileIndex="0" linenr="71" column="32" str="LVDSC_CFGR_MAPPING_VESA_Val"/>
+    <tok fileIndex="0" linenr="71" column="59" str=")"/>
+    <tok fileIndex="0" linenr="71" column="61" str="|"/>
+    <tok fileIndex="0" linenr="72" column="13" str="LVDSC_CFGR_DC_BAL"/>
+    <tok fileIndex="0" linenr="72" column="30" str="("/>
+    <tok fileIndex="0" linenr="72" column="31" str="LVDSC_CFGR_DC_BAL_UNBALANCED_Val"/>
+    <tok fileIndex="0" linenr="72" column="63" str=")"/>
+    <tok fileIndex="0" linenr="72" column="64" str=";"/>
+    <tok fileIndex="0" linenr="74" column="5" str="LVDSC_REGS"/>
+    <tok fileIndex="0" linenr="74" column="15" str="-&gt;"/>
+    <tok fileIndex="0" linenr="74" column="17" str="LVDSC_UCBR"/>
+    <tok fileIndex="0" linenr="74" column="28" str="="/>
+    <tok fileIndex="0" linenr="74" column="30" str="LVDSC_UCBR_RESA3"/>
+    <tok fileIndex="0" linenr="74" column="46" str="("/>
+    <tok fileIndex="0" linenr="74" column="47" str="LVDSC_UCBR_RESA3_0_Val"/>
+    <tok fileIndex="0" linenr="74" column="69" str=")"/>
+    <tok fileIndex="0" linenr="74" column="70" str=";"/>
+    <tok fileIndex="0" linenr="76" column="5" str="/* Analog Control */"/>
+    <tok fileIndex="0" linenr="77" column="5" str="LVDSC_REGS"/>
+    <tok fileIndex="0" linenr="77" column="15" str="-&gt;"/>
+    <tok fileIndex="0" linenr="77" column="17" str="LVDSC_ACR"/>
+    <tok fileIndex="0" linenr="77" column="27" str="="/>
+    <tok fileIndex="0" linenr="77" column="29" str="LVDSC_ACR_DCBIAS"/>
+    <tok fileIndex="0" linenr="77" column="45" str="("/>
+    <tok fileIndex="0" linenr="77" column="46" str="9"/>
+    <tok fileIndex="0" linenr="77" column="47" str=")"/>
+    <tok fileIndex="0" linenr="77" column="49" str="|"/>
+    <tok fileIndex="0" linenr="78" column="29" str="LVDSC_ACR_PREEMP_A0"/>
+    <tok fileIndex="0" linenr="78" column="48" str="("/>
+    <tok fileIndex="0" linenr="78" column="49" str="0"/>
+    <tok fileIndex="0" linenr="78" column="50" str=")"/>
+    <tok fileIndex="0" linenr="78" column="52" str="|"/>
+    <tok fileIndex="0" linenr="79" column="29" str="LVDSC_ACR_PREEMP_A1"/>
+    <tok fileIndex="0" linenr="79" column="48" str="("/>
+    <tok fileIndex="0" linenr="79" column="49" str="0"/>
+    <tok fileIndex="0" linenr="79" column="50" str=")"/>
+    <tok fileIndex="0" linenr="79" column="52" str="|"/>
+    <tok fileIndex="0" linenr="80" column="29" str="LVDSC_ACR_PREEMP_A2"/>
+    <tok fileIndex="0" linenr="80" column="48" str="("/>
+    <tok fileIndex="0" linenr="80" column="49" str="0"/>
+    <tok fileIndex="0" linenr="80" column="50" str=")"/>
+    <tok fileIndex="0" linenr="80" column="52" str="|"/>
+    <tok fileIndex="0" linenr="81" column="29" str="LVDSC_ACR_PREEMP_A3"/>
+    <tok fileIndex="0" linenr="81" column="48" str="("/>
+    <tok fileIndex="0" linenr="81" column="49" str="0"/>
+    <tok fileIndex="0" linenr="81" column="50" str=")"/>
+    <tok fileIndex="0" linenr="81" column="52" str="|"/>
+    <tok fileIndex="0" linenr="82" column="29" str="LVDSC_ACR_PREEMP_CLK1"/>
+    <tok fileIndex="0" linenr="82" column="50" str="("/>
+    <tok fileIndex="0" linenr="82" column="51" str="0"/>
+    <tok fileIndex="0" linenr="82" column="52" str=")"/>
+    <tok fileIndex="0" linenr="82" column="53" str=";"/>
+    <tok fileIndex="0" linenr="84" column="5" str="/* Enable LVDS Serializer */"/>
+    <tok fileIndex="0" linenr="85" column="5" str="LVDSC_REGS"/>
+    <tok fileIndex="0" linenr="85" column="15" str="-&gt;"/>
+    <tok fileIndex="0" linenr="85" column="17" str="LVDSC_CR"/>
+    <tok fileIndex="0" linenr="85" column="26" str="="/>
+    <tok fileIndex="0" linenr="85" column="28" str="LVDSC_CR_SER_EN"/>
+    <tok fileIndex="0" linenr="85" column="43" str="("/>
+    <tok fileIndex="0" linenr="85" column="44" str="1"/>
+    <tok fileIndex="0" linenr="85" column="45" str=")"/>
+    <tok fileIndex="0" linenr="85" column="46" str=";"/>
+    <tok fileIndex="0" linenr="86" column="1" str="}"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="45" str="#include &quot;device.h&quot;"/>
+    <directive file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="46" str="#include &quot;gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.h&quot;"/>
+  </directivelist>
+  <tokenlist>
+    <token id="000001EE531DB840" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="58" column="1" str="void" scope="000001EE52FFDC70" type="name"/>
+    <token id="000001EE531DB360" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="58" column="6" str="LVDSC_Initialize" scope="000001EE52FFDC70" type="name" function="000001EE530D7060"/>
+    <token id="000001EE531DBB40" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="58" column="22" str="(" scope="000001EE52FFDC70" isRemovedVoidParameter="true" link="000001EE531DB3C0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE531DB3C0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="58" column="27" str=")" scope="000001EE52FFDC70" link="000001EE531DBB40"/>
+    <token id="000001EE531DC6E0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="59" column="1" str="{" scope="000001EE52FFDDB0" link="000001EE531DF620"/>
+    <token id="000001EE531DBC00" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="61" column="5" str="PMC_REGS" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DBC60"/>
+    <token id="000001EE531DBC60" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="61" column="13" str="." scope="000001EE52FFDDB0" exprId="1073741839" astParent="000001EE531DB240" astOperand1="000001EE531DBC00" astOperand2="000001EE531DB180" originalName="->"/>
+    <token id="000001EE531DB180" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="61" column="15" str="PMC_PCR" scope="000001EE52FFDDB0" type="name" exprId="1073741825" astParent="000001EE531DBC60"/>
+    <token id="000001EE531DB240" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="61" column="23" str="=" scope="000001EE52FFDDB0" type="op" isAssignmentOp="true" exprId="1073741840" astOperand1="000001EE531DBC60" astOperand2="000001EE531DBF00"/>
+    <token id="000001EE531DBE40" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="61" column="25" str="PMC_PCR_CMD_Msk" scope="000001EE52FFDDB0" type="name" exprId="1073741826" astParent="000001EE531DB480"/>
+    <token id="000001EE531DB480" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="61" column="41" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741841" astParent="000001EE531DBF00" astOperand1="000001EE531DBE40" astOperand2="000001EE531DBEA0"/>
+    <token id="000001EE531DC740" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="62" column="25" str="PMC_PCR_PID" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DBEA0"/>
+    <token id="000001EE531DBEA0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="62" column="36" str="(" scope="000001EE52FFDDB0" link="000001EE531DC320" exprId="1073741842" astParent="000001EE531DB480" astOperand1="000001EE531DC740" astOperand2="000001EE531DB4E0"/>
+    <token id="000001EE531DB4E0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="62" column="37" str="ID_LVDSC" scope="000001EE52FFDDB0" type="name" exprId="1073741827" astParent="000001EE531DBEA0"/>
+    <token id="000001EE531DC320" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="62" column="45" str=")" scope="000001EE52FFDDB0" link="000001EE531DBEA0"/>
+    <token id="000001EE531DBF00" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="62" column="47" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741843" astParent="000001EE531DB240" astOperand1="000001EE531DB480" astOperand2="000001EE531DB540"/>
+    <token id="000001EE531DB540" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="63" column="25" str="PMC_PCR_EN_Msk" scope="000001EE52FFDDB0" type="name" exprId="1073741828" astParent="000001EE531DBF00"/>
+    <token id="000001EE531DC7A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="63" column="39" str=";" scope="000001EE52FFDDB0"/>
+    <token id="000001EE531DB5A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="5" str="LVDSC_REGS" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DBD20"/>
+    <token id="000001EE531DBD20" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="15" str="." scope="000001EE52FFDDB0" exprId="20" astParent="000001EE531DBFC0" astOperand1="000001EE531DB5A0" astOperand2="000001EE531DBF60" originalName="->"/>
+    <token id="000001EE531DBF60" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="17" str="LVDSC_CR" scope="000001EE52FFDDB0" type="name" exprId="5" astParent="000001EE531DBD20"/>
+    <token id="000001EE531DBFC0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="26" str="=" scope="000001EE52FFDDB0" type="op" isAssignmentOp="true" exprId="1073741845" astOperand1="000001EE531DBD20" astOperand2="000001EE531DC1A0"/>
+    <token id="000001EE531DC0E0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="28" str="LVDSC_CR_SER_EN" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DC1A0"/>
+    <token id="000001EE531DC1A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="43" str="(" scope="000001EE52FFDDB0" link="000001EE531DDB80" exprId="1073741846" astParent="000001EE531DBFC0" astOperand1="000001EE531DC0E0" astOperand2="000001EE531DD940"/>
+    <token id="000001EE531DD940" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="44" str="0" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306CFB0" astParent="000001EE531DC1A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DDB80" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="45" str=")" scope="000001EE52FFDDB0" link="000001EE531DC1A0"/>
+    <token id="000001EE531DD460" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="66" column="46" str=";" scope="000001EE52FFDDB0"/>
+    <token id="000001EE531DD2E0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="5" str="while" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DD100"/>
+    <token id="000001EE531DD100" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="11" str="(" scope="000001EE52FFDDB0" link="000001EE531DCDA0" exprId="1073741847" astOperand1="000001EE531DD2E0" astOperand2="000001EE531DD280"/>
+    <token id="000001EE531DCF20" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="12" str="(" scope="000001EE52FFDDB0" link="000001EE531DCAA0" exprId="1073741848"/>
+    <token id="000001EE531DD400" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="13" str="LVDSC_REGS" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DDCA0"/>
+    <token id="000001EE531DDCA0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="23" str="." scope="000001EE52FFDDB0" exprId="1073741849" astParent="000001EE531DCE00" astOperand1="000001EE531DD400" astOperand2="000001EE531DD220" originalName="->"/>
+    <token id="000001EE531DD220" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="25" str="LVDSC_SR" scope="000001EE52FFDDB0" type="name" exprId="1073741830" astParent="000001EE531DDCA0"/>
+    <token id="000001EE531DCE00" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="34" str="&amp;" scope="000001EE52FFDDB0" type="op" exprId="1073741850" astParent="000001EE531DD280" astOperand1="000001EE531DDCA0" astOperand2="000001EE531DCCE0"/>
+    <token id="000001EE531DCCE0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="36" str="LVDSC_SR_CS_Msk" scope="000001EE52FFDDB0" type="name" exprId="1073741831" astParent="000001EE531DCE00"/>
+    <token id="000001EE531DCAA0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="51" str=")" scope="000001EE52FFDDB0" link="000001EE531DCF20"/>
+    <token id="000001EE531DD280" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="53" str="!=" scope="000001EE52FFDDB0" type="op" isComparisonOp="true" exprId="1073741851" values="000001EE530693F0" astParent="000001EE531DD100" astOperand1="000001EE531DCE00" astOperand2="000001EE531DDE80" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE531DDE80" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="56" str="0" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306C8F0" astParent="000001EE531DD280" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DCDA0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="57" str=")" scope="000001EE52FFDDB0" link="000001EE531DD100"/>
+    <token id="000001EE531DE360" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="0" str="{" scope="000001EE52FFE170" link="000001EE531DF500"/>
+    <token id="000001EE531DD880" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="58" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE531DF500" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="67" column="0" str="}" scope="000001EE52FFE170" link="000001EE531DE360"/>
+    <token id="000001EE531DD8E0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="5" str="LVDSC_REGS" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DD040"/>
+    <token id="000001EE531DD040" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="15" str="." scope="000001EE52FFDDB0" exprId="1073741852" astParent="000001EE531DD640" astOperand1="000001EE531DD8E0" astOperand2="000001EE531DE000" originalName="->"/>
+    <token id="000001EE531DE000" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="17" str="LVDSC_CFGR" scope="000001EE52FFDDB0" type="name" exprId="1073741832" astParent="000001EE531DD040"/>
+    <token id="000001EE531DD640" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="28" str="=" scope="000001EE52FFDDB0" type="op" isAssignmentOp="true" exprId="1073741853" astOperand1="000001EE531DD040" astOperand2="000001EE531DD520"/>
+    <token id="000001EE531DDEE0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="30" str="LVDSC_CFGR_LCDC_PIXSIZE" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DC980"/>
+    <token id="000001EE531DC980" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="53" str="(" scope="000001EE52FFDDB0" link="000001EE531DDD00" exprId="1073741854" astParent="000001EE531DD7C0" astOperand1="000001EE531DDEE0" astOperand2="000001EE531DDB20"/>
+    <token id="000001EE531DDB20" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="54" str="LVDSC_CFGR_LCDC_PIXSIZE_24BITS_Val" scope="000001EE52FFDDB0" type="name" exprId="1073741833" astParent="000001EE531DC980"/>
+    <token id="000001EE531DDD00" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="88" str=")" scope="000001EE52FFDDB0" link="000001EE531DC980"/>
+    <token id="000001EE531DD7C0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="70" column="90" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741855" astParent="000001EE531DD520" astOperand1="000001EE531DC980" astOperand2="000001EE531DDDC0"/>
+    <token id="000001EE531DDFA0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="71" column="13" str="LVDSC_CFGR_MAPPING" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DDDC0"/>
+    <token id="000001EE531DDDC0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="71" column="31" str="(" scope="000001EE52FFDDB0" link="000001EE531DDBE0" exprId="1073741856" astParent="000001EE531DD7C0" astOperand1="000001EE531DDFA0" astOperand2="000001EE531DD9A0"/>
+    <token id="000001EE531DD9A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="71" column="32" str="LVDSC_CFGR_MAPPING_VESA_Val" scope="000001EE52FFDDB0" type="name" exprId="1073741834" astParent="000001EE531DDDC0"/>
+    <token id="000001EE531DDBE0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="71" column="59" str=")" scope="000001EE52FFDDB0" link="000001EE531DDDC0"/>
+    <token id="000001EE531DD520" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="71" column="61" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741857" astParent="000001EE531DD640" astOperand1="000001EE531DD7C0" astOperand2="000001EE531DDA00"/>
+    <token id="000001EE531DD0A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="72" column="13" str="LVDSC_CFGR_DC_BAL" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DDA00"/>
+    <token id="000001EE531DDA00" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="72" column="30" str="(" scope="000001EE52FFDDB0" link="000001EE531DE0C0" exprId="1073741858" astParent="000001EE531DD520" astOperand1="000001EE531DD0A0" astOperand2="000001EE531DC9E0"/>
+    <token id="000001EE531DC9E0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="72" column="31" str="LVDSC_CFGR_DC_BAL_UNBALANCED_Val" scope="000001EE52FFDDB0" type="name" exprId="1073741835" astParent="000001EE531DDA00"/>
+    <token id="000001EE531DE0C0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="72" column="63" str=")" scope="000001EE52FFDDB0" link="000001EE531DDA00"/>
+    <token id="000001EE531DDD60" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="72" column="64" str=";" scope="000001EE52FFDDB0"/>
+    <token id="000001EE531DD160" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="5" str="LVDSC_REGS" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DD340"/>
+    <token id="000001EE531DD340" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="15" str="." scope="000001EE52FFDDB0" exprId="1073741859" astParent="000001EE531DD1C0" astOperand1="000001EE531DD160" astOperand2="000001EE531DC920" originalName="->"/>
+    <token id="000001EE531DC920" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="17" str="LVDSC_UCBR" scope="000001EE52FFDDB0" type="name" exprId="1073741836" astParent="000001EE531DD340"/>
+    <token id="000001EE531DD1C0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="28" str="=" scope="000001EE52FFDDB0" type="op" isAssignmentOp="true" exprId="1073741860" astOperand1="000001EE531DD340" astOperand2="000001EE531DD6A0"/>
+    <token id="000001EE531DD3A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="30" str="LVDSC_UCBR_RESA3" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DD6A0"/>
+    <token id="000001EE531DD6A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="46" str="(" scope="000001EE52FFDDB0" link="000001EE531DDE20" exprId="1073741861" astParent="000001EE531DD1C0" astOperand1="000001EE531DD3A0" astOperand2="000001EE531DDC40"/>
+    <token id="000001EE531DDC40" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="47" str="LVDSC_UCBR_RESA3_0_Val" scope="000001EE52FFDDB0" type="name" exprId="1073741837" astParent="000001EE531DD6A0"/>
+    <token id="000001EE531DDE20" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="69" str=")" scope="000001EE52FFDDB0" link="000001EE531DD6A0"/>
+    <token id="000001EE531DDF40" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="74" column="70" str=";" scope="000001EE52FFDDB0"/>
+    <token id="000001EE531DCE60" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="5" str="LVDSC_REGS" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DD4C0"/>
+    <token id="000001EE531DD4C0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="15" str="." scope="000001EE52FFDDB0" exprId="1073741862" astParent="000001EE531DD700" astOperand1="000001EE531DCE60" astOperand2="000001EE531DD580" originalName="->"/>
+    <token id="000001EE531DD580" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="17" str="LVDSC_ACR" scope="000001EE52FFDDB0" type="name" exprId="1073741838" astParent="000001EE531DD4C0"/>
+    <token id="000001EE531DD700" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="27" str="=" scope="000001EE52FFDDB0" type="op" isAssignmentOp="true" exprId="1073741863" astOperand1="000001EE531DD4C0" astOperand2="000001EE531DED80"/>
+    <token id="000001EE531DCEC0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="29" str="LVDSC_ACR_DCBIAS" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DCFE0"/>
+    <token id="000001EE531DCFE0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="45" str="(" scope="000001EE52FFDDB0" link="000001EE531DE060" exprId="1073741864" astParent="000001EE531DD5E0" astOperand1="000001EE531DCEC0" astOperand2="000001EE531DD820"/>
+    <token id="000001EE531DD820" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="46" str="9" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306CFD0" astParent="000001EE531DCFE0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DE060" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="47" str=")" scope="000001EE52FFDDB0" link="000001EE531DCFE0"/>
+    <token id="000001EE531DD5E0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="77" column="49" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741865" astParent="000001EE531DDA60" astOperand1="000001EE531DCFE0" astOperand2="000001EE531DD760"/>
+    <token id="000001EE531DCF80" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="78" column="29" str="LVDSC_ACR_PREEMP_A0" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DD760"/>
+    <token id="000001EE531DD760" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="78" column="48" str="(" scope="000001EE52FFDDB0" link="000001EE531DCB00" exprId="1073741866" astParent="000001EE531DD5E0" astOperand1="000001EE531DCF80" astOperand2="000001EE531DCA40"/>
+    <token id="000001EE531DCA40" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="78" column="49" str="0" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306CBD0" astParent="000001EE531DD760" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DCB00" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="78" column="50" str=")" scope="000001EE52FFDDB0" link="000001EE531DD760"/>
+    <token id="000001EE531DDA60" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="78" column="52" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741867" astParent="000001EE531DCC80" astOperand1="000001EE531DD5E0" astOperand2="000001EE531DDAC0"/>
+    <token id="000001EE531DCB60" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="79" column="29" str="LVDSC_ACR_PREEMP_A1" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DDAC0"/>
+    <token id="000001EE531DDAC0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="79" column="48" str="(" scope="000001EE52FFDDB0" link="000001EE531DCC20" exprId="1073741868" astParent="000001EE531DDA60" astOperand1="000001EE531DCB60" astOperand2="000001EE531DCBC0"/>
+    <token id="000001EE531DCBC0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="79" column="49" str="0" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306C8B0" astParent="000001EE531DDAC0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DCC20" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="79" column="50" str=")" scope="000001EE52FFDDB0" link="000001EE531DDAC0"/>
+    <token id="000001EE531DCC80" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="79" column="52" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741869" astParent="000001EE531DF260" astOperand1="000001EE531DDA60" astOperand2="000001EE531DF1A0"/>
+    <token id="000001EE531DCD40" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="80" column="29" str="LVDSC_ACR_PREEMP_A2" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DF1A0"/>
+    <token id="000001EE531DF1A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="80" column="48" str="(" scope="000001EE52FFDDB0" link="000001EE531DECC0" exprId="1073741870" astParent="000001EE531DCC80" astOperand1="000001EE531DCD40" astOperand2="000001EE531DEC60"/>
+    <token id="000001EE531DEC60" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="80" column="49" str="0" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306CA70" astParent="000001EE531DF1A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DECC0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="80" column="50" str=")" scope="000001EE52FFDDB0" link="000001EE531DF1A0"/>
+    <token id="000001EE531DF260" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="80" column="52" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741871" astParent="000001EE531DED80" astOperand1="000001EE531DCC80" astOperand2="000001EE531DE420"/>
+    <token id="000001EE531DED20" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="81" column="29" str="LVDSC_ACR_PREEMP_A3" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DE420"/>
+    <token id="000001EE531DE420" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="81" column="48" str="(" scope="000001EE52FFDDB0" link="000001EE531DF4A0" exprId="1073741872" astParent="000001EE531DF260" astOperand1="000001EE531DED20" astOperand2="000001EE531DE180"/>
+    <token id="000001EE531DE180" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="81" column="49" str="0" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306CC90" astParent="000001EE531DE420" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DF4A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="81" column="50" str=")" scope="000001EE52FFDDB0" link="000001EE531DE420"/>
+    <token id="000001EE531DED80" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="81" column="52" str="|" scope="000001EE52FFDDB0" type="op" exprId="1073741873" astParent="000001EE531DD700" astOperand1="000001EE531DF260" astOperand2="000001EE531DE300"/>
+    <token id="000001EE531DE840" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="82" column="29" str="LVDSC_ACR_PREEMP_CLK1" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DE300"/>
+    <token id="000001EE531DE300" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="82" column="50" str="(" scope="000001EE52FFDDB0" link="000001EE531DF800" exprId="1073741874" astParent="000001EE531DED80" astOperand1="000001EE531DE840" astOperand2="000001EE531DF560"/>
+    <token id="000001EE531DF560" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="82" column="51" str="0" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306C9D0" astParent="000001EE531DE300" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DF800" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="82" column="52" str=")" scope="000001EE52FFDDB0" link="000001EE531DE300"/>
+    <token id="000001EE531DE900" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="82" column="53" str=";" scope="000001EE52FFDDB0"/>
+    <token id="000001EE531DE480" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="5" str="LVDSC_REGS" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DF680"/>
+    <token id="000001EE531DF680" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="15" str="." scope="000001EE52FFDDB0" exprId="20" astParent="000001EE531DF440" astOperand1="000001EE531DE480" astOperand2="000001EE531DF3E0" originalName="->"/>
+    <token id="000001EE531DF3E0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="17" str="LVDSC_CR" scope="000001EE52FFDDB0" type="name" exprId="5" astParent="000001EE531DF680"/>
+    <token id="000001EE531DF440" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="26" str="=" scope="000001EE52FFDDB0" type="op" isAssignmentOp="true" exprId="1073741876" astOperand1="000001EE531DF680" astOperand2="000001EE531DF320"/>
+    <token id="000001EE531DE720" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="28" str="LVDSC_CR_SER_EN" scope="000001EE52FFDDB0" type="name" astParent="000001EE531DF320"/>
+    <token id="000001EE531DF320" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="43" str="(" scope="000001EE52FFDDB0" link="000001EE531DEA80" exprId="1073741877" astParent="000001EE531DF440" astOperand1="000001EE531DE720" astOperand2="000001EE531DE8A0"/>
+    <token id="000001EE531DE8A0" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="44" str="1" scope="000001EE52FFDDB0" type="number" isInt="true" values="000001EE5306CC10" astParent="000001EE531DF320" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531DEA80" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="45" str=")" scope="000001EE52FFDDB0" link="000001EE531DF320"/>
+    <token id="000001EE531DE780" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="85" column="46" str=";" scope="000001EE52FFDDB0"/>
+    <token id="000001EE531DF620" file="../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c" linenr="86" column="1" str="}" scope="000001EE52FFDDB0" link="000001EE531DC6E0"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52FFDC70" type="Global">
+      <functionList>
+        <function id="000001EE530D7060" token="000001EE531DB360" tokenDef="000001EE531DB360" name="LVDSC_Initialize" type="Function" access="Public"/>
+      </functionList>
+    </scope>
+    <scope id="000001EE52FFDDB0" type="Function" className="LVDSC_Initialize" bodyStart="000001EE531DC6E0" bodyEnd="000001EE531DF620" nestedIn="000001EE52FFDC70" function="000001EE530D7060"/>
+    <scope id="000001EE52FFE170" type="While" bodyStart="000001EE531DE360" bodyEnd="000001EE531DF500" nestedIn="000001EE52FFDDB0"/>
+  </scopes>
+  <variables>
+  </variables>
+  <valueflow>
+    <values id="000001EE5306CFB0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE530693F0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C8F0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306CFD0">
+      <value intvalue="9" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306CBD0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C8B0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306CA70">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306CC90">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306C9D0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE5306CC10">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+  </valueflow>
+</dump>
+</dumps>

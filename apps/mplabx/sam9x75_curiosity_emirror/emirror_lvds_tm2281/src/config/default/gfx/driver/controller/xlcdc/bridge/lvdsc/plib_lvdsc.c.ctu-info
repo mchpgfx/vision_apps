@@ -1,0 +1,3 @@
+{"summary": "MisraExternalIdentifiers", "data": [{"name": "LVDSC_Initialize", "file": "../src/config/default/gfx/driver/controller/xlcdc/bridge/lvdsc/plib_lvdsc.c", "line": 58, "column": 6, "decl": false}]}
+{"summary": "MisraInternalIdentifiers", "data": []}
+{"summary": "MisraLocalIdentifiers", "data": []}

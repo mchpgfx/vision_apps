@@ -1,0 +1,580 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/gfx/legato/datastructure/legato_array.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="/*******************************************************************************x Module for Microchip Graphics Library - Legato User Interface Libraryxx  Company:x    Microchip Technology Inc.xx  File Name:x    legato_array.hxx  Summary:x    An array implementation for storing pointers for thex    Legato user interface libraryxx  Description:x    This is an array implementation that is used internally by the x    Legato user interface library.  x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="43" column="1" str="/** \file legato_array.hx * @brief An array implementation for storing pointers.x *x * @details This is an array implementation that is used internally by the Legato userx * interface library.x */"/>
+    <tok fileIndex="0" linenr="50" column="1" str="#"/>
+    <tok fileIndex="0" linenr="50" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="50" column="9" str="LEGATO_ARRAY_H"/>
+    <tok fileIndex="0" linenr="51" column="1" str="#"/>
+    <tok fileIndex="0" linenr="51" column="2" str="define"/>
+    <tok fileIndex="0" linenr="51" column="9" str="LEGATO_ARRAY_H"/>
+    <tok fileIndex="0" linenr="53" column="1" str="#"/>
+    <tok fileIndex="0" linenr="53" column="2" str="include"/>
+    <tok fileIndex="0" linenr="53" column="10" str="&quot;gfx/legato/common/legato_common.h&quot;"/>
+    <tok fileIndex="0" linenr="55" column="1" str="#"/>
+    <tok fileIndex="0" linenr="55" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="55" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="56" column="1" str="extern"/>
+    <tok fileIndex="0" linenr="56" column="8" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="56" column="12" str="{"/>
+    <tok fileIndex="0" linenr="57" column="1" str="#"/>
+    <tok fileIndex="0" linenr="57" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="59" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="60" column="1" str="/**x * @brief This struct represents a array.x * @details An array is used to hold values. It has a size and capacity.x */"/>
+    <tok fileIndex="0" linenr="64" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="64" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="64" column="16" str="leArray"/>
+    <tok fileIndex="0" linenr="65" column="1" str="{"/>
+    <tok fileIndex="0" linenr="66" column="5" str="void"/>
+    <tok fileIndex="0" linenr="66" column="9" str="*"/>
+    <tok fileIndex="0" linenr="66" column="10" str="*"/>
+    <tok fileIndex="0" linenr="66" column="12" str="values"/>
+    <tok fileIndex="0" linenr="66" column="18" str=";"/>
+    <tok fileIndex="0" linenr="66" column="21" str="/**&lt; Number of values. */"/>
+    <tok fileIndex="0" linenr="67" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="67" column="14" str="size"/>
+    <tok fileIndex="0" linenr="67" column="18" str=";"/>
+    <tok fileIndex="0" linenr="67" column="20" str="/**&lt; Size of array. */"/>
+    <tok fileIndex="0" linenr="68" column="5" str="uint32_t"/>
+    <tok fileIndex="0" linenr="68" column="14" str="capacity"/>
+    <tok fileIndex="0" linenr="68" column="22" str=";"/>
+    <tok fileIndex="0" linenr="68" column="24" str="/**&lt; Number of values allowed. */"/>
+    <tok fileIndex="0" linenr="69" column="1" str="}"/>
+    <tok fileIndex="0" linenr="69" column="3" str="leArray"/>
+    <tok fileIndex="0" linenr="69" column="10" str=";"/>
+    <tok fileIndex="0" linenr="71" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="72" column="1" str="/**x * @brief Create a new array.x * @details Creates a new array pointed to by &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt;.x * @codex * leArray* arr;x * leResult res = leArray_Create(arr)x * @endcodex * @param arr is array to create.x * @return LE_SUCCESS if created, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="82" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="82" column="10" str="leArray_Create"/>
+    <tok fileIndex="0" linenr="82" column="24" str="("/>
+    <tok fileIndex="0" linenr="82" column="25" str="leArray"/>
+    <tok fileIndex="0" linenr="82" column="32" str="*"/>
+    <tok fileIndex="0" linenr="82" column="34" str="arr"/>
+    <tok fileIndex="0" linenr="82" column="37" str=")"/>
+    <tok fileIndex="0" linenr="82" column="38" str=";"/>
+    <tok fileIndex="0" linenr="85" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="86" column="1" str="/**x * @brief Resize arrayx * @details Expands (or shrinks)x * &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt; to the specifiedx * &lt;span class=&quot;param&quot;&gt;sz&lt;/span&gt;.x *x * If the array shrinks, any nodes beyond the new capacity will bex * discarded.x * @codex * leArray* arr;x * uint32_t sz;x * leResult res = leArray_Resize(arr, sz)x * @endcodex * @param arr is the array to resize.x * @param sz is the new size.x * @return LE_SUCCESS if resized, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="103" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="103" column="10" str="leArray_Resize"/>
+    <tok fileIndex="0" linenr="103" column="24" str="("/>
+    <tok fileIndex="0" linenr="103" column="25" str="leArray"/>
+    <tok fileIndex="0" linenr="103" column="32" str="*"/>
+    <tok fileIndex="0" linenr="103" column="34" str="arr"/>
+    <tok fileIndex="0" linenr="103" column="37" str=","/>
+    <tok fileIndex="0" linenr="103" column="39" str="uint32_t"/>
+    <tok fileIndex="0" linenr="103" column="48" str="sz"/>
+    <tok fileIndex="0" linenr="103" column="50" str=")"/>
+    <tok fileIndex="0" linenr="103" column="51" str=";"/>
+    <tok fileIndex="0" linenr="105" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="106" column="1" str="/**x * @brief Push value on frontx * @details Pushes &lt;span class=&quot;param&quot;&gt;val&lt;/span&gt; onto thex * front of &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt;.x * This function shuffles all other values backward one index.x * @codex * leArray* arr;x * void* val;x * leResult res = leArray_PushFront(arr, val)x * @endcodex * @param arr is the array to modify.x * @param val is the value to push.x * @return LE_SUCCESS if pushed, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="120" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="120" column="10" str="leArray_PushFront"/>
+    <tok fileIndex="0" linenr="120" column="27" str="("/>
+    <tok fileIndex="0" linenr="120" column="28" str="leArray"/>
+    <tok fileIndex="0" linenr="120" column="35" str="*"/>
+    <tok fileIndex="0" linenr="120" column="37" str="arr"/>
+    <tok fileIndex="0" linenr="120" column="40" str=","/>
+    <tok fileIndex="0" linenr="120" column="42" str="void"/>
+    <tok fileIndex="0" linenr="120" column="46" str="*"/>
+    <tok fileIndex="0" linenr="120" column="48" str="val"/>
+    <tok fileIndex="0" linenr="120" column="51" str=")"/>
+    <tok fileIndex="0" linenr="120" column="52" str=";"/>
+    <tok fileIndex="0" linenr="122" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="123" column="1" str="/**x * @brief Pop value from frontx * @details Removes the first value from the frontx * of &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt;.x * This function shuffles all other values forward one index.x * @codex * leArray* arr;x * leResult res = leArray_PopFront(arr)x * @endcodex * @param arr is the array to modify.x * @return LE_SUCCESS if removed, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="135" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="135" column="10" str="leArray_PopFront"/>
+    <tok fileIndex="0" linenr="135" column="26" str="("/>
+    <tok fileIndex="0" linenr="135" column="27" str="leArray"/>
+    <tok fileIndex="0" linenr="135" column="34" str="*"/>
+    <tok fileIndex="0" linenr="135" column="36" str="arr"/>
+    <tok fileIndex="0" linenr="135" column="39" str=")"/>
+    <tok fileIndex="0" linenr="135" column="40" str=";"/>
+    <tok fileIndex="0" linenr="137" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="138" column="1" str="/**x * @brief Push value on back.x * @details Pushes &lt;span class=&quot;param&quot;&gt;val&lt;/span&gt; onto thex * back of &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt;.x * @codex * leArray* arr;x * void* val;x * leResult res = leArray_PushBack(arr, val)x * @endcodex * @param arr is the array to modify.x * @param val is the value to push.x * @return LE_SUCCESS if pushed, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="151" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="151" column="10" str="leArray_PushBack"/>
+    <tok fileIndex="0" linenr="151" column="26" str="("/>
+    <tok fileIndex="0" linenr="151" column="27" str="leArray"/>
+    <tok fileIndex="0" linenr="151" column="34" str="*"/>
+    <tok fileIndex="0" linenr="151" column="36" str="arr"/>
+    <tok fileIndex="0" linenr="151" column="39" str=","/>
+    <tok fileIndex="0" linenr="151" column="41" str="void"/>
+    <tok fileIndex="0" linenr="151" column="45" str="*"/>
+    <tok fileIndex="0" linenr="151" column="47" str="val"/>
+    <tok fileIndex="0" linenr="151" column="50" str=")"/>
+    <tok fileIndex="0" linenr="151" column="51" str=";"/>
+    <tok fileIndex="0" linenr="153" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="154" column="1" str="/**x * @brief Pop value from backx * @details Removes the last value from the backx * of &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt;.x * @codex * leArray* arr;x * leResult res = leArray_PopBack(arr)x * @endcodex * @param arr is the array to modify.x * @return LE_SUCCESS if popped, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="165" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="165" column="10" str="leArray_PopBack"/>
+    <tok fileIndex="0" linenr="165" column="25" str="("/>
+    <tok fileIndex="0" linenr="165" column="26" str="leArray"/>
+    <tok fileIndex="0" linenr="165" column="33" str="*"/>
+    <tok fileIndex="0" linenr="165" column="35" str="arr"/>
+    <tok fileIndex="0" linenr="165" column="38" str=")"/>
+    <tok fileIndex="0" linenr="165" column="39" str=";"/>
+    <tok fileIndex="0" linenr="167" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="168" column="1" str="/**x * @brief Insert value at indexx * @details Inserts &lt;span class=&quot;param&quot;&gt;val&lt;/span&gt; intox * &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt; atx * the specified &lt;span class=&quot;param&quot;&gt;idx&lt;/span&gt;.x * All existing values from index are shifted right one place.x * @codex * leArray* arr;x * uint32_t idx;x * void* val;x * leResult res = leArray_InsertAt(arr idx, val)x * @endcodex * @param arr is the array to modify.x * @param idx is the location at which to insert value.x * @param val is value to insert.x * @return LE_SUCCESS if inserted, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="185" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="185" column="10" str="leArray_InsertAt"/>
+    <tok fileIndex="0" linenr="185" column="26" str="("/>
+    <tok fileIndex="0" linenr="185" column="27" str="leArray"/>
+    <tok fileIndex="0" linenr="185" column="34" str="*"/>
+    <tok fileIndex="0" linenr="185" column="36" str="arr"/>
+    <tok fileIndex="0" linenr="185" column="39" str=","/>
+    <tok fileIndex="0" linenr="186" column="27" str="uint32_t"/>
+    <tok fileIndex="0" linenr="186" column="36" str="idx"/>
+    <tok fileIndex="0" linenr="186" column="39" str=","/>
+    <tok fileIndex="0" linenr="187" column="27" str="void"/>
+    <tok fileIndex="0" linenr="187" column="31" str="*"/>
+    <tok fileIndex="0" linenr="187" column="33" str="val"/>
+    <tok fileIndex="0" linenr="187" column="36" str=")"/>
+    <tok fileIndex="0" linenr="187" column="37" str=";"/>
+    <tok fileIndex="0" linenr="189" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="190" column="1" str="/**x * @brief Remove value at indexx * @details Removes &lt;span class=&quot;param&quot;&gt;val&lt;/span&gt; fromx * &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt; atx * the specified &lt;span class=&quot;param&quot;&gt;idx&lt;/span&gt;.x * @codex * leArray* arr;x * uint32_t idx;x * leResult res = leArray_RemoveAt(arr idx)x * @endcodex * @param arr is the array to modify.x * @param idx is the location at which to insert value.x * @return LE_SUCCESS if removed, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="204" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="204" column="10" str="leArray_RemoveAt"/>
+    <tok fileIndex="0" linenr="204" column="26" str="("/>
+    <tok fileIndex="0" linenr="204" column="27" str="leArray"/>
+    <tok fileIndex="0" linenr="204" column="34" str="*"/>
+    <tok fileIndex="0" linenr="204" column="36" str="arr"/>
+    <tok fileIndex="0" linenr="204" column="39" str=","/>
+    <tok fileIndex="0" linenr="204" column="41" str="uint32_t"/>
+    <tok fileIndex="0" linenr="204" column="50" str="idx"/>
+    <tok fileIndex="0" linenr="204" column="53" str=")"/>
+    <tok fileIndex="0" linenr="204" column="54" str=";"/>
+    <tok fileIndex="0" linenr="206" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="207" column="1" str="/**x * @brief Remove valuex * @details Removes the first instance of &lt;span class=&quot;param&quot;&gt;val&lt;/span&gt;x * from &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt;.x * The function shuffles all values left to fill the gap.x * @codex * leArray* arr;x * void* val;x * leResult res = leArray_Remove(leArray* arr, void* val)x * @endcodex * @param arr is the array to modify.x * @param val is the value removed.x * @return LE_SUCCESS if removed, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="221" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="221" column="10" str="leArray_Remove"/>
+    <tok fileIndex="0" linenr="221" column="24" str="("/>
+    <tok fileIndex="0" linenr="221" column="25" str="leArray"/>
+    <tok fileIndex="0" linenr="221" column="32" str="*"/>
+    <tok fileIndex="0" linenr="221" column="34" str="arr"/>
+    <tok fileIndex="0" linenr="221" column="37" str=","/>
+    <tok fileIndex="0" linenr="221" column="39" str="void"/>
+    <tok fileIndex="0" linenr="221" column="43" str="*"/>
+    <tok fileIndex="0" linenr="221" column="45" str="val"/>
+    <tok fileIndex="0" linenr="221" column="48" str=")"/>
+    <tok fileIndex="0" linenr="221" column="49" str=";"/>
+    <tok fileIndex="0" linenr="223" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="224" column="1" str="/**x * @brief Get entry at indexx * @details Returns the pointer to the entry fromx * &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt; atx * the specified &lt;span class=&quot;param&quot;&gt;idx&lt;/span&gt;.x * @codex * leArray* arr;x * uint32_t idx;x * void* entry = leArray_Get(arr, idx)x * @endcodex * @param arr is the array of entries.x * @param idx is the index at which entry is located.x * @return void*  pointer to the entry at idx.x */"/>
+    <tok fileIndex="0" linenr="238" column="1" str="void"/>
+    <tok fileIndex="0" linenr="238" column="5" str="*"/>
+    <tok fileIndex="0" linenr="238" column="7" str="leArray_Get"/>
+    <tok fileIndex="0" linenr="238" column="18" str="("/>
+    <tok fileIndex="0" linenr="238" column="19" str="const"/>
+    <tok fileIndex="0" linenr="238" column="25" str="leArray"/>
+    <tok fileIndex="0" linenr="238" column="32" str="*"/>
+    <tok fileIndex="0" linenr="238" column="34" str="arr"/>
+    <tok fileIndex="0" linenr="238" column="37" str=","/>
+    <tok fileIndex="0" linenr="238" column="39" str="uint32_t"/>
+    <tok fileIndex="0" linenr="238" column="48" str="idx"/>
+    <tok fileIndex="0" linenr="238" column="51" str=")"/>
+    <tok fileIndex="0" linenr="238" column="52" str=";"/>
+    <tok fileIndex="0" linenr="240" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="241" column="1" str="/**x * @brief Set value at indexx * @details Sets &lt;span class=&quot;param&quot;&gt;val&lt;/span&gt; ontox * &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt; atx * the specified &lt;span class=&quot;param&quot;&gt;idx&lt;/span&gt;.x * @codex * leList* arr;x * uint32_t idx;x * void* val;x * leResult res = leArray_Set(arr, idx, val)x * @endcodex * @param arr is the array to modify.x * @param idx is the index where the value is set.x * @param val is the value to set at index.x * @return LE_SUCCESS if set, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="257" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="257" column="10" str="leArray_Set"/>
+    <tok fileIndex="0" linenr="257" column="21" str="("/>
+    <tok fileIndex="0" linenr="257" column="22" str="leArray"/>
+    <tok fileIndex="0" linenr="257" column="29" str="*"/>
+    <tok fileIndex="0" linenr="257" column="31" str="arr"/>
+    <tok fileIndex="0" linenr="257" column="34" str=","/>
+    <tok fileIndex="0" linenr="257" column="36" str="uint32_t"/>
+    <tok fileIndex="0" linenr="257" column="45" str="idx"/>
+    <tok fileIndex="0" linenr="257" column="48" str=","/>
+    <tok fileIndex="0" linenr="257" column="50" str="void"/>
+    <tok fileIndex="0" linenr="257" column="54" str="*"/>
+    <tok fileIndex="0" linenr="257" column="56" str="val"/>
+    <tok fileIndex="0" linenr="257" column="59" str=")"/>
+    <tok fileIndex="0" linenr="257" column="60" str=";"/>
+    <tok fileIndex="0" linenr="259" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="260" column="1" str="/**x * @brief Find a first index of valuex * @details Returns the first index of &lt;span class=&quot;param&quot;&gt;val&lt;/span&gt;x * in &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt;.x * @codex * leArray* arr;x * void* val;x * int32_t index = leArray_Find(arr, val)x * @endcodex * @param arr is the array to search.x * @param val is the value to set at index.x * @return the first index of the value or -1 if not found.x */"/>
+    <tok fileIndex="0" linenr="273" column="1" str="int32_t"/>
+    <tok fileIndex="0" linenr="273" column="9" str="leArray_Find"/>
+    <tok fileIndex="0" linenr="273" column="21" str="("/>
+    <tok fileIndex="0" linenr="273" column="22" str="const"/>
+    <tok fileIndex="0" linenr="273" column="28" str="leArray"/>
+    <tok fileIndex="0" linenr="273" column="35" str="*"/>
+    <tok fileIndex="0" linenr="273" column="37" str="arr"/>
+    <tok fileIndex="0" linenr="273" column="40" str=","/>
+    <tok fileIndex="0" linenr="273" column="42" str="void"/>
+    <tok fileIndex="0" linenr="273" column="46" str="*"/>
+    <tok fileIndex="0" linenr="273" column="48" str="val"/>
+    <tok fileIndex="0" linenr="273" column="51" str=")"/>
+    <tok fileIndex="0" linenr="273" column="52" str=";"/>
+    <tok fileIndex="0" linenr="275" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="276" column="1" str="/**x * @brief Copy arrayx * @details Copies the contents of &lt;span class=&quot;param&quot;&gt;src&lt;/span&gt;x * to the array pointed to by &lt;span class=&quot;param&quot;&gt;dest&lt;/span&gt;.x * @codex * leArray* src;x * leArray* dest;x * leResult res = leArray_Copy(src, dest)x * @endcodex * @param src is the source array.x * @param dest is the destination array.x * @return LE_SUCCESS if copied, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="289" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="289" column="10" str="leArray_Copy"/>
+    <tok fileIndex="0" linenr="289" column="22" str="("/>
+    <tok fileIndex="0" linenr="289" column="23" str="leArray"/>
+    <tok fileIndex="0" linenr="289" column="30" str="*"/>
+    <tok fileIndex="0" linenr="289" column="32" str="src"/>
+    <tok fileIndex="0" linenr="289" column="35" str=","/>
+    <tok fileIndex="0" linenr="289" column="37" str="leArray"/>
+    <tok fileIndex="0" linenr="289" column="44" str="*"/>
+    <tok fileIndex="0" linenr="289" column="46" str="dest"/>
+    <tok fileIndex="0" linenr="289" column="50" str=")"/>
+    <tok fileIndex="0" linenr="289" column="51" str=";"/>
+    <tok fileIndex="0" linenr="291" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="292" column="1" str="/**x * @brief Clear array.x * @details Removes all values from &lt;span class=&quot;param&quot;&gt;arr&lt;/span&gt;.x * Array capacity remains the same.x * @codex * leArray* arr;x * leResult res = leArray_Clear(arr)x * @endcodex * @param arr is the array to modify.x * @return LE_SUCCESS if cleared, otherwise LE_FAILURE.x */"/>
+    <tok fileIndex="0" linenr="303" column="1" str="leResult"/>
+    <tok fileIndex="0" linenr="303" column="10" str="leArray_Clear"/>
+    <tok fileIndex="0" linenr="303" column="23" str="("/>
+    <tok fileIndex="0" linenr="303" column="24" str="leArray"/>
+    <tok fileIndex="0" linenr="303" column="31" str="*"/>
+    <tok fileIndex="0" linenr="303" column="33" str="arr"/>
+    <tok fileIndex="0" linenr="303" column="36" str=")"/>
+    <tok fileIndex="0" linenr="303" column="37" str=";"/>
+    <tok fileIndex="0" linenr="305" column="1" str="#"/>
+    <tok fileIndex="0" linenr="305" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="305" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="306" column="1" str="}"/>
+    <tok fileIndex="0" linenr="307" column="1" str="#"/>
+    <tok fileIndex="0" linenr="307" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="309" column="1" str="#"/>
+    <tok fileIndex="0" linenr="309" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="309" column="8" str="/* LEGATO_ARRAY_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="50" str="#ifndef LEGATO_ARRAY_H"/>
+    <directive file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="51" str="#define LEGATO_ARRAY_H"/>
+    <directive file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="53" str="#include &quot;gfx/legato/common/legato_common.h&quot;"/>
+    <directive file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="55" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="57" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="305" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="307" str="#endif"/>
+    <directive file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="309" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="LEGATO_ARRAY_H" file="../src/config/default/gfx/legato/datastructure/legato_array.h" line="51" column="9" usefile="../src/config/default/gfx/legato/datastructure/legato_array.h" useline="50" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE531CD1A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="64" column="9" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CC8A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="64" column="16" str="leArray" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CC4E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="65" column="1" str="{" scope="000001EE53067590" link="000001EE531CED60"/>
+    <token id="000001EE531CC540" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="66" column="5" str="void" scope="000001EE53067590" type="name" astParent="000001EE531CC780"/>
+    <token id="000001EE531CC780" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="66" column="9" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE531CC540" astOperand2="000001EE531CC5A0"/>
+    <token id="000001EE531CC5A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="66" column="10" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531CC780" astOperand1="000001EE531CC7E0"/>
+    <token id="000001EE531CC7E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="66" column="12" str="values" scope="000001EE53067590" type="name" varId="1" exprId="1" astParent="000001EE531CC5A0"/>
+    <token id="000001EE531CD200" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="66" column="18" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CD260" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="67" column="5" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CD2C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="67" column="14" str="size" scope="000001EE53067590" type="name" varId="2" exprId="2"/>
+    <token id="000001EE531CDB00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="67" column="18" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CE340" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="68" column="5" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CECA0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="68" column="14" str="capacity" scope="000001EE53067590" type="name" varId="3" exprId="3"/>
+    <token id="000001EE531CE9A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="68" column="22" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CED60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="69" column="1" str="}" scope="000001EE53067590" link="000001EE531CC4E0"/>
+    <token id="000001EE531CE220" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="69" column="10" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CEB80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CE460" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="10" str="leArray_Create" scope="000001EE53067590" type="name" function="000001EE53420220"/>
+    <token id="000001EE531CDFE0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="24" str="(" scope="000001EE53067590" link="000001EE531CDBC0"/>
+    <token id="000001EE531CE880" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="25" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D3560" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="25" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531CD9E0"/>
+    <token id="000001EE531CD9E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="32" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE531D3560" astOperand2="000001EE531CDA40"/>
+    <token id="000001EE531CDA40" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="34" str="arr" scope="000001EE53067590" type="name" varId="4" exprId="4" variable="000001EE531CEFA0" astParent="000001EE531CD9E0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CDBC0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="37" str=")" scope="000001EE53067590" link="000001EE531CDFE0"/>
+    <token id="000001EE531CDC20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="82" column="38" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CEA00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CDE00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="10" str="leArray_Resize" scope="000001EE53067590" type="name" function="000001EE53420540"/>
+    <token id="000001EE531CE2E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="24" str="(" scope="000001EE53067590" link="000001EE531CEC40"/>
+    <token id="000001EE531CE520" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="25" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D2DE0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="25" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531CDE60"/>
+    <token id="000001EE531CDE60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="32" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531CE040" astOperand1="000001EE531D2DE0" astOperand2="000001EE531CEBE0"/>
+    <token id="000001EE531CEBE0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="34" str="arr" scope="000001EE53067590" type="name" varId="5" exprId="5" variable="000001EE533B7E10" astParent="000001EE531CDE60" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CE040" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="37" str="," scope="000001EE53067590" values="000001EE5306C770" astOperand1="000001EE531CDE60" astOperand2="000001EE531CDF20"/>
+    <token id="000001EE531CEAC0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="39" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CDF20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="48" str="sz" scope="000001EE53067590" type="name" varId="6" exprId="6" variable="000001EE533B7E68" values="000001EE5306C550" astParent="000001EE531CE040" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CEC40" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="50" str=")" scope="000001EE53067590" link="000001EE531CE2E0"/>
+    <token id="000001EE531CE4C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="103" column="51" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CE160" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CE8E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="10" str="leArray_PushFront" scope="000001EE53067590" type="name" function="000001EE534216C0"/>
+    <token id="000001EE531CE940" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="27" str="(" scope="000001EE53067590" link="000001EE531D0200"/>
+    <token id="000001EE531CE1C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="28" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D36E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="28" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531CE400"/>
+    <token id="000001EE531CE400" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="35" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531CEB20" astOperand1="000001EE531D36E0" astOperand2="000001EE531CE580"/>
+    <token id="000001EE531CE580" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="37" str="arr" scope="000001EE53067590" type="name" varId="7" exprId="7" variable="000001EE533B7D50" astParent="000001EE531CE400" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CEB20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="40" str="," scope="000001EE53067590" astOperand1="000001EE531CE400" astOperand2="000001EE531D0440"/>
+    <token id="000001EE531CEE80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="42" str="void" scope="000001EE53067590" type="name" astParent="000001EE531D0440"/>
+    <token id="000001EE531D0440" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="46" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531CEB20" astOperand1="000001EE531CEE80" astOperand2="000001EE531D0860"/>
+    <token id="000001EE531D0860" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="48" str="val" scope="000001EE53067590" type="name" varId="8" exprId="8" variable="000001EE533B7DA8" astParent="000001EE531D0440" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D0200" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="51" str=")" scope="000001EE53067590" link="000001EE531CE940"/>
+    <token id="000001EE531CF540" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="120" column="52" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CF7E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CF360" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="10" str="leArray_PopFront" scope="000001EE53067590" type="name" function="000001EE53420FE0"/>
+    <token id="000001EE531CF780" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="26" str="(" scope="000001EE53067590" link="000001EE531D02C0"/>
+    <token id="000001EE531CFD20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="27" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D3620" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="27" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531CFC60"/>
+    <token id="000001EE531CFC60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="34" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE531D3620" astOperand2="000001EE531CFA20"/>
+    <token id="000001EE531CFA20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="36" str="arr" scope="000001EE53067590" type="name" varId="9" exprId="9" variable="000001EE531D28A0" astParent="000001EE531CFC60" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D02C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="39" str=")" scope="000001EE53067590" link="000001EE531CF780"/>
+    <token id="000001EE531CF6C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="135" column="40" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531D01A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CFD80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="10" str="leArray_PushBack" scope="000001EE53067590" type="name" function="000001EE534211C0"/>
+    <token id="000001EE531D0140" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="26" str="(" scope="000001EE53067590" link="000001EE531D05C0"/>
+    <token id="000001EE531D0800" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="27" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D2240" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="27" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D0680"/>
+    <token id="000001EE531D0680" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="34" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531CFA80" astOperand1="000001EE531D2240" astOperand2="000001EE531D08C0"/>
+    <token id="000001EE531D08C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="36" str="arr" scope="000001EE53067590" type="name" varId="10" exprId="10" variable="000001EE533B5410" astParent="000001EE531D0680" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CFA80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="39" str="," scope="000001EE53067590" astOperand1="000001EE531D0680" astOperand2="000001EE531D0320"/>
+    <token id="000001EE531CF840" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="41" str="void" scope="000001EE53067590" type="name" astParent="000001EE531D0320"/>
+    <token id="000001EE531D0320" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="45" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531CFA80" astOperand1="000001EE531CF840" astOperand2="000001EE531CFB40"/>
+    <token id="000001EE531CFB40" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="47" str="val" scope="000001EE53067590" type="name" varId="11" exprId="11" variable="000001EE533B5468" astParent="000001EE531D0320" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D05C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="50" str=")" scope="000001EE53067590" link="000001EE531D0140"/>
+    <token id="000001EE531CF120" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="151" column="51" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531D0740" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D03E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="10" str="leArray_PopBack" scope="000001EE53067590" type="name" function="000001EE5341FC80"/>
+    <token id="000001EE531D0620" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="25" str="(" scope="000001EE53067590" link="000001EE531CF8A0"/>
+    <token id="000001EE531D06E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="26" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D2A20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="26" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531CF600"/>
+    <token id="000001EE531CF600" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="33" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE531D2A20" astOperand2="000001EE531D04A0"/>
+    <token id="000001EE531D04A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="35" str="arr" scope="000001EE53067590" type="name" varId="12" exprId="12" variable="000001EE531D2900" astParent="000001EE531CF600" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CF8A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="38" str=")" scope="000001EE53067590" link="000001EE531D0620"/>
+    <token id="000001EE531CFAE0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="165" column="39" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CF900" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="185" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D0500" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="185" column="10" str="leArray_InsertAt" scope="000001EE53067590" type="name" function="000001EE5341FF00"/>
+    <token id="000001EE531CF180" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="185" column="26" str="(" scope="000001EE53067590" link="000001EE531CFBA0"/>
+    <token id="000001EE531D07A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="185" column="27" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D3860" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="185" column="27" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531CF3C0"/>
+    <token id="000001EE531CF3C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="185" column="34" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531CFE40" astOperand1="000001EE531D3860" astOperand2="000001EE531CF300"/>
+    <token id="000001EE531CF300" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="185" column="36" str="arr" scope="000001EE53067590" type="name" varId="13" exprId="13" variable="000001EE5273B0A0" astParent="000001EE531CF3C0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CFE40" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="185" column="39" str="," scope="000001EE53067590" values="000001EE5306C270" astParent="000001EE531CF240" astOperand1="000001EE531CF3C0" astOperand2="000001EE531CF1E0"/>
+    <token id="000001EE531CF9C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="186" column="27" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CF1E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="186" column="36" str="idx" scope="000001EE53067590" type="name" varId="14" exprId="14" variable="000001EE5273B0F8" values="000001EE5306C3B0" astParent="000001EE531CFE40" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531CF240" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="186" column="39" str="," scope="000001EE53067590" astOperand1="000001EE531CFE40" astOperand2="000001EE531CFF00"/>
+    <token id="000001EE531CF480" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="187" column="27" str="void" scope="000001EE53067590" type="name" astParent="000001EE531CFF00"/>
+    <token id="000001EE531CFF00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="187" column="31" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531CF240" astOperand1="000001EE531CF480" astOperand2="000001EE531CF4E0"/>
+    <token id="000001EE531CF4E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="187" column="33" str="val" scope="000001EE53067590" type="name" varId="15" exprId="15" variable="000001EE5273B150" astParent="000001EE531CFF00" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531CFBA0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="187" column="36" str=")" scope="000001EE53067590" link="000001EE531CF180"/>
+    <token id="000001EE531CFC00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="187" column="37" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531CFCC0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531CFFC0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="10" str="leArray_RemoveAt" scope="000001EE53067590" type="name" function="000001EE53421080"/>
+    <token id="000001EE531D0020" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="26" str="(" scope="000001EE53067590" link="000001EE531D1640"/>
+    <token id="000001EE531D00E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="27" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D2A80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="27" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D1A60"/>
+    <token id="000001EE531D1A60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="34" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D0B60" astOperand1="000001EE531D2A80" astOperand2="000001EE531D1B20"/>
+    <token id="000001EE531D1B20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="36" str="arr" scope="000001EE53067590" type="name" varId="16" exprId="16" variable="000001EE533B7690" astParent="000001EE531D1A60" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D0B60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="39" str="," scope="000001EE53067590" values="000001EE5306C870" astOperand1="000001EE531D1A60" astOperand2="000001EE531D1C40"/>
+    <token id="000001EE531D19A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="41" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D1C40" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="50" str="idx" scope="000001EE53067590" type="name" varId="17" exprId="17" variable="000001EE533B76E8" values="000001EE5306C390" astParent="000001EE531D0B60" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1640" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="53" str=")" scope="000001EE53067590" link="000001EE531D0020"/>
+    <token id="000001EE531D1400" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="204" column="54" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531D2060" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D1700" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="10" str="leArray_Remove" scope="000001EE53067590" type="name" function="000001EE53421300"/>
+    <token id="000001EE531D0920" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="24" str="(" scope="000001EE53067590" link="000001EE531D1820"/>
+    <token id="000001EE531D1280" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="25" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D25A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="25" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D1940"/>
+    <token id="000001EE531D1940" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="32" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D1A00" astOperand1="000001EE531D25A0" astOperand2="000001EE531D0980"/>
+    <token id="000001EE531D0980" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="34" str="arr" scope="000001EE53067590" type="name" varId="18" exprId="18" variable="000001EE533B5590" astParent="000001EE531D1940" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D1A00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="37" str="," scope="000001EE53067590" astOperand1="000001EE531D1940" astOperand2="000001EE531D18E0"/>
+    <token id="000001EE531D09E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="39" str="void" scope="000001EE53067590" type="name" astParent="000001EE531D18E0"/>
+    <token id="000001EE531D18E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="43" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D1A00" astOperand1="000001EE531D09E0" astOperand2="000001EE531D0A40"/>
+    <token id="000001EE531D0A40" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="45" str="val" scope="000001EE53067590" type="name" varId="19" exprId="19" variable="000001EE533B55E8" astParent="000001EE531D18E0" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D1820" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="48" str=")" scope="000001EE53067590" link="000001EE531D0920"/>
+    <token id="000001EE531D1B80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="221" column="49" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531D1220" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="1" str="void" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D0B00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="5" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE531D0AA0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="7" str="leArray_Get" scope="000001EE53067590" type="name" function="000001EE534205E0"/>
+    <token id="000001EE531D14C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="18" str="(" scope="000001EE53067590" link="000001EE531D1340" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D0BC0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="19" str="const" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D17C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="25" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D3500" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="25" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D1880"/>
+    <token id="000001EE531D1880" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="32" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D11C0" astOperand1="000001EE531D3500" astOperand2="000001EE531D0C20"/>
+    <token id="000001EE531D0C20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="34" str="arr" scope="000001EE53067590" type="name" varId="20" exprId="20" variable="000001EE533B8050" astParent="000001EE531D1880" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531D11C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="37" str="," scope="000001EE53067590" values="000001EE5306C410" astOperand1="000001EE531D1880" astOperand2="000001EE531D1AC0"/>
+    <token id="000001EE531D0C80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="39" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D1AC0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="48" str="idx" scope="000001EE53067590" type="name" varId="21" exprId="21" variable="000001EE533B80A8" values="000001EE5306C290" astParent="000001EE531D11C0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1340" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="51" str=")" scope="000001EE53067590" link="000001EE531D14C0"/>
+    <token id="000001EE531D0F80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="238" column="52" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531D1460" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D20C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="10" str="leArray_Set" scope="000001EE53067590" type="name" function="000001EE534207C0"/>
+    <token id="000001EE531D13A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="21" str="(" scope="000001EE53067590" link="000001EE531D1D60"/>
+    <token id="000001EE531D1CA0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="22" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D2C00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="22" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D0CE0"/>
+    <token id="000001EE531D0CE0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="29" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D1BE0" astOperand1="000001EE531D2C00" astOperand2="000001EE531D1EE0"/>
+    <token id="000001EE531D1EE0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="31" str="arr" scope="000001EE53067590" type="name" varId="22" exprId="22" variable="000001EE5273BD60" astParent="000001EE531D0CE0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D1BE0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="34" str="," scope="000001EE53067590" values="000001EE5306C1F0" astParent="000001EE531D1520" astOperand1="000001EE531D0CE0" astOperand2="000001EE531D1E20"/>
+    <token id="000001EE531D0DA0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="36" str="uint32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D1E20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="45" str="idx" scope="000001EE53067590" type="name" varId="23" exprId="23" variable="000001EE5273BDB8" values="000001EE5306C7D0" astParent="000001EE531D1BE0" valueType-type="int" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE531D1520" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="48" str="," scope="000001EE53067590" astOperand1="000001EE531D1BE0" astOperand2="000001EE531D0D40"/>
+    <token id="000001EE531D12E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="50" str="void" scope="000001EE53067590" type="name" astParent="000001EE531D0D40"/>
+    <token id="000001EE531D0D40" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="54" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D1520" astOperand1="000001EE531D12E0" astOperand2="000001EE531D1D00"/>
+    <token id="000001EE531D1D00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="56" str="val" scope="000001EE53067590" type="name" varId="24" exprId="24" variable="000001EE5273BE10" astParent="000001EE531D0D40" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D1D60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="59" str=")" scope="000001EE53067590" link="000001EE531D13A0"/>
+    <token id="000001EE531D1DC0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="257" column="60" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531D0E00" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="1" str="int32_t" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D0E60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="9" str="leArray_Find" scope="000001EE53067590" type="name" function="000001EE53420900"/>
+    <token id="000001EE531D1E80" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="21" str="(" scope="000001EE53067590" link="000001EE531D10A0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE531D0EC0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="22" str="const" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D1580" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="28" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D3140" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="28" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D0FE0"/>
+    <token id="000001EE531D0FE0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="35" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D16A0" astOperand1="000001EE531D3140" astOperand2="000001EE531D0F20"/>
+    <token id="000001EE531D0F20" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="37" str="arr" scope="000001EE53067590" type="name" varId="25" exprId="25" variable="000001EE533B7ED0" astParent="000001EE531D0FE0" valueType-type="record" valueType-pointer="1" valueType-constness="1" valueType-reference="None"/>
+    <token id="000001EE531D16A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="40" str="," scope="000001EE53067590" astOperand1="000001EE531D0FE0" astOperand2="000001EE531D1FA0"/>
+    <token id="000001EE531D1F40" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="42" str="void" scope="000001EE53067590" type="name" astParent="000001EE531D1FA0"/>
+    <token id="000001EE531D1FA0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="46" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D16A0" astOperand1="000001EE531D1F40" astOperand2="000001EE531D1760"/>
+    <token id="000001EE531D1760" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="48" str="val" scope="000001EE53067590" type="name" varId="26" exprId="26" variable="000001EE533B7F28" astParent="000001EE531D1FA0" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D10A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="51" str=")" scope="000001EE53067590" link="000001EE531D1E80"/>
+    <token id="000001EE531D2000" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="273" column="52" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531D1040" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D1100" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="10" str="leArray_Copy" scope="000001EE53067590" type="name" function="000001EE53421120"/>
+    <token id="000001EE531D1160" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="22" str="(" scope="000001EE53067590" link="000001EE531D3800"/>
+    <token id="000001EE531D24E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="23" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D3020" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="23" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D2780"/>
+    <token id="000001EE531D2780" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="30" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D37A0" astOperand1="000001EE531D3020" astOperand2="000001EE531D2F60"/>
+    <token id="000001EE531D2F60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="32" str="src" scope="000001EE53067590" type="name" varId="27" exprId="27" variable="000001EE533B7390" astParent="000001EE531D2780" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D37A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="35" str="," scope="000001EE53067590" astOperand1="000001EE531D2780" astOperand2="000001EE531D2960"/>
+    <token id="000001EE531D32C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="37" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D2C60" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="37" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D2960"/>
+    <token id="000001EE531D2960" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="44" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astParent="000001EE531D37A0" astOperand1="000001EE531D2C60" astOperand2="000001EE531D3200"/>
+    <token id="000001EE531D3200" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="46" str="dest" scope="000001EE53067590" type="name" varId="28" exprId="28" variable="000001EE533B73E8" astParent="000001EE531D2960" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D3800" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="50" str=")" scope="000001EE53067590" link="000001EE531D1160"/>
+    <token id="000001EE531D3740" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="289" column="51" str=";" scope="000001EE53067590"/>
+    <token id="000001EE531D26C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="1" str="leResult" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D34A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="10" str="leArray_Clear" scope="000001EE53067590" type="name" function="000001EE53421800"/>
+    <token id="000001EE531D2180" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="23" str="(" scope="000001EE53067590" link="000001EE531D22A0"/>
+    <token id="000001EE531D29C0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="24" str="struct" scope="000001EE53067590" type="name"/>
+    <token id="000001EE531D2EA0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="24" str="leArray" scope="000001EE53067590" type="name" astParent="000001EE531D21E0"/>
+    <token id="000001EE531D21E0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="31" str="*" scope="000001EE53067590" type="op" isArithmeticalOp="true" astOperand1="000001EE531D2EA0" astOperand2="000001EE531D2480"/>
+    <token id="000001EE531D2480" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="33" str="arr" scope="000001EE53067590" type="name" varId="29" exprId="29" variable="000001EE531D2D20" astParent="000001EE531D21E0" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE531D22A0" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="36" str=")" scope="000001EE53067590" link="000001EE531D2180"/>
+    <token id="000001EE531D2360" file="../src/config/default/gfx/legato/datastructure/legato_array.h" linenr="303" column="37" str=";" scope="000001EE53067590"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE53067590" type="Global">
+      <functionList>
+        <function id="000001EE53420220" token="0000000000000000" tokenDef="000001EE531CE460" name="leArray_Create" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531CEFA0"/>
+        </function>
+        <function id="000001EE53420540" token="0000000000000000" tokenDef="000001EE531CDE00" name="leArray_Resize" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B7E10"/>
+          <arg nr="2" variable="000001EE533B7E68"/>
+        </function>
+        <function id="000001EE534216C0" token="0000000000000000" tokenDef="000001EE531CE8E0" name="leArray_PushFront" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B7D50"/>
+          <arg nr="2" variable="000001EE533B7DA8"/>
+        </function>
+        <function id="000001EE53420FE0" token="0000000000000000" tokenDef="000001EE531CF360" name="leArray_PopFront" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D28A0"/>
+        </function>
+        <function id="000001EE534211C0" token="0000000000000000" tokenDef="000001EE531CFD80" name="leArray_PushBack" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B5410"/>
+          <arg nr="2" variable="000001EE533B5468"/>
+        </function>
+        <function id="000001EE5341FC80" token="0000000000000000" tokenDef="000001EE531D03E0" name="leArray_PopBack" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D2900"/>
+        </function>
+        <function id="000001EE5341FF00" token="0000000000000000" tokenDef="000001EE531D0500" name="leArray_InsertAt" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273B0A0"/>
+          <arg nr="2" variable="000001EE5273B0F8"/>
+          <arg nr="3" variable="000001EE5273B150"/>
+        </function>
+        <function id="000001EE53421080" token="0000000000000000" tokenDef="000001EE531CFFC0" name="leArray_RemoveAt" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B7690"/>
+          <arg nr="2" variable="000001EE533B76E8"/>
+        </function>
+        <function id="000001EE53421300" token="0000000000000000" tokenDef="000001EE531D1700" name="leArray_Remove" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B5590"/>
+          <arg nr="2" variable="000001EE533B55E8"/>
+        </function>
+        <function id="000001EE534205E0" token="0000000000000000" tokenDef="000001EE531D0AA0" name="leArray_Get" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B8050"/>
+          <arg nr="2" variable="000001EE533B80A8"/>
+        </function>
+        <function id="000001EE534207C0" token="0000000000000000" tokenDef="000001EE531D20C0" name="leArray_Set" type="Function" access="Public">
+          <arg nr="1" variable="000001EE5273BD60"/>
+          <arg nr="2" variable="000001EE5273BDB8"/>
+          <arg nr="3" variable="000001EE5273BE10"/>
+        </function>
+        <function id="000001EE53420900" token="0000000000000000" tokenDef="000001EE531D0E60" name="leArray_Find" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B7ED0"/>
+          <arg nr="2" variable="000001EE533B7F28"/>
+        </function>
+        <function id="000001EE53421120" token="0000000000000000" tokenDef="000001EE531D1100" name="leArray_Copy" type="Function" access="Public">
+          <arg nr="1" variable="000001EE533B7390"/>
+          <arg nr="2" variable="000001EE533B73E8"/>
+        </function>
+        <function id="000001EE53421800" token="0000000000000000" tokenDef="000001EE531D34A0" name="leArray_Clear" type="Function" access="Public">
+          <arg nr="1" variable="000001EE531D2D20"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE5273B0A0" nameToken="000001EE531CF300" typeStartToken="000001EE531D3860" typeEndToken="000001EE531CF3C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B0F8" nameToken="000001EE531CF1E0" typeStartToken="000001EE531CF9C0" typeEndToken="000001EE531CF9C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273B150" nameToken="000001EE531CF4E0" typeStartToken="000001EE531CF480" typeEndToken="000001EE531CFF00" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BD60" nameToken="000001EE531D1EE0" typeStartToken="000001EE531D2C00" typeEndToken="000001EE531D0CE0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BDB8" nameToken="000001EE531D1E20" typeStartToken="000001EE531D0DA0" typeEndToken="000001EE531D0DA0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE5273BE10" nameToken="000001EE531D1D00" typeStartToken="000001EE531D12E0" typeEndToken="000001EE531D0D40" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531CEFA0" nameToken="000001EE531CDA40" typeStartToken="000001EE531D3560" typeEndToken="000001EE531CD9E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D28A0" nameToken="000001EE531CFA20" typeStartToken="000001EE531D3620" typeEndToken="000001EE531CFC60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D2900" nameToken="000001EE531D04A0" typeStartToken="000001EE531D2A20" typeEndToken="000001EE531CF600" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE531D2D20" nameToken="000001EE531D2480" typeStartToken="000001EE531D2EA0" typeEndToken="000001EE531D21E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B5410" nameToken="000001EE531D08C0" typeStartToken="000001EE531D2240" typeEndToken="000001EE531D0680" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B5468" nameToken="000001EE531CFB40" typeStartToken="000001EE531CF840" typeEndToken="000001EE531D0320" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B5590" nameToken="000001EE531D0980" typeStartToken="000001EE531D25A0" typeEndToken="000001EE531D1940" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B55E8" nameToken="000001EE531D0A40" typeStartToken="000001EE531D09E0" typeEndToken="000001EE531D18E0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B7390" nameToken="000001EE531D2F60" typeStartToken="000001EE531D3020" typeEndToken="000001EE531D2780" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B73E8" nameToken="000001EE531D3200" typeStartToken="000001EE531D2C60" typeEndToken="000001EE531D2960" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B7690" nameToken="000001EE531D1B20" typeStartToken="000001EE531D2A80" typeEndToken="000001EE531D1A60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B76E8" nameToken="000001EE531D1C40" typeStartToken="000001EE531D19A0" typeEndToken="000001EE531D19A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B7D50" nameToken="000001EE531CE580" typeStartToken="000001EE531D36E0" typeEndToken="000001EE531CE400" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B7DA8" nameToken="000001EE531D0860" typeStartToken="000001EE531CEE80" typeEndToken="000001EE531D0440" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B7E10" nameToken="000001EE531CEBE0" typeStartToken="000001EE531D2DE0" typeEndToken="000001EE531CDE60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B7E68" nameToken="000001EE531CDF20" typeStartToken="000001EE531CEAC0" typeEndToken="000001EE531CEAC0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B7ED0" nameToken="000001EE531D0F20" typeStartToken="000001EE531D3140" typeEndToken="000001EE531D0FE0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B7F28" nameToken="000001EE531D1760" typeStartToken="000001EE531D1F40" typeEndToken="000001EE531D1FA0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B8050" nameToken="000001EE531D0C20" typeStartToken="000001EE531D3500" typeEndToken="000001EE531D1880" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE533B80A8" nameToken="000001EE531D1AC0" typeStartToken="000001EE531D0C80" typeEndToken="000001EE531D0C80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE5306C770">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C550">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C270">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C3B0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C870">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C390">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C410">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C290">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C1F0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE5306C7D0">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="leArray" file="../src/config/default/gfx/legato/datastructure/legato_array.h" line="64" column="1" used="1"/>
+  </typedef-info>
+</dump>
+</dumps>

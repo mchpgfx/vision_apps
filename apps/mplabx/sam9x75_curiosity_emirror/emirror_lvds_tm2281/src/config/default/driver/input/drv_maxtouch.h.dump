@@ -1,0 +1,759 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="platformFile" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="../src/config/default/driver/input/drv_maxtouch.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="// DOM-IGNORE-BEGIN"/>
+    <tok fileIndex="0" linenr="2" column="1" str="/*******************************************************************************x* Copyright (C) 2020 Microchip Technology Inc. and its subsidiaries.x*x* Subject to your compliance with these terms, you may use Microchip softwarex* and any derivatives exclusively with Microchip products. It is yourx* responsibility to comply with third party license terms applicable to yourx* use of third party software (including open source software) that mayx* accompany Microchip software.x*x* THIS SOFTWARE IS SUPPLIED BY MICROCHIP &quot;AS IS&quot;. NO WARRANTIES, WHETHERx* EXPRESS, IMPLIED OR STATUTORY, APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIEDx* WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR Ax* PARTICULAR PURPOSE.x*x* IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE,x* INCIDENTAL OR CONSEQUENTIAL LOSS, DAMAGE, COST OR EXPENSE OF ANY KINDx* WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF MICROCHIP HASx* BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THEx* FULLEST EXTENT ALLOWED BY LAW, MICROCHIP&apos;S TOTAL LIABILITY ON ALL CLAIMS INx* ANY WAY RELATED TO THIS SOFTWARE WILL NOT EXCEED THE AMOUNT OF FEES, IF ANY,x* THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.x*******************************************************************************/"/>
+    <tok fileIndex="0" linenr="24" column="1" str="// DOM-IGNORE-END"/>
+    <tok fileIndex="0" linenr="26" column="1" str="/*******************************************************************************x Touch Controller MAXTOUCH Driver Interface Filexx  File Name:x    drv_maxtouch.cxx  Summary:x    Touch controller MAXTOUCH Driver interface header file.xx  Description:x    This header file describes the macros, data structure and prototypes of the x    touch controller MAXTOUCH driver interface.x ******************************************************************************/"/>
+    <tok fileIndex="0" linenr="41" column="1" str="#"/>
+    <tok fileIndex="0" linenr="41" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="41" column="9" str="_DRV_MAXTOUCH_H"/>
+    <tok fileIndex="0" linenr="42" column="1" str="#"/>
+    <tok fileIndex="0" linenr="42" column="2" str="define"/>
+    <tok fileIndex="0" linenr="42" column="9" str="_DRV_MAXTOUCH_H"/>
+    <tok fileIndex="0" linenr="44" column="1" str="#"/>
+    <tok fileIndex="0" linenr="44" column="2" str="include"/>
+    <tok fileIndex="0" linenr="44" column="10" str="&quot;system/system_module.h&quot;"/>
+    <tok fileIndex="0" linenr="45" column="1" str="#"/>
+    <tok fileIndex="0" linenr="45" column="2" str="include"/>
+    <tok fileIndex="0" linenr="45" column="10" str="&quot;driver/driver.h&quot;"/>
+    <tok fileIndex="0" linenr="46" column="1" str="#"/>
+    <tok fileIndex="0" linenr="46" column="2" str="include"/>
+    <tok fileIndex="0" linenr="46" column="10" str="&quot;driver/driver_common.h&quot;"/>
+    <tok fileIndex="0" linenr="47" column="1" str="#"/>
+    <tok fileIndex="0" linenr="47" column="2" str="include"/>
+    <tok fileIndex="0" linenr="47" column="10" str="&quot;system/int/sys_int.h&quot;"/>
+    <tok fileIndex="0" linenr="49" column="1" str="#"/>
+    <tok fileIndex="0" linenr="49" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="49" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="50" column="5" str="extern"/>
+    <tok fileIndex="0" linenr="50" column="12" str="&quot;C&quot;"/>
+    <tok fileIndex="0" linenr="50" column="16" str="{"/>
+    <tok fileIndex="0" linenr="51" column="1" str="#"/>
+    <tok fileIndex="0" linenr="51" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="53" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="53" column="9" str="void"/>
+    <tok fileIndex="0" linenr="53" column="14" str="("/>
+    <tok fileIndex="0" linenr="53" column="15" str="*"/>
+    <tok fileIndex="0" linenr="53" column="16" str="DRV_MAXTOUCH_ConfigProgress_FnPtr"/>
+    <tok fileIndex="0" linenr="53" column="49" str=")"/>
+    <tok fileIndex="0" linenr="53" column="50" str="("/>
+    <tok fileIndex="0" linenr="53" column="51" str="uint32_t"/>
+    <tok fileIndex="0" linenr="53" column="59" str=")"/>
+    <tok fileIndex="0" linenr="53" column="60" str=";"/>
+    <tok fileIndex="0" linenr="54" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="54" column="9" str="void"/>
+    <tok fileIndex="0" linenr="54" column="14" str="("/>
+    <tok fileIndex="0" linenr="54" column="15" str="*"/>
+    <tok fileIndex="0" linenr="54" column="16" str="DRV_MAXTOUCH_ConfigFileReader_FnPtr"/>
+    <tok fileIndex="0" linenr="54" column="51" str=")"/>
+    <tok fileIndex="0" linenr="54" column="52" str="("/>
+    <tok fileIndex="0" linenr="54" column="53" str="char"/>
+    <tok fileIndex="0" linenr="54" column="58" str="*"/>
+    <tok fileIndex="0" linenr="54" column="60" str="ptr"/>
+    <tok fileIndex="0" linenr="54" column="63" str=")"/>
+    <tok fileIndex="0" linenr="54" column="64" str=";"/>
+    <tok fileIndex="0" linenr="55" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="55" column="9" str="bool"/>
+    <tok fileIndex="0" linenr="55" column="14" str="("/>
+    <tok fileIndex="0" linenr="55" column="15" str="*"/>
+    <tok fileIndex="0" linenr="55" column="16" str="DRV_MAXTOUCH_ConfigFileEof_FnPtr"/>
+    <tok fileIndex="0" linenr="55" column="48" str=")"/>
+    <tok fileIndex="0" linenr="55" column="49" str="("/>
+    <tok fileIndex="0" linenr="55" column="50" str="void"/>
+    <tok fileIndex="0" linenr="55" column="54" str=")"/>
+    <tok fileIndex="0" linenr="55" column="55" str=";"/>
+    <tok fileIndex="0" linenr="57" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="58" column="1" str="/* MAXTOUCH Driver Module Index Numbersxx  Summary:x    MAXTOUCH driver index definitions.xx  Description:x    These constants provide the MAXTOUCH driver index definitions.xx  Remarks:x    These constants should be used in place of hard-coded numeric literals.x    These values should be passed into the DRV_MAXTOUCH_Initialize andx    DRV_MAXTOUCH_Open functions to identify the driver instance in use.x*/"/>
+    <tok fileIndex="0" linenr="72" column="1" str="#"/>
+    <tok fileIndex="0" linenr="72" column="2" str="define"/>
+    <tok fileIndex="0" linenr="72" column="9" str="DRV_MAXTOUCH_INDEX_0"/>
+    <tok fileIndex="0" linenr="72" column="38" str="0"/>
+    <tok fileIndex="0" linenr="73" column="1" str="#"/>
+    <tok fileIndex="0" linenr="73" column="2" str="define"/>
+    <tok fileIndex="0" linenr="73" column="9" str="DRV_MAXTOUCH_INDEX_1"/>
+    <tok fileIndex="0" linenr="73" column="38" str="1"/>
+    <tok fileIndex="0" linenr="75" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="76" column="1" str="/* MAXTOUCH Driver Module Index Countxx  Summary:x    Number of valid Touch controller MAXTOUCH driver indices.xx  Description:x    This constant identifies the number of valid Touch Controller MAXTOUCHx    driver indices.xx  Remarks:x    This constant should be used in place of hard-coded numeric literals.x    This value is derived from device-specific header files defined as part of x    the peripheral libraries.x*/"/>
+    <tok fileIndex="0" linenr="91" column="1" str="#"/>
+    <tok fileIndex="0" linenr="91" column="2" str="define"/>
+    <tok fileIndex="0" linenr="91" column="9" str="DRV_MAXTOUCH_INDEX_COUNT"/>
+    <tok fileIndex="0" linenr="91" column="38" str="2"/>
+    <tok fileIndex="0" linenr="93" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="94" column="1" str="/*StructurexxDRV_MAXTOUCH_INITxx  Summary:x    Defines the data required to initialize or reinitialize the MAXTOUCH driverxx  Description:x    This data type defines the data required to initialize or reinitialize thex    MAXTOUCH driver.xx  Remarks:x    None.x*/"/>
+    <tok fileIndex="0" linenr="107" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="107" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="108" column="1" str="{"/>
+    <tok fileIndex="0" linenr="109" column="5" str="/* System module initialization */"/>
+    <tok fileIndex="0" linenr="110" column="5" str="SYS_MODULE_INIT"/>
+    <tok fileIndex="0" linenr="110" column="29" str="moduleInit"/>
+    <tok fileIndex="0" linenr="110" column="39" str=";"/>
+    <tok fileIndex="0" linenr="112" column="5" str="/* ID */"/>
+    <tok fileIndex="0" linenr="113" column="5" str="int"/>
+    <tok fileIndex="0" linenr="113" column="29" str="touchId"/>
+    <tok fileIndex="0" linenr="113" column="36" str=";"/>
+    <tok fileIndex="0" linenr="115" column="5" str="/* initialize function for module (normally called statically */"/>
+    <tok fileIndex="0" linenr="116" column="5" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="116" column="29" str="("/>
+    <tok fileIndex="0" linenr="116" column="30" str="*"/>
+    <tok fileIndex="0" linenr="116" column="31" str="drvInitialize"/>
+    <tok fileIndex="0" linenr="116" column="44" str=")"/>
+    <tok fileIndex="0" linenr="116" column="46" str="("/>
+    <tok fileIndex="0" linenr="116" column="47" str="const"/>
+    <tok fileIndex="0" linenr="116" column="53" str="SYS_MODULE_INDEX"/>
+    <tok fileIndex="0" linenr="116" column="70" str="index"/>
+    <tok fileIndex="0" linenr="116" column="75" str=","/>
+    <tok fileIndex="0" linenr="117" column="47" str="const"/>
+    <tok fileIndex="0" linenr="117" column="53" str="SYS_MODULE_INIT"/>
+    <tok fileIndex="0" linenr="117" column="68" str="*"/>
+    <tok fileIndex="0" linenr="117" column="70" str="const"/>
+    <tok fileIndex="0" linenr="117" column="76" str="init"/>
+    <tok fileIndex="0" linenr="117" column="80" str=")"/>
+    <tok fileIndex="0" linenr="117" column="81" str=";"/>
+    <tok fileIndex="0" linenr="119" column="5" str="/* open function for I2C driver */"/>
+    <tok fileIndex="0" linenr="120" column="5" str="DRV_HANDLE"/>
+    <tok fileIndex="0" linenr="120" column="29" str="("/>
+    <tok fileIndex="0" linenr="120" column="30" str="*"/>
+    <tok fileIndex="0" linenr="120" column="31" str="drvOpen"/>
+    <tok fileIndex="0" linenr="120" column="38" str=")"/>
+    <tok fileIndex="0" linenr="120" column="40" str="("/>
+    <tok fileIndex="0" linenr="120" column="42" str="const"/>
+    <tok fileIndex="0" linenr="120" column="48" str="SYS_MODULE_INDEX"/>
+    <tok fileIndex="0" linenr="120" column="65" str="index"/>
+    <tok fileIndex="0" linenr="120" column="70" str=","/>
+    <tok fileIndex="0" linenr="120" column="72" str="const"/>
+    <tok fileIndex="0" linenr="120" column="78" str="DRV_IO_INTENT"/>
+    <tok fileIndex="0" linenr="120" column="92" str="intent"/>
+    <tok fileIndex="0" linenr="120" column="99" str=")"/>
+    <tok fileIndex="0" linenr="120" column="100" str=";"/>
+    <tok fileIndex="0" linenr="122" column="5" str="/* open function for I2C driver */"/>
+    <tok fileIndex="0" linenr="123" column="5" str="void"/>
+    <tok fileIndex="0" linenr="123" column="29" str="("/>
+    <tok fileIndex="0" linenr="123" column="30" str="*"/>
+    <tok fileIndex="0" linenr="123" column="31" str="drvClose"/>
+    <tok fileIndex="0" linenr="123" column="39" str=")"/>
+    <tok fileIndex="0" linenr="123" column="41" str="("/>
+    <tok fileIndex="0" linenr="123" column="43" str="const"/>
+    <tok fileIndex="0" linenr="123" column="49" str="DRV_HANDLE"/>
+    <tok fileIndex="0" linenr="123" column="60" str="handle"/>
+    <tok fileIndex="0" linenr="123" column="67" str=")"/>
+    <tok fileIndex="0" linenr="123" column="68" str=";"/>
+    <tok fileIndex="0" linenr="125" column="5" str="/* interrupt source for driver instance */"/>
+    <tok fileIndex="0" linenr="126" column="5" str="INT_SOURCE"/>
+    <tok fileIndex="0" linenr="126" column="29" str="interruptSource"/>
+    <tok fileIndex="0" linenr="126" column="44" str=";"/>
+    <tok fileIndex="0" linenr="128" column="5" str="/* */"/>
+    <tok fileIndex="0" linenr="129" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="129" column="26" str="orientation"/>
+    <tok fileIndex="0" linenr="129" column="37" str=";"/>
+    <tok fileIndex="0" linenr="129" column="48" str="// Orientation of the display (given in degrees of 0,90,180,270)"/>
+    <tok fileIndex="0" linenr="131" column="5" str="/* */"/>
+    <tok fileIndex="0" linenr="132" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="132" column="29" str="horizontalResolution"/>
+    <tok fileIndex="0" linenr="132" column="49" str=";"/>
+    <tok fileIndex="0" linenr="132" column="51" str="// Horizontal Resolution of the displayed orientation in Pixels"/>
+    <tok fileIndex="0" linenr="134" column="5" str="/* */"/>
+    <tok fileIndex="0" linenr="135" column="5" str="uint16_t"/>
+    <tok fileIndex="0" linenr="135" column="29" str="verticalResolution"/>
+    <tok fileIndex="0" linenr="135" column="47" str=";"/>
+    <tok fileIndex="0" linenr="137" column="1" str="}"/>
+    <tok fileIndex="0" linenr="137" column="3" str="DRV_MAXTOUCH_INIT"/>
+    <tok fileIndex="0" linenr="137" column="20" str=";"/>
+    <tok fileIndex="0" linenr="139" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="140" column="1" str="/* DRV_MAXTOUCH_CONFIG_SOURCExx  Summary:x    Identifies the source of configuration input.xx  Description:x    This enumeration identifies the current source from which a configuration filex    is read.xx  Remarks:x    This enumeration is the input type for the load config status routine.x*/"/>
+    <tok fileIndex="0" linenr="153" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="153" column="9" str="enum"/>
+    <tok fileIndex="0" linenr="154" column="1" str="{"/>
+    <tok fileIndex="0" linenr="155" column="5" str="// Indicates that the configuration file is stored in program flash."/>
+    <tok fileIndex="0" linenr="156" column="5" str="DRV_MAXTOUCH_RAW_FLASH"/>
+    <tok fileIndex="0" linenr="156" column="30" str="="/>
+    <tok fileIndex="0" linenr="156" column="32" str="0"/>
+    <tok fileIndex="0" linenr="156" column="33" str=","/>
+    <tok fileIndex="0" linenr="158" column="5" str="// Indicates that the configuration file is stored in USB thumb drive."/>
+    <tok fileIndex="0" linenr="159" column="5" str="DRV_MAXTOUCH_RAW_FILE"/>
+    <tok fileIndex="0" linenr="159" column="30" str="="/>
+    <tok fileIndex="0" linenr="159" column="32" str="1"/>
+    <tok fileIndex="0" linenr="159" column="33" str=","/>
+    <tok fileIndex="0" linenr="161" column="5" str="// Indicates that the configuration file is stored in sdcard drive."/>
+    <tok fileIndex="0" linenr="162" column="5" str="DRV_MAXTOUCH_XCFG_FILE"/>
+    <tok fileIndex="0" linenr="162" column="30" str="="/>
+    <tok fileIndex="0" linenr="162" column="32" str="2"/>
+    <tok fileIndex="0" linenr="162" column="33" str=","/>
+    <tok fileIndex="0" linenr="164" column="5" str="DRV_MAXTOUCH_UNKNOWN_FILE"/>
+    <tok fileIndex="0" linenr="164" column="30" str=","/>
+    <tok fileIndex="0" linenr="166" column="1" str="}"/>
+    <tok fileIndex="0" linenr="166" column="3" str="DRV_MAXTOUCH_CONFIG_TYPE"/>
+    <tok fileIndex="0" linenr="166" column="27" str=";"/>
+    <tok fileIndex="0" linenr="168" column="1" str="typedef"/>
+    <tok fileIndex="0" linenr="168" column="9" str="struct"/>
+    <tok fileIndex="0" linenr="168" column="16" str="DRV_MAXTOUCH_Firmware_t"/>
+    <tok fileIndex="0" linenr="169" column="1" str="{"/>
+    <tok fileIndex="0" linenr="170" column="5" str="void"/>
+    <tok fileIndex="0" linenr="170" column="10" str="*"/>
+    <tok fileIndex="0" linenr="170" column="12" str="data"/>
+    <tok fileIndex="0" linenr="170" column="16" str=";"/>
+    <tok fileIndex="0" linenr="171" column="5" str="DRV_MAXTOUCH_CONFIG_TYPE"/>
+    <tok fileIndex="0" linenr="171" column="30" str="type"/>
+    <tok fileIndex="0" linenr="171" column="34" str=";"/>
+    <tok fileIndex="0" linenr="172" column="5" str="DRV_MAXTOUCH_ConfigFileReader_FnPtr"/>
+    <tok fileIndex="0" linenr="172" column="41" str="reader"/>
+    <tok fileIndex="0" linenr="172" column="47" str=";"/>
+    <tok fileIndex="0" linenr="173" column="5" str="DRV_MAXTOUCH_ConfigFileEof_FnPtr"/>
+    <tok fileIndex="0" linenr="173" column="38" str="eof"/>
+    <tok fileIndex="0" linenr="173" column="41" str=";"/>
+    <tok fileIndex="0" linenr="174" column="5" str="DRV_MAXTOUCH_ConfigProgress_FnPtr"/>
+    <tok fileIndex="0" linenr="174" column="39" str="progress"/>
+    <tok fileIndex="0" linenr="174" column="47" str=";"/>
+    <tok fileIndex="0" linenr="175" column="5" str="void"/>
+    <tok fileIndex="0" linenr="175" column="10" str="*"/>
+    <tok fileIndex="0" linenr="175" column="12" str="mem"/>
+    <tok fileIndex="0" linenr="175" column="15" str=";"/>
+    <tok fileIndex="0" linenr="176" column="5" str="size_t"/>
+    <tok fileIndex="0" linenr="176" column="12" str="mem_size"/>
+    <tok fileIndex="0" linenr="176" column="20" str=";"/>
+    <tok fileIndex="0" linenr="177" column="1" str="}"/>
+    <tok fileIndex="0" linenr="177" column="3" str="DRV_MAXTOUCH_Firmware"/>
+    <tok fileIndex="0" linenr="177" column="24" str=";"/>
+    <tok fileIndex="0" linenr="179" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="180" column="1" str="// Section: Interface Routines - System Level"/>
+    <tok fileIndex="0" linenr="181" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="182" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="184" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="185" column="1" str="/* Function:x      SYS_MODULE_OBJ DRV_MAXTOUCH_Initialize(const SYS_MODULE_INDEX index,x                                           const SYS_MODULE_INIT * const init )xx  Summary:x    Initializes the MAXTOUCH instance for the specified driver indexxx  Description:x    This routine initializes the MAXTOUCH driver instance for the specifiedx    driver index, making it ready for clients to open and use it. Thex    initialization data is specified by the &apos;init&apos; parameter. The initializationx    may fail if the number of driver objects allocated are insufficient or ifx    the specified driver instance is already initialized. The driver instancex    index is independent of the MAXTOUCH module ID. For example, driver instancex    0 can be assigned to MAXTOUCH2.  If the driver is built statically, thenx    some of the initialization parameters are overridden by configurationx    macros. Refer to the description of the DRV_MAXTOUCH_INIT datax    structure for more details on which members on this data structure arex    overridden.xx  Precondition:x    None.xx  Parameters:x    index  - Identifier for the instance to be initialized.  Please note thisx             is not the MAXTOUCH ID.  The hardware MAXTOUCH ID is set in thex             initialization structure. This is the index of the driver index tox             use.xx    init   - Pointer to a data structure containing any data necessary tox             initialize the driver. If this pointer is NULL, the driverx             uses the static initialization override macros for eachx             member of the initialization data structure.xx  Returns:x    If successful, returns a valid handle to a driver instance object.x    Otherwise, returns SYS_MODULE_OBJ_INVALID.xx  Example:x    &lt;code&gt;x    DRV_MAXTOUCH_INIT        init;x    SYS_MODULE_OBJ      objectHandle;xx    // Populate the MAXTOUCH initialization structurex    // Touch Module Idx    init.moduleInit                  = {0},x    init.touchId                     = DRV_TOUCH_INDEX_0,x    init.drvInitialize               = NULL,x    init.drvOpen                     = DRV_I2C_Open,x    init.interruptSource             = INT_SOURCE_EXTERNAL_1,x    init.interruptChannel            = PORT_CHANNEL_D,x    init.interruptPin                = PORTS_BIT_POS_1,x    init.resetChannel                = PORT_CHANNEL_A,x    init.resetPin                    = PORTS_BIT_POS_14,xx    objectHandle = DRV_MAXTOUCH_Initialize(DRV_TOUCH_INDEX_0,x                                              (SYS_MODULE_INIT*)init);x    if (SYS_MODULE_OBJ_INVALID == objectHandle)x    {x        // Handle errorx    }x    &lt;/code&gt;xx  Remarks:x    This routine must be called before any other MAXTOUCH routine is called.xx    This routine should only be called once during system initializationx    unless DRV_MAXTOUCH_Deinitialize is called to deinitialize the driverx    instance. This routine will NEVER block for hardware access.x*/"/>
+    <tok fileIndex="0" linenr="256" column="1" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="256" column="16" str="DRV_MAXTOUCH_Initialize"/>
+    <tok fileIndex="0" linenr="256" column="39" str="("/>
+    <tok fileIndex="0" linenr="256" column="40" str="const"/>
+    <tok fileIndex="0" linenr="256" column="46" str="SYS_MODULE_INDEX"/>
+    <tok fileIndex="0" linenr="256" column="63" str="index"/>
+    <tok fileIndex="0" linenr="256" column="68" str=","/>
+    <tok fileIndex="0" linenr="257" column="39" str="const"/>
+    <tok fileIndex="0" linenr="257" column="45" str="SYS_MODULE_INIT"/>
+    <tok fileIndex="0" linenr="257" column="60" str="*"/>
+    <tok fileIndex="0" linenr="257" column="62" str="const"/>
+    <tok fileIndex="0" linenr="257" column="68" str="init"/>
+    <tok fileIndex="0" linenr="257" column="72" str=")"/>
+    <tok fileIndex="0" linenr="257" column="73" str=";"/>
+    <tok fileIndex="0" linenr="259" column="1" str="/*************************************************************************x  Function:x       void DRV_MAXTOUCH_Deinitialize ( SYS_MODULE_OBJ object )xx  Summary:x    Deinitializes the specified instance of the MAXTOUCH driver module.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:x    Deinitializes the specified instance of the MAXTOUCH driver module,x    disabling its operation (and any hardware) and invalidates all of thex    internal data.xx  Preconditions:x    Function DRV_MAXTOUCH_Initialize must have been called before calling x    this routine and a valid SYS_MODULE_OBJ must have been returned.xx  Parameter:x    object -  Driver object handle, returned from DRV_MAXTOUCH_Initializexx  Returns:x    None.xx  Example:x    &lt;code&gt;x    SYS_MODULE_OBJ      object;    //Returned from DRV_MAXTOUCH_Initializex    SYS_STATUS          status;xx    DRV_MAXTOUCH_Deinitialize ( object );xx    status = DRV_MAXTOUCH_Status( object );x    if( SYS_MODULE_UNINITIALIZED == status )x    {x        // Check again later if you need to knowx        // when the driver is deinitialized.x    }x    &lt;/code&gt;xx  Remarks:x    Once the Initialize operation has been called, the De-initializex    operation must be called before the Initialize operation can be calledx    again.xx    This function will NEVER block waiting for hardware. If the operationx    requires time to allow the hardware to complete, this will be reportedx    by the DRV_MAXTOUCH_Status operation. The system has to usex    DRV_MAXTOUCH_Status to determine when the module is in the ready state.x*/"/>
+    <tok fileIndex="0" linenr="308" column="1" str="void"/>
+    <tok fileIndex="0" linenr="308" column="6" str="DRV_MAXTOUCH_Deinitialize"/>
+    <tok fileIndex="0" linenr="308" column="31" str="("/>
+    <tok fileIndex="0" linenr="308" column="32" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="308" column="47" str="object"/>
+    <tok fileIndex="0" linenr="308" column="53" str=")"/>
+    <tok fileIndex="0" linenr="308" column="54" str=";"/>
+    <tok fileIndex="0" linenr="310" column="1" str="void"/>
+    <tok fileIndex="0" linenr="310" column="6" str="DRV_MAXTOUCH_Reinitialize"/>
+    <tok fileIndex="0" linenr="310" column="31" str="("/>
+    <tok fileIndex="0" linenr="310" column="32" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="310" column="47" str="object"/>
+    <tok fileIndex="0" linenr="310" column="53" str=")"/>
+    <tok fileIndex="0" linenr="310" column="54" str=";"/>
+    <tok fileIndex="0" linenr="312" column="1" str="/**************************************************************************x  Function:x       SYS_STATUS DRV_MAXTOUCH_Status ( SYS_MODULE_OBJ object )xx  Summary:x    Provides the current status of the MAXTOUCH driver module.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:x    This function provides the current status of the MAXTOUCH driver module.xx  Precondition:x    The DRV_MAXTOUCH_Initialize function must have been called before x    calling this function.xx  Parameters:x    object -  Driver object handle, returned from DRV_MAXTOUCH_Initializexx  Returns:x    SYS_STATUS_READY - Indicates that the driver is busy with a previousx    system-level operation and cannot start anotherxx  Example:x    &lt;code&gt;x    SYS_MODULE_OBJ      object;  // Returned from DRV_MAXTOUCH_Initializex    SYS_STATUS          status;xx    status = DRV_MAXTOUCH_Status( object );x    if( SYS_STATUS_READY != status )x    {x        // Handle errorx    }x    &lt;/code&gt;xx  Remarks:x    Any value greater than SYS_STATUS_READY is also a normal running statex    in which the driver is ready to accept new operations.xx    SYS_MODULE_UNINITIALIZED - Indicates that the driver has beenx    deinitializedxx    This value is less than SYS_STATUS_ERROR.xx    This function can be used to determine when any of the driver&apos;s modulex    level operations has completed.xx    If the status operation returns SYS_STATUS_BUSY, the previous operationx    has not yet completed. Once the status operation returnsx    SYS_STATUS_READY, any previous operations have completed.xx    The value of SYS_STATUS_ERROR is negative (-1). Any value less thanx    that is also an error state.xx    This function will NEVER block waiting for hardware.xx    If the Status operation returns an error value, the error may bex    cleared by calling the reinitialize operation. If that fails, thex    deinitialize operation will need to be called, followed by thex    initialize operation to return to normal operations.x*/"/>
+    <tok fileIndex="0" linenr="373" column="1" str="SYS_STATUS"/>
+    <tok fileIndex="0" linenr="373" column="12" str="DRV_MAXTOUCH_Status"/>
+    <tok fileIndex="0" linenr="373" column="31" str="("/>
+    <tok fileIndex="0" linenr="373" column="32" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="373" column="47" str="object"/>
+    <tok fileIndex="0" linenr="373" column="53" str=")"/>
+    <tok fileIndex="0" linenr="373" column="54" str=";"/>
+    <tok fileIndex="0" linenr="375" column="1" str="/**************************************************************************x  Function:x    bool DRV_MAXTOUCH_IsReady(SYS_MODULE_OBJ object)xx  Summary:x    Returns true of the maXTouch device is readyxx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:x    This function returns true if the maXTouch device has been configured and readyxx  Precondition:x    The DRV_MAXTOUCH_Initialize function must have been called before x    calling this function.xx  Parameters:x    object -  Driver object handle, returned from DRV_MAXTOUCH_Initializexx  Returns:x    true - indicates that the maxTouch module has been successfully configured and is readyxx  Example:x    &lt;code&gt;x    SYS_MODULE_OBJ      object;  // Returned from DRV_MAXTOUCH_Initializex    bool          ready;xx    ready = DRV_MAXTOUCH_IsReady( object );x    if( true != ready)x    {x        // Handle errorx    }x    &lt;/code&gt;xx  Remarks:x    Nonex*/"/>
+    <tok fileIndex="0" linenr="411" column="1" str="bool"/>
+    <tok fileIndex="0" linenr="411" column="6" str="DRV_MAXTOUCH_IsReady"/>
+    <tok fileIndex="0" linenr="411" column="26" str="("/>
+    <tok fileIndex="0" linenr="411" column="27" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="411" column="42" str="object"/>
+    <tok fileIndex="0" linenr="411" column="48" str=")"/>
+    <tok fileIndex="0" linenr="411" column="49" str=";"/>
+    <tok fileIndex="0" linenr="413" column="1" str="void"/>
+    <tok fileIndex="0" linenr="413" column="6" str="DRV_MAXTOUCH_SoftReset"/>
+    <tok fileIndex="0" linenr="413" column="29" str="("/>
+    <tok fileIndex="0" linenr="413" column="31" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="413" column="46" str="object"/>
+    <tok fileIndex="0" linenr="413" column="53" str=")"/>
+    <tok fileIndex="0" linenr="413" column="54" str=";"/>
+    <tok fileIndex="0" linenr="415" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="416" column="1" str="/* Function:x    void DRV_MAXTOUCH_ConfigParse ( SYS_MODULE_OBJ object, DRV_MAXTOUCH_Firmware * firmware );xx  Summary:x    Implements the loading of maxTouch configuration to MXT Device RAM.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:xxThis routine is used to update mxt device ram with a configuration specific x    by config_data and from a location named source. xx  Precondition:x    The DRV_MAXTOUCH_Initialize routine must have been called for the x    specified MAXTOUCH driver instance.xx  Parameters:x    config - pointer to configuration data structurexxx  Returns:x    None.xx  Example:x    &lt;code&gt;x    DRV_MAXTOUCH_Firmware config;x  x    config.data = Default_RAW_FLASH;x    config.type = DRV_MAXTOUCH_RAW_FLASH;xx    DRV_MAXTOUCH_ConfigLoad ( &amp;config );x    &lt;/code&gt;xx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="452" column="1" str="void"/>
+    <tok fileIndex="0" linenr="452" column="6" str="DRV_MAXTOUCH_ConfigParse"/>
+    <tok fileIndex="0" linenr="452" column="31" str="("/>
+    <tok fileIndex="0" linenr="452" column="33" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="452" column="48" str="object"/>
+    <tok fileIndex="0" linenr="452" column="54" str=","/>
+    <tok fileIndex="0" linenr="452" column="56" str="DRV_MAXTOUCH_Firmware"/>
+    <tok fileIndex="0" linenr="452" column="78" str="*"/>
+    <tok fileIndex="0" linenr="452" column="80" str="firmware"/>
+    <tok fileIndex="0" linenr="452" column="89" str=")"/>
+    <tok fileIndex="0" linenr="452" column="90" str=";"/>
+    <tok fileIndex="0" linenr="454" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="455" column="1" str="/* Function:x    void DRV_MAXTOUCH_ConfigLoad ( uint8_t* config_data, DRV_MAXTOUCH_CONFIG_SOURCE source );xx  Summary:x    Implements the loading of maxTouch configuration to MXT Device RAM.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:xxThis routine is used to update mxt device ram with a configuration specific x    by config_data and from a location named source. xx  Precondition:x    The DRV_MAXTOUCH_Initialize routine must have been called for the x    specified MAXTOUCH driver instance.xx  Parameters:x    config - pointer to configuration data structurexxx  Returns:x    None.xx  Example:x    &lt;code&gt;x    DRV_MAXTOUCH_Firmware config;x  x    config.data = Default_RAW_FLASH;x    config.type = DRV_MAXTOUCH_RAW_FLASH;xx    DRV_MAXTOUCH_ConfigLoad ( &amp;config );x    &lt;/code&gt;xx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="490" column="1" str="void"/>
+    <tok fileIndex="0" linenr="490" column="6" str="DRV_MAXTOUCH_ConfigLoad"/>
+    <tok fileIndex="0" linenr="490" column="30" str="("/>
+    <tok fileIndex="0" linenr="490" column="32" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="490" column="47" str="object"/>
+    <tok fileIndex="0" linenr="490" column="53" str=","/>
+    <tok fileIndex="0" linenr="490" column="55" str="DRV_MAXTOUCH_Firmware"/>
+    <tok fileIndex="0" linenr="490" column="77" str="*"/>
+    <tok fileIndex="0" linenr="490" column="79" str="firmware"/>
+    <tok fileIndex="0" linenr="490" column="88" str=")"/>
+    <tok fileIndex="0" linenr="490" column="89" str=";"/>
+    <tok fileIndex="0" linenr="492" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="493" column="1" str="/* Function:x    void DRV_MAXTOUCH_ConfigSave ( );xx  Summary:x    Implements the saving of maxTouch configuration to MXT Device x    non-volatile memory.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:xxThis routine is used to save configuration from RAM to non-volatile memory. xx  Precondition:x    The DRV_MAXTOUCH_ConfigLoad routine must have been called for the x    specified MAXTOUCH driver instance.xx  Parameters:x    None.xx  Returns:x    None.xx  Example:x    &lt;code&gt;xx    DRV_MAXTOUCH_ConfigSave ();x    &lt;/code&gt;xx  Remarks:xx*/"/>
+    <tok fileIndex="0" linenr="523" column="1" str="void"/>
+    <tok fileIndex="0" linenr="523" column="6" str="DRV_MAXTOUCH_ConfigSave"/>
+    <tok fileIndex="0" linenr="523" column="30" str="("/>
+    <tok fileIndex="0" linenr="523" column="31" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="523" column="46" str="object"/>
+    <tok fileIndex="0" linenr="523" column="52" str=","/>
+    <tok fileIndex="0" linenr="523" column="54" str="DRV_MAXTOUCH_ConfigProgress_FnPtr"/>
+    <tok fileIndex="0" linenr="523" column="88" str="ptr"/>
+    <tok fileIndex="0" linenr="523" column="92" str=")"/>
+    <tok fileIndex="0" linenr="523" column="93" str=";"/>
+    <tok fileIndex="0" linenr="525" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="526" column="1" str="/* Function:x    void DRV_MAXTOUCH_Tasks ( SYS_MODULE_OBJ object );xx  Summary:x    Maintains the driver&apos;s state machine and implements its task queuex    processing.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:xxThis routine is used to maintain the driver&apos;s internal statexxmachine and implement its command queue processing. It is always calledx        from SYS_Tasks() function. This routine decodes the touch input datax        available in drvI2CReadFrameData.xx  Precondition:x    The DRV_MAXTOUCH_Initialize routine must have been called for the x    specified MAXTOUCH driver instance.xx  Parameters:x    object      - Object handle for the specified driver instance (returned fromx                  DRV_MAXTOUCH_Initialize)xx  Returns:x    None.xx  Example:x    &lt;code&gt;x    SYS_MODULE_OBJ      object;   // Returned from DRV_MAXTOUCH_Initializexx    void SYS_Tasks( void )x    {x        DRV_MAXTOUCH_Tasks ( object );xx        // Do other tasksx    }x    &lt;/code&gt;xx  Remarks:x    This function is normally not called directly by an application.  It isx    called by the system&apos;s Tasks routine (SYS_Tasks)xx*/"/>
+    <tok fileIndex="0" linenr="569" column="1" str="void"/>
+    <tok fileIndex="0" linenr="569" column="6" str="DRV_MAXTOUCH_Tasks"/>
+    <tok fileIndex="0" linenr="569" column="25" str="("/>
+    <tok fileIndex="0" linenr="569" column="26" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="569" column="41" str="object"/>
+    <tok fileIndex="0" linenr="569" column="47" str=")"/>
+    <tok fileIndex="0" linenr="569" column="48" str=";"/>
+    <tok fileIndex="0" linenr="571" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="572" column="1" str="/* Function:x    void DRV_MAXTOUCH_ReadRequest( SYS_MODULE_OBJ object )xx  Summary:x    Sends a read request to I2C bus driver and adds the read task to queue.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:xxThis routine is used to send a touch input read request to the I2C busx        driver and adding the input read decode task to the queue. It is alwaysx        called from MAXTOUCH interrupt ISR routine.xx  Precondition:x    The DRV_MAXTOUCH_Initialize routine must have been called for the x    specified MAXTOUCH driver instance. xx  Parameters:x    object      - Object handle for the specified driver instance (returned fromx                  DRV_MAXTOUCH_Initialize)xx  Returns:x    None.xx  Example:x    &lt;code&gt;x    SYS_MODULE_OBJ      object;   // Returned from DRV_MAXTOUCH_Initializexx    void __ISR(_EXTERNAL_INT_VECTOR, ipl5) _IntHandlerDrvMXT(void)x    {x        DRV_MAXTOUCH_ReadRequest ( object );xx        // Do other tasksx    }x    &lt;/code&gt;xx  Remarks:x    This function is normally not called directly by an application.  It isx    called by the MAXTOUCH ISR routine.xx*/"/>
+    <tok fileIndex="0" linenr="612" column="1" str="void"/>
+    <tok fileIndex="0" linenr="612" column="6" str="DRV_MAXTOUCH_ReadRequest"/>
+    <tok fileIndex="0" linenr="612" column="30" str="("/>
+    <tok fileIndex="0" linenr="612" column="31" str="SYS_MODULE_OBJ"/>
+    <tok fileIndex="0" linenr="612" column="46" str="object"/>
+    <tok fileIndex="0" linenr="612" column="52" str=")"/>
+    <tok fileIndex="0" linenr="612" column="53" str=";"/>
+    <tok fileIndex="0" linenr="614" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="615" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="616" column="1" str="// Section: Interface Routines - Client Level"/>
+    <tok fileIndex="0" linenr="617" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="618" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="620" column="1" str="/**************************************************************************x  Function:x       DRV_HANDLE DRV_MAXTOUCH_Open ( const SYS_MODULE_INDEX drvIndex,x                                const DRV_IO_INTENT    intent )xx  Summary:x    Opens the specified MAXTOUCH driver instance and returns a handle to it.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xxx  Description:x    This routine opens the specified MAXTOUCH driver instance and provides ax    handle that must be provided to all other client-level operations tox    identify the caller and the instance of the driver. The ioIntentx    parameter defines how the client interacts with this driver instance.xx    The current version of driver does not support the DRV_IO_INTENT feature.x    The driver is by default non-blocking. The driver can perform both readx    and write to the MAXTOUCH device. The driver supports single client only.xxxx  Precondition:x    The DRV_MAXTOUCH_Initialize function must have been called before x    calling this function.xxx  Parameters:x    drvIndex -  Index of the driver initialized withx                DRV_MAXTOUCH_Initialize().x                x    intent -    Zero or more of the values from the enumerationx                DRV_IO_INTENT ORed together to indicate the intended use ofx                the driver. The current version of driver does not supportxxxxxthe selective IO intent feature.xxxxxx  Returns:x    If successful, the routine returns a valid open-instance handle (ax    number identifying both the caller and the module instance).xx    If an error occurs, the return value is DRV_HANDLE_INVALID. An errorx    can occur when the following is true:x      * if the number of client objects allocated viax        DRV_MAXTOUCH_CLIENTS_NUMBER is insufficientx      * if the client is trying to open the driver but driver has beenx        opened exclusively by another clientx      * if the driver hardware instance being opened is not initialized orx        is invalidxxxx  Example:x    &lt;code&gt;x    DRV_HANDLE  handle;xx    handle = DRV_MAXTOUCH_Open( DRV_MAXTOUCH_INDEX_0,x                                      DRV_IO_INTENT_EXCLUSIVE );xx    if( DRV_HANDLE_INVALID == handle )x    {x        // Unable to open the driverx    }x    &lt;/code&gt;xxx  Remarks:x    The handle returned is valid until the DRV_MAXTOUCH_Close routine isx    called. This routine will NEVER block waiting for hardware. If thex    requested intent flags are not supported, the routine will returnx    DRV_HANDLE_INVALID. This function is thread safe in a RTOS application.x    It should not be called in an ISR.x*/"/>
+    <tok fileIndex="0" linenr="686" column="1" str="DRV_HANDLE"/>
+    <tok fileIndex="0" linenr="686" column="12" str="DRV_MAXTOUCH_Open"/>
+    <tok fileIndex="0" linenr="686" column="29" str="("/>
+    <tok fileIndex="0" linenr="686" column="30" str="const"/>
+    <tok fileIndex="0" linenr="686" column="36" str="SYS_MODULE_INDEX"/>
+    <tok fileIndex="0" linenr="686" column="53" str="drvIndex"/>
+    <tok fileIndex="0" linenr="686" column="61" str=","/>
+    <tok fileIndex="0" linenr="687" column="29" str="const"/>
+    <tok fileIndex="0" linenr="687" column="35" str="DRV_IO_INTENT"/>
+    <tok fileIndex="0" linenr="687" column="52" str="intent"/>
+    <tok fileIndex="0" linenr="687" column="59" str=")"/>
+    <tok fileIndex="0" linenr="687" column="60" str=";"/>
+    <tok fileIndex="0" linenr="689" column="1" str="// *****************************************************************************"/>
+    <tok fileIndex="0" linenr="690" column="1" str="/* Function:x    void DRV_MAXTOUCH_Close ( DRV_HANDLE handle )xx  Summary:x    Closes an opened instance of the MAXTOUCH driver.xx&lt;p&gt;&lt;b&gt;Implementation:&lt;/b&gt; Dynamic&lt;/p&gt;xx  Description:x    This function closes an opened instance of the MAXTOUCH driver, invalidatingx    the handle.xx  Precondition:x    The DRV_MAXTOUCH_Initialize routine must have been called for the x    specified MAXTOUCH driver instance.xx    DRV_MAXTOUCH_Open must have been called to obtain a valid openedx    device handle.xx  Parameters:x    handle       - A valid open-instance handle, returned from the driver&apos;sx                   open routinexx  Returns:x    Nonexx  Example:x    &lt;code&gt;x    DRV_HANDLE handle;  // Returned from DRV_MAXTOUCH_Openxx    DRV_MAXTOUCH_Close ( handle );x    &lt;/code&gt;xx  Remarks:xxAfter calling this routine, the handle passed in &quot;handle&quot; must not be x    used with any of the remaining driver routines.  A new handle must bex    obtained by calling DRV_MAXTOUCH_Open before the caller may use thex    driver again. This function is thread safe in a RTOS application.xx    Note: Usually, there is no need for the driver client to verify that the x          Close operation has completed.x*/"/>
+    <tok fileIndex="0" linenr="732" column="1" str="void"/>
+    <tok fileIndex="0" linenr="732" column="6" str="DRV_MAXTOUCH_Close"/>
+    <tok fileIndex="0" linenr="732" column="25" str="("/>
+    <tok fileIndex="0" linenr="732" column="27" str="DRV_HANDLE"/>
+    <tok fileIndex="0" linenr="732" column="38" str="handle"/>
+    <tok fileIndex="0" linenr="732" column="45" str=")"/>
+    <tok fileIndex="0" linenr="732" column="46" str=";"/>
+    <tok fileIndex="0" linenr="736" column="1" str="#"/>
+    <tok fileIndex="0" linenr="736" column="2" str="ifdef"/>
+    <tok fileIndex="0" linenr="736" column="8" str="__cplusplus"/>
+    <tok fileIndex="0" linenr="737" column="5" str="}"/>
+    <tok fileIndex="0" linenr="738" column="1" str="#"/>
+    <tok fileIndex="0" linenr="738" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="740" column="1" str="#"/>
+    <tok fileIndex="0" linenr="740" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="740" column="8" str="//_DRV_MAXTOUCH_H"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+<dump cfg="">
+  <standards>
+    <c version="c11"/>
+    <cpp version="c++23"/>
+  </standards>
+  <directivelist>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="41" str="#ifndef _DRV_MAXTOUCH_H"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="42" str="#define _DRV_MAXTOUCH_H"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="44" str="#include &quot;system/system_module.h&quot;"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="45" str="#include &quot;driver/driver.h&quot;"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="46" str="#include &quot;driver/driver_common.h&quot;"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="47" str="#include &quot;system/int/sys_int.h&quot;"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="49" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="51" str="#endif"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="72" str="#define DRV_MAXTOUCH_INDEX_0 0"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="73" str="#define DRV_MAXTOUCH_INDEX_1 1"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="91" str="#define DRV_MAXTOUCH_INDEX_COUNT 2"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="736" str="#ifdef __cplusplus"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="738" str="#endif"/>
+    <directive file="../src/config/default/driver/input/drv_maxtouch.h" linenr="740" str="#endif"/>
+  </directivelist>
+  <macro-usage>
+    <macro name="_DRV_MAXTOUCH_H" file="../src/config/default/driver/input/drv_maxtouch.h" line="42" column="9" usefile="../src/config/default/driver/input/drv_maxtouch.h" useline="41" usecolumn="9" is-known-value="true"/>
+  </macro-usage>
+  <tokenlist>
+    <token id="000001EE52EF2920" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="107" column="9" str="struct" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF3AC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="107" column="0" str="DRV_MAXTOUCH_INIT" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF2C20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="108" column="1" str="{" scope="000001EE52FFE170" link="000001EE52EE80C0"/>
+    <token id="000001EE52EF2D40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="110" column="5" str="SYS_MODULE_INIT" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF3700" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="110" column="29" str="moduleInit" scope="000001EE52FFE170" type="name" varId="1" exprId="1"/>
+    <token id="000001EE52EF2DA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="110" column="39" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EF3FA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="113" column="5" str="int" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF4000" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="113" column="29" str="touchId" scope="000001EE52FFE170" type="name" varId="2" exprId="2"/>
+    <token id="000001EE52EF37C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="113" column="36" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EF4060" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="5" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF3C40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="29" str="(" scope="000001EE52FFE170" link="000001EE52EF3820"/>
+    <token id="000001EE52EF2E00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="30" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EF2F20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="31" str="drvInitialize" scope="000001EE52FFE170" type="name" varId="3" exprId="3"/>
+    <token id="000001EE52EF3820" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="44" str=")" scope="000001EE52FFE170" link="000001EE52EF3C40"/>
+    <token id="000001EE52EF5380" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="46" str="(" scope="000001EE52FFE170" link="000001EE52EF4D80"/>
+    <token id="000001EE52EF46C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="47" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF4780" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="53" str="SYS_MODULE_INDEX" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF5440" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="116" column="75" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EF4240" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="117" column="47" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF53E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="117" column="53" str="SYS_MODULE_INIT" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF4840" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="117" column="68" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EF4AE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="117" column="70" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF4D80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="117" column="80" str=")" scope="000001EE52FFE170" link="000001EE52EF5380"/>
+    <token id="000001EE52EF4EA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="117" column="81" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EF4F00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="5" str="DRV_HANDLE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EF4F60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="29" str="(" scope="000001EE52FFE170" link="000001EE52EE6C20"/>
+    <token id="000001EE52EF50E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="30" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EE6AA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="31" str="drvOpen" scope="000001EE52FFE170" type="name" varId="4" exprId="4"/>
+    <token id="000001EE52EE6C20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="38" str=")" scope="000001EE52FFE170" link="000001EE52EF4F60"/>
+    <token id="000001EE52EE70A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="40" str="(" scope="000001EE52FFE170" link="000001EE52EE8840"/>
+    <token id="000001EE52EE6C80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="42" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE7160" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="48" str="SYS_MODULE_INDEX" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE6D40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="70" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EE84E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="72" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE9560" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="78" str="DRV_IO_INTENT" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE8840" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="99" str=")" scope="000001EE52FFE170" link="000001EE52EE70A0"/>
+    <token id="000001EE52EE8EA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="120" column="100" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE8F00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="5" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE8AE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="29" str="(" scope="000001EE52FFE170" link="000001EE52EE86C0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EE8BA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="30" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EE8B40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="31" str="drvClose" scope="000001EE52FFE170" type="name" varId="5" exprId="5"/>
+    <token id="000001EE52EE86C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="39" str=")" scope="000001EE52FFE170" link="000001EE52EE8AE0"/>
+    <token id="000001EE52EE8A80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="41" str="(" scope="000001EE52FFE170" link="000001EE52EE8780"/>
+    <token id="000001EE52EE95C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="43" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE8F60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="49" str="DRV_HANDLE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE8780" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="67" str=")" scope="000001EE52FFE170" link="000001EE52EE8A80"/>
+    <token id="000001EE52EE97A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="123" column="68" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE81E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="126" column="5" str="INT_SOURCE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE8C00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="126" column="29" str="interruptSource" scope="000001EE52FFE170" type="name" varId="6" exprId="6"/>
+    <token id="000001EE52EE83C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="126" column="44" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE88A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="129" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE9800" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="129" column="26" str="orientation" scope="000001EE52FFE170" type="name" varId="7" exprId="7"/>
+    <token id="000001EE52EE8720" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="129" column="37" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE9860" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="132" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE82A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="132" column="29" str="horizontalResolution" scope="000001EE52FFE170" type="name" varId="8" exprId="8"/>
+    <token id="000001EE52EE8300" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="132" column="49" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE8C60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="135" column="5" str="uint16_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE92C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="135" column="29" str="verticalResolution" scope="000001EE52FFE170" type="name" varId="9" exprId="9"/>
+    <token id="000001EE52EE8360" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="135" column="47" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE80C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="137" column="1" str="}" scope="000001EE52FFE170" link="000001EE52EF2C20"/>
+    <token id="000001EE52EF2BC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="137" column="0" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE9080" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="153" column="9" str="enum" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE8FC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="153" column="0" str="DRV_MAXTOUCH_CONFIG_TYPE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE9620" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="154" column="1" str="{" scope="000001EE52FFE170" link="000001EE52EE9020"/>
+    <token id="000001EE52EE8480" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="156" column="5" str="DRV_MAXTOUCH_RAW_FLASH" scope="000001EE52FFE170" type="name" astParent="000001EE52EE8CC0"/>
+    <token id="000001EE52EE8CC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="156" column="30" str="=" scope="000001EE52FFE170" type="op" isAssignmentOp="true" values="000001EE52E14750" astParent="000001EE52EE8D20" astOperand1="000001EE52EE8480" astOperand2="000001EE52EE8540"/>
+    <token id="000001EE52EE8540" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="156" column="32" str="0" scope="000001EE52FFE170" type="number" isInt="true" values="000001EE52E14ED0" astParent="000001EE52EE8CC0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52EE8D20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="156" column="33" str="," scope="000001EE52FFE170" values="000001EE52E147B0" astParent="000001EE52EE85A0" astOperand1="000001EE52EE8CC0" astOperand2="000001EE52EE8960"/>
+    <token id="000001EE52EE8D80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="159" column="5" str="DRV_MAXTOUCH_RAW_FILE" scope="000001EE52FFE170" type="name" astParent="000001EE52EE8960"/>
+    <token id="000001EE52EE8960" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="159" column="30" str="=" scope="000001EE52FFE170" type="op" isAssignmentOp="true" values="000001EE52E14790" astParent="000001EE52EE8D20" astOperand1="000001EE52EE8D80" astOperand2="000001EE52EE89C0"/>
+    <token id="000001EE52EE89C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="159" column="32" str="1" scope="000001EE52FFE170" type="number" isInt="true" values="000001EE52E14C10" astParent="000001EE52EE8960" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52EE85A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="159" column="33" str="," scope="000001EE52FFE170" values="000001EE52E14D70" astParent="000001EE52EE9140" astOperand1="000001EE52EE8D20" astOperand2="000001EE52EE8DE0"/>
+    <token id="000001EE52EE8120" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="162" column="5" str="DRV_MAXTOUCH_XCFG_FILE" scope="000001EE52FFE170" type="name" astParent="000001EE52EE8DE0"/>
+    <token id="000001EE52EE8DE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="162" column="30" str="=" scope="000001EE52FFE170" type="op" isAssignmentOp="true" values="000001EE52E148D0" astParent="000001EE52EE85A0" astOperand1="000001EE52EE8120" astOperand2="000001EE52EE90E0"/>
+    <token id="000001EE52EE90E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="162" column="32" str="2" scope="000001EE52FFE170" type="number" isInt="true" values="000001EE52E14990" astParent="000001EE52EE8DE0" valueType-type="int" valueType-sign="signed" valueType-reference="None"/>
+    <token id="000001EE52EE9140" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="162" column="33" str="," scope="000001EE52FFE170" astOperand1="000001EE52EE85A0" astOperand2="000001EE52EE9200"/>
+    <token id="000001EE52EE9200" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="164" column="5" str="DRV_MAXTOUCH_UNKNOWN_FILE" scope="000001EE52FFE170" type="name" astParent="000001EE52EE9140"/>
+    <token id="000001EE52EE94A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="164" column="30" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EE9020" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="166" column="1" str="}" scope="000001EE52FFE170" link="000001EE52EE9620"/>
+    <token id="000001EE52EE9380" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="166" column="0" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE9680" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="168" column="9" str="struct" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE8600" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="168" column="16" str="DRV_MAXTOUCH_Firmware_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE93E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="169" column="1" str="{" scope="000001EE52FFE170" link="000001EE52EEAC40"/>
+    <token id="000001EE52EE9440" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="170" column="5" str="void" scope="000001EE52FFE170" type="name" astParent="000001EE52EE9500"/>
+    <token id="000001EE52EE9500" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="170" column="10" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true" astOperand1="000001EE52EE9440" astOperand2="000001EE52EE96E0"/>
+    <token id="000001EE52EE96E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="170" column="12" str="data" scope="000001EE52FFE170" type="name" varId="10" exprId="10" astParent="000001EE52EE9500"/>
+    <token id="000001EE52EE9C80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="170" column="16" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEAAC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="171" column="5" str="DRV_MAXTOUCH_CONFIG_TYPE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEAB80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="171" column="30" str="type" scope="000001EE52FFE170" type="name" varId="11" exprId="11"/>
+    <token id="000001EE52EEAA00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="171" column="34" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEAFA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="5" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EED8E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="5" str="(" scope="000001EE52FFE170" link="000001EE52EEDBE0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EED3A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="5" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EE98C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="41" str="reader" scope="000001EE52FFE170" type="name" varId="12" exprId="12"/>
+    <token id="000001EE52EEDBE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="41" str=")" scope="000001EE52FFE170" link="000001EE52EED8E0"/>
+    <token id="000001EE52EED4C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="41" str="(" scope="000001EE52FFE170" link="000001EE52EEDA00"/>
+    <token id="000001EE52EEDDC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="41" str="char" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EECCE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="41" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EEDA00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="41" str=")" scope="000001EE52FFE170" link="000001EE52EED4C0"/>
+    <token id="000001EE52EE9920" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="172" column="47" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE9B00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="5" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EECAA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="5" str="(" scope="000001EE52FFE170" link="000001EE52EED100" values="000001EE52E15190" valueType-type="bool" valueType-sign="unsigned" valueType-reference="None"/>
+    <token id="000001EE52EED700" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="5" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EEAF40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="38" str="eof" scope="000001EE52FFE170" type="name" varId="13" exprId="13"/>
+    <token id="000001EE52EED100" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="38" str=")" scope="000001EE52FFE170" link="000001EE52EECAA0"/>
+    <token id="000001EE52EED940" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="38" str="(" scope="000001EE52FFE170" link="000001EE52EED0A0"/>
+    <token id="000001EE52EECEC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="38" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EED0A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="38" str=")" scope="000001EE52FFE170" link="000001EE52EED940"/>
+    <token id="000001EE52EEB000" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="173" column="41" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEA220" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="5" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EED160" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="5" str="(" scope="000001EE52FFE170" link="000001EE52EED640" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EED520" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="5" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EEA880" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="39" str="progress" scope="000001EE52FFE170" type="name" varId="14" exprId="14"/>
+    <token id="000001EE52EED640" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="39" str=")" scope="000001EE52FFE170" link="000001EE52EED160"/>
+    <token id="000001EE52EEDA60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="39" str="(" scope="000001EE52FFE170" link="000001EE52EED1C0"/>
+    <token id="000001EE52EED220" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="39" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EED1C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="39" str=")" scope="000001EE52FFE170" link="000001EE52EEDA60"/>
+    <token id="000001EE52EE9B60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="174" column="47" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE9BC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="175" column="5" str="void" scope="000001EE52FFE170" type="name" astParent="000001EE52EEA7C0"/>
+    <token id="000001EE52EEA7C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="175" column="10" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true" astOperand1="000001EE52EE9BC0" astOperand2="000001EE52EEA940"/>
+    <token id="000001EE52EEA940" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="175" column="12" str="mem" scope="000001EE52FFE170" type="name" varId="15" exprId="15" astParent="000001EE52EEA7C0"/>
+    <token id="000001EE52EE9C20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="175" column="15" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEA280" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="176" column="5" str="long" scope="000001EE52FFE170" type="name" isUnsigned="true" originalName="size_t"/>
+    <token id="000001EE52EEA040" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="176" column="12" str="mem_size" scope="000001EE52FFE170" type="name" varId="16" exprId="16"/>
+    <token id="000001EE52EEACA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="176" column="20" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEAC40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="177" column="1" str="}" scope="000001EE52FFE170" link="000001EE52EE93E0"/>
+    <token id="000001EE52EE99E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="177" column="24" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE9CE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="256" column="1" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEA6A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="256" column="16" str="DRV_MAXTOUCH_Initialize" scope="000001EE52FFE170" type="name" function="000001EE530D9EA0"/>
+    <token id="000001EE52EEA160" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="256" column="39" str="(" scope="000001EE52FFE170" link="000001EE52EEA700"/>
+    <token id="000001EE52EEAE80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="256" column="40" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEA4C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="256" column="46" str="SYS_MODULE_INDEX" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE9EC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="256" column="63" str="index" scope="000001EE52FFE170" type="name" varId="17" exprId="17" variable="000001EE53452040"/>
+    <token id="000001EE52EE9A40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="256" column="68" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB060" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="257" column="39" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE9AA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="257" column="45" str="SYS_MODULE_INIT" scope="000001EE52FFE170" type="name" astParent="000001EE52EEAB20"/>
+    <token id="000001EE52EEAB20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="257" column="60" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true" astOperand1="000001EE52EE9AA0" astOperand2="000001EE52EEA5E0"/>
+    <token id="000001EE52EE9E60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="257" column="62" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEA5E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="257" column="68" str="init" scope="000001EE52FFE170" type="name" varId="18" exprId="18" variable="000001EE53452098" astParent="000001EE52EEAB20"/>
+    <token id="000001EE52EEA700" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="257" column="72" str=")" scope="000001EE52FFE170" link="000001EE52EEA160"/>
+    <token id="000001EE52EE9F20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="257" column="73" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EE9FE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="308" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEA3A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="308" column="6" str="DRV_MAXTOUCH_Deinitialize" scope="000001EE52FFE170" type="name" function="000001EE530D90E0"/>
+    <token id="000001EE52EE9D40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="308" column="31" str="(" scope="000001EE52FFE170" link="000001EE52EEA9A0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EE9DA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="308" column="32" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEA820" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="308" column="47" str="object" scope="000001EE52FFE170" type="name" varId="19" exprId="19" variable="000001EE52EEDF40"/>
+    <token id="000001EE52EEA9A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="308" column="53" str=")" scope="000001EE52FFE170" link="000001EE52EE9D40"/>
+    <token id="000001EE52EE9E00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="308" column="54" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEA2E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="310" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEA400" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="310" column="6" str="DRV_MAXTOUCH_Reinitialize" scope="000001EE52FFE170" type="name" function="000001EE530D8FA0"/>
+    <token id="000001EE52EEAD00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="310" column="31" str="(" scope="000001EE52FFE170" link="000001EE52EEA0A0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EEAD60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="310" column="32" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EE9F80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="310" column="47" str="object" scope="000001EE52FFE170" type="name" varId="20" exprId="20" variable="000001EE52EEDAC0"/>
+    <token id="000001EE52EEA0A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="310" column="53" str=")" scope="000001EE52FFE170" link="000001EE52EEAD00"/>
+    <token id="000001EE52EEA100" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="310" column="54" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEAE20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="373" column="1" str="SYS_STATUS" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEA8E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="373" column="12" str="DRV_MAXTOUCH_Status" scope="000001EE52FFE170" type="name" function="000001EE530D9400"/>
+    <token id="000001EE52EEAEE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="373" column="31" str="(" scope="000001EE52FFE170" link="000001EE52EEA340"/>
+    <token id="000001EE52EEA1C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="373" column="32" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEABE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="373" column="47" str="object" scope="000001EE52FFE170" type="name" varId="21" exprId="21" variable="000001EE52EEE000"/>
+    <token id="000001EE52EEA340" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="373" column="53" str=")" scope="000001EE52FFE170" link="000001EE52EEAEE0"/>
+    <token id="000001EE52EEA460" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="373" column="54" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEA520" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="411" column="1" str="bool" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEA580" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="411" column="6" str="DRV_MAXTOUCH_IsReady" scope="000001EE52FFE170" type="name" function="000001EE530D9180"/>
+    <token id="000001EE52EEA640" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="411" column="26" str="(" scope="000001EE52FFE170" link="000001EE52EEADC0" values="000001EE52E151B0" valueType-type="bool" valueType-reference="None"/>
+    <token id="000001EE52EEA760" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="411" column="27" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEAA60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="411" column="42" str="object" scope="000001EE52FFE170" type="name" varId="22" exprId="22" variable="000001EE52EEDD00"/>
+    <token id="000001EE52EEADC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="411" column="48" str=")" scope="000001EE52FFE170" link="000001EE52EEA640"/>
+    <token id="000001EE52EEC2C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="411" column="49" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB420" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="413" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEB600" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="413" column="6" str="DRV_MAXTOUCH_SoftReset" scope="000001EE52FFE170" type="name" function="000001EE530D94A0"/>
+    <token id="000001EE52EEC800" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="413" column="29" str="(" scope="000001EE52FFE170" link="000001EE52EEC860" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EEB240" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="413" column="31" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEBB40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="413" column="46" str="object" scope="000001EE52FFE170" type="name" varId="23" exprId="23" variable="000001EE52EEDB20"/>
+    <token id="000001EE52EEC860" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="413" column="53" str=")" scope="000001EE52FFE170" link="000001EE52EEC800"/>
+    <token id="000001EE52EEBA80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="413" column="54" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB120" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEBE40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="6" str="DRV_MAXTOUCH_ConfigParse" scope="000001EE52FFE170" type="name" function="000001EE530D95E0"/>
+    <token id="000001EE52EEC1A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="31" str="(" scope="000001EE52FFE170" link="000001EE52EEB840" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EEBC60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="33" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC320" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="48" str="object" scope="000001EE52FFE170" type="name" varId="24" exprId="24" variable="000001EE53452280"/>
+    <token id="000001EE52EEB180" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="54" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB3C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="56" str="struct" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEDD60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="56" str="DRV_MAXTOUCH_Firmware_t" scope="000001EE52FFE170" type="name" astParent="000001EE52EEC560"/>
+    <token id="000001EE52EEC560" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="78" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true" astOperand1="000001EE52EEDD60" astOperand2="000001EE52EEC740"/>
+    <token id="000001EE52EEC740" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="80" str="firmware" scope="000001EE52FFE170" type="name" varId="25" exprId="25" variable="000001EE534522D8" astParent="000001EE52EEC560" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE52EEB840" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="89" str=")" scope="000001EE52FFE170" link="000001EE52EEC1A0"/>
+    <token id="000001EE52EEBEA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="452" column="90" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEBF00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC380" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="6" str="DRV_MAXTOUCH_ConfigLoad" scope="000001EE52FFE170" type="name" function="000001EE530D9720"/>
+    <token id="000001EE52EEBBA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="30" str="(" scope="000001EE52FFE170" link="000001EE52EEB1E0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EEB6C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="32" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEBA20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="47" str="object" scope="000001EE52FFE170" type="name" varId="26" exprId="26" variable="000001EE53451140"/>
+    <token id="000001EE52EEC5C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="53" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB300" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="55" str="struct" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EED2E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="55" str="DRV_MAXTOUCH_Firmware_t" scope="000001EE52FFE170" type="name" astParent="000001EE52EEB780"/>
+    <token id="000001EE52EEB780" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="77" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true" astOperand1="000001EE52EED2E0" astOperand2="000001EE52EEC7A0"/>
+    <token id="000001EE52EEC7A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="79" str="firmware" scope="000001EE52FFE170" type="name" varId="27" exprId="27" variable="000001EE53451198" astParent="000001EE52EEB780" valueType-type="record" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE52EEB1E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="88" str=")" scope="000001EE52FFE170" link="000001EE52EEBBA0"/>
+    <token id="000001EE52EEBC00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="490" column="89" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB480" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEB7E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="6" str="DRV_MAXTOUCH_ConfigSave" scope="000001EE52FFE170" type="name" function="000001EE530D8A00"/>
+    <token id="000001EE52EEB720" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="30" str="(" scope="000001EE52FFE170" link="000001EE52EEC020" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EEB0C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="31" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC200" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="46" str="object" scope="000001EE52FFE170" type="name" varId="28" exprId="28" variable="000001EE53452940"/>
+    <token id="000001EE52EEBDE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="52" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB900" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="54" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EECF20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="54" str="(" scope="000001EE52FFE170" link="000001EE52EECB00" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EEDEE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="54" str="*" scope="000001EE52FFE170" type="op" isArithmeticalOp="true"/>
+    <token id="000001EE52EEB8A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="88" str="ptr" scope="000001EE52FFE170" type="name" varId="29" exprId="29" variable="000001EE53452998" valueType-type="void" valueType-pointer="1" valueType-reference="None"/>
+    <token id="000001EE52EECB00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="88" str=")" scope="000001EE52FFE170" link="000001EE52EECF20"/>
+    <token id="000001EE52EEC9E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="88" str="(" scope="000001EE52FFE170" link="000001EE52EED280"/>
+    <token id="000001EE52EEDFA0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="88" str="uint32_t" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EED280" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="88" str=")" scope="000001EE52FFE170" link="000001EE52EEC9E0"/>
+    <token id="000001EE52EEC020" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="92" str=")" scope="000001EE52FFE170" link="000001EE52EEB720"/>
+    <token id="000001EE52EEB360" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="523" column="93" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB2A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="569" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC3E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="569" column="6" str="DRV_MAXTOUCH_Tasks" scope="000001EE52FFE170" type="name" function="000001EE530D9B80"/>
+    <token id="000001EE52EEBF60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="569" column="25" str="(" scope="000001EE52FFE170" link="000001EE52EEC620" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EEC080" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="569" column="26" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEB960" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="569" column="41" str="object" scope="000001EE52FFE170" type="name" varId="30" exprId="30" variable="000001EE52EEDB80"/>
+    <token id="000001EE52EEC620" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="569" column="47" str=")" scope="000001EE52FFE170" link="000001EE52EEBF60"/>
+    <token id="000001EE52EEB4E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="569" column="48" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB540" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="612" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC0E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="612" column="6" str="DRV_MAXTOUCH_ReadRequest" scope="000001EE52FFE170" type="name" function="000001EE530D9CC0"/>
+    <token id="000001EE52EEBAE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="612" column="30" str="(" scope="000001EE52FFE170" link="000001EE52EEB9C0" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EEBD80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="612" column="31" str="SYS_MODULE_OBJ" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEBCC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="612" column="46" str="object" scope="000001EE52FFE170" type="name" varId="31" exprId="31" variable="000001EE52EED6A0"/>
+    <token id="000001EE52EEB9C0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="612" column="52" str=")" scope="000001EE52FFE170" link="000001EE52EEBAE0"/>
+    <token id="000001EE52EEBD20" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="612" column="53" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEB5A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="686" column="1" str="DRV_HANDLE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEB660" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="686" column="12" str="DRV_MAXTOUCH_Open" scope="000001EE52FFE170" type="name" function="000001EE530D9D60"/>
+    <token id="000001EE52EEBFC0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="686" column="29" str="(" scope="000001EE52FFE170" link="000001EE52EECE60"/>
+    <token id="000001EE52EEC140" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="686" column="30" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC260" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="686" column="36" str="SYS_MODULE_INDEX" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC440" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="686" column="53" str="drvIndex" scope="000001EE52FFE170" type="name" varId="32" exprId="32" variable="000001EE53452340"/>
+    <token id="000001EE52EEC4A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="686" column="61" str="," scope="000001EE52FFE170"/>
+    <token id="000001EE52EEC500" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="687" column="29" str="const" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC680" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="687" column="35" str="DRV_IO_INTENT" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC6E0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="687" column="52" str="intent" scope="000001EE52FFE170" type="name" varId="33" exprId="33" variable="000001EE53452398"/>
+    <token id="000001EE52EECE60" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="687" column="59" str=")" scope="000001EE52FFE170" link="000001EE52EEBFC0"/>
+    <token id="000001EE52EECFE0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="687" column="60" str=";" scope="000001EE52FFE170"/>
+    <token id="000001EE52EEDE80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="732" column="1" str="void" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EEC980" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="732" column="6" str="DRV_MAXTOUCH_Close" scope="000001EE52FFE170" type="name" function="000001EE530D9E00"/>
+    <token id="000001EE52EEC920" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="732" column="25" str="(" scope="000001EE52FFE170" link="000001EE52EECA40" valueType-type="void" valueType-reference="None"/>
+    <token id="000001EE52EED9A0" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="732" column="27" str="DRV_HANDLE" scope="000001EE52FFE170" type="name"/>
+    <token id="000001EE52EECE00" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="732" column="38" str="handle" scope="000001EE52FFE170" type="name" varId="34" exprId="34" variable="000001EE52EED340"/>
+    <token id="000001EE52EECA40" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="732" column="45" str=")" scope="000001EE52FFE170" link="000001EE52EEC920"/>
+    <token id="000001EE52EECC80" file="../src/config/default/driver/input/drv_maxtouch.h" linenr="732" column="46" str=";" scope="000001EE52FFE170"/>
+  </tokenlist>
+  <scopes>
+    <scope id="000001EE52FFE170" type="Global">
+      <functionList>
+        <function id="000001EE530D9EA0" token="0000000000000000" tokenDef="000001EE52EEA6A0" name="DRV_MAXTOUCH_Initialize" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53452040"/>
+          <arg nr="2" variable="000001EE53452098"/>
+        </function>
+        <function id="000001EE530D90E0" token="0000000000000000" tokenDef="000001EE52EEA3A0" name="DRV_MAXTOUCH_Deinitialize" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EEDF40"/>
+        </function>
+        <function id="000001EE530D8FA0" token="0000000000000000" tokenDef="000001EE52EEA400" name="DRV_MAXTOUCH_Reinitialize" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EEDAC0"/>
+        </function>
+        <function id="000001EE530D9400" token="0000000000000000" tokenDef="000001EE52EEA8E0" name="DRV_MAXTOUCH_Status" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EEE000"/>
+        </function>
+        <function id="000001EE530D9180" token="0000000000000000" tokenDef="000001EE52EEA580" name="DRV_MAXTOUCH_IsReady" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EEDD00"/>
+        </function>
+        <function id="000001EE530D94A0" token="0000000000000000" tokenDef="000001EE52EEB600" name="DRV_MAXTOUCH_SoftReset" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EEDB20"/>
+        </function>
+        <function id="000001EE530D95E0" token="0000000000000000" tokenDef="000001EE52EEBE40" name="DRV_MAXTOUCH_ConfigParse" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53452280"/>
+          <arg nr="2" variable="000001EE534522D8"/>
+        </function>
+        <function id="000001EE530D9720" token="0000000000000000" tokenDef="000001EE52EEC380" name="DRV_MAXTOUCH_ConfigLoad" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53451140"/>
+          <arg nr="2" variable="000001EE53451198"/>
+        </function>
+        <function id="000001EE530D8A00" token="0000000000000000" tokenDef="000001EE52EEB7E0" name="DRV_MAXTOUCH_ConfigSave" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53452940"/>
+          <arg nr="2" variable="000001EE53452998"/>
+        </function>
+        <function id="000001EE530D9B80" token="0000000000000000" tokenDef="000001EE52EEC3E0" name="DRV_MAXTOUCH_Tasks" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EEDB80"/>
+        </function>
+        <function id="000001EE530D9CC0" token="0000000000000000" tokenDef="000001EE52EEC0E0" name="DRV_MAXTOUCH_ReadRequest" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EED6A0"/>
+        </function>
+        <function id="000001EE530D9D60" token="0000000000000000" tokenDef="000001EE52EEB660" name="DRV_MAXTOUCH_Open" type="Function" access="Public">
+          <arg nr="1" variable="000001EE53452340"/>
+          <arg nr="2" variable="000001EE53452398"/>
+        </function>
+        <function id="000001EE530D9E00" token="0000000000000000" tokenDef="000001EE52EEC980" name="DRV_MAXTOUCH_Close" type="Function" access="Public">
+          <arg nr="1" variable="000001EE52EED340"/>
+        </function>
+      </functionList>
+    </scope>
+  </scopes>
+  <variables>
+    <var id="000001EE52EED340" nameToken="000001EE52EECE00" typeStartToken="000001EE52EED9A0" typeEndToken="000001EE52EED9A0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EED6A0" nameToken="000001EE52EEBCC0" typeStartToken="000001EE52EEBD80" typeEndToken="000001EE52EEBD80" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EEDAC0" nameToken="000001EE52EE9F80" typeStartToken="000001EE52EEAD60" typeEndToken="000001EE52EEAD60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EEDB20" nameToken="000001EE52EEBB40" typeStartToken="000001EE52EEB240" typeEndToken="000001EE52EEB240" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EEDB80" nameToken="000001EE52EEB960" typeStartToken="000001EE52EEC080" typeEndToken="000001EE52EEC080" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EEDD00" nameToken="000001EE52EEAA60" typeStartToken="000001EE52EEA760" typeEndToken="000001EE52EEA760" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EEDF40" nameToken="000001EE52EEA820" typeStartToken="000001EE52EE9DA0" typeEndToken="000001EE52EE9DA0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE52EEE000" nameToken="000001EE52EEABE0" typeStartToken="000001EE52EEA1C0" typeEndToken="000001EE52EEA1C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53451140" nameToken="000001EE52EEBA20" typeStartToken="000001EE52EEB6C0" typeEndToken="000001EE52EEB6C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53451198" nameToken="000001EE52EEC7A0" typeStartToken="000001EE52EED2E0" typeEndToken="000001EE52EEB780" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53452040" nameToken="000001EE52EE9EC0" typeStartToken="000001EE52EEA4C0" typeEndToken="000001EE52EEA4C0" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="true" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53452098" nameToken="000001EE52EEA5E0" typeStartToken="000001EE52EE9AA0" typeEndToken="000001EE52EEAB20" access="Argument" scope="0000000000000000" constness="3" isArray="false" isClass="false" isConst="true" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53452280" nameToken="000001EE52EEC320" typeStartToken="000001EE52EEBC60" typeEndToken="000001EE52EEBC60" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE534522D8" nameToken="000001EE52EEC740" typeStartToken="000001EE52EEDD60" typeEndToken="000001EE52EEC560" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53452340" nameToken="000001EE52EEC440" typeStartToken="000001EE52EEC260" typeEndToken="000001EE52EEC260" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="true" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53452398" nameToken="000001EE52EEC6E0" typeStartToken="000001EE52EEC680" typeEndToken="000001EE52EEC680" access="Argument" scope="0000000000000000" constness="1" isArray="false" isClass="true" isConst="true" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53452940" nameToken="000001EE52EEC200" typeStartToken="000001EE52EEB0C0" typeEndToken="000001EE52EEB0C0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="true" isConst="false" isExtern="false" isPointer="false" isReference="false" isStatic="false" isVolatile="false"/>
+    <var id="000001EE53452998" nameToken="000001EE52EEB8A0" typeStartToken="000001EE52EEB900" typeEndToken="000001EE52EEDEE0" access="Argument" scope="0000000000000000" constness="0" isArray="false" isClass="false" isConst="false" isExtern="false" isPointer="true" isReference="false" isStatic="false" isVolatile="false"/>
+  </variables>
+  <valueflow>
+    <values id="000001EE52E14750">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14ED0">
+      <value intvalue="0" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E147B0">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14790">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14C10">
+      <value intvalue="1" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14D70">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E148D0">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E14990">
+      <value intvalue="2" bound="Point" known="true" path="0"/>
+    </values>
+    <values id="000001EE52E15190">
+      <value intvalue="18446744073709551615" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+    <values id="000001EE52E151B0">
+      <value intvalue="-1" bound="Upper" impossible="true" path="0"/>
+      <value intvalue="2" bound="Lower" impossible="true" path="0"/>
+    </values>
+  </valueflow>
+  <typedef-info>
+    <info name="DRV_MAXTOUCH_ConfigFileEof_FnPtr" file="../src/config/default/driver/input/drv_maxtouch.h" line="55" column="1" used="1"/>
+    <info name="DRV_MAXTOUCH_ConfigFileReader_FnPtr" file="../src/config/default/driver/input/drv_maxtouch.h" line="54" column="1" used="1"/>
+    <info name="DRV_MAXTOUCH_ConfigProgress_FnPtr" file="../src/config/default/driver/input/drv_maxtouch.h" line="53" column="1" used="1"/>
+    <info name="DRV_MAXTOUCH_Firmware" file="../src/config/default/driver/input/drv_maxtouch.h" line="168" column="1" used="1"/>
+    <info name="DRV_MAXTOUCH_INIT" file="../src/config/default/driver/input/drv_maxtouch.h" line="137" column="3" used="0"/>
+  </typedef-info>
+</dump>
+</dumps>
