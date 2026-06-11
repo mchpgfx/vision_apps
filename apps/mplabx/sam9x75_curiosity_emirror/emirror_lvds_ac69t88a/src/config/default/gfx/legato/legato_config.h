@@ -68,7 +68,7 @@ extern "C" {
 
 #define LE_DEBUG_BLIT_RECTS                  0
 
-#define LE_DEFAULT_SCREEN_WIDTH              800
+#define LE_DEFAULT_SCREEN_WIDTH              1600
 #define LE_DEFAULT_SCREEN_HEIGHT             480
 
 // image decoder configuration

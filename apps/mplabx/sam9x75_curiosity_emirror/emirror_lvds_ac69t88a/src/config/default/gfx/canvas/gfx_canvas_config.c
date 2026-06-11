@@ -49,16 +49,16 @@
 #include "gfx/canvas/gfx_canvas_api.h"
 #include "gfx/canvas/gfx_canvas.h"
 
-uint32_t __attribute__ ((section(".region_nocache"), aligned (32))) canvasfb1[800 *60] = { 0 };
+uint32_t __attribute__ ((section(".region_nocache"), aligned (32))) canvasfb1[1600 *480] = { 0 };
 
 void gfxcConfigObjectsInitialize(void)
 {
     unsigned int id;
 
     id = gfxcCreate();
-    gfxcSetPixelBuffer(id, 800, 480, GFX_COLOR_MODE_RGB_565,
+    gfxcSetPixelBuffer(id, 1920, 1080, GFX_COLOR_MODE_RGB_565,
                        NULL);
     id = gfxcCreate();
-    gfxcSetPixelBuffer(id, 800, 60, GFX_COLOR_MODE_RGBA_8888,
+    gfxcSetPixelBuffer(id, 1600, 480, GFX_COLOR_MODE_RGBA_8888,
                        (void *) canvasfb1);
 }

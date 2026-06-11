@@ -62,8 +62,8 @@ data:
     - children:
       - attributes:
           id: vision_Camera
-          x: '337'
-          y: '261'
+          x: '335'
+          y: '242'
         type: ElementPosition
       type: ElementPositions
     type: ComponentGraph
@@ -74,7 +74,7 @@ data:
       children:
       - children:
         - attributes:
-            value: '3'
+            value: '4'
           type: User
         type: Values
       type: KeyValueSet

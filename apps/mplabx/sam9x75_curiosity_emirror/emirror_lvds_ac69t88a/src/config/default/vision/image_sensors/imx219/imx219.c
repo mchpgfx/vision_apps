@@ -287,10 +287,10 @@ static const DRV_IMAGE_SENSOR_REG imx219_raw_1080p[] ={
     {0x012a, 0x18}, //EXCLK_FREQ[15:8]
     {0x012b, 0x00}, //EXCLK_FREQ[7:0] = 24 MHz
     
-    {0x0157, 0x7F},
-
-    {0x0158, 0x01},
-    {0x0159, 0x00},
+//    {0x0157, 0x7F},
+//
+//    {0x0158, 0x01},
+//    {0x0159, 0x00},
 
     {0x015a, 0x07},
     {0x015b, 0x00},
@@ -324,7 +324,7 @@ static const DRV_IMAGE_SENSOR_REG imx219_raw_1080p[] ={
     {0x0176, 0x00}, //BINNING_MODE_H_A 0: average, 1: sum
     {0x0177, 0x00}, //BINNING_MODE_V_A 0: average, 1: sum
 
-    {0x0189, 0xE8}, //Analog gain (short exposure
+//    {0x0189, 0xE8}, //Analog gain (short exposure
     
     {0x018A, 0x01}, //Coarse integ time (short exposure)
     {0x018b, 0xF4}, //Coarse integ time (short exposure)

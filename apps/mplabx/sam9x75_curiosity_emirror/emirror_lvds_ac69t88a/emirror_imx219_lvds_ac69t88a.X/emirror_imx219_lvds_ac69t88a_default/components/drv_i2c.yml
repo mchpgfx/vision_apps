@@ -22,8 +22,8 @@ data:
     - children:
       - attributes:
           id: drv_i2c
-          x: '172'
-          y: '345'
+          x: '198'
+          y: '342'
         type: ElementPosition
       type: ElementPositions
     type: ComponentGraph

@@ -80,7 +80,7 @@ data:
     - children:
       - attributes:
           id: vision_ImageSensor
-          x: '386'
+          x: '509'
           y: '360'
         type: ElementPosition
       type: ElementPositions

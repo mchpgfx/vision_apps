@@ -176,8 +176,8 @@ const DRV_MAXTOUCH_INIT drvMAXTOUCHInitData =
     .drvOpen                     = DRV_I2C_Open,
     .drvClose                    = DRV_I2C_Close,
     .orientation                 = 0,
-    .horizontalResolution        = 480,
-    .verticalResolution          = 800,
+    .horizontalResolution        = 1600,
+    .verticalResolution          = 480,
 };
 
 // </editor-fold>
@@ -360,8 +360,8 @@ void SYS_Initialize ( void* data )
     
     XLCDC_Initialize();
 
-
     DBGU_Initialize();
+
 
 
     /* MISRAC 2023 deviation block start */

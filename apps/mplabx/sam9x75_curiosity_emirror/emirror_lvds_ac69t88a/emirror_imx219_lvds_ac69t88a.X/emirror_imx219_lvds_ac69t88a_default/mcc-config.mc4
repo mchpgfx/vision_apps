@@ -33,13 +33,13 @@ generatedFileHashHistoryMap:
 - file: ..\src\app.c
 - file: ..\src\app.h
 - file: ..\src\config\default\configuration.h
-  hash: 3e016092e88289821224f89bbe72a151f24dea33f7f667279fbe5fe157dd7880
+  hash: 60bec825c35f65346329924d0a5ee5071064a864209fe763321eeab8b871c6ec
 - file: ..\src\config\default\cstartup.S
   hash: bab52b245ee3ee78ff26156c06ac67761ea78039030859fa772ece111fd5dab3
 - file: ..\src\config\default\ddram.ld
   hash: 6726b057f4693885faf7e71c8cfe44e210a9ae72e9af402661357fdf82e47276
 - file: ..\src\config\default\definitions.h
-  hash: 016874bf1a4ee9c1e57aa80435045adb2dcce8c19964fc1bba7d02b0fa467e06
+  hash: 6b1308e15661fa0f5ede35a047fd299b12038d7e5a6c09c8331db17aea4db394
 - file: ..\src\config\default\device.h
   hash: c59514bb3f1551407ee3f43109f637b28b915d65539b1eb92c55ded669c4ba5f
 - file: ..\src\config\default\device_cache.h
@@ -71,19 +71,19 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\default\gfx\canvas\gfx_canvas_api.h
   hash: 0e743daeb0a4a55191bebc5dc40ab3e9b1d9f1d82611ced09b45e5daa84bb89d
 - file: ..\src\config\default\gfx\canvas\gfx_canvas_config.c
-  hash: 43e18866bd874e7212b8d6eb64159fc4ab24e405e18ed48dbc5d12acbeca1afa
+  hash: 2b567caad80dea5eaef0d921b76058a780c0e39cf55404c9866c5df817d28807
 - file: ..\src\config\default\gfx\canvas\gfx_canvas_config.h
   hash: 048190987f25b28a9a1ea7dfc417f6965a427c892d26eb885eb3938228d19fb5
 - file: ..\src\config\default\gfx\driver\controller\xlcdc\bridge\lvdsc\plib_lvdsc.c
-  hash: 15400a7b9361d6bbe70a842c4fdfcabf211100bc29d185be8edc755e2065db41
+  hash: 5c79f5307aee58daface87f8dbb4d80d8b2a473544d37b9bc78458d552a68b6f
 - file: ..\src\config\default\gfx\driver\controller\xlcdc\bridge\lvdsc\plib_lvdsc.h
   hash: 5afe7e416d4f004399a4c80462caede10b18a35a238366604d193f765a2e34ec
 - file: ..\src\config\default\gfx\driver\controller\xlcdc\drv_gfx_xlcdc.c
-  hash: 70b4058e882836fbdba5e38e6e447ffc151cc8fa56d6e33f0a4843a4b50ffbf4
+  hash: 983d341693620e76e17eba41d3883f4bc13446a53cf220a35133542e1b8b0aa9
 - file: ..\src\config\default\gfx\driver\controller\xlcdc\drv_gfx_xlcdc.h
   hash: 1d616713036a7dd2fe8caba09d8703d66a5c75a4b7e7969ab47208a93213348a
 - file: ..\src\config\default\gfx\driver\controller\xlcdc\plib\plib_xlcdc.c
-  hash: 411eb0d2dd9e853d8b239ff868901a8a18019376e4305c9de72211f46d5734bc
+  hash: 002dbcb1f6dc639a194a4fed8800d7419035f90535db36b6884d981443f7a58d
 - file: ..\src\config\default\gfx\driver\controller\xlcdc\plib\plib_xlcdc.h
   hash: 8e6df6235cb71de59d893693c1859a134136355c1dcc81a6565567588d4ac5f0
 - file: ..\src\config\default\gfx\driver\gfx_driver.c
@@ -177,9 +177,9 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\default\gfx\legato\generated\font\le_gen_fonts.c
   hash: 46f1500d35be7d335c1ed6942aa3d570d7ac7446047fec34c2f3873349eda675
 - file: ..\src\config\default\gfx\legato\generated\image\le_gen_images.c
-  hash: 605f461bf94c5d5872c90a24f75894ec58a212dc89a66624d0bf2a66547b2022
+  hash: e124681cae764d45bb2a88854ee02452863ef192e213c85411d552dd61b721d1
 - file: ..\src\config\default\gfx\legato\generated\le_gen_assets.h
-  hash: 70d6d657f0f781e51cce8ecd1e71c2a4b044f98f73e9501f29a89d8c1b67585b
+  hash: 23c68f520da83a00bee773a07a3e0dcfdfe792ef1cc51b1ad30aec51db94e1cd
 - file: ..\src\config\default\gfx\legato\generated\le_gen_globalpalette.c
   hash: 5f0dec9b5b1be59e8f4a5851209d3d08d155accd7dae2f486bb4f5235605f740
 - file: ..\src\config\default\gfx\legato\generated\le_gen_harmony.c
@@ -197,9 +197,9 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\default\gfx\legato\generated\le_gen_stringtable.c
   hash: 0ca47aca980b656ee427bd39e472328e4cef5a38d2b304c3f6f9a4dab4390803
 - file: ..\src\config\default\gfx\legato\generated\screen\le_gen_screen_Screen0.c
-  hash: 9b9476389906ac3b233875519a2a79a48f03af23e964d706bfaae50bae37196c
+  hash: 14c2fbf0af25c0d413abdeaf2a5f8595e8d8d5b29b86da6792c7c2a2f9800ead
 - file: ..\src\config\default\gfx\legato\generated\screen\le_gen_screen_Screen0.h
-  hash: 6136d93759898ce2bc9e569f31fc2011c984323de2020bb07d8cac68ee645af0
+  hash: 3edf0067f1fddebf95d22c94d9fa874937763aef2417787a59502c35e8102a34
 - file: ..\src\config\default\gfx\legato\image\jpeg\jidctint.c
   hash: 8997d893fe52e5702acd160837989e558b8ee3b3c918055eef8647b2d0a8e7d3
 - file: ..\src\config\default\gfx\legato\image\jpeg\legato_imagedecoder_jpeg.c
@@ -273,7 +273,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\default\gfx\legato\legato.h
   hash: b4ce875200132b2bf0aa6b5a3271b8bc363107741378e3079cbaa14037fbf807
 - file: ..\src\config\default\gfx\legato\legato_config.h
-  hash: aa664773811d9ef8562cfe2535285f6dd6d2074317a59b193c9e1ffa019f7070
+  hash: 95a0595f3421a65b6ecf504e6aca81b5fdc9b266761df976f295e28408705f8e
 - file: ..\src\config\default\gfx\legato\memory\legato_fixedheap.c
   hash: 197174ddbc7c7ef5c966bee36da8114e64dec8ce734d374c0b31401f800e21bf
 - file: ..\src\config\default\gfx\legato\memory\legato_fixedheap.h
@@ -587,7 +587,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\default\gfx\legato\widget\window\legato_widget_window_skin_classic.c
   hash: dd6b3e7c710431206685fc51459a31358dae4e99be8dd14849be4fe858ba4cc8
 - file: ..\src\config\default\initialization.c
-  hash: 542e76ebde5d3869a33923b552ca18cf3215d753514dabf178727a850e4254d7
+  hash: 3e4c08c513c6dd54dd9935d622ca47c61734fb5c4f0a8a202a649753500ff739
 - file: ..\src\config\default\interrupts.c
   hash: 3f257c1c617c901d65c7a959e95e16fa3baaacb7c3667d18059a321a4dbab6bf
 - file: ..\src\config\default\interrupts.h

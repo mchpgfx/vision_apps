@@ -48,6 +48,7 @@
 
 /* Calculate Scaling Factor */
 static uint32_t CALC_SCALING_FACT(uint32_t memsize, uint32_t size) {
+  
     if (size == 0)
     {
         return 0;
@@ -55,12 +56,13 @@ static uint32_t CALC_SCALING_FACT(uint32_t memsize, uint32_t size) {
 
     uint64_t numerator = (uint64_t)memsize << 20;
     uint64_t result = (numerator + (size / 2)) / size;
-
+    
+    if (result)
+    
     if (result > UINT32_MAX)
     {
         return UINT32_MAX;
     }
-
     return (uint32_t)result;
 }
 
@@ -146,7 +148,7 @@ void XLCDC_EnableClocks(void)
     /* Enable and lock LVDSPLL clock, enable it for use by PMC */
     PMC_REGS->PMC_PLL_CTRL0 = PMC_PLL_CTRL0_ENLOCK_Msk |
                               PMC_PLL_CTRL0_ENPLL_Msk |
-                              PMC_PLL_CTRL0_DIVPMC(4 - 1) |
+                              PMC_PLL_CTRL0_DIVPMC(3 - 1) |
                               PMC_PLL_CTRL0_ENPLLCK_Msk;
 
     /* Update the PLL target i.e. LVDSPLL, with the configured settings */
@@ -193,7 +195,7 @@ void XLCDC_SetupTimingEngine(void)
 
     /* Configure Horizontal and Vertical Resolution */
     XLCDC_REGS->LCDC_LCDCFG4 = LCDC_LCDCFG4_RPF(480 - 1) |
-                               LCDC_LCDCFG4_PPL(800 - 1);
+                               LCDC_LCDCFG4_PPL(1600 - 1);
     WAIT_LCDSR_EQ(LCDC_LCDSR_SIPSTS_Msk);
 
     /* Configure Signals and Misc. settings */
@@ -274,8 +276,8 @@ void XLCDC_SetupOVR1Layer(void)
                                 LCDC_OVR1CFG2_YPOS(0);
 
     /* Configure Window Size */
-    XLCDC_REGS->LCDC_OVR1CFG3 = LCDC_OVR1CFG3_XSIZE(800 - 1) |
-                                LCDC_OVR1CFG3_YSIZE(60 - 1);
+    XLCDC_REGS->LCDC_OVR1CFG3 = LCDC_OVR1CFG3_XSIZE(1600 - 1) |
+                                LCDC_OVR1CFG3_YSIZE(480 - 1);
 
     /* Configure Row Striding */
     XLCDC_REGS->LCDC_OVR1CFG4 = LCDC_OVR1CFG4_XSTRIDE(0);
@@ -340,7 +342,7 @@ void XLCDC_SetupOVR2Layer(void)
                                 LCDC_OVR2CFG2_YPOS(0);
 
     /* Configure Window Size */
-    XLCDC_REGS->LCDC_OVR2CFG3 = LCDC_OVR2CFG3_XSIZE(800 - 1) |
+    XLCDC_REGS->LCDC_OVR2CFG3 = LCDC_OVR2CFG3_XSIZE(1600 - 1) |
                                 LCDC_OVR2CFG3_YSIZE(480 - 1);
 
     /* Configure Row Striding */
@@ -411,11 +413,11 @@ void XLCDC_SetupHEOLayer(void)
                                LCDC_HEOCFG2_YPOS(0);
 
     /* Configure Window Size */
-    XLCDC_REGS->LCDC_HEOCFG3 = LCDC_HEOCFG3_XSIZE(800 - 1) |
+    XLCDC_REGS->LCDC_HEOCFG3 = LCDC_HEOCFG3_XSIZE(1600 - 1) |
                                LCDC_HEOCFG3_YSIZE(480 - 1);
 
     /* Image Size */
-    XLCDC_REGS->LCDC_HEOCFG4 = LCDC_HEOCFG4_XMEMSIZE(800 - 1) |
+    XLCDC_REGS->LCDC_HEOCFG4 = LCDC_HEOCFG4_XMEMSIZE(1600 - 1) |
                                LCDC_HEOCFG4_YMEMSIZE(480 - 1);
 
     /* Configure Row Striding */
@@ -492,6 +494,7 @@ void XLCDC_SetupHEOLayer(void)
     XLCDC_REGS->LCDC_HEOCFG25 = LCDC_HEOCFG25_VXSCFACT(0x100000);
     XLCDC_REGS->LCDC_HEOCFG26 = LCDC_HEOCFG26_HXSYFACT(0x100000);
     XLCDC_REGS->LCDC_HEOCFG27 = LCDC_HEOCFG27_HXSCFACT(0x100000);
+    
     /* Phase/Offsets */
     XLCDC_REGS->LCDC_HEOCFG28 = LCDC_HEOCFG28_VXSYOFF(0) |
                                 LCDC_HEOCFG28_VXSYOFF1(0) |
@@ -1028,36 +1031,36 @@ bool XLCDC_DisplayHEORGBSurface(XLCDC_HEO_RGB_SURFACE *surface)
 {
 //    if (surface->windowSizeX == 0  || surface->windowSizeY == 0  ||
 //        surface->imageSizeX == 0  || surface->imageSizeY == 0    ||
-//        ((surface->windowStartX + surface->windowSizeX) > 800) ||
+//        ((surface->windowStartX + surface->windowSizeX) > 1600) ||
 //        ((surface->windowStartY + surface->windowSizeY) > 480) ||
 //        surface->imageAddress == NULL)
 //    {
 //        return 1; // Invalid parameters
 //    }
 
-    if (surface->scaleToWindow)
-    {
-        float dx = 0, dy = 0;
-
-        dx = (float)surface->windowSizeX / (float)surface->imageSizeX;
-        dy = (float)surface->windowSizeY / (float)surface->imageSizeY;
-
-        if (dx > 10 || dx < 0.1 || dy > 10 || dy < 0.1)
-        {
-            return 1; // Exceeds 10x scaling
-        }
-    }
+//    if (surface->scaleToWindow)
+//    {
+//        float dx = 0, dy = 0;
+//
+//        dx = (float)surface->windowSizeX / (float)surface->imageSizeX;
+//        dy = (float)surface->windowSizeY / (float)surface->imageSizeY;
+//
+//        if (dx > 10 || dx < 0.1 || dy > 10 || dy < 0.1)
+//        {
+//            return 1; // Exceeds 10x scaling
+//        }
+//    }
 
 //    XLCDC_REGS->LCDC_HEOCFG1 = LCDC_HEOCFG1_RGBMODE(surface->colorMode);
-    XLCDC_REGS->LCDC_HEOCFG2 = LCDC_HEOCFG2_XPOS(surface->windowStartX) |
+//    XLCDC_REGS->LCDC_HEOCFG2 = LCDC_HEOCFG2_XPOS(surface->windowStartX) |
                                LCDC_HEOCFG2_YPOS(surface->windowStartY);
     XLCDC_REGS->LCDC_HEOCFG3 = LCDC_HEOCFG3_XSIZE(surface->windowSizeX - 1) |
                                LCDC_HEOCFG3_YSIZE(surface->windowSizeY - 1);
     XLCDC_REGS->LCDC_HEOCFG4 = LCDC_HEOCFG4_XMEMSIZE(surface->imageSizeX - 1) |
                                LCDC_HEOCFG4_YMEMSIZE(surface->imageSizeY - 1);
     XLCDC_REGS->LCDC_HEOCFG12 |= LCDC_HEOCFG12_DMA(1);
-
-
+//
+//
 //    XLCDC_REGS->LCDC_HEO[0].LCDC_HEOYFBA = (uint32_t)surface->imageAddress;
 //    XLCDC_REGS->LCDC_HEO[0].LCDC_HEOCBFBA = (uint32_t)NULL;
 //    XLCDC_REGS->LCDC_HEO[0].LCDC_HEOCRFBA = (uint32_t)NULL;
@@ -1068,6 +1071,7 @@ bool XLCDC_DisplayHEORGBSurface(XLCDC_HEO_RGB_SURFACE *surface)
     {
         hfactor = CALC_SCALING_FACT(surface->imageSizeX, surface->windowSizeX);
         vfactor = CALC_SCALING_FACT(surface->imageSizeY, surface->windowSizeY);
+        printf("\n\r hfactor : 0x%x vfactor = 0x%x \n\r", hfactor, vfactor);
     }
 
     XLCDC_REGS->LCDC_HEOCFG23 = LCDC_HEOCFG23_VXSYEN(1) |

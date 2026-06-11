@@ -54,11 +54,37 @@ void camera_callback(uintptr_t context) {
 
 void event_Screen0_zoom_in_OnReleased(leButtonWidget* btn) {
     static bool zoomFlag = true;
+    XLCDC_HEO_RGB_SURFACE surface;
+    int xpos, ypos;
+    
+    gfxcGetWindowPosition(ISC_CANVAS_ID, &xpos, &ypos);
+    
     if(zoomFlag) {
-        HEO_Layer_Scale(1920, 1080, 1280, 720);
+        surface.colorMode = GFX_COLOR_MODE_RGB_565;
+        surface.imageSizeX = 1920;
+        surface.imageSizeY = 1080;
+        surface.windowSizeX = 2880;
+        surface.windowSizeY = 1080;
+        surface.windowStartX = xpos;
+        surface.windowStartY = ypos;
+        surface.imageAddress = NULL;
+        surface.scaleToWindow = true;
+
+        XLCDC_DisplayHEORGBSurface(&surface); 
         Screen0_zoom_in->fn->setReleasedImage(Screen0_zoom_in, (leImage*)&zoom_out);
+        
     } else {
-        HEO_Layer_Scale(1280, 720, 1280, 720);
+        surface.colorMode = GFX_COLOR_MODE_RGB_565;
+        surface.imageSizeX = 1920;
+        surface.imageSizeY = 1080;
+        surface.windowSizeX = 2400; //2480;
+        surface.windowSizeY = 1080;
+        surface.windowStartX = 0;
+        surface.windowStartY = 0;
+        surface.imageAddress = NULL;
+        surface.scaleToWindow = true;
+
+        XLCDC_DisplayHEORGBSurface(&surface); 
         Screen0_zoom_in->fn->setReleasedImage(Screen0_zoom_in, (leImage*)&zoom_in);
     }
     zoomFlag = (!zoomFlag);
@@ -98,8 +124,8 @@ static leBool CamWindowMove_filterEvent(leWidget* target, leWidgetEvent* evt, vo
                 xpos += (pnt.x - lastPnt.x);
                 ypos += (pnt.y - lastPnt.y);
 
-                if ((xpos >= -480 && xpos <= 0) &&
-                    (ypos >= -240 && ypos <= 0)) {
+                if ((xpos >= -320 && xpos <= 0) &&
+                    (ypos >= -600 && ypos <= 0)) {
                     gfxcSetWindowPosition(ISC_CANVAS_ID, xpos, ypos);
                     gfxcCanvasUpdate(ISC_CANVAS_ID);
                 }
@@ -169,7 +195,9 @@ static void user_button_callback(PIO_PIN pin, uintptr_t context)
         return;
     
     PIO_PinInterruptDisable(USER_BTN_PIN);
-
+    leBool CamView = Screen0_CamLayout->fn->getVisible(Screen0_CamLayout);
+    Screen0_CamLayout->fn->setVisible(Screen0_CamLayout, !CamView);
+    
     PIO_PinInterruptEnable(USER_BTN_PIN);
 }
 
@@ -198,7 +226,7 @@ void APP_Initialize(void) {
     gfxcSetPixelBuffer(ISC_CANVAS_ID, width, height, GFX_COLOR_MODE_RGB_565, (void *) addr);
     gfxcSetLayer(ISC_CANVAS_ID, ISC_CANVAS_LAYER);
     gfxcSetWindowPosition(ISC_CANVAS_ID, 0, 0);
-    gfxcSetWindowSize(ISC_CANVAS_ID, 800, 480);
+    gfxcSetWindowSize(ISC_CANVAS_ID, 1600, 1080);
     gfxcShowCanvas(ISC_CANVAS_ID);
     gfxcCanvasUpdate(ISC_CANVAS_ID);
 

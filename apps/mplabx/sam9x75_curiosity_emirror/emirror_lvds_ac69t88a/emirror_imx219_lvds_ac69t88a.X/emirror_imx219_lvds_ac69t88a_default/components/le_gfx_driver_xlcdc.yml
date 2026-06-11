@@ -228,6 +228,9 @@ data:
             id: le_gfx_driver_xlcdc
             value: '800'
           type: Dynamic
+        - attributes:
+            value: '1600'
+          type: User
         type: Values
       type: Integer
     XTResRPF:
@@ -325,4 +328,46 @@ data:
           type: User
         type: Values
       type: Boolean
+    XLCDCPixClockHint:
+      attributes:
+        id: XLCDCPixClockHint
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_xlcdc
+            value: '33333333'
+          type: Dynamic
+        type: Values
+      type: Integer
+    LVDSClockOutHint:
+      attributes:
+        id: LVDSClockOutHint
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_xlcdc
+            value: '233333333'
+          type: Dynamic
+        type: Values
+      type: Integer
+    LVDSClockMul:
+      attributes:
+        id: LVDSClockMul
+      children:
+      - children:
+        - attributes:
+            value: '29'
+          type: User
+        type: Values
+      type: Integer
+    LVDSClockDivPMC:
+      attributes:
+        id: LVDSClockDivPMC
+      children:
+      - children:
+        - attributes:
+            value: '3'
+          type: User
+        type: Values
+      type: Integer
   userData: {}

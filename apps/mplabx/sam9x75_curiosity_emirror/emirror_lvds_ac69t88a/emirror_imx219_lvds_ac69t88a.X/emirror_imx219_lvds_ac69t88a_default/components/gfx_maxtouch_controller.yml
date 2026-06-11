@@ -96,6 +96,9 @@ data:
             id: gfx_maxtouch_controller
             value: '800'
           type: Dynamic
+        - attributes:
+            value: '480'
+          type: User
         type: Values
       type: Integer
     Width:
@@ -107,6 +110,9 @@ data:
             id: gfx_maxtouch_controller
             value: '480'
           type: Dynamic
+        - attributes:
+            value: '1600'
+          type: User
         type: Values
       type: Integer
   userData: {}

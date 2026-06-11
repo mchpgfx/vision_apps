@@ -13,11 +13,12 @@ extern "C" {
 // DOM-IGNORE-END
 
 // screen member widget declarations
-extern leWidget* Screen0_CamTouchPanel;
 extern leImageWidget* Screen0_mchpLogo;
 extern leLabelWidget* Screen0_FPSLabelWidget;
 extern leLabelWidget* Screen0_FpsNoLabelWidget;
 extern leButtonWidget* Screen0_zoom_in;
+extern leImageWidget* Screen0_CamLayout;
+extern leWidget* Screen0_CamTouchPanel;
 
 // event handlers
 // !!THESE MUST BE IMPLEMENTED IN THE APPLICATION CODE!!

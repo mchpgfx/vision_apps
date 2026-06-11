@@ -106,6 +106,15 @@ extern leImage zoom_out;
  ***********************************/
 extern leImage rotate_flip;
 
+/*********************************
+ * Legato Image Asset
+ * Name:   car_backup1
+ * Size:   1200x480 pixels
+ * Type:   RGB Data
+ * Format: RGBA_8888
+ ***********************************/
+extern leImage car_backup1;
+
 /*****************************************************************************
  * Legato Graphics Font Assets
  *****************************************************************************/

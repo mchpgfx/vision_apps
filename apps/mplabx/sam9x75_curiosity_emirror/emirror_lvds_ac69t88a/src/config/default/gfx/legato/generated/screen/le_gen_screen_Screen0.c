@@ -4,11 +4,12 @@
 static leWidget* root0;
 static leWidget* root1;
 
-leWidget* Screen0_CamTouchPanel;
 leImageWidget* Screen0_mchpLogo;
 leLabelWidget* Screen0_FPSLabelWidget;
 leLabelWidget* Screen0_FpsNoLabelWidget;
 leButtonWidget* Screen0_zoom_in;
+leImageWidget* Screen0_CamLayout;
+leWidget* Screen0_CamTouchPanel;
 
 static leBool initialized = LE_FALSE;
 static leBool showing = LE_FALSE;
@@ -36,18 +37,12 @@ leResult screenShow_Screen0(void)
     root0->flags |= LE_WIDGET_IGNOREEVENTS;
     root0->flags |= LE_WIDGET_IGNOREPICK;
 
-    Screen0_CamTouchPanel = leWidget_New();
-    Screen0_CamTouchPanel->fn->setPosition(Screen0_CamTouchPanel, 0, 0);
-    Screen0_CamTouchPanel->fn->setSize(Screen0_CamTouchPanel, 800, 480);
-    Screen0_CamTouchPanel->fn->setBackgroundType(Screen0_CamTouchPanel, LE_WIDGET_BACKGROUND_NONE);
-    root0->fn->addChild(root0, (leWidget*)Screen0_CamTouchPanel);
-
     leAddRootWidget(root0, 0);
     leSetLayerColorMode(0, LE_COLOR_MODE_RGBA_8888);
 
     // layer 1
     root1 = leWidget_New();
-    root1->fn->setSize(root1, 800, 60);
+    root1->fn->setSize(root1, 1600, 480);
     root1->fn->setBackgroundType(root1, LE_WIDGET_BACKGROUND_NONE);
     root1->fn->setMargins(root1, 0, 0, 0, 0);
     root1->flags |= LE_WIDGET_IGNOREEVENTS;
@@ -62,21 +57,21 @@ leResult screenShow_Screen0(void)
     root1->fn->addChild(root1, (leWidget*)Screen0_mchpLogo);
 
     Screen0_FPSLabelWidget = leLabelWidget_New();
-    Screen0_FPSLabelWidget->fn->setPosition(Screen0_FPSLabelWidget, 610, 0);
+    Screen0_FPSLabelWidget->fn->setPosition(Screen0_FPSLabelWidget, 1410, 0);
     Screen0_FPSLabelWidget->fn->setSize(Screen0_FPSLabelWidget, 60, 60);
     Screen0_FPSLabelWidget->fn->setBackgroundType(Screen0_FPSLabelWidget, LE_WIDGET_BACKGROUND_NONE);
     Screen0_FPSLabelWidget->fn->setString(Screen0_FPSLabelWidget, (leString*)&string_FPS);
     root1->fn->addChild(root1, (leWidget*)Screen0_FPSLabelWidget);
 
     Screen0_FpsNoLabelWidget = leLabelWidget_New();
-    Screen0_FpsNoLabelWidget->fn->setPosition(Screen0_FpsNoLabelWidget, 670, 0);
+    Screen0_FpsNoLabelWidget->fn->setPosition(Screen0_FpsNoLabelWidget, 1470, 0);
     Screen0_FpsNoLabelWidget->fn->setSize(Screen0_FpsNoLabelWidget, 60, 60);
     Screen0_FpsNoLabelWidget->fn->setScheme(Screen0_FpsNoLabelWidget, &clearScheme);
     Screen0_FpsNoLabelWidget->fn->setString(Screen0_FpsNoLabelWidget, (leString*)&string_Nos);
     root1->fn->addChild(root1, (leWidget*)Screen0_FpsNoLabelWidget);
 
     Screen0_zoom_in = leButtonWidget_New();
-    Screen0_zoom_in->fn->setPosition(Screen0_zoom_in, 720, 0);
+    Screen0_zoom_in->fn->setPosition(Screen0_zoom_in, 1520, 0);
     Screen0_zoom_in->fn->setSize(Screen0_zoom_in, 80, 60);
     Screen0_zoom_in->fn->setBackgroundType(Screen0_zoom_in, LE_WIDGET_BACKGROUND_NONE);
     Screen0_zoom_in->fn->setBorderType(Screen0_zoom_in, LE_WIDGET_BORDER_NONE);
@@ -84,6 +79,21 @@ leResult screenShow_Screen0(void)
     Screen0_zoom_in->fn->setReleasedImage(Screen0_zoom_in, (leImage*)&zoom_in);
     Screen0_zoom_in->fn->setReleasedEventCallback(Screen0_zoom_in, event_Screen0_zoom_in_OnReleased);
     root1->fn->addChild(root1, (leWidget*)Screen0_zoom_in);
+
+    Screen0_CamLayout = leImageWidget_New();
+    Screen0_CamLayout->fn->setPosition(Screen0_CamLayout, 0, 80);
+    Screen0_CamLayout->fn->setSize(Screen0_CamLayout, 1600, 400);
+    Screen0_CamLayout->fn->setBackgroundType(Screen0_CamLayout, LE_WIDGET_BACKGROUND_NONE);
+    Screen0_CamLayout->fn->setBorderType(Screen0_CamLayout, LE_WIDGET_BORDER_NONE);
+    Screen0_CamLayout->fn->setVAlignment(Screen0_CamLayout, LE_VALIGN_BOTTOM);
+    Screen0_CamLayout->fn->setImage(Screen0_CamLayout, (leImage*)&car_backup1);
+    root1->fn->addChild(root1, (leWidget*)Screen0_CamLayout);
+
+    Screen0_CamTouchPanel = leWidget_New();
+    Screen0_CamTouchPanel->fn->setPosition(Screen0_CamTouchPanel, 0, 80);
+    Screen0_CamTouchPanel->fn->setSize(Screen0_CamTouchPanel, 1600, 400);
+    Screen0_CamTouchPanel->fn->setBackgroundType(Screen0_CamTouchPanel, LE_WIDGET_BACKGROUND_NONE);
+    root1->fn->addChild(root1, (leWidget*)Screen0_CamTouchPanel);
 
     leAddRootWidget(root1, 1);
     leSetLayerColorMode(1, LE_COLOR_MODE_RGBA_8888);
@@ -112,8 +122,6 @@ void screenHide_Screen0(void)
     leWidget_Delete(root0);
     root0 = NULL;
 
-    Screen0_CamTouchPanel = NULL;
-
     leRemoveRootWidget(root1, 1);
     leWidget_Delete(root1);
     root1 = NULL;
@@ -122,6 +130,8 @@ void screenHide_Screen0(void)
     Screen0_FPSLabelWidget = NULL;
     Screen0_FpsNoLabelWidget = NULL;
     Screen0_zoom_in = NULL;
+    Screen0_CamLayout = NULL;
+    Screen0_CamTouchPanel = NULL;
 
 
     showing = LE_FALSE;

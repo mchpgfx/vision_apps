@@ -95,7 +95,7 @@ data:
       children:
       - children:
         - attributes:
-            value: '800'
+            value: '1920'
           type: User
         type: Values
       type: Integer
@@ -105,7 +105,7 @@ data:
       children:
       - children:
         - attributes:
-            value: '480'
+            value: '1080'
           type: User
         type: Values
       type: Integer
@@ -135,7 +135,7 @@ data:
       children:
       - children:
         - attributes:
-            value: '800'
+            value: '1600'
           type: User
         type: Values
       type: Integer
@@ -145,7 +145,7 @@ data:
       children:
       - children:
         - attributes:
-            value: '60'
+            value: '480'
           type: User
         type: Values
       type: Integer
